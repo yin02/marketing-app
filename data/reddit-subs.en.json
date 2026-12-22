@@ -1,0 +1,817 @@
+[
+ {
+  "name": "SideProject",
+  "fit": [
+   "saas",
+   "devtool",
+   "consumer",
+   "edu",
+   "creator",
+   "general"
+  ],
+  "size": "大",
+  "promo": "宽松",
+  "rule": "A subreddit made for showing off your own projects. You can post directly.",
+  "fmt": "Screenshot/GIF + what you built + tech stack + ask for feedback",
+  "gap": 7,
+  "note": "Make the title say what problem it solves. Don't just drop a link."
+ },
+ {
+  "name": "indiehackers",
+  "fit": [
+   "saas",
+   "devtool",
+   "consumer",
+   "general"
+  ],
+  "size": "中",
+  "promo": "宽松",
+  "rule": "Encourages sharing your own product and numbers. You can post directly.",
+  "fmt": "Milestone recap: numbers + what you did right or wrong",
+  "gap": 7,
+  "note": "Posts with real revenue or user numbers get upvoted more easily."
+ },
+ {
+  "name": "SaaS",
+  "fit": [
+   "saas",
+   "devtool",
+   "general"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "You can share your own SaaS (software sold by subscription), but pure ads get deleted.",
+  "fmt": "Lessons-learned post, with your product lightly mentioned at the end",
+  "gap": 14,
+  "note": "Posts that are only a link get removed by mods (the volunteers who run the subreddit)."
+ },
+ {
+  "name": "microsaas",
+  "fit": [
+   "saas",
+   "devtool",
+   "general"
+  ],
+  "size": "小",
+  "promo": "宽松",
+  "rule": "A small, friendly community of SaaS founders. You can show your own product.",
+  "fmt": "Product showcase + pricing + ask for feedback",
+  "gap": 7,
+  "note": ""
+ },
+ {
+  "name": "startups",
+  "fit": [
+   "saas",
+   "consumer",
+   "general"
+  ],
+  "size": "大",
+  "promo": "严格",
+  "rule": "Self-promotion is only allowed in the fixed weekly thread. Other posts must give real value.",
+  "fmt": "Lessons or question post, with self-promotion kept to the fixed thread",
+  "gap": 30,
+  "note": "A big subreddit. Read the weekly thread schedule in the sidebar before posting."
+ },
+ {
+  "name": "Entrepreneur",
+  "fit": [
+   "saas",
+   "consumer",
+   "ecom",
+   "apparel",
+   "general"
+  ],
+  "size": "大",
+  "promo": "严格",
+  "rule": "Direct promotion is banned. You can only post lessons, questions, and stories.",
+  "fmt": "Story or lessons post, no links",
+  "gap": 30,
+  "note": "Build up some karma (your Reddit reputation score) first. Answering questions in comments works better than posting."
+ },
+ {
+  "name": "smallbusiness",
+  "fit": [
+   "ecom",
+   "apparel",
+   "general"
+  ],
+  "size": "大",
+  "promo": "严格",
+  "rule": "Made for small business owners. Self-promotion is very strictly limited. You can only answer questions and join discussions.",
+  "fmt": "A question or an experience-sharing post",
+  "gap": 30,
+  "note": "Sharing how a clothing factory finds customers fits well here."
+ },
+ {
+  "name": "EntrepreneurRideAlong",
+  "fit": [
+   "saas",
+   "consumer",
+   "general"
+  ],
+  "size": "中",
+  "promo": "宽松",
+  "rule": "A subreddit for documenting your startup journey. Good for build-in-public style updates (sharing progress openly).",
+  "fmt": "Weekly log: what you did + numbers + next step",
+  "gap": 7,
+  "note": ""
+ },
+ {
+  "name": "alphaandbetausers",
+  "fit": [
+   "saas",
+   "devtool",
+   "consumer",
+   "edu",
+   "creator"
+  ],
+  "size": "中",
+  "promo": "宽松",
+  "rule": "A subreddit for finding early testers. You can post directly.",
+  "fmt": "One-line product + test link + what feedback you want",
+  "gap": 7,
+  "note": "Write the title in the format the subreddit rules ask for."
+ },
+ {
+  "name": "roastmystartup",
+  "fit": [
+   "saas",
+   "consumer",
+   "general"
+  ],
+  "size": "小",
+  "promo": "宽松",
+  "rule": "Invites people to roast your startup idea or landing page. You can post directly.",
+  "fmt": "Landing page link + target users + what you want roasted",
+  "gap": 7,
+  "note": "Stay calm and don't argue with commenters."
+ },
+ {
+  "name": "IMadeThis",
+  "fit": [
+   "saas",
+   "devtool",
+   "consumer",
+   "creator",
+   "general"
+  ],
+  "size": "小",
+  "promo": "宽松",
+  "rule": "A place to show what you made. You can post directly.",
+  "fmt": "Picture of your work + one-line description",
+  "gap": 7,
+  "note": ""
+ },
+ {
+  "name": "InternetIsBeautiful",
+  "fit": [
+   "consumer",
+   "edu",
+   "creator",
+   "general"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "Share fun, useful websites. Only sites that are free for users and genuinely interesting are accepted.",
+  "fmt": "Site name + one line on why it's fun",
+  "gap": 14,
+  "note": "Paywalls and pure marketing sites are not accepted and get deleted easily."
+ },
+ {
+  "name": "GrowthHacking",
+  "fit": [
+   "saas",
+   "consumer",
+   "creator",
+   "general"
+  ],
+  "size": "中",
+  "promo": "有限",
+  "rule": "Growth strategy discussion. Sharing case studies is fine, but bare ads are not.",
+  "fmt": "Growth experiment recap (what you did + the result)",
+  "gap": 14,
+  "note": ""
+ },
+ {
+  "name": "startup_ideas",
+  "fit": [
+   "saas",
+   "consumer",
+   "general"
+  ],
+  "size": "中",
+  "promo": "宽松",
+  "rule": "Discuss and test ideas. You can post your own idea to get feedback.",
+  "fmt": "The problem you assume + target users + ask if people would use it",
+  "gap": 7,
+  "note": ""
+ },
+ {
+  "name": "juststart",
+  "fit": [
+   "saas",
+   "creator",
+   "general"
+  ],
+  "size": "中",
+  "promo": "有限",
+  "rule": "For people building small websites and doing SEO (getting found on Google). Lessons-learned posts are welcome, but keep promotion modest.",
+  "fmt": "Recap of a website or content experiment",
+  "gap": 14,
+  "note": ""
+ },
+ {
+  "name": "webdev",
+  "fit": [
+   "devtool",
+   "saas",
+   "consumer"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "You can only share your own project in the Saturday showcase thread (Showoff Saturday).",
+  "fmt": "Post in the Showoff Saturday thread + technical details",
+  "gap": 14,
+  "note": "Promotion posted at other times gets deleted."
+ },
+ {
+  "name": "programming",
+  "fit": [
+   "devtool"
+  ],
+  "size": "大",
+  "promo": "严格",
+  "rule": "Self-promotional posts are banned. Only technical articles and discussion are accepted.",
+  "fmt": "In-depth technical article, no marketing",
+  "gap": 30,
+  "note": "Not a place to promote a product. Don't post here."
+ },
+ {
+  "name": "selfhosted",
+  "fit": [
+   "devtool",
+   "saas",
+   "consumer"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "You can share self-hosted projects (software you run on your own server), but they must follow the subreddit's format rules (for example, open source, and say how you used AI).",
+  "fmt": "Open-source project intro + how to deploy it + screenshots",
+  "gap": 14,
+  "note": "Closed-source or pure SaaS things get removed easily. Follow the sidebar."
+ },
+ {
+  "name": "opensource",
+  "fit": [
+   "devtool"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "You can show open-source projects, but they need real substance.",
+  "fmt": "Project intro + what it solves + ask for contributors",
+  "gap": 14,
+  "note": ""
+ },
+ {
+  "name": "learnprogramming",
+  "fit": [
+   "devtool",
+   "edu"
+  ],
+  "size": "大",
+  "promo": "严格",
+  "rule": "A Q&A subreddit for beginners. Promotion is banned.",
+  "fmt": "Only answer questions, don't post your own things",
+  "gap": 30,
+  "note": "Answering beginners' questions in the comments helps you build trust."
+ },
+ {
+  "name": "coolgithubprojects",
+  "fit": [
+   "devtool"
+  ],
+  "size": "中",
+  "promo": "宽松",
+  "rule": "A subreddit just for sharing GitHub projects. You can post directly.",
+  "fmt": "Repo link + one line + screenshot/GIF",
+  "gap": 7,
+  "note": "Get your README in good shape before you post."
+ },
+ {
+  "name": "reactjs",
+  "fit": [
+   "devtool"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "React-related projects can be posted in the designated showcase thread.",
+  "fmt": "Post in the showcase thread + technical details",
+  "gap": 14,
+  "note": ""
+ },
+ {
+  "name": "Python",
+  "fit": [
+   "devtool"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "Project showcases have a fixed thread or need technical content. Direct promotion gets deleted.",
+  "fmt": "A project intro from a technical angle",
+  "gap": 14,
+  "note": "In many places the sidebar is the final word."
+ },
+ {
+  "name": "iOSProgramming",
+  "fit": [
+   "devtool",
+   "consumer"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "You can post about how you built your own app. Promotion must go in the designated thread.",
+  "fmt": "Development lessons + screenshots",
+  "gap": 14,
+  "note": "There are special limits on posts promoting an App Store launch."
+ },
+ {
+  "name": "androiddev",
+  "fit": [
+   "devtool",
+   "consumer"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "A developer subreddit. Posting your own app needs technical content.",
+  "fmt": "Development lessons + a small screenshot",
+  "gap": 14,
+  "note": ""
+ },
+ {
+  "name": "macapps",
+  "fit": [
+   "consumer",
+   "devtool",
+   "creator"
+  ],
+  "size": "中",
+  "promo": "宽松",
+  "rule": "Encourages developers to show Mac apps. You need to add a flair (a label on the post) and a description as the rules say.",
+  "fmt": "Screenshot + features + price + free promo codes",
+  "gap": 7,
+  "note": "Explain the price and trial, and say clearly what is free."
+ },
+ {
+  "name": "iosapps",
+  "fit": [
+   "consumer",
+   "creator",
+   "edu"
+  ],
+  "size": "中",
+  "promo": "有限",
+  "rule": "You can share your own iOS app, but you must disclose that you're the developer, as the rules say.",
+  "fmt": "Screenshot + one line + say that you're the developer",
+  "gap": 14,
+  "note": ""
+ },
+ {
+  "name": "androidapps",
+  "fit": [
+   "consumer",
+   "creator",
+   "edu"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "Sharing new apps must follow the rules, and you can't spam.",
+  "fmt": "Screenshot + features + Google Play link",
+  "gap": 14,
+  "note": ""
+ },
+ {
+  "name": "chrome_extensions",
+  "fit": [
+   "devtool",
+   "consumer",
+   "creator"
+  ],
+  "size": "小",
+  "promo": "宽松",
+  "rule": "A small subreddit for browser extension developers and users. You can show your own extension.",
+  "fmt": "Screenshot + what it solves + link",
+  "gap": 7,
+  "note": ""
+ },
+ {
+  "name": "ChatGPTCoding",
+  "fit": [
+   "devtool",
+   "saas"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "A subreddit for coding with AI help. You can show projects built with AI, and there are rules to follow.",
+  "fmt": "What you built + how you used AI + prompt tips",
+  "gap": 14,
+  "note": ""
+ },
+ {
+  "name": "socialmedia",
+  "fit": [
+   "creator",
+   "saas",
+   "consumer"
+  ],
+  "size": "大",
+  "promo": "严格",
+  "rule": "A discussion subreddit for social media professionals. Self-promotion is banned.",
+  "fmt": "Question or lessons discussion",
+  "gap": 30,
+  "note": "You can give advice in the comments and build trust slowly."
+ },
+ {
+  "name": "NewTubers",
+  "fit": [
+   "creator",
+   "consumer"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "A subreddit for new YouTubers. For feedback posts you must give feedback to others first, and self-promotion is heavily limited.",
+  "fmt": "Feedback post, after commenting on others' videos",
+  "gap": 14,
+  "note": "Follow the subreddit's feedback-swap rule."
+ },
+ {
+  "name": "Instagram",
+  "fit": [
+   "creator",
+   "apparel",
+   "consumer"
+  ],
+  "size": "大",
+  "promo": "严格",
+  "rule": "Mostly about problems using Instagram. Promotion is banned.",
+  "fmt": "Only answer questions",
+  "gap": 30,
+  "note": "Your experience making Instagram content for a clothing factory works well as a comment."
+ },
+ {
+  "name": "TikTokHelp",
+  "fit": [
+   "creator",
+   "consumer"
+  ],
+  "size": "中",
+  "promo": "严格",
+  "rule": "For help with using TikTok. It is not a promotion subreddit.",
+  "fmt": "Question or answer",
+  "gap": 30,
+  "note": "Don't post promotions."
+ },
+ {
+  "name": "content_marketing",
+  "fit": [
+   "creator",
+   "saas",
+   "ecom"
+  ],
+  "size": "中",
+  "promo": "有限",
+  "rule": "Content marketing discussion. Sharing case studies is fine, but posting a direct link is not.",
+  "fmt": "Case recap + numbers",
+  "gap": 14,
+  "note": ""
+ },
+ {
+  "name": "marketing",
+  "fit": [
+   "creator",
+   "saas",
+   "ecom",
+   "apparel",
+   "general"
+  ],
+  "size": "大",
+  "promo": "严格",
+  "rule": "A big marketing discussion subreddit. Self-promotion is strictly limited.",
+  "fmt": "Question or lessons post, no links",
+  "gap": 30,
+  "note": ""
+ },
+ {
+  "name": "SEO",
+  "fit": [
+   "saas",
+   "creator",
+   "ecom",
+   "general"
+  ],
+  "size": "大",
+  "promo": "严格",
+  "rule": "SEO discussion. Self-promotion and link promotion are banned.",
+  "fmt": "Technical question + experiment data, no links",
+  "gap": 30,
+  "note": ""
+ },
+ {
+  "name": "bigseo",
+  "fit": [
+   "saas",
+   "creator",
+   "ecom"
+  ],
+  "size": "中",
+  "promo": "严格",
+  "rule": "A professional SEO subreddit. It demands high-quality discussion, and promotion is banned.",
+  "fmt": "In-depth question or experiment sharing",
+  "gap": 30,
+  "note": ""
+ },
+ {
+  "name": "digital_marketing",
+  "fit": [
+   "saas",
+   "creator",
+   "ecom",
+   "general"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "Digital marketing discussion. Promotion posts are limited.",
+  "fmt": "Case study or question",
+  "gap": 14,
+  "note": ""
+ },
+ {
+  "name": "PPC",
+  "fit": [
+   "saas",
+   "ecom"
+  ],
+  "size": "中",
+  "promo": "严格",
+  "rule": "A subreddit for paid-ad (PPC) professionals. Self-promotion is limited.",
+  "fmt": "Ad campaign question + numbers",
+  "gap": 30,
+  "note": ""
+ },
+ {
+  "name": "EmailMarketing",
+  "fit": [
+   "saas",
+   "ecom",
+   "apparel"
+  ],
+  "size": "中",
+  "promo": "严格",
+  "rule": "An email marketing subreddit. You can't promote directly.",
+  "fmt": "Q&A or lessons",
+  "gap": 30,
+  "note": "You can ask about deliverability (whether your emails reach the inbox) for your clothing cold emails."
+ },
+ {
+  "name": "coldemail",
+  "fit": [
+   "saas",
+   "apparel",
+   "general"
+  ],
+  "size": "小",
+  "promo": "有限",
+  "rule": "About cold email (emails to people who don't know you). You can share lessons, but ads are not allowed.",
+  "fmt": "Cold email experiment + reply rate numbers",
+  "gap": 14,
+  "note": "Especially relevant to a clothing factory sending cold emails."
+ },
+ {
+  "name": "languagelearning",
+  "fit": [
+   "edu",
+   "consumer"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "A language learners' community. Promoting a product must follow the self-promotion rules, which usually include a fixed ratio limit.",
+  "fmt": "Share a study method, and mention that you made the tool",
+  "gap": 14,
+  "note": "If you built a learning app, be honest about who you are. Follow the sidebar."
+ },
+ {
+  "name": "LearnJapanese",
+  "fit": [
+   "edu",
+   "consumer"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "A Japanese learning subreddit. You can share learning resources following the rules, but pure promotion is banned.",
+  "fmt": "Share a resource or method + say it's yours",
+  "gap": 14,
+  "note": "There is a weekly resources thread, so use the fixed thread first."
+ },
+ {
+  "name": "Anki",
+  "fit": [
+   "edu",
+   "devtool",
+   "consumer"
+  ],
+  "size": "中",
+  "promo": "有限",
+  "rule": "The Anki community (Anki is a flashcard app). You can share your own decks and add-ons.",
+  "fmt": "Intro to your deck or add-on + screenshot",
+  "gap": 14,
+  "note": ""
+ },
+ {
+  "name": "leetcode",
+  "fit": [
+   "edu",
+   "devtool"
+  ],
+  "size": "大",
+  "promo": "严格",
+  "rule": "A subreddit for discussing practice problems. Self-promotion is basically not allowed.",
+  "fmt": "Discussion of how to solve a problem",
+  "gap": 30,
+  "note": ""
+ },
+ {
+  "name": "cscareerquestions",
+  "fit": [
+   "edu",
+   "devtool"
+  ],
+  "size": "大",
+  "promo": "严格",
+  "rule": "A career Q&A subreddit. Promotion is banned.",
+  "fmt": "Only ask or answer questions",
+  "gap": 30,
+  "note": ""
+ },
+ {
+  "name": "ecommerce",
+  "fit": [
+   "ecom",
+   "apparel",
+   "saas"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "An e-commerce discussion subreddit. Self-promotion is limited, and promotion by service providers is restricted.",
+  "fmt": "Lessons or question post",
+  "gap": 14,
+  "note": "Promotion posts get treated as service-provider ads."
+ },
+ {
+  "name": "shopify",
+  "fit": [
+   "ecom",
+   "apparel",
+   "saas"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "A community for Shopify store owners and developers. App promotion must go in the designated thread or follow the rules.",
+  "fmt": "Store recap or Q&A",
+  "gap": 14,
+  "note": "Follow the sidebar. Sometimes there is a fixed promotion thread."
+ },
+ {
+  "name": "FulfillmentByAmazon",
+  "fit": [
+   "ecom",
+   "apparel"
+  ],
+  "size": "大",
+  "promo": "严格",
+  "rule": "A community for Amazon sellers. Promoting services is banned.",
+  "fmt": "Q&A",
+  "gap": 30,
+  "note": "Posting a service promotion gets you banned."
+ },
+ {
+  "name": "dropship",
+  "fit": [
+   "ecom",
+   "apparel"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "Dropshipping (selling items that a supplier ships for you) discussion. Recruit-your-friends style promotion is banned.",
+  "fmt": "Q&A + lessons",
+  "gap": 14,
+  "note": ""
+ },
+ {
+  "name": "Etsy",
+  "fit": [
+   "ecom",
+   "apparel",
+   "creator"
+  ],
+  "size": "大",
+  "promo": "严格",
+  "rule": "A subreddit for Etsy sellers and buyers. Self-promotion has strict limits.",
+  "fmt": "Q&A",
+  "gap": 30,
+  "note": "Shop reviews and promotion go in the fixed thread."
+ },
+ {
+  "name": "PrintOnDemand",
+  "fit": [
+   "ecom",
+   "apparel",
+   "creator"
+  ],
+  "size": "中",
+  "promo": "有限",
+  "rule": "A subreddit for print-on-demand (POD) sellers. Mostly lessons discussion, and service promotion is limited.",
+  "fmt": "POD lessons or questions",
+  "gap": 14,
+  "note": "A clothing factory can offer an OEM view in its answers."
+ },
+ {
+  "name": "streetwearstartup",
+  "fit": [
+   "apparel",
+   "ecom",
+   "creator"
+  ],
+  "size": "中",
+  "promo": "宽松",
+  "rule": "A subreddit for streetwear startup founders. Showing your brand and asking for feedback is common.",
+  "fmt": "New product photos + brand story + ask for feedback",
+  "gap": 7,
+  "note": "The people here are your potential customers, so interact a lot."
+ },
+ {
+  "name": "fashiondesign",
+  "fit": [
+   "apparel",
+   "creator"
+  ],
+  "size": "中",
+  "promo": "有限",
+  "rule": "A subreddit for design students and professionals. Showing your work is fine, but ads are limited.",
+  "fmt": "Design sketches or work + a description",
+  "gap": 14,
+  "note": "Good for showing the sampling process."
+ },
+ {
+  "name": "sewing",
+  "fit": [
+   "apparel",
+   "creator"
+  ],
+  "size": "大",
+  "promo": "严格",
+  "rule": "A subreddit for sewing hobbyists. It is not a business subreddit, and promotion is banned.",
+  "fmt": "Your work or Q&A",
+  "gap": 30,
+  "note": "Just watch, don't promote. Good for content ideas."
+ },
+ {
+  "name": "malefashionadvice",
+  "fit": [
+   "apparel",
+   "consumer"
+  ],
+  "size": "大",
+  "promo": "严格",
+  "rule": "A big menswear styling subreddit. Promotion is banned.",
+  "fmt": "Only styling discussion",
+  "gap": 30,
+  "note": "Don't promote a brand."
+ },
+ {
+  "name": "femalefashionadvice",
+  "fit": [
+   "apparel",
+   "consumer"
+  ],
+  "size": "大",
+  "promo": "严格",
+  "rule": "A big womenswear styling subreddit. Promotion is banned.",
+  "fmt": "Only styling discussion",
+  "gap": 30,
+  "note": "Don't promote a brand."
+ },
+ {
+  "name": "manufacturing",
+  "fit": [
+   "apparel",
+   "ecom",
+   "general"
+  ],
+  "size": "中",
+  "promo": "严格",
+  "rule": "A subreddit for people who work in manufacturing. Not a good place to promote.",
+  "fmt": "Industry discussion or Q&A",
+  "gap": 30,
+  "note": "Learn what supply chain pain points buyers in the US and Europe have."
+ }
+]

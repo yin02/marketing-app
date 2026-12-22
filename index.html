@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>出海获客训练营</title>
-<meta name="claude:search" content="一个中文营销学习 app：服装外贸获客、软件产品营销和通用营销底座三条课程线，每课有讲解、正反例、关键数字、实操步骤和要写理由的测验。还有 12 周增长沙盘、Reddit 发帖计划器与发帖记录、外贸报价计算器、开发信生成器、单位经济计算器和术语表，进度存在浏览器里。像 Duolingo 加 Notion 课程的营销训练营。">
+<meta name="claude:search" content="一个中文 / English / 日本語三语营销学习 app：服装外贸获客、软件产品营销和通用营销底座三条课程线，每课有讲解、正反例、关键数字、实操步骤和要写理由的测验。还有 12 周增长沙盘、Reddit 发帖计划器与发帖记录、外贸报价计算器、开发信生成器、单位经济计算器和术语表，进度存在浏览器里。像 Duolingo 加 Notion 课程的营销训练营，可切换中文、英文、日文。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#dff1f7);
@@ -14,6 +14,9 @@
 --mute:light-dark(#3f6573,#9cc3d1);--soft:light-dark(#c9e7f1,#0f3a4c);
 --hot:#ff2e7e;--hotink:#fff;--ok:light-dark(#0b7a55,#4fd6a3);--bad:light-dark(#c4203f,#ff7a95);
 --deep:#06222e;--ice:#dff1f7}
+:root[lang=ja] body,:root[lang=ja] h1,:root[lang=ja] h2,:root[lang=ja] h3{font-family:Inter,"Noto Sans JP","Hiragino Sans",system-ui,sans-serif}
+:root[lang=ja] .brand{font-size:18px}
+.lang{display:flex;gap:4px;padding:10px}.lang button{min-height:34px;padding:0 10px;font-size:13px;background:#0f3a4c;color:#cfe8f1}.lang button.on{background:#dff1f7;color:#06222e}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,"Noto Sans SC","PingFang SC",system-ui,sans-serif;overflow-x:clip}
@@ -142,19 +145,22 @@ nav.tabs{display:none}
 <body>
 <div class="app">
  <nav class="side" id="side">
-  <div class="brand">出海<b>获客</b>训练营</div>
+  <div class="brand" id="brand">出海<b>获客</b>训练营</div>
   <a href="#today" data-v="today">今天<kbd>1</kbd></a>
   <a href="#learn" data-v="learn">课程<kbd>2</kbd></a>
   <a href="#sim" data-v="sim">增长沙盘<kbd>3</kbd></a>
   <a href="#tools" data-v="tools">工具箱<kbd>4</kbd></a>
   <a href="#glossary" data-v="glossary">术语表<kbd>5</kbd></a>
   <div class="foot" id="sidefoot"></div>
+  <div class="lang" data-langbox></div>
  </nav>
  <main id="main"><p class="mute">正在加载课程…</p></main>
 </div>
 <nav class="tabs" id="tabs">
  <a href="#today" data-v="today">今天</a><a href="#learn" data-v="learn">课程</a><a href="#sim" data-v="sim">沙盘</a><a href="#tools" data-v="tools">工具</a><a href="#glossary" data-v="glossary">术语</a>
 </nav>
+<script src="i18n-dict.js"></script>
+<script src="i18n.js"></script>
 <script src="app.js"></script>
 <script src="tools.js"></script>
 <script src="sim.js"></script>
