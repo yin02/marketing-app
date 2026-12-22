@@ -1,0 +1,642 @@
+{
+ "track": "apparel",
+ "title": "30 days: from zero to your first overseas inquiries",
+ "weeks": [
+  {
+   "w": 1,
+   "goal": "Decide your positioning, make a price quote, start Instagram, and dig up your first brands"
+  },
+  {
+   "w": 2,
+   "goal": "Get 50 possible brands on your list, then start cold emails and LinkedIn"
+  },
+  {
+   "w": 3,
+   "goal": "Pick a sales channel (Alibaba or your own website), set up LINE for Japan, plan trade shows"
+  },
+  {
+   "w": 4,
+   "goal": "Build an inquiry SOP (step-by-step routine), handle compliance and repeat orders, and review your reply rate"
+  }
+ ],
+ "days": [
+  {
+   "d": 1,
+   "tasks": [
+    {
+     "t": "Read about OEM/ODM (making clothes for other brands, with or without your own designs), then write how your factory describes itself",
+     "min": 25,
+     "lesson": "ap-01",
+     "kind": "learn"
+    },
+    {
+     "t": "Write down your selling-point numbers: MOQ (minimum order quantity), sampling days, bulk lead time, monthly capacity, best product types",
+     "min": 40,
+     "lesson": "bs-01",
+     "kind": "do"
+    },
+    {
+     "t": "Write one English positioning line (for example: small-batch streetwear maker, MOQ 100, samples in 7 days)",
+     "min": 25,
+     "lesson": "bs-03",
+     "kind": "do"
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "tasks": [
+    {
+     "t": "Read about customer profiles, then list 3 types of target buyers (small Japanese brands, US/EU DTC brands, designer brands)",
+     "min": 30,
+     "lesson": "ap-05",
+     "kind": "learn"
+    },
+    {
+     "t": "Read about the Japan market, then note what Japanese buyers expect on quality, delivery time, and communication",
+     "min": 30,
+     "lesson": "ap-13",
+     "kind": "learn"
+    },
+    {
+     "t": "Pick one main market and write down why",
+     "min": 20,
+     "lesson": "bs-01",
+     "kind": "do"
+    }
+   ]
+  },
+  {
+   "d": 3,
+   "tasks": [
+    {
+     "t": "Read about Incoterms (standard trade terms that say who pays for shipping and risk) and payment, then set your standard terms (FOB, 30% deposit, etc.)",
+     "min": 35,
+     "lesson": "ap-02",
+     "kind": "learn"
+    },
+    {
+     "t": "Make a quote sheet template (fabric, process, quantity price tiers, lead time)",
+     "min": 50,
+     "lesson": "ap-03",
+     "kind": "do"
+    }
+   ]
+  },
+  {
+   "d": 4,
+   "tasks": [
+    {
+     "t": "Read about sampling and bulk production, then draw your factory's process flow",
+     "min": 30,
+     "lesson": "ap-04",
+     "kind": "learn"
+    },
+    {
+     "t": "Write your standard sample policy: fee, days, and whether the fee is credited to the bulk order",
+     "min": 30,
+     "lesson": "ap-04",
+     "kind": "do"
+    },
+    {
+     "t": "Prepare 10 real photos of your workshop and product details",
+     "min": 30,
+     "lesson": "ap-11",
+     "kind": "do"
+    }
+   ]
+  },
+  {
+   "d": 5,
+   "tasks": [
+    {
+     "t": "Read about factory content, then set up an Instagram business account: profile photo, bio, link",
+     "min": 30,
+     "lesson": "ap-11",
+     "kind": "learn"
+    },
+    {
+     "t": "Post your first 3 real workshop photos (cutting, sewing, quality check)",
+     "min": 40,
+     "lesson": "ap-11",
+     "kind": "post"
+    },
+    {
+     "t": "Follow 30 target brands and peers, and like or comment on 10 posts",
+     "min": 20,
+     "lesson": "bs-13",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 6,
+   "tasks": [
+    {
+     "t": "Read about finding customers with customs data, then sign up for ImportYeti and look up import records of similar brands",
+     "min": 40,
+     "lesson": "ap-06",
+     "kind": "learn"
+    },
+    {
+     "t": "Use ImportYeti to log 15 brands in a spreadsheet",
+     "min": 50,
+     "lesson": "ap-06",
+     "kind": "do"
+    }
+   ]
+  },
+  {
+   "d": 7,
+   "tasks": [
+    {
+     "t": "Review week 1: positioning, quote sheet, Instagram numbers",
+     "min": 30,
+     "lesson": "bs-11",
+     "kind": "review"
+    },
+    {
+     "t": "Check whether those 15 brands really fit you (product type, size, MOQ)",
+     "min": 30,
+     "lesson": "ap-05",
+     "kind": "review"
+    },
+    {
+     "t": "Adjust one thing: your positioning line or a photo",
+     "min": 20,
+     "lesson": "bs-03",
+     "kind": "review"
+    }
+   ]
+  },
+  {
+   "d": 8,
+   "tasks": [
+    {
+     "t": "Find 20 more brands on Instagram (hashtags like #streetwearbrand) and note their contact info",
+     "min": 50,
+     "lesson": "ap-06",
+     "kind": "do"
+    },
+    {
+     "t": "Read about cold emails (outreach emails to people who don't know you yet), then write your first template",
+     "min": 40,
+     "lesson": "ap-07",
+     "kind": "learn"
+    }
+   ]
+  },
+  {
+   "d": 9,
+   "tasks": [
+    {
+     "t": "Fill your list up to 50 possible brands and mark the top 20 as priorities",
+     "min": 45,
+     "lesson": "ap-05",
+     "kind": "do"
+    },
+    {
+     "t": "Write a personal first sentence for each of the top 10 brands (mention one of their products)",
+     "min": 45,
+     "lesson": "ap-07",
+     "kind": "do"
+    }
+   ]
+  },
+  {
+   "d": 10,
+   "tasks": [
+    {
+     "t": "Send 10 personalized cold emails (during the week)",
+     "min": 50,
+     "lesson": "ap-07",
+     "kind": "reach"
+    },
+    {
+     "t": "Read about how to use LinkedIn, then fix your profile (from a factory's point of view)",
+     "min": 30,
+     "lesson": "ap-08",
+     "kind": "learn"
+    },
+    {
+     "t": "Post one Instagram photo from the workshop",
+     "min": 20,
+     "lesson": "ap-11",
+     "kind": "post"
+    }
+   ]
+  },
+  {
+   "d": 11,
+   "tasks": [
+    {
+     "t": "Send 10-15 cold emails",
+     "min": 50,
+     "lesson": "ap-07",
+     "kind": "reach"
+    },
+    {
+     "t": "On LinkedIn, connect with 10-15 brand founders or buyers, with a short note",
+     "min": 30,
+     "lesson": "ap-08",
+     "kind": "reach"
+    },
+    {
+     "t": "Log replies and bounced emails in your spreadsheet",
+     "min": 15,
+     "lesson": "bs-11",
+     "kind": "do"
+    }
+   ]
+  },
+  {
+   "d": 12,
+   "tasks": [
+    {
+     "t": "Send 10-15 cold emails, and test a different subject line (A/B test: compare two versions)",
+     "min": 50,
+     "lesson": "ap-07",
+     "kind": "reach"
+    },
+    {
+     "t": "Connect with 10-15 more people on LinkedIn",
+     "min": 30,
+     "lesson": "ap-08",
+     "kind": "reach"
+    },
+    {
+     "t": "Post a short video or photo set of the sampling process on Instagram",
+     "min": 25,
+     "lesson": "ap-11",
+     "kind": "post"
+    }
+   ]
+  },
+  {
+   "d": 13,
+   "tasks": [
+    {
+     "t": "Follow up on last week's emails (2nd email: new angle, with photos)",
+     "min": 50,
+     "lesson": "ap-07",
+     "kind": "reach"
+    },
+    {
+     "t": "Send a first private message to people who accepted your LinkedIn request (no selling yet)",
+     "min": 30,
+     "lesson": "ap-08",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 14,
+   "tasks": [
+    {
+     "t": "Rest day: only 15 minutes of light work. Tidy your inbox and lead sheet",
+     "min": 15,
+     "lesson": "",
+     "kind": "review"
+    },
+    {
+     "t": "Look at this week's reply rate and the replies that matter",
+     "min": 30,
+     "lesson": "bs-11",
+     "kind": "review"
+    },
+    {
+     "t": "Decide which part of your emails to change next week",
+     "min": 20,
+     "lesson": "ap-07",
+     "kind": "review"
+    }
+   ]
+  },
+  {
+   "d": 15,
+   "tasks": [
+    {
+     "t": "Read the comparison of Alibaba.com and your own website, pick one, and write why",
+     "min": 35,
+     "lesson": "ap-09",
+     "kind": "learn"
+    },
+    {
+     "t": "Read about SEO (getting found on Google) for your own website, then list 10 core keywords",
+     "min": 30,
+     "lesson": "ap-10",
+     "kind": "learn"
+    },
+    {
+     "t": "Write down one starter action to finish within 2 months",
+     "min": 20,
+     "lesson": "bs-07",
+     "kind": "do"
+    }
+   ]
+  },
+  {
+   "d": 16,
+   "tasks": [
+    {
+     "t": "Send 10-15 new cold emails",
+     "min": 50,
+     "lesson": "ap-07",
+     "kind": "reach"
+    },
+    {
+     "t": "Connect with 10-15 more people on LinkedIn",
+     "min": 30,
+     "lesson": "ap-08",
+     "kind": "reach"
+    },
+    {
+     "t": "Post one Instagram photo of fabric or craftsmanship details",
+     "min": 20,
+     "lesson": "ap-11",
+     "kind": "post"
+    }
+   ]
+  },
+  {
+   "d": 17,
+   "tasks": [
+    {
+     "t": "Build your store or home page on the platform you chose: products, MOQ, process, contact info",
+     "min": 70,
+     "lesson": "ap-09",
+     "kind": "do"
+    },
+    {
+     "t": "Send 10 cold emails",
+     "min": 40,
+     "lesson": "ap-07",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 18,
+   "tasks": [
+    {
+     "t": "Write 5 common inquiry Q&As (MOQ, lead time, sample fee) and save them as a document",
+     "min": 45,
+     "lesson": "ap-14",
+     "kind": "do"
+    },
+    {
+     "t": "Send 10-15 cold emails",
+     "min": 40,
+     "lesson": "ap-07",
+     "kind": "reach"
+    },
+    {
+     "t": "Connect with 10-15 more people on LinkedIn",
+     "min": 20,
+     "lesson": "ap-08",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 19,
+   "tasks": [
+    {
+     "t": "Read about the Japan market, then write a short Japanese intro (if you don't speak Japanese, use translation and have a native speaker check it)",
+     "min": 50,
+     "lesson": "ap-13",
+     "kind": "learn"
+    },
+    {
+     "t": "Send 10-15 cold emails, 5 of them to Japanese brands",
+     "min": 45,
+     "lesson": "ap-07",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 20,
+   "tasks": [
+    {
+     "t": "Read about LINE official accounts (a business account on Japan's main chat app), then apply and set up a welcome message for Japanese customers",
+     "min": 45,
+     "lesson": "ap-13",
+     "kind": "learn"
+    },
+    {
+     "t": "Send 10 emails and reply to every Instagram and LinkedIn message",
+     "min": 50,
+     "lesson": "ap-07",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 21,
+   "tasks": [
+    {
+     "t": "Read about trade shows, then list 3 shows or online shows with dates, costs, and types of buyers",
+     "min": 50,
+     "lesson": "ap-12",
+     "kind": "learn"
+    },
+    {
+     "t": "Send 10-15 cold emails",
+     "min": 40,
+     "lesson": "ap-07",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 22,
+   "tasks": [
+    {
+     "t": "Write an inquiry reply SOP: reply within 2 hours, in three steps",
+     "min": 40,
+     "lesson": "ap-14",
+     "kind": "do"
+    },
+    {
+     "t": "Follow up with people who ignored round 2 (3rd email, with a different value point)",
+     "min": 40,
+     "lesson": "ap-07",
+     "kind": "reach"
+    },
+    {
+     "t": "Connect with 10-15 more people on LinkedIn",
+     "min": 20,
+     "lesson": "ap-08",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 23,
+   "tasks": [
+    {
+     "t": "Review week 3: cold email reply rate, LinkedIn accept rate, number of inquiries",
+     "min": 40,
+     "lesson": "bs-11",
+     "kind": "review"
+    },
+    {
+     "t": "Adjust your subject lines and first sentences based on the reply rate",
+     "min": 30,
+     "lesson": "ap-07",
+     "kind": "review"
+    },
+    {
+     "t": "Pick the 3 most promising inquiries and write a follow-up plan for each",
+     "min": 25,
+     "lesson": "ap-14",
+     "kind": "review"
+    }
+   ]
+  },
+  {
+   "d": 24,
+   "tasks": [
+    {
+     "t": "Send a quote and a sample plan to your inquiry customers",
+     "min": 50,
+     "lesson": "ap-03",
+     "kind": "do"
+    },
+    {
+     "t": "Send 10-15 cold emails",
+     "min": 40,
+     "lesson": "ap-07",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 25,
+   "tasks": [
+    {
+     "t": "Read about compliance and certifications, then list common requirements for Japan and the US/EU (fiber content labels, care labels, tests)",
+     "min": 40,
+     "lesson": "ap-15",
+     "kind": "learn"
+    },
+    {
+     "t": "Make a compliance checklist PDF to show customers",
+     "min": 40,
+     "lesson": "ap-15",
+     "kind": "do"
+    },
+    {
+     "t": "Send 10 cold emails",
+     "min": 20,
+     "lesson": "ap-07",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 26,
+   "tasks": [
+    {
+     "t": "Read about repeat orders, then design a follow-up rhythm: sample, then bulk, then reorder",
+     "min": 35,
+     "lesson": "ap-16",
+     "kind": "learn"
+    },
+    {
+     "t": "Send 10-15 cold emails",
+     "min": 45,
+     "lesson": "ap-07",
+     "kind": "reach"
+    },
+    {
+     "t": "Post one Instagram case study of a customer's finished product (with their permission)",
+     "min": 20,
+     "lesson": "ap-11",
+     "kind": "post"
+    }
+   ]
+  },
+  {
+   "d": 27,
+   "tasks": [
+    {
+     "t": "Read about SEO, then write a blog post like \"How to find a clothing manufacturer / how to negotiate MOQ\"",
+     "min": 70,
+     "lesson": "ap-10",
+     "kind": "do"
+    },
+    {
+     "t": "Connect with 10-15 more people on LinkedIn",
+     "min": 30,
+     "lesson": "ap-08",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 28,
+   "tasks": [
+    {
+     "t": "Send 10-15 cold emails",
+     "min": 50,
+     "lesson": "ap-07",
+     "kind": "reach"
+    },
+    {
+     "t": "Read about pricing and quoting tips, then check where you can offer tiered pricing (lower price for bigger quantities)",
+     "min": 30,
+     "lesson": "ap-03",
+     "kind": "learn"
+    },
+    {
+     "t": "Make a decision table for next month's trade shows or online shows",
+     "min": 20,
+     "lesson": "ap-12",
+     "kind": "do"
+    }
+   ]
+  },
+  {
+   "d": 29,
+   "tasks": [
+    {
+     "t": "Record a 30-60 second factory tour video and post it on Instagram or TikTok",
+     "min": 50,
+     "lesson": "ap-11",
+     "kind": "post"
+    },
+    {
+     "t": "Send an update email (new products or lead times) to 5 customers you've already contacted",
+     "min": 35,
+     "lesson": "ap-07",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 30,
+   "tasks": [
+    {
+     "t": "30-day review: leads, inquiries, sample orders, reply rate",
+     "min": 45,
+     "lesson": "bs-11",
+     "kind": "review"
+    },
+    {
+     "t": "Write your goals for the next 30 days: number of cold emails, Alibaba or own website, trade shows",
+     "min": 35,
+     "lesson": "bs-07",
+     "kind": "review"
+    },
+    {
+     "t": "Send a thank-you or follow-up email to your inquiry customers",
+     "min": 20,
+     "lesson": "ap-14",
+     "kind": "reach"
+    }
+   ]
+  }
+ ]
+}

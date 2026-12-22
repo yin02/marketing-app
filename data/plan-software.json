@@ -1,0 +1,654 @@
+{
+ "track": "software",
+ "title": "30 天：从 0 到第一批付费用户",
+ "weeks": [
+  {
+   "w": 1,
+   "goal": "定位清楚、落地页上线、Reddit 账号养起来"
+  },
+  {
+   "w": 2,
+   "goal": "开始有价值地发评论和帖子，拿到第一批反馈，Show HN"
+  },
+  {
+   "w": 3,
+   "goal": "Product Hunt、SEO 对比页、国内渠道各打一枪"
+  },
+  {
+   "w": 4,
+   "goal": "复盘被删帖、优化定价，固定每周节奏"
+  }
+ ],
+ "days": [
+  {
+   "d": 1,
+   "tasks": [
+    {
+     "t": "读营销地图，写下你产品的 3 个候选渠道",
+     "min": 25,
+     "lesson": "sw-01",
+     "kind": "learn"
+    },
+    {
+     "t": "写一页 ICP 定位卡：谁、什么场景、现在怎么凑合解决",
+     "min": 35,
+     "lesson": "bs-01",
+     "kind": "do"
+    },
+    {
+     "t": "列出 10 个目标用户可能出没的地方（社区/论坛/群）",
+     "min": 20,
+     "lesson": "bs-07",
+     "kind": "do"
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "tasks": [
+    {
+     "t": "列 5 人访谈名单并写 6 个开放式问题",
+     "min": 35,
+     "lesson": "bs-02",
+     "kind": "do"
+    },
+    {
+     "t": "约 2 个人聊 15 分钟（微信/Discord/Reddit 私信都行）",
+     "min": 30,
+     "lesson": "bs-02",
+     "kind": "reach"
+    },
+    {
+     "t": "读发布前验证，写下你最担心的一个假设",
+     "min": 20,
+     "lesson": "sw-02",
+     "kind": "learn"
+    }
+   ]
+  },
+  {
+   "d": 3,
+   "tasks": [
+    {
+     "t": "写 3 版一句话价值主张，选一版",
+     "min": 30,
+     "lesson": "bs-03",
+     "kind": "do"
+    },
+    {
+     "t": "用文案公式写落地页首屏：标题、副标题、3 个卖点、CTA",
+     "min": 40,
+     "lesson": "bs-04",
+     "kind": "do"
+    },
+    {
+     "t": "读落地页要点，列出你页面缺的东西",
+     "min": 20,
+     "lesson": "bs-06",
+     "kind": "learn"
+    }
+   ]
+  },
+  {
+   "d": 4,
+   "tasks": [
+    {
+     "t": "上线落地页（含截图/演示 GIF、定价、收款入口）",
+     "min": 60,
+     "lesson": "bs-06",
+     "kind": "do"
+    },
+    {
+     "t": "装 GA4 + 给每个渠道生成 UTM 链接表",
+     "min": 30,
+     "lesson": "bs-12",
+     "kind": "do"
+    }
+   ]
+  },
+  {
+   "d": 5,
+   "tasks": [
+    {
+     "t": "读 Reddit 账号养成，设置头像、简介，关掉可能暴露营销的签名",
+     "min": 20,
+     "lesson": "sw-03",
+     "kind": "learn"
+    },
+    {
+     "t": "订阅 8 个目标版，抄下每个版的自推规则到发帖计划器",
+     "min": 35,
+     "lesson": "sw-06",
+     "kind": "do"
+    },
+    {
+     "t": "在目标版各留 1 条有用评论（不放链接）",
+     "min": 30,
+     "lesson": "sw-03",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 6,
+   "tasks": [
+    {
+     "t": "读 Reddit 评论区获客，写 3 个可复用的回复结构",
+     "min": 25,
+     "lesson": "sw-05",
+     "kind": "learn"
+    },
+    {
+     "t": "搜关键词找 5 个正在求助的帖子，写有用回复（不带链接）",
+     "min": 45,
+     "lesson": "sw-05",
+     "kind": "reach"
+    },
+    {
+     "t": "回复上个帖子的跟帖，保持对话",
+     "min": 15,
+     "lesson": "sw-03",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 7,
+   "tasks": [
+    {
+     "t": "复盘第一周：访谈结论、落地页数据、Reddit karma",
+     "min": 30,
+     "lesson": "bs-11",
+     "kind": "review"
+    },
+    {
+     "t": "调整价值主张或落地页首屏一处",
+     "min": 30,
+     "lesson": "bs-04",
+     "kind": "review"
+    },
+    {
+     "t": "写下第 2 周要冲的 3 个版和 1 个价值帖主题",
+     "min": 20,
+     "lesson": "sw-06",
+     "kind": "review"
+    }
+   ]
+  },
+  {
+   "d": 8,
+   "tasks": [
+    {
+     "t": "评论区回答 3–5 个问题，只给价值，被问到才提产品",
+     "min": 45,
+     "lesson": "sw-05",
+     "kind": "reach"
+    },
+    {
+     "t": "写价值帖第一稿：你踩过的坑 + 具体数字",
+     "min": 45,
+     "lesson": "sw-04",
+     "kind": "do"
+    }
+   ]
+  },
+  {
+   "d": 9,
+   "tasks": [
+    {
+     "t": "读 Reddit 帖子写法，改价值帖标题 3 版",
+     "min": 25,
+     "lesson": "sw-04",
+     "kind": "learn"
+    },
+    {
+     "t": "发第一个价值帖到 gap 允许的版（回复所有评论，2 小时内）",
+     "min": 30,
+     "lesson": "sw-04",
+     "kind": "post"
+    },
+    {
+     "t": "评论区回答 3 条问题",
+     "min": 30,
+     "lesson": "sw-05",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 10,
+   "tasks": [
+    {
+     "t": "评论区回答 3–5 条，并回复昨天帖子的新评论",
+     "min": 40,
+     "lesson": "sw-05",
+     "kind": "reach"
+    },
+    {
+     "t": "把价值帖的评论问题整理成 3 个功能/内容点子",
+     "min": 25,
+     "lesson": "bs-05",
+     "kind": "do"
+    },
+    {
+     "t": "发一条 build in public 更新到你的 X/即刻",
+     "min": 20,
+     "lesson": "sw-09",
+     "kind": "post"
+    }
+   ]
+  },
+  {
+   "d": 11,
+   "tasks": [
+    {
+     "t": "读 Hacker News 玩法，写 Show HN 标题 3 版和首条评论",
+     "min": 40,
+     "lesson": "sw-07",
+     "kind": "learn"
+    },
+    {
+     "t": "录 60 秒产品演示视频/GIF",
+     "min": 40,
+     "lesson": "sw-08",
+     "kind": "do"
+    },
+    {
+     "t": "评论区回答 3 条",
+     "min": 20,
+     "lesson": "sw-05",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 12,
+   "tasks": [
+    {
+     "t": "读目录站外链，提交产品到 5 个目录站",
+     "min": 40,
+     "lesson": "sw-12",
+     "kind": "do"
+    },
+    {
+     "t": "评论区回答 3–5 条",
+     "min": 35,
+     "lesson": "sw-05",
+     "kind": "reach"
+    },
+    {
+     "t": "读 build in public，列出下周要公开的 3 个数字",
+     "min": 15,
+     "lesson": "sw-09",
+     "kind": "learn"
+    }
+   ]
+  },
+  {
+   "d": 13,
+   "tasks": [
+    {
+     "t": "发 Show HN（工作日美国上午），守着回复 2 小时",
+     "min": 60,
+     "lesson": "sw-07",
+     "kind": "post"
+    },
+    {
+     "t": "把 HN 评论里的反馈记到问题清单",
+     "min": 30,
+     "lesson": "sw-07",
+     "kind": "review"
+    }
+   ]
+  },
+  {
+   "d": 14,
+   "tasks": [
+    {
+     "t": "复盘 Show HN 与 Reddit 帖：流量、注册、转化率",
+     "min": 35,
+     "lesson": "bs-11",
+     "kind": "review"
+    },
+    {
+     "t": "查 GA4 的 UTM 报表，找出最强渠道",
+     "min": 30,
+     "lesson": "bs-12",
+     "kind": "review"
+    },
+    {
+     "t": "决定第 3 周加码/放弃的渠道并写理由",
+     "min": 20,
+     "lesson": "bs-07",
+     "kind": "review"
+    }
+   ]
+  },
+  {
+   "d": 15,
+   "tasks": [
+    {
+     "t": "读 Product Hunt 玩法，写 tagline、描述、首条评论",
+     "min": 40,
+     "lesson": "sw-08",
+     "kind": "learn"
+    },
+    {
+     "t": "准备 PH 素材：缩略图、3–5 张图、视频",
+     "min": 50,
+     "lesson": "sw-08",
+     "kind": "do"
+    }
+   ]
+  },
+  {
+   "d": 16,
+   "tasks": [
+    {
+     "t": "联系 10 位愿意帮你首日支持的朋友/用户（不要拉票群）",
+     "min": 35,
+     "lesson": "sw-08",
+     "kind": "reach"
+    },
+    {
+     "t": "定个 PH 发布日并写发布日时间表",
+     "min": 25,
+     "lesson": "sw-08",
+     "kind": "do"
+    },
+    {
+     "t": "评论区回答 3 条",
+     "min": 25,
+     "lesson": "sw-05",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 17,
+   "tasks": [
+    {
+     "t": "读内容 SEO，选 3 个竞品对比关键词",
+     "min": 30,
+     "lesson": "sw-11",
+     "kind": "learn"
+    },
+    {
+     "t": "写第一篇「你的产品 vs 竞品」对比页，诚实写优缺点",
+     "min": 70,
+     "lesson": "bs-08",
+     "kind": "do"
+    }
+   ]
+  },
+  {
+   "d": 18,
+   "tasks": [
+    {
+     "t": "发布对比页并提交到 Search Console",
+     "min": 25,
+     "lesson": "bs-08",
+     "kind": "post"
+    },
+    {
+     "t": "写第二篇「某问题怎么解决」教程页",
+     "min": 55,
+     "lesson": "sw-11",
+     "kind": "do"
+    },
+    {
+     "t": "评论区回答 3 条",
+     "min": 20,
+     "lesson": "sw-05",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 19,
+   "tasks": [
+    {
+     "t": "读国内渠道，写一篇 V2EX 分享帖：做了什么 + 踩坑",
+     "min": 50,
+     "lesson": "sw-10",
+     "kind": "learn"
+    },
+    {
+     "t": "按版规发 V2EX 帖，回复评论",
+     "min": 30,
+     "lesson": "sw-10",
+     "kind": "post"
+    },
+    {
+     "t": "评论区回答 3 条",
+     "min": 20,
+     "lesson": "sw-05",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 20,
+   "tasks": [
+    {
+     "t": "发一条即刻动态，配截图和数字",
+     "min": 30,
+     "lesson": "sw-10",
+     "kind": "post"
+    },
+    {
+     "t": "在 Reddit 发第二个价值帖（换版，遵守 gap）",
+     "min": 50,
+     "lesson": "sw-06",
+     "kind": "post"
+    },
+    {
+     "t": "回复所有评论",
+     "min": 25,
+     "lesson": "sw-05",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 21,
+   "tasks": [
+    {
+     "t": "发 Product Hunt（太平洋时间 0 点上线），守着评论",
+     "min": 70,
+     "lesson": "sw-08",
+     "kind": "post"
+    },
+    {
+     "t": "把 PH 评论里的反馈记到问题清单",
+     "min": 30,
+     "lesson": "sw-08",
+     "kind": "review"
+    }
+   ]
+  },
+  {
+   "d": 22,
+   "tasks": [
+    {
+     "t": "复盘第三周：PH、Reddit、V2EX、SEO 数据汇总",
+     "min": 40,
+     "lesson": "bs-11",
+     "kind": "review"
+    },
+    {
+     "t": "算每个渠道的获客成本和转化",
+     "min": 35,
+     "lesson": "bs-11",
+     "kind": "review"
+    },
+    {
+     "t": "决定第 4 周只保留 2 个主渠道",
+     "min": 20,
+     "lesson": "bs-07",
+     "kind": "review"
+    }
+   ]
+  },
+  {
+   "d": 23,
+   "tasks": [
+    {
+     "t": "读定价，检查你的价格页是否清楚（年付/免费版）",
+     "min": 30,
+     "lesson": "sw-15",
+     "kind": "learn"
+    },
+    {
+     "t": "评论区回答 3–5 条",
+     "min": 35,
+     "lesson": "sw-05",
+     "kind": "reach"
+    },
+    {
+     "t": "联系 5 位已用户的人，请他们写一句评价",
+     "min": 25,
+     "lesson": "bs-14",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 24,
+   "tasks": [
+    {
+     "t": "读被删帖复盘：写下你被删/被降权的帖子，对照版规找原因",
+     "min": 40,
+     "lesson": "sw-04",
+     "kind": "review"
+    },
+    {
+     "t": "给 mod 发礼貌的询问（不吵，只问规则）",
+     "min": 25,
+     "lesson": "sw-04",
+     "kind": "reach"
+    },
+    {
+     "t": "改写被删帖成合规版本，换一个版发",
+     "min": 40,
+     "lesson": "sw-04",
+     "kind": "post"
+    }
+   ]
+  },
+  {
+   "d": 25,
+   "tasks": [
+    {
+     "t": "读 PLG，在产品里加一个邀请/分享入口",
+     "min": 50,
+     "lesson": "sw-16",
+     "kind": "learn"
+    },
+    {
+     "t": "评论区回答 3–5 条",
+     "min": 35,
+     "lesson": "sw-05",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 26,
+   "tasks": [
+    {
+     "t": "读 ASO 或目录站，把应用商店/目录站描述改好",
+     "min": 40,
+     "lesson": "sw-13",
+     "kind": "learn"
+    },
+    {
+     "t": "写一份 build in public 月更：数字、教训、下步",
+     "min": 40,
+     "lesson": "sw-09",
+     "kind": "post"
+    }
+   ]
+  },
+  {
+   "d": 27,
+   "tasks": [
+    {
+     "t": "读信任要素，补页面上的评价、隐私、联系方式",
+     "min": 30,
+     "lesson": "bs-14",
+     "kind": "learn"
+    },
+    {
+     "t": "检查收款与退款政策是否合规",
+     "min": 30,
+     "lesson": "sw-17",
+     "kind": "do"
+    },
+    {
+     "t": "在 Reddit 的价值帖评论区跟进未回复的人",
+     "min": 25,
+     "lesson": "sw-05",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 28,
+   "tasks": [
+    {
+     "t": "发第三个价值帖或案例帖（换版，遵守 gap）",
+     "min": 50,
+     "lesson": "sw-06",
+     "kind": "post"
+    },
+    {
+     "t": "评论区回答 3–5 条",
+     "min": 35,
+     "lesson": "sw-05",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 29,
+   "tasks": [
+    {
+     "t": "读短视频玩法，录一条 30 秒产品演示",
+     "min": 50,
+     "lesson": "sw-14",
+     "kind": "learn"
+    },
+    {
+     "t": "整理可重复的每周节奏表",
+     "min": 30,
+     "lesson": "bs-13",
+     "kind": "do"
+    }
+   ]
+  },
+  {
+   "d": 30,
+   "tasks": [
+    {
+     "t": "30 天总复盘：注册、付费、各渠道 ROI、最大收获",
+     "min": 45,
+     "lesson": "bs-11",
+     "kind": "review"
+    },
+    {
+     "t": "写下下个 30 天的 3 个渠道和每周节奏",
+     "min": 35,
+     "lesson": "bs-07",
+     "kind": "review"
+    },
+    {
+     "t": "给 5 位早期用户发感谢和反馈请求",
+     "min": 20,
+     "lesson": "bs-14",
+     "kind": "reach"
+    }
+   ]
+  }
+ ]
+}

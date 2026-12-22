@@ -1,0 +1,3756 @@
+{
+ "track": "software",
+ "units": [
+  {
+   "id": "u1",
+   "title": "找需求和定位",
+   "desc": "先弄清产品类型、验证需求、找到前 100 个用户"
+  },
+  {
+   "id": "u2",
+   "title": "Reddit 全攻略",
+   "desc": "账号养成、写帖、评论区获客、正确的发帖节奏，以及哪些做法会被封"
+  },
+  {
+   "id": "u3",
+   "title": "发布渠道",
+   "desc": "Hacker News、Product Hunt、X / Indie Hackers 与国内社区"
+  },
+  {
+   "id": "u4",
+   "title": "持续流量",
+   "desc": "SEO、目录站与外链、ASO、视频演示"
+  },
+  {
+   "id": "u5",
+   "title": "变现与留存",
+   "desc": "定价、产品驱动增长、出海收款与合规"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "sw-01",
+   "unit": "u1",
+   "title": "软件营销地图：四类产品，四条成交路径",
+   "mins": 30,
+   "hook": "你把一个 10 美元/年的小工具当成 B2B SaaS 去打电话、发冷邮件，三个月零成交；而同类产品在 Reddit 评论区一周就拿到 40 个用户。",
+   "goals": [
+    "学完能说出 B2B SaaS、开发者工具、消费 App、小工具四类产品各自的主渠道",
+    "学完能给自己的每个软件判定类型，并只挑 1–2 个主渠道",
+    "学完能写出一句话定位（给谁、解决什么、和现有方案比好在哪）"
+   ],
+   "sections": [
+    {
+     "h": "先判类型：谁付钱、付多少、多久决定",
+     "md": "软件营销没有通用打法，先看三个变量：**谁掏钱**（个人还是公司）、**客单价**（年付 10 美元还是 10000 美元）、**决策周期**（几分钟还是几个月）。客单价低、个人付费的产品，成交路径必须短：看到帖子 → 点链接 → 试用 → 付款，全程不超过 10 分钟。客单价高、公司付费的产品，要经过试用、内部审批、采购，路径长，需要内容建立信任和销售跟进。把这三个变量写在纸上，再选渠道，比先问「Reddit 好还是 X 好」有用得多。\n\n**小算例**：产品 A 年付 10 美元，扣掉支付费用后实收约 9 美元。你想一年赚 3000 美元，就要约 333 个付费用户；如果访客到付费的转化是 1%，需要 3.3 万个访客，这不可能靠销售一个个谈，只能靠渠道自己把人送来。产品 B 年付 600 美元（公司买单），赚同样的钱只要 5 个客户，你完全可以一个个发邮件、约电话。所以 A 要找「能规模化触达」的渠道（商店搜索、SEO、社区），B 要找「能精准触达」的渠道（冷邮件、LinkedIn、行业群）。这个算术比任何渠道攻略都重要，建议每个产品都用 10 分钟算一遍：目标收入 ÷ 实收单价 = 需要的客户数，再反推需要多少访客。"
+    },
+    {
+     "h": "B2B SaaS 与开发者工具",
+     "md": "**B2B SaaS**（卖给公司的订阅软件）主渠道通常是：内容 SEO（对比页、教程）、LinkedIn、冷邮件、行业社群和 G2/Capterra 之类的评测站，成交周期几周到几个月。**开发者工具**（API、CLI、库、IDE 插件）的买家是工程师，他们讨厌营销话术：主渠道是 GitHub（README 就是落地页）、Hacker News 的 Show HN、Reddit 的 r/programming 类社区、技术博客和 X。经验上，开发者工具靠免费层 + 文档质量 + 口碑扩散，销售往往最后才介入。\n\n**具体怎么做（开发者工具）**：① 在 GitHub 仓库的 README 第一屏放一句话定位、一张 GIF、一段能复制粘贴运行的安装命令（目标：从看到 README 到跑通第一个例子不超过 5 分钟）；② 在仓库的 About 栏填 Topics（标签）和网站链接，GitHub 搜索会用到它们；③ 开 Discussions 或 Issues 回答每一个问题，早期的每个 issue 都是用户研究。**B2B SaaS 的最小动作**：做一个「Customer 对比页」和一个「ROI 计算器」，让采购经理能直接转给老板。以上都是通用做法，具体用哪个评测站、要不要买广告，视你的预算而定，不是必选项。"
+    },
+    {
+     "h": "消费 App 与小工具",
+     "md": "**消费 App**（面向个人的手机/桌面应用，如日语学习、旅行规划）主渠道是 App Store / Google Play 搜索（ASO）、短视频演示、Reddit/小红书里的场景化分享、以及用户推荐。竞争的是注意力，所以首屏体验和 30 秒演示是命门。**小工具**（单一功能、一次买断或低价订阅，比如本地运行的发布工具、刷题翻翻卡网站）适合「免费工具 + 目录站 + SEO 长尾」：做一个用户搜得到的小功能，用它引流，再付费升级。你的产品大多落在这两类。\n\n**消费 App 的现实**：用户在商店搜索的词通常很短很泛（如 \"japanese\"、\"trip planner\"），排名靠前的老牌 app 评分和下载量都比你高，所以新 app 往往要从更具体的词切入，例如 \"learn japanese phrases\" 或 \"japan itinerary\"。短视频端要做的是「一句话痛点 + 30 秒演示」，见 sw-14。小工具的路径是：做一个免费网页版 → 被搜索到 → 用户觉得有用 → 付费解锁高级功能或本地版。判断一个产品该走哪条路，问自己：用户是**在搜**（有主动需求，走 SEO/ASO），还是**在刷**（被动发现，走视频/社区）？"
+    },
+    {
+     "h": "给你自己的四个软件对号入座",
+     "md": "用上面的框架过一遍：**postall**（本地跑的一键多平台发布工具，10 美元/年）是个人/小团队付费的小工具，目标人群是内容创作者和独立开发者，主渠道是 Reddit 评论区里「有没有一键发多平台的工具」类提问、Product Hunt、目录站、X build in public。**刷题翻翻卡网站**更像免费内容 + SEO：每道题一个页面，吃长尾搜索。**日语学习 app** 是消费 App，走 ASO + 短视频 + 小红书/即刻。**旅行规划助手**可以做成免费小工具引流。注意：每个产品只先选 1–2 个主渠道，其余先不碰。\n\n**填一张「产品—渠道」表**，一个产品一行，列：谁付钱 / 实收单价 / 需要多少客户 / 主渠道 1 / 主渠道 2 / 暂时不碰的渠道。例如 postall：个人创作者付费 / 约 9 美元 / 要赚 3000 美元需约 333 人 / Reddit 评论区 + 目录站 / Product Hunt + X / 不碰：LinkedIn 广告、冷邮件。把这张表贴在显示器旁边，每次想「要不要也去试试某某渠道」，先回到表上看：它在不在主渠道里？不在就先记下来，不执行。精力分散是多产品开发者的头号死因，**每个产品 4 周内只做 2 个渠道，并且每个渠道至少做满 4 周**才有结论。"
+    },
+    {
+     "h": "一句话定位：给谁、什么问题、比现有方案好在哪",
+     "md": "定位决定你在帖子里怎么说话。公式：**「为 [具体人群] 做的 [品类]，帮你 [解决具体问题]，不像 [现有方案] 那样 [痛点]」**。越具体越好：「给个人开发者的发布工具」远好于「内容管理平台」。写完做个测试：把这句话念给一个不认识产品的人，10 秒内对方能不能说出「哦，我有/没有这个需求」。不能的话，定位还要再收窄。定位也是 Reddit 标题、App Store 副标题、落地页首屏的共同来源，后面每一课都会用到它。\n\n**一个改写练习**。原句：「一个帮助用户管理社交媒体内容的平台」。问三次「具体到谁」：谁？→ 做独立产品的人。管理什么？→ 发帖。哪一步痛？→ 同一篇公告要贴到 5 个平台。改写后：「给同时运营多个独立项目的开发者做的发布工具：写一份草稿，手动逐个确认后发到 X / Reddit / LinkedIn，数据全存本地」。注意最后半句带了一个**差异点**（本地、手动确认），这是你和云端大厂工具的区别。把定位句写进 5 个地方：落地页标题、GitHub README 第一行、App Store 副标题、Reddit 个人简介、X bio，保持措辞一致，用户看到不同渠道时会产生「又见到这个」的熟悉感。"
+    },
+    {
+     "h": "收尾：用一页纸写下你的 4 周计划",
+     "md": "读完这一课，请在纸上写：① 每个产品的类型（B2B / B2C / 开发者工具 / 小工具）；② 目标收入除以实收单价得到的客户数；③ 每个产品的 2 个主渠道；④ 4 周里每周只看的 2 个数（例如访客数、留邮箱数）。例如日语 app：消费 App；目标一个月 50 个付费用户；主渠道是 ASO 和 小红书；每周看商店页访问量和下载量。之后 u2–u5 的课会逐个渠道拆开讲，每学一个渠道，就回到这张纸上更新。如果某个渠道讲完你发现和产品不匹配（比如工具类产品对 B2B 冷邮件没感觉），划掉它——**学会放弃渠道和学会使用渠道一样重要**。"
+    }
+   ],
+   "examples": [
+    {
+     "title": "一句话定位",
+     "bad": "「A tool for content management」",
+     "good": "「Publish one post to X, Reddit, and LinkedIn from your own laptop — runs locally, $10/year, no cloud account」",
+     "why": "好定位说出了人群、动作、差异点（本地、价格），读的人立刻能判断「是不是给我的」。"
+    },
+    {
+     "title": "B2B 与 B2C 的首句差异",
+     "bad": "Our platform empowers teams to unlock synergy across workflows.",
+     "good": "B2C 版：「Learn 3 Japanese phrases a day, with a native voice, in 6 months you can order dinner in Tokyo.」B2B 版：「Cut onboarding time for new support agents from 3 weeks to 1 — with ready-made call scripts.」",
+     "why": "两句都有具体对象和具体结果；B2C 用个人场景，B2B 用团队的时间或成本。反例是没有任何信息的空话。"
+    }
+   ],
+   "numbers": [
+    {
+     "k": "个人付费小工具的理想成交路径",
+     "v": "10 分钟内",
+     "note": "从看到帖子到付款，路径越短转化越高",
+     "src": "经验"
+    },
+    {
+     "k": "B2B SaaS 销售周期",
+     "v": "数周到数月",
+     "note": "涉及试用、审批、采购",
+     "src": "经验"
+    },
+    {
+     "k": "每个产品先选的主渠道数",
+     "v": "1–2 个",
+     "note": "精力分散到 5 个渠道，每个都做不深",
+     "src": "经验"
+    }
+   ],
+   "steps": [
+    "拿一张纸，列出你每个软件的：谁付钱、客单价、决策周期，判定属于四类中的哪一类",
+    "给每个产品各写 1 句话定位，找一个朋友念给他听，问他听懂没",
+    "每个产品只圈出 1–2 个主渠道，写在同一页纸上，贴在屏幕旁",
+    "搜 3 个同类竞品，记下它们主要在哪里露面（官网、Reddit、PH、App Store）"
+   ],
+   "pitfalls": [
+    "拿 B2B 的打法做 10 美元小工具：销售成本远高于收入，做不下去",
+    "一次选 5 个渠道每个发一次就走：没有积累，哪个渠道都没做出结果",
+    "定位写成大词（平台、赋能、一站式），读者看不出和自己有什么关系"
+   ],
+   "quiz": [
+    {
+     "type": "pick",
+     "q": "个人付费、年付 10 美元的小工具，最该优化什么？",
+     "opts": [
+      "从看到到付款的路径长度",
+      "企业采购合规文档",
+      "大客户案例白皮书",
+      "多轮销售电话"
+     ],
+     "ans": 0,
+     "why": "客单价低，没有销售成本可摊，必须靠短路径自助成交；其余是高客单价 B2B 的打法。"
+    },
+    {
+     "type": "pick",
+     "q": "开发者工具最自然的「落地页」往往是？",
+     "opts": [
+      "电视广告",
+      "线下展会手册",
+      "GitHub README",
+      "LinkedIn 广告页"
+     ],
+     "ans": 2,
+     "why": "工程师先看 README 和文档判断能不能用，所以 README 就是转化页。"
+    },
+    {
+     "type": "scene",
+     "q": "你做了一个本地运行的发布工具，定价 10 美元/年。朋友建议你去买 LinkedIn 广告打企业客户。你怎么办？",
+     "opts": [
+      "先招一个销售",
+      "先去 Reddit 评论区和 Product Hunt 找个人用户，验证有人愿意付 10 美元",
+      "听他的，预算 500 美元起投"
+     ],
+     "ans": 1,
+     "why": "产品是个人付费小工具，企业广告获客成本远超 10 美元收入；先用低成本渠道验证需求。"
+    },
+    {
+     "type": "write",
+     "q": "为你的日语学习 app 写一句话定位，并说明主渠道选哪 1–2 个、为什么。",
+     "ref": "定位：为想半年内能开口日常对话的成年人做的日语 app，每天三句，同一语法点三种语体，不像背单词 app 那样脱离场景。它是消费 App，主渠道选 App Store 搜索（ASO）和短视频演示：搜索用户有明确学习意图，30 秒视频能直观展示「三句三语体」的差异。小红书和 Reddit 作为补充，不一次铺开。",
+     "must": [
+      "给谁|人群|成年人",
+      "主渠道|ASO|短视频",
+      "为什么|意图|差异"
+     ]
+    },
+    {
+     "type": "scene",
+     "q": "你有 4 个软件，每个都想在 Reddit、X、PH、小红书、YouTube 上同时开账号发内容。第一周你应该怎么办？",
+     "opts": [
+      "每个产品只选 2 个主渠道，其余写进「暂不碰」清单",
+      "全部都开，每天都发",
+      "只做一个产品，其余放弃 1 年"
+     ],
+     "ans": 0,
+     "why": "每个产品先只做 2 个渠道并坚持 4 周，才有可比较的数据；全开则每处都做不深，第三个选项又过于极端。"
+    },
+    {
+     "type": "write",
+     "q": "用「谁付钱 / 客单价 / 决策周期」三个变量分析你的日语学习 app，并推出 2 个主渠道。",
+     "ref": "谁付钱：个人用户；客单价：假设年付 30 美元以内；决策周期：几分钟，下载试用后直接付费。所以是 B2C 消费 App，成交路径必须短。主渠道：① App Store / Google Play 的搜索（ASO），因为用户带着学日语的需求主动搜；② 小红书/短视频的场景化演示，因为学习类内容适合被动发现。暂不碰：冷邮件、LinkedIn 广告。",
+     "must": [
+      "个人|B2C|消费",
+      "搜索|ASO|商店",
+      "短视频|小红书|demo"
+     ]
+    }
+   ],
+   "terms": [
+    "B2B",
+    "B2C",
+    "SaaS",
+    "dev tool",
+    "landing page",
+    "ICP",
+    "ASO",
+    "SEO"
+   ],
+   "links": [
+    {
+     "t": "Y Combinator：How to Launch",
+     "u": "https://www.ycombinator.com/library"
+    }
+   ]
+  },
+  {
+   "id": "sw-02",
+   "unit": "u1",
+   "title": "发布前验证需求：吐槽帖、预售、假门测试与前 100 个用户",
+   "mins": 35,
+   "hook": "你花 3 个月做完产品，发出去没人理——其实第一周发一个「我想做 X，你们会用吗」的帖子，就能提前知道答案。",
+   "goals": [
+    "学完能用搜索找到 5 个以上真实用户吐槽的帖子并记录原话",
+    "学完能设计假门测试或预售，并设定通过标准",
+    "学完能搭 waitlist 落地页并列出前 100 个用户的来源清单"
+   ],
+   "sections": [
+    {
+     "h": "验证的目标：证明有人愿意付出代价",
+     "md": "需求验证的标准不是「有人说不错」，而是「有人付出了代价」：留邮箱、预付订金、转介绍、或愿意花 20 分钟跟你聊。**夸奖是免费的，邮箱是便宜的，钱是昂贵的**。所以验证按代价递增做：先看有没有人在抱怨（零成本）→ 再看有没有人留邮箱（waitlist）→ 再看有没有人预付（预售）。每一层都设一个通过线，例如「落地页 200 个访客里至少 10 个留邮箱，即转化率 5%」，没过线就改定位，不要先写代码。\n\n**小算例：给每层设通过线**。第一层（吐槽帖）：一周内找到 ≥ 5 条独立帖子；第二层（waitlist）：200 个访客里 ≥ 10 个留邮箱（5%）；第三层（预售）：10 个留邮箱的人里至少 1–2 个愿意付 5 美元订金（10–20%）。三层都过，再开始写代码；只过前两层，说明大家愿意看但不愿意付钱，产品可能更适合做免费增值。通过线要**在看数据之前**写下来，否则你一定会下意识把线往数据那边挪。"
+    },
+    {
+     "h": "找人吐槽的帖子：最便宜的需求证据",
+     "md": "在 Reddit 搜索框直接在搜索框输入 `\"is there a tool\"`、`\"alternative to\"`、`\"I wish there was\"`、`\"how do you\" + 你的场景`，排序选 **Top → Past year**。Hacker News 用 hn.algolia.com 搜 `Ask HN: ` 加关键词。把每条帖子的链接、原话、点赞数、评论里别人的附议记进表格。经验上，一个需求如果在一年内有 5 个以上独立帖子、每个都有人附议，就值得继续；如果只找到 1 个，可能只是个别人的怪癖。原话要留下来，后面写落地页文案时直接用用户的语言。\n\n**具体操作**：打开 reddit.com，在顶部 Search 输入 `\"is there a tool\" multiple platforms`，右上角排序选 Relevance 或 Top，时间选 **Past year**；再用 `site:reddit.com \"I wish there was\" 你的场景` 在 Google 里搜一遍，两边结果会不一样。记录表建议这些列：链接 / 日期 / 原话 / 附议数 / 他现在用什么 / 他为什么不满意。其中「他现在用什么」最有价值，那就是你的竞品；「为什么不满意」就是你的卖点。Hacker News 用 hn.algolia.com，在 Search 下选 Ask HN 并按 Date 排序，同样记录。每个关键词搜 20 分钟，一小时内通常能得到一个明确答案。"
+    },
+    {
+     "h": "假门测试与预售",
+     "md": "**假门测试（fake door test）**：产品还没做，先做一个落地页，写清功能和价格，按钮写「立即购买」或「加入候补」，点了之后显示「还没上线，留邮箱第一时间通知你」。统计点击率就知道有多少人愿意往前走一步。**预售**更狠：用 Stripe Payment Link 收 5–10 美元订金，承诺上线后抵扣并可退款。注意合规：必须写清产品还没做完、预计时间、可退款，不能假装已上线收钱。如果你的受众连 10 美元订金都不愿意付，说明需求强度不够。\n\n**假门测试的具体步骤**：① 做一个单页：标题（定位句）、价格、功能列表、一个「Buy now」按钮；② 按钮链接到第二页，写「还没上线，留下邮箱，上线第一时间通知你，并给 5 折」；③ 用 Plausible 或 Cloudflare Web Analytics 统计两个数：访问页面的人数、点按钮的人数。例如 300 个访客里 24 人点了「Buy now」（8%），其中 15 人留了邮箱。这就是一个可靠的需求信号。**预售的具体做法**：在 Stripe Dashboard 里创建 Payment Link，商品名写「Early access (refundable)」，价格 5 美元，描述里写清楚「产品尚未上线，预计 X 月，不满意可全额退款」。手续费和政策以 Stripe 官方为准。**不要**在没做完时假装已上线，不要收钱后不兑现。"
+    },
+    {
+     "h": "waitlist 落地页怎么搭",
+     "md": "一个能用的 waitlist 页只需 5 个元素：① 一行标题（定位句）② 一行副标题（最关键的好处）③ 一张产品截图或 30 秒 GIF ④ 一个邮箱输入框加一个按钮 ⑤ 页脚的隐私说明。用 Carrd、Tally、或自己写一个静态页加 Buttondown/ConvertKit 收邮箱都行，半天搭完。按钮文案写具体动作，如「抢先体验」比「提交」好。流量来了先看**访客→留邮箱转化率**：低于 2% 多半是定位或文案问题，高于 10% 说明需求强。别忘了 UTM 参数，才知道邮箱从哪个渠道来。\n\n**文案模板**：标题「Post to X, Reddit and LinkedIn from one local app」；副标题「Write once, review each post, publish — no cloud account」；按钮「Get early access」；按钮下面一行小字「No spam. One email when it's ready.」。截图用 macOS 的 Shift+Command+5 录一个 15 秒 GIF。技术上一个静态 HTML 加 Buttondown 的表单就够，Tally 表单也行，具体步骤：Buttondown 后台建 newsletter → Embed 里复制表单代码 → 粘进页面。**转化率的算例**：访客 200，留邮箱 6，3%，处在「再改一轮」区间；改标题和首屏 GIF 后再带 200 个同来源访客，若到 11（5.5%），就说明文案有效。注意每次只改一个变量，并且用同一个渠道的流量对比。"
+    },
+    {
+     "h": "前 100 个用户从哪来",
+     "md": "前 100 个用户几乎不会来自广告或 SEO，只会来自**你主动去人聚集的地方**。按顺序：① 你已有的受众（社交账号、朋友、旧项目用户）约 10–20 个 ② 吐槽帖下的真诚回复（见后面 Reddit 课）③ 相关 Discord/Slack/微信群里的问答，别发广告，先帮人 ④ Show HN、Product Hunt、Indie Hackers 的发布帖 ⑤ 一对一私信：给 30 个确实说过这个痛点的人发消息，请教而不是推销。每天记录「今天从哪个渠道来了几个人」，做成表格，三周后你就知道主渠道是谁。\n\n**一个 3 周计划**。第 1 周：整理自己已有的受众，给 20 个朋友/前同事私信一次（不群发，每条改第一句话），目标 10 个愿意试用；发 5 条真诚的评论到吐槽帖。第 2 周：在 2 个相关版里按「价值帖」格式发 1 条故事帖（见 sw-04），每天回复评论 20 分钟，目标累计 30–40 个邮箱。第 3 周：Show HN 或 Indie Hackers 发一帖，目标累计 100 个。记录列：日期 / 渠道 / 触达人数 / 回复数 / 邮箱数 / 备注。这些数字是估算，不是承诺；要看的是**哪个渠道的邮箱/人数比最高**，下个月把精力集中过去。"
+    },
+    {
+     "h": "把验证结果变成决策",
+     "md": "验证做完要做决策而不是继续纠结。设三条规则：**继续**（达到通过线，如落地页转化 5% 以上，且至少 3 个人愿意聊 20 分钟）；**改**（有流量没转化：改定位或文案再测一轮，最多 2 轮）；**停**（找不到吐槽帖、转化低于 1%、连朋友都不愿意预付）。你有多个软件在手，精力有限，用同一套通过线横向比较，把时间给数据最好的那个。记住：停一个项目不是失败，是省下了 3 个月。\n\n**一个决策表示例**（写在表格最上方）：继续=转化 ≥ 5% 且 ≥ 3 人约谈；再测一轮=转化 2–5%；停=转化 < 1% 且无吐槽帖。每个项目在第 4 周结束时对号入座，一次只允许「再测」2 次。多项目时再加一列「到达通过线所用工时」，选工时最少的先推进。"
+    },
+    {
+     "h": "20 分钟用户访谈：问什么、不问什么",
+     "md": "有人愿意聊 20 分钟，就是最珍贵的数据。原则：**问过去的行为，不问未来的意愿**。「你会用这个吗？」大家都会说会；「你上次发布新版本是怎么发的？花了多久？用了什么工具？」才是事实。一个 5 问脚本：① 最近一次遇到这个问题是什么时候？② 当时你怎么解决的（工具、步骤、耗时）？③ 哪一步最烦？④ 你为此付过钱吗，付了多少？⑤ 如果有个东西能解决第 3 步，你期望它怎么工作？最后问「还有谁有同样问题？」，让对方帮你转介绍。**不要**一上来演示产品，不要纠正对方，也不要在对方说「还行」时当成肯定。访谈 5 个人，如果 3 个以上讲出同一个痛点并说过自己付过钱或花过超过 1 小时，就是强信号。访谈要提前告知用途并保护对方隐私。"
+    }
+   ],
+   "examples": [
+    {
+     "title": "私信一个吐槽者",
+     "bad": "「Hi! Check out my new tool, it solves your problem. Link here: …」",
+     "good": "「Saw your post about copy-pasting the same announcement into five platforms — I've been annoyed by the same thing. I'm building something for it. Could I ask how you handle it today? Happy to just listen, no pitch.」",
+     "why": "好私信引用对方原话，先请教、不推销；差私信是群发广告，既违反很多社区规则也没人回。"
+    },
+    {
+     "title": "预售页的诚实文案",
+     "bad": "Buy now — Postall Pro $10! Instant access! (产品实际未完成)",
+     "good": "Early access: $5 deposit, credited to your $10 license when we launch (target: March). Not ready yet — full refund anytime before launch. Here's the 40-second prototype video.",
+     "why": "写明未完成、预计时间、可退款，并给出原型视频，既符合诚信也能筛出真正愿意付钱的人。"
+    }
+   ],
+   "numbers": [
+    {
+     "k": "waitlist 转化率（访客→留邮箱）",
+     "v": "2%–10%",
+     "note": "低于 2% 先改定位，高于 10% 需求强",
+     "src": "经验"
+    },
+    {
+     "k": "预售订金",
+     "v": "5–10 美元",
+     "note": "足以筛选出真正有意愿的人",
+     "src": "经验"
+    },
+    {
+     "k": "吐槽帖证据线",
+     "v": "≥5 个独立帖子",
+     "note": "一年内、各有人附议",
+     "src": "经验"
+    }
+   ],
+   "steps": [
+    "打开 Reddit 搜索，用 \"is there a tool\" / \"alternative to\" 加你的品类搜索，记 5 条帖子的链接+原话到表格",
+    "用 Carrd 或静态页做一个 waitlist 页，按钮文案写具体动作",
+    "发出去前给每个渠道加不同的 UTM 参数",
+    "在表格写下通过线（如 200 访客≥10 邮箱），到日期按规则做继续/改/停决策",
+    "给 10 个吐槽者发请教式私信（不贴链接）"
+   ],
+   "pitfalls": [
+    "只看夸奖不看付出：朋友说好不等于会用",
+    "没设通过线，事后拿任何数据都能说服自己继续",
+    "预售时不写清产品未完成，容易退款纠纷甚至违规"
+   ],
+   "quiz": [
+    {
+     "type": "pick",
+     "q": "下列哪一项最能证明需求强度？",
+     "opts": [
+      "落地页 300 次浏览",
+      "朋友说想法不错",
+      "你自己很想用",
+      "有人预付 5 美元订金"
+     ],
+     "ans": 3,
+     "why": "付钱的代价最高，最难作假；夸奖和浏览都是免费动作。"
+    },
+    {
+     "type": "pick",
+     "q": "waitlist 落地页访客→邮箱转化率长期低于 2%，首先应该怀疑？",
+     "opts": [
+      "logo 颜色",
+      "邮箱服务商",
+      "服务器速度",
+      "定位或文案"
+     ],
+     "ans": 3,
+     "why": "转化率低最常见原因是读者没看懂这和自己有什么关系，即定位/文案问题。"
+    },
+    {
+     "type": "scene",
+     "q": "你做了落地页发到 Reddit 一天，300 人看，2 人留邮箱（0.7%）。下一步？",
+     "opts": [
+      "继续写代码，反正会有人用",
+      "改定位和标题，用吐槽帖的原话重写，再测一轮",
+      "删项目"
+     ],
+     "ans": 1,
+     "why": "低于 1% 先改文案做第二轮测试（最多 2 轮），再决定停。直接开发或直接放弃都缺证据。"
+    },
+    {
+     "type": "write",
+     "q": "设计一个验证你的刷题翻翻卡网站能否收费的实验：写出做法、通过线、不通过后怎么办。",
+     "ref": "做法：在网站加一个「导出全部卡片为 Anki / PDF」按钮，点击后显示价格 5 美元并通过 Stripe Payment Link 预售，注明功能还在开发、可全额退款。通过线：2 周内 500 个独立访客里至少 5 人付款（1%）。不通过：先采访 5 个访客问不买的原因，改价格或功能再测一轮；再不通过就保持免费，只做 SEO 引流。",
+     "must": [
+      "通过线|标准|%",
+      "预售|付款|Stripe",
+      "不通过|改|停"
+     ]
+    },
+    {
+     "type": "scene",
+     "q": "你的预售页 5 美元订金，两周后只有 1 人付款，但 80 人留了邮箱。你怎么解读？",
+     "opts": [
+      "需求有兴趣但付费意愿弱：先访谈留邮箱的人，考虑免费增值或改定位",
+      "需求很强，可以开始写代码",
+      "把订金降到 1 美元再测"
+     ],
+     "ans": 0,
+     "why": "邮箱便宜、钱昂贵；80 对 1 的落差说明付费意愿低。先找原因，再决定是否改定价模式，直接降到 1 美元只会得到更没意义的数据。"
+    },
+    {
+     "type": "write",
+     "q": "你要验证一个新软件的需求。写出你的三层通过线（吐槽帖 / waitlist / 预售），并说明各层不通过时分别怎么办。",
+     "ref": "吐槽帖：一周内找到 ≥5 条独立帖子且有人附议，不够就换关键词和社区再找一轮，仍不够则停。waitlist：200 访客至少 10 个邮箱（5%），2–5% 改定位/文案再测一轮（最多 2 轮），低于 1% 停。预售：10 个邮箱里至少 1–2 个愿意付 5 美元订金，不够就访谈原因，考虑免费增值或砍掉。通过线在看数据前写下。",
+     "must": [
+      "通过线|转化率|5%",
+      "邮箱|waitlist",
+      "预售|订金|付费"
+     ]
+    }
+   ],
+   "terms": [
+    "MVP",
+    "waitlist",
+    "fake door test",
+    "landing page",
+    "UTM",
+    "conversion rate",
+    "CTA",
+    "Hacker News",
+    "Stripe Payment Link"
+   ],
+   "links": [
+    {
+     "t": "Hacker News 搜索",
+     "u": "https://hn.algolia.com"
+    }
+   ]
+  },
+  {
+   "id": "sw-03",
+   "unit": "u2",
+   "title": "Reddit 运作机制与账号养成：karma、AutoModerator、shadowban",
+   "mins": 35,
+   "hook": "你新注册账号发了第一个推广帖，3 秒后它在 AutoModerator 的队列里消失，你甚至不知道自己被「静默删除」了。",
+   "goals": [
+    "学完能解释 post karma 与 comment karma 的区别及对发帖的影响",
+    "学完能自查账号是否被 shadowban / 帖子是否被静默删除",
+    "学完能制定 4 周真实身份的账号养成计划，并读懂一个 subreddit 的规则"
+   ],
+   "sections": [
+    {
+     "h": "Reddit 是一堆各自立法的小社区",
+     "md": "Reddit 由成千上万个 **subreddit**（板块，如 r/SideProject）组成，每个由志愿者 **moderator（版主）** 管理，各自有规则。平台层面有 Reddit Content Policy 和反垃圾机制，版规层面有各版自己的限制，两层都要遵守。你在 Reddit 的成败，80% 取决于是否尊重版规。版规位置：板块右侧栏（手机上点 About）和 wiki 页，发帖时也会弹出规则提示。**第一步永远是读规则，不是写帖子。** 规则可能随时变，一切以当前侧栏和 wiki 为准。\n\n**具体操作**：打开任一 subreddit 页面（电脑端）：右侧 sidebar 有 \"Rules\"（通常 5–12 条）、\"Community Info\"；顶部可能有 Wiki 标签，里面常有 FAQ 和自推政策；浏览器地址栏后面加 `/about/rules` 能看到完整规则文字。发帖前用 3 分钟做一个检查表：能不能放链接？需要 flair 吗？有没有周帖专区？自推有没有明确比例或频率？账号最小年龄/ karma 是否写出来？把答案记在自己的版表里（版名 / 规则摘要 / 最后检查日期），因为规则会变，每次重要发帖前再看一遍，**以当前版规为准**。"
+    },
+    {
+     "h": "karma：帖子和评论分开算",
+     "md": "**Karma** 是别人给你的赞同分，大致分 **post karma**（发帖得分）和 **comment karma**（评论得分），在个人主页可见。很多版会设门槛：例如「账号至少 30 天、评论 karma ≥ 50 才能发帖」，具体数字每个版不同，且常常不公开，以免被刷。对你的意义：评论 karma 是最便宜的养成方式，你在帮人解答问题时自然会累积。不要买号、买 karma，也不要用互赞群刷：这属于 vote manipulation，会导致账号被限制。\n\n**怎么看自己的 karma**：登录后点右上角头像 → Profile，左侧或头部会显示 Karma，点开可以看 post / comment 的分项。新账号常见的情况：第一天 karma 为 1。怎么自然积累：回答 r/learnprogramming、r/webdev 这类版的初级问题，写 3–5 句具体解答，通常比说「Great!」更容易被点赞。**算例**：每天 3 条真诚评论，平均每条几分，两周后有几十 comment karma 是常见区间（经验，非保证）。而且不要追求「刷到某个数」，门槛本来就不公开，目的是证明你是真实参与者。"
+    },
+    {
+     "h": "AutoModerator 与静默删除",
+     "md": "**AutoModerator** 是版主配置的机器人，按规则自动处理：账号年龄不够、karma 不够、标题含某关键词、链接是某些短链接域名，都会被自动移除，**有的不提醒你**。结果你在自己页面看到帖子，别人看不到。自查办法：用无痕窗口（没登录）打开你的帖子链接或在板块 New 里找，看不到就是被删了；也可以给版主发 **modmail** 礼貌询问。不要因为被删就换个小号重发，那叫 ban evasion（规避封禁），会被连坐。\n\n**被自动移除后怎么确认**：① 在发帖页面看帖子状态，有的版会在帖子上标 \"Removed by moderators\"，但被 AutoModerator 静默移除时你的页面常显示正常；② 打开浏览器的无痕窗口（Chrome 是 Shift+Command+N），粘贴你的帖子链接，如果显示 \"Sorry, this post was removed by Reddit's filters\" 或看不到正文，就是被过滤；③ 去该版的 New 排序里翻，如果你的标题找不到，同样是被删；④ 在版的侧栏找 \"Message the mods\"（也就是 modmail），写一段礼貌的话：\n\n`Hi mods, I posted \"…\" about 30 minutes ago and I can't see it when logged out. Could you let me know if something in the rules caused it so I can fix it? Thanks!`\n\n别在 10 分钟之内重发，也别发多条 modmail，等 24–48 小时。"
+    },
+    {
+     "h": "shadowban 与自查",
+     "md": "**shadowban（影子封禁）**指账号被平台层面限制，你自己看一切正常，别人看不到你的内容。常见诱因：短时间大量发相同链接、多账号互相投票、被大量举报为垃圾内容、使用被标记的 IP/设备做批量操作。自查：① 退出登录或用无痕窗口访问 `reddit.com/user/你的用户名`，如果显示「page not found」或内容为空就有问题 ② 看评论是否被回复 ③ 向 Reddit 官方申诉（support 页面里有 appeal 表单）。养成习惯：**每次发帖后 10 分钟用无痕窗口看一眼是否可见**。\n\n**如何分辨是「版被删」还是「平台限制」**：在无痕窗口里访问 `reddit.com/user/你的用户名`，如果整个主页都显示不存在或\"这个账号已被暂停\"，是平台层面；如果主页正常，只是某一个版里你的帖子看不到，多半是该版的 filter。平台层面被限制后，唯一合规途径是 Reddit 帮助中心里的申诉表单（提交 appeal），并且停止一切自动化。**不要**为了测试是否被 shadowban 去建小号，因为这本身就违反规则。请求官方复核的流程以 Reddit 帮助中心当前页面为准。"
+    },
+    {
+     "h": "用真人身份，4 周养成计划",
+     "md": "最安全的做法是**一个账号、真实身份、公开披露自己是产品作者**，用户名可以是你的开发者品牌名，个人简介写「indie dev, building X」。4 周计划：第 1 周每天只读，订阅 5–8 个目标版，读 wiki 和置顶帖；第 2 周每天写 2–3 条真诚评论（回答技术问题、给反馈），不放链接；第 3 周继续评论，并在允许的反馈周帖（如 Feedback Friday）里发一帖；第 4 周才在允许自推的版发正式帖。全程不使用脚本批量发帖，不开第二个账号替自己点赞。这样养出的账号，被封风险最低，长期价值最大。\n\n**每日 20 分钟的 4 周细表**（经验示例）：第 1 周，每天 15 分钟：订阅 5–8 个版，每版读 wiki，在表里记下规则摘要；第 2 周每天：3 条评论（回答具体问题，每条 3–5 句，不带链接），周末检查哪些评论被点赞；第 3 周：评论照旧，并在一个允许新手发帖的版发一个纯问题帖（如「你们用什么工具管理发布？」），表示你在社区里的存在；第 4 周：在规则允许自推的版发一次作品帖，披露自己是作者，并且去无痕窗口确认可见。**不要**用脚本或「养号」软件自动执行这些，那是平台明确反对的，会适得其反。"
+    },
+    {
+     "h": "一个真实的评论怎么写：具体 vs 敷衍",
+     "md": "养号阶段最容易写出的垃圾评论是「Great post!」「Thanks for sharing」。这类评论不会得到赞，也不会让你被记住。有价值的评论应该：① 引用对方原话里的一个细节；② 给一个对方可以立刻用的步骤；③ 不用绝对词。\n\n例：有人问「新手第一次发 Show HN 要注意什么？」\n- 敷衍：「Just go for it, good luck!」\n- 具体：「I posted mine last year. Two things I'd do again: put a no-signup demo link in the first comment, and stay online for the first 2 hours to answer questions. One I'd change: my title was 90 characters, HN cut it off. Also read the Show HN page (news.ycombinator.com/showhn.html) first, they're strict about what counts.」\n\n后一条有个人经验、具体数字和官方链接，很可能被赞，也让对方看到你的主页是个真人。重点是：养号不是目的，**每条评论本身要对读者有用**。"
+    }
+   ],
+   "examples": [
+    {
+     "title": "个人简介",
+     "bad": "（空白，用户名 xX_growth_hacker_Xx，历史全是带链接的帖子）",
+     "good": "「indie dev · building postall (local multi-platform poster) · happy to answer questions」",
+     "why": "透明、有身份、有品牌的账号让版主和用户更愿意信任；空白+全是链接的账号是典型的垃圾账号画像。"
+    },
+    {
+     "title": "modmail 询问帖子消失",
+     "bad": "Why did you delete my post?? This is unfair!!",
+     "good": "Hi mods, I posted \"I built a local multi-platform poster\" this morning and I can't see it when logged out. I read the rules about self-promo on Saturdays — did I miss something? Happy to repost in the right thread.",
+     "why": "礼貌、具体、承认可能犯错，并说明读过规则，版主更容易给出明确答复。"
+    }
+   ],
+   "numbers": [
+    {
+     "k": "karma 门槛",
+     "v": "因版而异，常不公开",
+     "note": "以各版规则/AutoModerator 实际表现为准",
+     "src": "规则"
+    },
+    {
+     "k": "养成计划",
+     "v": "约 4 周",
+     "note": "先读、再评论、再发帖",
+     "src": "经验"
+    },
+    {
+     "k": "发帖后自查",
+     "v": "10 分钟内",
+     "note": "无痕窗口确认帖子可见",
+     "src": "经验"
+    }
+   ],
+   "steps": [
+    "订阅 5–8 个目标 subreddit，把每个的侧栏规则和 wiki 复制到笔记里",
+    "用无痕窗口访问你的主页，确认账号可见",
+    "第 1 周写下每天 3 条评论的目标，只回答不放链接",
+    "设置个人简介：披露自己是开发者",
+    "在笔记里列出每个版的自推规则（是否允许、是否限制日期）"
+   ],
+   "pitfalls": [
+    "买号或加入互赞群：违反 Reddit 禁止 vote manipulation 的规则，账号和关联账号被限制",
+    "被删后立刻小号重发：被认定 ban evasion，原账号一并封",
+    "不读版规直接发帖：被 AutoModerator 静默删除还以为发出去了"
+   ],
+   "quiz": [
+    {
+     "type": "pick",
+     "q": "karma 分成哪两类？",
+     "opts": [
+      "新 karma 和旧 karma",
+      "版内 karma 和版外 karma",
+      "帖子 karma 和评论 karma",
+      "链接 karma 和图片 karma"
+     ],
+     "ans": 2,
+     "why": "Reddit 的个人页分别显示 post karma 与 comment karma，门槛可针对二者设置。"
+    },
+    {
+     "type": "pick",
+     "q": "shadowban 最典型的自查方法是？",
+     "opts": [
+      "等一周再看",
+      "重启路由器",
+      "无痕/退出登录状态下访问自己的主页和帖子",
+      "问朋友借账号"
+     ],
+     "ans": 2,
+     "why": "未登录视角看不到内容，说明别人也看不到。"
+    },
+    {
+     "type": "scene",
+     "q": "你发的帖子自己能看到，但 2 小时 0 评论 0 赞。你怎么判断？",
+     "opts": [
+      "换个小号发",
+      "用无痕窗口看板块 New，看不到就是被移除，向版主 modmail 礼貌询问规则",
+      "再发一次"
+     ],
+     "ans": 1,
+     "why": "先确认可见性，再通过官方渠道（modmail）问；重发和换号都会被当成规避。"
+    },
+    {
+     "type": "write",
+     "q": "为什么不能用第二个账号给自己的帖子点赞？写出理由和更好的做法。",
+     "ref": "这是 vote manipulation，违反 Reddit Content Policy 与反垃圾规则，也容易被反作弊系统通过 IP/设备关联发现，轻则帖子被压制，重则主账号被限制或封禁。更好的做法：把帖子写成对读者有价值的内容，在合适时间发布，主动在评论区回答问题，让自然的赞同积累。需要曝光时可以投 Reddit Ads。",
+     "must": [
+      "vote manipulation|刷票",
+      "封|限制",
+      "价值|回答"
+     ]
+    },
+    {
+     "type": "scene",
+     "q": "你的帖子在 r/webdev 一小时后消失了（无痕窗口看不到）。你查看版规，没发现违反的地方。下一步？",
+     "opts": [
+      "在另一个版立刻重发",
+      "通过版的 Message the mods 礼貌询问，并等 24–48 小时",
+      "用小号发同样的帖子测试"
+     ],
+     "ans": 1,
+     "why": "modmail 是正规渠道；重发或小号测试会被视为规避，升级成账号层面问题。"
+    },
+    {
+     "type": "write",
+     "q": "写一段你发给版主的 modmail（英文），询问帖子被移除的原因。",
+     "ref": "Hi mods, I posted \"…\" about an hour ago and I can't see it when logged out. I read the rules and I'm the author of the project. Could you tell me which rule it may have broken so I can fix it? Thanks for your time.（要点：礼貌、说明自己是作者、询问具体规则、不争论。）",
+     "must": [
+      "规则|rule",
+      "作者|author|dev",
+      "礼貌|thanks|please"
+     ]
+    }
+   ],
+   "terms": [
+    "karma",
+    "subreddit",
+    "moderator",
+    "AutoModerator",
+    "shadowban",
+    "modmail",
+    "vote manipulation",
+    "ban evasion",
+    "self-promotion",
+    "removal reason"
+   ],
+   "links": [
+    {
+     "t": "Reddit Content Policy",
+     "u": "https://www.redditinc.com/policies/content-policy"
+    },
+    {
+     "t": "Reddiquette",
+     "u": "https://www.reddit.com/wiki/reddiquette"
+    }
+   ]
+  },
+  {
+   "id": "sw-04",
+   "unit": "u2",
+   "title": "Reddit 帖子怎么写：价值帖格式、标题公式与 9:1 原则",
+   "mins": 35,
+   "hook": "同一个产品，标题写成「Check out my app!」被删，写成「I built X after losing a weekend to Y」拿到 200 个赞——差别只在帖子是不是对读者有用。",
+   "goals": [
+    "学完能写出 4 种价值帖（我做了 X 学到 Y、教程、数据复盘、求反馈）的标题和正文骨架",
+    "学完能解释 9:1 自推比例的来源和正确理解",
+    "学完能在帖子里正确放链接并披露自己是作者"
+   ],
+   "sections": [
+    {
+     "h": "Reddit 读者要的是价值，不是你的产品",
+     "md": "Reddit 用户来这里是为了学东西、看故事、找答案，不是看广告。所以一条好的推广帖，卖点放在「读者能带走什么」，产品只是故事的一部分。四种经得起检验的格式：① **我做了 X，学到 Y**（过程故事 + 具体教训）② **教程/指南**（教别人解决一个问题，你的工具作为其中一种方案）③ **数据复盘**（上线 30 天的真实数字、哪些渠道有效）④ **求反馈**（诚实说明做了什么、卡在哪、想问什么）。四种都要通过一个测试：**如果删掉产品名，这个帖子对读者还有用吗？**\n\n**四种格式怎么选**：刚上线、没有数据 → 选「求反馈」或「过程故事」；上线 3–4 周、有数字 → 选「数据复盘」；你解决了一个很多人遇到的问题 → 选「教程」。一个产品的前 4 周只需要 2 篇帖子：一篇求反馈，一篇复盘。每篇发之前自己打分（0–2）：① 删掉产品名后是否仍有用 ② 是否有具体数字 ③ 是否披露身份，总分 < 5 就先别发。"
+    },
+    {
+     "h": "标题公式",
+     "md": "标题决定大部分点击。几个经验公式：**「I built X to solve Y」**（具体问题）、**「How I [结果] in [时间] — what worked and what didn't」**、**「[数字] lessons from [做了什么]」**、**「Feedback wanted: [具体一句话描述]」**。要点：说清楚是什么、用数字、用个人口吻、避免全大写和感叹号、不写「best」「revolutionary」「free forever」之类广告词。Reddit 标题上限是 300 字符，但 60–100 字符最容易读完。很多版会强制要求 flair（标签，如 Show-off、Feedback），发帖时选对，选错会被 AutoModerator 删除。\n\n**标题改写练习**。原题：`New app for posting everywhere`（模糊）。步骤：加具体问题→`Tired of copy-pasting my launch post to 5 platforms`；加你的动作→`I built a local app for it`；加克制语气→`here's what I learned (feedback welcome)`。合起来：`I got tired of copy-pasting my launch post to 5 platforms, so I built a local app — here's what I learned`（约 100 字符）。再检查：没有感叹号、没有 best/ultimate、有个人口吻。想一次写 5 个标题，挑 1 个读起来最像人话的。不确定时到目标版的 Top → This Month 去看别人的高分标题长什么样，模仿语气，不是抄内容。"
+    },
+    {
+     "h": "正文结构与链接放哪",
+     "md": "正文骨架：**背景（你遇到的问题）→ 过程（试了什么，哪里失败）→ 结果（具体数字、截图）→ 邀请（想听什么反馈）**。长度 200–500 词比较合适，用短段落，开头两句要让人想继续看。链接位置：先看版规，有些版禁止帖子里放链接，只允许放评论区；允许的话放正文**末尾**或**第一条自己的评论**里，只放一个，不要放一排。别用 bit.ly 之类短链接服务（常被 AutoModerator 过滤），直接用你自己的域名。图片或 GIF 能提高停留，但图上不要写满广告语。\n\n**链接策略三选一**：A（版规禁止链接）：正文不放链接，评论里写「Happy to share the link if anyone wants it — DM me」；若版规也禁止 DM 引流，就不提供，只靠个人主页简介。B（允许）：发帖后 1 分钟内自己在评论区第一条放链接，并写一句「Link for those who want to try it (I'm the dev)」。C（版内有周帖）：只在周帖里放链接。别在帖子里反复出现链接，一次就够。图片：截一张你的界面真实图，宽度 1200px 左右，别加边框特效，也别在图上打满字。"
+    },
+    {
+     "h": "9:1 自推比例与披露作者",
+     "md": "所谓 **9:1** 来自 Reddit 早期 reddiquette 的指南：你在社区里的内容，**自己产品相关的不应超过约 10%**，其余应是对别人内容的参与和贡献（以官方 reddiquette 与各版规则为准）。它不是可以钻的公式，不是「发 9 条灌水就能发 1 条广告」，而是要求你真的是社区一员。很多版有更严格的自己的规则，如「每周只能发一次」「只在周六自荐帖里发」。另外必须**披露**：在标题或正文第一段写明「I'm the developer」「I built this」，隐藏身份属于 astroturfing（假装路人推广），一旦被发现，口碑和账号都完蛋。\n\n**一个自查表**，每月看一次：过去 30 天你在 Reddit 一共发了多少条评论/帖子？其中提到自己产品的有几条？例如 60 条里 4 条（约 6.7%），符合「约 10% 以内」的方向；如果 20 条里 8 条（40%），就明显过头，需要降低自推或增加纯帮助内容。注意：这是自我检查的参考，不是官方规定的阈值。**披露的位置**：标题里放 \"(I'm the dev)\" 或正文第一段写 \"Disclosure: I made this.\"，评论区回复时也要保持一致。"
+    },
+    {
+     "h": "发布后的 2 小时",
+     "md": "发出后的前 2 小时最关键。做法：① 用无痕窗口确认可见 ② 立刻在评论里补上背景、链接（如果规则允许）③ 守着回复，每条评论都认真回，哪怕是批评，用「Good point, I hadn't thought about X」这样的口吻，别争论 ④ 不要在群里喊朋友来点赞：Reddit 能检测短时间的异常投票模式，且那是 vote manipulation。热度应来自评论里的真实讨论。24 小时后再回头看数据：浏览量、链接点击（用 UTM）、注册数，记入表格，下次发帖对比。\n\n**发布后 2 小时的具体表**：T+0 无痕窗口确认可见；T+1 分钟自己写第一条评论（补背景/链接，如果允许）；T+10 分钟看有没有人评论，回复；T+30 分钟、T+60 分钟、T+120 分钟各查一次，回复所有人，包括批评。**批评怎么回**：`Fair point — I hadn't considered X. I'll look into it and update the post if I ship a fix.`。**别做的事**：删帖重发（会触发 spam 检测）、在别的版同一时间 crosspost、私信朋友让他来点赞（见本课 vote manipulation）。24 小时后在 UTM 报表里记：浏览、点击、注册。"
+    },
+    {
+     "h": "一次发帖的完整流程（从草稿到复盘）",
+     "md": "把前面各节串成一个可以重复的流程。**周三晚上**：选版，读规则，在笔记里写下 3 个问题（能放链接吗？需 flair 吗？自推频率？）。**周四**：写草稿，先写要教给读者的 3 个收获，再写故事；用 `?utm_source=reddit&utm_medium=post&utm_campaign=sideproject-launch` 做好带标记的链接；让一位朋友读一遍，问「删掉产品名还有用吗」。**周五早上（目标版的活跃时间，经验上是美国工作日白天）**：发布，选对 flair，在无痕窗口确认可见。**接下来 2 小时**：按上节的时间表守着回复。**周一复盘**：记录浏览、点击、注册、被删与否、最有价值的 3 条评论；把评论里的建议转成待办。最后一步最容易被省略：把这次的帖子标题和得分记进自己的「标题库」，一个月后你就有了数据来判断哪类标题适合你的社区。"
+    }
+   ],
+   "examples": [
+    {
+     "title": "故事型价值帖：Show-off",
+     "bad": "Title: Check out my new app!!! Best tool ever\nBody: It does everything. Try it now: bit.ly/xxxx",
+     "good": "Title: I built a tool that posts to X, Reddit and LinkedIn from my laptop after losing 3 hours a week to copy-pasting — here's what I learned\nBody: Background: I run 4 small projects and every launch meant rewriting the same announcement for each platform.\nWhat I tried: Zapier (cloud, paid), Buffer (no Reddit)...\nWhat I built: a local app that keeps drafts on disk, no cloud account.\nLessons: 1) each platform needs a different tone, 2) never auto-post to Reddit — I review each one by hand.\nDisclosure: I'm the developer. Would love feedback on the draft editor.",
+     "why": "好帖有背景、过程、教训、披露，并主动承认「不自动发 Reddit」，立场与读者一致；差帖没有信息量，还用了短链接。"
+    },
+    {
+     "title": "数据复盘帖",
+     "bad": "Title: My app got 1000 users!!",
+     "good": "Title: 30 days after launching my Japanese-learning app: 412 signups, 9 paying — what actually drove traffic\nBody: Traffic by source: Reddit comments, App Store search, one YouTube demo. What didn't work: Product Hunt gave 80 visits and 2 signups. What I'd do differently: ...",
+     "why": "具体数字加诚实的失败，读者能直接复用。（数字只是示意写法，发帖必须用你自己的真实数据。）"
+    },
+    {
+     "title": "求反馈帖",
+     "bad": "Title: Rate my app",
+     "good": "Title: Feedback wanted: 3-screen onboarding for a travel planner — where do you drop off?\nBody: I'm the dev. Here's a 20-second screen recording. Specific questions: 1) Is the first screen clear? 2) Would you expect to sign up before or after seeing a plan? No link needed — I can DM the TestFlight to anyone interested.",
+     "why": "具体问题让别人容易回答，并主动说明身份，没有强推链接。"
+    }
+   ],
+   "numbers": [
+    {
+     "k": "标题长度",
+     "v": "60–100 字符",
+     "note": "Reddit 标题上限 300 字符，短的更易读完",
+     "src": "经验"
+    },
+    {
+     "k": "正文长度",
+     "v": "200–500 词",
+     "note": "更长要分段",
+     "src": "经验"
+    },
+    {
+     "k": "自推占比参考",
+     "v": "约 10%",
+     "note": "reddiquette 的 9:1 指南，各版规则可更严",
+     "src": "规则"
+    }
+   ],
+   "steps": [
+    "从最近一个项目里，选一段能写成「我学到了什么」的经历，列出 3 条教训",
+    "用四个标题公式各写 1 个标题，选最具体的一个",
+    "读目标 subreddit 规则，确认是否允许帖子里放链接、是否要 flair",
+    "写好后自检：删掉产品名后是否仍有价值",
+    "发布后用 UTM 标记链接，24 小时后记录数据"
+   ],
+   "pitfalls": [
+    "标题里堆形容词（best、amazing）：直接被当成广告",
+    "隐瞒自己是作者：被发现后口碑和账号一起崩",
+    "喊朋友点赞：触发 vote manipulation 检测"
+   ],
+   "quiz": [
+    {
+     "type": "pick",
+     "q": "9:1 比例的正确理解是？",
+     "opts": [
+      "仅对新账号有效",
+      "发 9 条灌水帖换 1 条广告",
+      "每 10 天可以发一次",
+      "你在社区中自推内容应只占很小一部分，其余是真实参与"
+     ],
+     "ans": 3,
+     "why": "它是社区参与的指南，不是配额；各版规则优先。"
+    },
+    {
+     "type": "pick",
+     "q": "下面哪个标题更可能成功？",
+     "opts": [
+      "I built X to solve Y — here's what I learned in 30 days",
+      "BEST TOOL EVER!!!",
+      "New app released",
+      "Please check my app"
+     ],
+     "ans": 0,
+     "why": "具体、个人口吻、含收获。"
+    },
+    {
+     "type": "scene",
+     "q": "你想在 r/SideProject 发帖，规则说「帖子里不能放链接」。怎么办？",
+     "opts": [
+      "按规则正文不放链接，只在允许的地方放，或不放",
+      "换另一个账号发",
+      "放短链接躲过 AutoModerator"
+     ],
+     "ans": 0,
+     "why": "遵守版规，不绕规则。"
+    },
+    {
+     "type": "write",
+     "q": "写一个 Reddit 数据复盘帖的标题和正文骨架（可用占位数字），并包含披露。",
+     "ref": "标题：30 days after launching my travel planner: X signups, Y paying — what actually drove traffic。正文：先 TL;DR，再列各渠道来源，哪些有效哪些无效，下一步计划，最后写 Disclosure: I'm the developer，并问读者一个具体问题。",
+     "must": [
+      "标题|title",
+      "披露|disclos|developer",
+      "数字|数据",
+      "问题|反馈"
+     ]
+    },
+    {
+     "type": "scene",
+     "q": "你的求反馈帖发出 30 分钟，一个用户留言：「this looks like yet another poster tool, why would anyone use it?」你怎么回复？",
+     "opts": [
+      "这个人不懂，直接举报",
+      "删帖重发，换个标题",
+      "Fair question — what I think is different is X. Which tool are you using now? I'd love to know what's missing."
+     ],
+     "ans": 2,
+     "why": "把批评当作用户研究：承认问题、回答差异、反问对方的现状。举报和删帖重发会让社区对你更不信任。"
+    },
+    {
+     "type": "write",
+     "q": "写出一个「教程型价值帖」的标题，并列出正文 3 个步骤和披露句。",
+     "ref": "标题：How I schedule one launch post to 5 platforms without paying for Buffer。步骤：1）写一份核心草稿；2）按平台调整语气和长度；3）逐个手动发布并记录 UTM。披露：I'm the developer of a small local tool I use for this, but a checklist works too.",
+     "must": [
+      "披露|作者|disclos|developer",
+      "步骤|step",
+      "标题|title"
+     ]
+    }
+   ],
+   "terms": [
+    "Show-off",
+    "flair",
+    "self-promotion",
+    "reddiquette",
+    "astroturfing",
+    "UTM",
+    "vote manipulation",
+    "AutoModerator"
+   ],
+   "links": [
+    {
+     "t": "Reddiquette",
+     "u": "https://www.reddit.com/wiki/reddiquette"
+    },
+    {
+     "t": "Reddit Content Policy",
+     "u": "https://www.redditinc.com/policies/content-policy"
+    }
+   ]
+  },
+  {
+   "id": "sw-05",
+   "unit": "u2",
+   "title": "Reddit 评论区获客：找到「正在找你产品的人」",
+   "mins": 35,
+   "hook": "每天都有人在 Reddit 发「有没有能一键发多平台的工具」的帖子，你错过的每一个，都是现成的用户。",
+   "goals": [
+    "学完能用搜索词和 F5Bot 找到有购买意图的帖子",
+    "学完能写出不像广告的回复，并披露自己是作者",
+    "学完能为自己制定每日评论配额和记录表"
+   ],
+   "sections": [
+    {
+     "h": "为什么评论区比发帖更稳",
+     "md": "发帖是你在向陌生人讲，评论区是你在回答**已经提出问题的人**。对方已有需求，转化率高得多，被删风险也低（回答问题是版规鼓励的行为）。经验上，早期用户有相当比例来自评论区。要点：只回答你确实能帮上的问题，回答本身要完整有价值——即使没提产品，这条评论也应该有用。产品提及放在后半段，用「我自己做了一个……」的口吻，并明确披露身份。\n\n**具体对比**：在一个有 50 万订阅者的大版发帖，新帖可能只在 New 页停留几分钟，就被淹没；而一条在 Top 回答区、被 5 个人点赞的评论，可能在帖子存活的几天里持续被人看到。一个**小算例**：假设你每天 4 条评论，其中 1 条提到产品，一周 7 条提及；若每条平均带来 3 次点击、点击到试用 20%，则一周约 4 个试用（假设值，仅作算例）。数字小，但是每一个都是主动找工具的人，比广告流量有价值，而且旧评论长期有效。"
+    },
+    {
+     "h": "搜索「有人在找你」的帖子",
+     "md": "用 Reddit 搜索栏输入这些词（加上你的品类）：`alternative to`、`is there a tool`、`looking for a tool`、`any app that`、`what do you use for`，排序选 **New** 或 **Top → Past month**，优先看近 7 天的帖子，更早的回复也没人看。也可以在 Google 里搜 `site:reddit.com \"alternative to Buffer\"`，找到长尾帖子；旧帖子有 SEO 价值，因为 Google 会长期展示，你的回答能持续带来流量。把候选帖记进表格：日期、版、提问者需求、你的回答状态。\n\n**搜索操作**：Reddit 搜索栏输入 `looking for a tool to post to multiple platforms`，页面左侧选 \"Posts\"（不是 Communities），排序下拉里选 \"New\"，时间下拉选 \"Past week\"。结果里优先点评论数 < 15 的帖子（回答的人少，你的回答更容易被看到）；评论已经 50+、且最高赞回答已经解决问题的就跳过。在 Google 里：`site:reddit.com \"alternative to\" 竞品名 after:2025-01-01`（`after:` 是 Google 的日期过滤，格式 YYYY-MM-DD）。旧帖有 SEO 价值，回复前查一下帖子是否已被锁定（Archived 的帖子 6 个月后不能再评论，具体以 Reddit 规则为准）。"
+    },
+    {
+     "h": "关键词监控：F5Bot 等免费工具",
+     "md": "手动搜太累，用 **F5Bot**（f5bot.com，免费）：输入关键词，它会在 Reddit、Hacker News、Lobsters 上出现包含该词的新帖子或评论时给你发邮件。可设置的词：品牌名、竞品名、`alternative to 竞品`、品类问题词。建议设 5–10 个词，太宽会收到大量噪音。收到邮件后在 30 分钟到几小时内回复最有效，因为帖子还在 New 页面上。付费工具功能更多，但早期免费的足够。注意：监控是为了**更快看到真实提问**，不是为了自动回复。\n\n**设置示例**：在 f5bot.com 注册，Add Keyword，依次添加：`postall`（品牌，必设）、`alternative to buffer`、`cross-post to reddit`、`post to multiple social media`、`schedule posts for free`。每个词选 Reddit 是否包含 Hacker News，邮件里会带标题、版名、链接。**第一周调优**：收到的邮件超过每天 10 封，说明词太宽，换成更具体的短语（加引号）；一封都没有，说明词太窄。邮件到了之后的流程：点开 → 看是不是真在问问题 → 看现有回答 → 决定回不回，这个流程不要超过 5 分钟。"
+    },
+    {
+     "h": "怎么回答才不像广告",
+     "md": "回答结构：**① 回应对方具体情况（引用他的原话）→ ② 给出完整可用的建议，包括竞品和手动方案 → ③ 最后一句再提你的产品并披露身份 → ④ 邀请追问**。例如他说「想把同一篇公告发到几个平台」，你先给手动 checklist，再说「我自己做了一个本地跑的工具 postall，我是作者，想试可以告诉我」。要避免：每条都用同一段模板、一个回复里贴 3 个链接、贬低竞品、一天回复几十条。版主和用户都认得出模板，复制粘贴的回复会被举报。\n\n**三个对比例子**。**别人问**：「What's the cheapest way to post to X and LinkedIn at once?」\n- 差：\"Check out [产品]!\"\n- 好：\"If you only post a few times a week, the free tiers of Buffer and Hootsuite cover 2–3 channels (check current limits — they change). If you want something that runs locally with no subscription, I built one — I'm the dev, so take my view with a pinch of salt.\"\n\n**别人问带情绪**：「I hate copy-pasting launch posts.」→ 先共情：「Same. I used to lose an hour per launch.」再给方案。**没人需要你的产品**：如果问题其实不适合你的产品（比如对方要的是 SEO 工具），**就不要提**，只帮助。这样的诚实会在你以后提到产品时被信任。"
+    },
+    {
+     "h": "每天配额与记录",
+     "md": "持续的关键是**稳定的小量**。建议：每天 20–30 分钟，3–5 条有价值的评论，其中**最多 1 条提到你的产品**（且必须真的合适）。其余评论是纯帮助，用来养 comment karma，也建立「这个人常帮大家」的印象。记录表字段：日期、帖子链接、版、是否提及产品、有无回复、是否带来点击/注册（UTM）。每周看一次数据：哪个版转化最好，就多去哪个。绝对不要用脚本批量回复，或用多账号分别回复同一个帖子，这是典型的 spam 与操纵，会被连带封号。\n\n**一周记录表示例**：周一 4 条（0 条提及），周二 4 条（1 条提及，得到 2 个回复），周三 3 条（0），周四 5 条（1），周五 4 条（0）…… 周末复盘：提及的 2 条带来 6 次点击（UTM：`utm_source=reddit&utm_medium=comment&utm_campaign=alt-to-buffer`），1 个注册。发现问题：r/SideProject 的回复点击高，r/Entrepreneur 回复被版主删除，则下周少去后者。**如果被版主警告**，先停止在该版提及产品，礼貌回复，并检查是不是触发了版规的「不得推销」条款。"
+    },
+    {
+     "h": "被删评论与被举报：怎么查、怎么办",
+     "md": "评论被删时通常没有通知。**怎么查**：① 在个人主页 Comments 页看该评论，如果显示 [removed]，说明被版主或 AutoModerator 删了；② 退出登录/无痕窗口打开评论链接，若无法看到内容就是被删；③ 看版主给你的 modmail 或 inbox 消息，里面可能有 removal reason；④ 在 Reddit 帮助中心搜 \"removed comment\" 了解平台层面的原因。**常见原因**：包含链接且账号较新、一个评论里放了多个链接、用了被过滤的短链接域名、关键词命中 AutoModerator 的自推规则。**怎么办**：不要立刻重发。给版主发 modmail：`Hi, my comment in the thread \"…\" was removed. I included a link to my own project and disclosed it — is self-promotion in comments not allowed here? I'll leave it out in future.` 如果被告知不允许，那个版就只做纯帮助。**重要**：连续多次被删后，账号可能被降低可见度；此时放慢节奏，只做纯帮助评论 2 周，并检查自己的 UTM 点击量是否掉了。"
+    }
+   ],
+   "examples": [
+    {
+     "title": "回复求助帖",
+     "bad": "「Try my tool postall! Link: …」",
+     "good": "「For a one-off I'd just use a checklist: write the core post, then adapt tone per platform (Reddit dislikes marketing speak; LinkedIn likes a hook line). If you do this weekly and want drafts in one place, I built a small local tool for it — full disclosure, I'm the developer. Happy to answer questions if you try it.」",
+     "why": "好回复先给完整价值，再披露提及；差回复是直接贴链接的广告。"
+    },
+    {
+     "title": "竞品已被推荐时的回复",
+     "bad": "Buffer is bad, use mine instead: link",
+     "good": "+1 to the Buffer suggestion, it's solid if you're fine with cloud scheduling. The one thing it didn't do for me was Reddit, which is why I ended up building a small local tool (I'm the dev). If you only need X and LinkedIn, Buffer's free tier may be all you need — check its current limits.",
+     "why": "承认竞品价值，指出自己的使用场景差异，披露身份，不贬低别人。"
+    }
+   ],
+   "numbers": [
+    {
+     "k": "每日评论配额",
+     "v": "3–5 条，最多 1 条提及产品",
+     "note": "保持稳定，避免被认定为 spam",
+     "src": "经验"
+    },
+    {
+     "k": "F5Bot 关键词数",
+     "v": "5–10 个",
+     "note": "太多噪音，太少漏单",
+     "src": "经验"
+    },
+    {
+     "k": "回复时机",
+     "v": "帖子发出后 30 分钟–几小时内",
+     "note": "还在 New 页面时最有效",
+     "src": "经验"
+    }
+   ],
+   "steps": [
+    "打开 f5bot.com 注册，设置 5 个关键词（品牌名、竞品名、alternative to 竞品、两个品类问题词）",
+    "每天花 20 分钟看邮件，挑 3–5 个能真正帮上忙的帖子",
+    "写 3 个不同结构的回复骨架（每次都要改写，不能原样复制）",
+    "建记录表，记录每条评论是否带来点击",
+    "每周日复盘哪个版转化最高"
+   ],
+   "pitfalls": [
+    "每条回复同一模板：被识别为 spam，被举报",
+    "用脚本抓取加自动回复：违反反垃圾规则，账号被限制",
+    "回复半年前的老帖：没人看，还可能被认为是挖坟"
+   ],
+   "quiz": [
+    {
+     "type": "pick",
+     "q": "F5Bot 的主要作用是？",
+     "opts": [
+      "自动发帖",
+      "隐藏你的身份",
+      "买 karma",
+      "监控关键词，出现新提及时邮件通知"
+     ],
+     "ans": 3,
+     "why": "它只提醒，回复仍需你手动。"
+    },
+    {
+     "type": "pick",
+     "q": "评论区获客一天最多提几次自己的产品？",
+     "opts": [
+      "10 条以内",
+      "最多约 1 条，其余纯帮助",
+      "每条都提",
+      "只要不被删都行"
+     ],
+     "ans": 1,
+     "why": "保持高价值占比，经验上才安全。"
+    },
+    {
+     "type": "scene",
+     "q": "F5Bot 通知你一个 3 小时前的帖子：「Is there a tool to post to multiple platforms at once?」已有 5 条回答，其中一条推荐了竞品。你怎么做？",
+     "opts": [
+      "回复补充一个对比和手动方案，披露你是作者，并说明产品适合谁、不适合谁",
+      "不回复",
+      "回复「我做了个更好的」，贴链接"
+     ],
+     "ans": 0,
+     "why": "补充价值而不是攻击竞品，披露身份，说明适用边界更可信。"
+    },
+    {
+     "type": "write",
+     "q": "写一条回复发布工具需求帖的评论（中英文均可），包含披露。",
+     "ref": "要点：先回应提问者的具体场景，给完整可用的建议；然后一句话提到自己的工具并披露「I'm the developer」；说明适合谁、不适合谁；邀请对方追问。不贴多个链接，不贬低竞品。",
+     "must": [
+      "披露|disclos|developer",
+      "建议|advice|步骤",
+      "适合|fit"
+     ]
+    },
+    {
+     "type": "scene",
+     "q": "一个问题帖里，对方想要的是 SEO 关键词工具，而你的产品是发布工具。你该怎么回答？",
+     "opts": [
+      "照样推荐你的产品，反正流量最重要",
+      "回复一个与问题无关的广告",
+      "给出真正适合的建议（工具名、手动方法），不提你的产品"
+     ],
+     "ans": 2,
+     "why": "产品不匹配时不提，才能保持信誉；硬推既不转化，还会被举报。"
+    },
+    {
+     "type": "write",
+     "q": "写一条英文评论回复「I need to post the same announcement to Reddit, X and LinkedIn, any tools?」，包含完整建议、产品提及和披露。",
+     "ref": "For a few posts a week a simple checklist works: write one core post, then adapt tone per platform (Reddit dislikes hype; LinkedIn likes a hook line). If you want drafts in one place, I built a small local tool for this — I'm the dev, so take it with a grain of salt. Happy to answer questions.",
+     "must": [
+      "披露|dev|developer|disclos",
+      "建议|checklist|步骤",
+      "产品|tool"
+     ]
+    }
+   ],
+   "terms": [
+    "F5Bot",
+    "self-promotion",
+    "vote manipulation",
+    "karma",
+    "subreddit",
+    "UTM",
+    "long-tail keyword"
+   ],
+   "links": [
+    {
+     "t": "F5Bot",
+     "u": "https://f5bot.com"
+    },
+    {
+     "t": "Reddit Content Policy",
+     "u": "https://www.redditinc.com/policies/content-policy"
+    }
+   ]
+  },
+  {
+   "id": "sw-06",
+   "unit": "u2",
+   "title": "「不停发」的正确节奏：选版、频率、日历、被删后怎么办",
+   "mins": 35,
+   "hook": "你想「不停地在 Reddit 发」——不停发的不是同一个帖子，而是一个持续输出价值的账号。节奏做对，几个月后你的名字在几个版里自带信任。",
+   "goals": [
+    "学完能为自己的产品选出 5–8 个合适的 subreddit 并记录各版规则",
+    "学完能制定一周发帖日历，保证推广帖频率符合版规",
+    "学完能处理被删帖/封禁，并判断何时值得投 Reddit Ads"
+   ],
+   "sections": [
+    {
+     "h": "先选版：按产品类型列清单",
+     "md": "下面是与独立开发者相关的常见 subreddit（**以各版侧栏/wiki 规则为准，规则会变**）。开发者类：r/SideProject（展示个人项目，通常欢迎）、r/webdev（常有每周 Showoff Saturday）、r/reactjs、r/Python 等语言版（常有每周展示帖）、r/selfhosted（自托管工具）、r/opensource。创业类：r/startups、r/SaaS、r/indiehackers、r/EntrepreneurRideAlong、r/roastmystartup（求吐槽）。App 类：r/iosapps、r/androidapps、r/macapps。垂直兴趣类：日语 app 看 r/LearnJapanese，旅行看 r/JapanTravel，这些版往往严格限制推广，需先贡献。每个产品选 5–8 个，先读规则。\n\n**怎么建「版表」**：用一个表格，列：版名 / 订阅数（页面右侧显示）/ 允许自推吗 / 周帖日 / 自推频率 / flair 要求 / 最后一次发帖日 / 结果。例如 r/SideProject：展示作品欢迎，需 flair；r/webdev：周六 Showoff；r/LearnJapanese：严格限制，只在回答问题时提到。订阅数不是越大越好：一个 5 万人、规则清楚的版，常比 500 万人的泛版转化高。每个产品第一轮选 5 个，其中 2 个「欢迎展示」、2 个「周帖」、1 个「纯贡献」。"
+    },
+    {
+     "h": "同一个版多久能发一次推广帖",
+     "md": "没有统一数字，取决于版规。常见情况：① 有明确的「自荐专用周帖」（如 Showoff Saturday、Feedback Friday）：只能在那里发 ② 允许但限制频率：如「每 30 天最多一次」「自推不得超过 10%」③ 完全禁止：只能在回答问题时提到。经验上，哪怕规则允许，同一个版发推广帖也应间隔至少 2–4 周，且每次要有实质新东西（新版本、新数据、新教训）。规则没写清就发 modmail 问：「I'm an indie dev. Would a post about X be welcome here?」版主往往很愿意告诉你边界。\n\n**modmail 问边界的模板**：`Hi mods — I'm the developer of a small local app for X. I've been answering questions here for 3 weeks. Would a post sharing what I built (and what I learned) be welcome, or is there a particular thread for this? Happy to follow whatever format you prefer.` 发之前先在该版**至少评论 2 周**，让主页里有历史。回复通常 1–3 天内；一周没回就别催，改为只在周帖里发。**算例**：一年 52 周，一个版每 3 周发一次实质内容 ≈ 17 次，足够，不需要每周都发。"
+    },
+    {
+     "h": "跨版 crosspost 的坑",
+     "md": "**crosspost** 是把一个帖子分享到别的版。同时往 10 个版贴同一个帖子是典型的 spam 行为：版主之间会互相注意到，Reddit 也会检测。正确做法：① 为每个版**重写标题和开头**，对该社区的读者说话 ② 间隔几天而不是同一小时 ③ 只发到真正相关的版（同一时期最多 3–4 个）④ 用 crosspost 功能前看目标版是否允许。你做的 postall 是一键多平台发布工具，更要克制：**用它给自己的博客、X、LinkedIn 同步，但 Reddit 每一帖都要手动、按版调整**，不要开批量自动提交。\n\n**把一个帖子改成三个版的版本**（同一个功能发布）：r/SideProject 写「我做了什么、为什么」（故事型）；r/webdev 周六 Showoff 帖写技术栈和一个难点（技术型）；r/startups 写「上线 30 天复盘」（数据型）。三篇间隔 3–4 天，标题完全不同，正文不重复，只在各自规则允许的位置放链接。crosspost 按钮在帖子底部 Share → Crosspost 里，用它时目标版会看到一个「来自 r/xxx」的标注，不允许 crosspost 的版会直接不让你选。**不要**写脚本自动提交，也不要让 postall 之类的工具去批量提交 Reddit，手动逐个发，每次发前读一遍规则。"
+    },
+    {
+     "h": "一周发帖日历（示例）",
+     "md": "以单人兼职为例。周一：评论区 3–5 条（纯帮助），F5Bot 巡检 20 分钟；周二：评论区 3–5 条，准备周六的展示帖；周三：在一个创业类版发一条「过程故事」或教程（价值帖，不是硬推广）；周四：评论区，并回复周三帖的所有评论；周五：在 Feedback Friday 之类的反馈帖里求反馈；周六：在 Showoff Saturday 发展示帖（版里有才发）；周日：复盘表格，决定下周重点版。每周真正的推广帖不超过 1–2 条，其余是价值内容和评论。这就是「不停」的真实含义：持续参与，不是持续轰炸。\n\n**每日时间表（30 分钟版）**：8:30 F5Bot 邮件处理 10 分钟（回 1–2 条）；中午 10 分钟在目标版 New 里找 2–3 个可以帮上的问题；晚上 10 分钟回复自己帖子下的评论并记录表格。**时区**：美国用户活跃集中在北京时间晚上到凌晨，所以回复通常在晚上进行，是经验判断，请用自己版的数据验证：发帖后 24 小时看 Top 贴的时间分布。每周日 20 分钟复盘表格：发了几个帖、多少评论、被删几次、点击与注册多少，写下一周调整。"
+    },
+    {
+     "h": "被删帖、被封后怎么办",
+     "md": "**被删帖**：先看版主的删除理由（通常有 removal reason 或 modmail）。不要争吵、不要重发、不要换号。礼貌问：「Thanks for letting me know. Could you tell me which rule I broke so I avoid it next time?」多数情况只是格式不符（没有 flair、帖子类型不对）。**被 ban**：在该版被 ban 是版主决定，你可以礼貌申诉，但绝不能用小号回去，那是 ban evasion，会升级成账号层面处罚。**被平台限制**：用 Reddit 的申诉渠道提交。把教训写进笔记，避免重犯。\n\n**具体的排查顺序**：① 无痕窗口看帖子能否打开 ② 看 inbox 和 modmail 是否有版主消息 ③ 看你在版里的 flair 是否正确 ④ 读该版 Rules 页面，找最可能违反的一条 ⑤ 发礼貌的 modmail（见模板）。如果版主回复「Self-promotion not allowed outside of Saturday thread」，你就把内容改写后，等下周六发到周帖。如果 24–48 小时无回复，不要追发，也不要在其他版同时发更多。**被 ban 的情形**：你可以问：「Is there a way I can contribute and get unbanned?」但如果回复「不」，就接受，转向其他版。严禁用新账号回去，这就是 ban evasion。每次被删，都在表里记原因，这是你的版规知识库。"
+    },
+    {
+     "h": "什么时候值得投 Reddit Ads",
+     "md": "**Reddit Ads** 是官方广告平台，可按 subreddit、兴趣、关键词定向，是合法获取曝光的方式，比「刷」安全得多。经验上，适用时机：① 落地页转化率已验证（如 waitlist 转化 ≥ 5%）② 单个用户的终身收入（LTV）远高于获客成本（CAC）③ 想放大一个已验证有效的信息。10 美元/年的产品要算清楚：一次点击 1 美元、转化 5%，一个客户成本 20 美元，大于年收入，亏。所以 postall 这类低价产品先靠有机渠道，广告留给高客单价或高 LTV 的产品。\n\n**小算例**：postall 年价 10 美元，实收约 9 美元，一次点击 0.5–1 美元（假设值，真实价以后台为准），落地页到付费转化 3%，则每个付费客户的获客成本约 17–33 美元，高于一年收入，亏损。反过来，若产品年价 120 美元、转化 3%、点击 1 美元，则获客成本约 33 美元，一年回本，值得测。**操作**：在 ads.reddit.com 建账号，选 Traffic 或 Conversions 目标，选 subreddit 定向，日预算从 5–10 美元起；每个广告用不同的 UTM。广告文案同样要遵守 Reddit Ads 政策，具体政策以官方为准。"
+    },
+    {
+     "h": "一个完整的 4 周 Reddit 节奏（可直接抄）",
+     "md": "假设你要为 postall 做第一轮。**第 1 周（铺垫）**：订阅 6 个版，读规则，建版表；每天 2 条纯帮助评论；设置 F5Bot（5 个词）。**第 2 周（贡献）**：每天 3–4 条评论，其中最多 1 条提及产品（有披露）；周三发 1 条「过程故事」帖到一个允许的版。**第 3 周（展示）**：周六在 Showoff 周帖发展示；周四在另一个版发「求反馈」帖；每天回复所有评论。**第 4 周（复盘）**：按表格看哪个版带来最多点击和注册，淘汰最差的 2 个版，新增 1 个类似好版；写一篇「4 周复盘」帖，把数据公开给社区（价值帖）。**每周的硬上限**：推广类帖子 ≤ 2 条；每个版自推 ≤ 版规规定；每天评论里提及产品 ≤ 1 条。**自查问题**：这周有没有一个动作是我不愿意让版主看到的？如果有，删掉它。这样的节奏，一个月能积累一份可靠的数据，而不是被封号的故事。"
+    }
+   ],
+   "examples": [
+    {
+     "title": "给版主发信",
+     "bad": "「Why was my post removed??」",
+     "good": "「Hi mods, my post about X was removed. I'm the dev and I read the rules, but I might have missed something — could you tell me which one it broke? Happy to repost in the right format or thread.」",
+     "why": "礼貌、承认可能没看清规则、不立即重发，版主更愿意给出具体指引。"
+    },
+    {
+     "title": "同一功能发布的三个版标题",
+     "bad": "（同一标题发 3 个版）Postall v2 released! Post to everything!",
+     "good": "r/SideProject: I got tired of copy-pasting my launch posts, so I built a local app — here's what I learned\nr/webdev (Showoff Saturday): Showoff: local-first multi-platform poster built with Python + SQLite, biggest pain was per-platform rate limits\nr/startups: 30 days after launch: 412 visits, 38 signups, 6 paid — what channels worked",
+     "why": "三个标题对应三个社区的语言：故事、技术、数据。同一功能，不同角度，且没有重复。"
+    }
+   ],
+   "numbers": [
+    {
+     "k": "同一版推广帖间隔",
+     "v": "通常 2–4 周起",
+     "note": "按版规，规则优先",
+     "src": "经验"
+    },
+    {
+     "k": "每周真正推广帖",
+     "v": "1–2 条",
+     "note": "其余是评论和价值帖",
+     "src": "经验"
+    },
+    {
+     "k": "低价产品 Ads 盈亏",
+     "v": "CAC ≤ 年收入",
+     "note": "例：点击 1 美元、转化 5% → CAC 20 美元",
+     "src": "估算"
+    }
+   ],
+   "steps": [
+    "列出 8 个候选 subreddit，逐个记下是否允许自荐、频率限制、flair 要求",
+    "给每个版写一个不同的标题，避免复制粘贴",
+    "在日历里排上周一到周日的节奏，把推广帖限制在 1–2 条",
+    "给不确定规则的版主发 modmail 询问",
+    "把 postall 里对 Reddit 的自动提交关掉，只做草稿"
+   ],
+   "pitfalls": [
+    "同时 crosspost 到 10 个版：被认定 spam",
+    "被删后换号重发：ban evasion，连坐",
+    "没算 CAC 就投广告：低价产品亏钱",
+    "同一版每周都发推广帖：被封"
+   ],
+   "quiz": [
+    {
+     "type": "pick",
+     "q": "被某个版删帖后，最合理的第一步是？",
+     "opts": [
+      "换号重发",
+      "把帖子贴到更多版",
+      "发帖骂版主",
+      "向版主 modmail 礼貌询问具体违反哪条"
+     ],
+     "ans": 3,
+     "why": "modmail 是官方沟通渠道。"
+    },
+    {
+     "type": "pick",
+     "q": "低价产品（年付 10 美元）投 Reddit Ads 的前提是？",
+     "opts": [
+      "CAC 低于用户终身收入且转化率已验证",
+      "只要点击多",
+      "必须多账号投",
+      "随便投"
+     ],
+     "ans": 0,
+     "why": "CAC 必须小于 LTV；低价产品往往很难满足。"
+    },
+    {
+     "type": "scene",
+     "q": "你要把同一个新功能发布帖发到 r/SideProject、r/webdev、r/startups。怎么做？",
+     "opts": [
+      "为每个版重写标题与重点，分在不同天发",
+      "一次性 crosspost 到三个",
+      "写脚本批量发"
+     ],
+     "ans": 0,
+     "why": "分版分天、重写，贴合社区；批量会被视为 spam。"
+    },
+    {
+     "type": "write",
+     "q": "写出你的一周发帖日历，并说明为何推广帖只有 1–2 条。",
+     "ref": "日历：周一二四评论，周三发价值帖，周五反馈帖，周六展示帖，周日复盘。原因：Reddit 看重社区参与和 9:1 精神，持续提供价值才能长期获得信任，过度推广会被删帖甚至封号。",
+     "must": [
+      "评论|回答",
+      "价值",
+      "1–2|少量",
+      "规则|版规"
+     ]
+    },
+    {
+     "type": "scene",
+     "q": "你的 postall 帖子被 r/webdev 删了，原因是「没有放在周六 Showoff 帖里」。你周二还想再发一个帖子到 r/startups。怎么办？",
+     "opts": [
+      "在 r/webdev 里每天发一次直到通过",
+      "先停下，把 r/webdev 的内容转到下周六周帖，r/startups 重写成价值帖再发",
+      "直接把原帖复制到 r/startups"
+     ],
+     "ans": 1,
+     "why": "按规则调整位置，并为不同版重写内容；复制和重发都是 spam。"
+    },
+    {
+     "type": "write",
+     "q": "写出你给一个陌生 subreddit 的版主的 modmail（英文），询问是否可以发作品帖。",
+     "ref": "Hi mods — I'm the developer of a small local app for X. I've been answering questions here for a few weeks. Would a post sharing what I built and what I learned be welcome, or is there a particular thread for it? Happy to follow your format.",
+     "must": [
+      "开发者|developer|作者",
+      "规则|format|thread|welcome",
+      "礼貌|thanks|happy"
+     ]
+    }
+   ],
+   "terms": [
+    "crosspost",
+    "Showoff Saturday",
+    "self-promotion",
+    "CAC",
+    "LTV",
+    "Reddit Ads",
+    "ban evasion",
+    "modmail",
+    "flair"
+   ],
+   "links": [
+    {
+     "t": "Reddit Content Policy",
+     "u": "https://www.redditinc.com/policies/content-policy"
+    },
+    {
+     "t": "Reddit Ads",
+     "u": "https://ads.reddit.com"
+    }
+   ]
+  },
+  {
+   "id": "sw-07",
+   "unit": "u3",
+   "title": "Hacker News：Show HN 规则、标题、时间与评论区",
+   "mins": 35,
+   "hook": "Show HN 发出去 20 分钟掉出 new 页，一个赞都没有——因为你的页面要先注册才能试用，而 HN 读者最恨这个。",
+   "goals": [
+    "学完能写出符合规则的 Show HN 标题和第一条评论",
+    "学完能选择发帖时间并在评论区回答批评",
+    "学完能说出为什么拉票会让帖子被压制"
+   ],
+   "sections": [
+    {
+     "h": "Show HN 是什么、规则是什么",
+     "md": "**Show HN** 是 Hacker News（HN）上展示你自己做的东西的专区，标题以「Show HN:」开头。官方说明在 news.ycombinator.com/showhn.html：展示的必须是**你自己做的、别人能实际试用或看到的东西**；不能只是一个落地页、融资新闻、列表、或需要注册邮箱才能看的内容（经验上也尽量让人不注册就能试）。博客文章、教程不算 Show HN。发布前读完 newsguidelines.html，里面明确禁止请人为帖子投票或拉人来点赞，HN 的反作弊会检测，所以以官方指南为准。\n\n**怎么判断自己的东西是不是 Show HN**：问三个问题：① 别人能不能不付费、不被门槛卡住就看到或用到它？② 是不是你自己做的？③ 有没有技术或做法上的有趣之处？第一题答「不能」的（如必须先付费、必须申请 invite）通常不符合。**具体提交步骤**：登录 news.ycombinator.com → 顶部 submit → Title 填 `Show HN: …`，URL 填你的链接，**text 栏留空**（HN 规定提交了 URL，文字栏会被忽略，所以第一条评论要在帖子页面里写）；账号需要有一点历史，太新的账号可能被限制，具体以官方为准。"
+    },
+    {
+     "h": "标题与首条评论",
+     "md": "标题格式：**「Show HN: 名字 – 一句话说清楚做什么」**，80 字符以内，不要营销词、感叹号、全大写，不要用「revolutionary」。例如 `Show HN: Postall – Post to X, Reddit and LinkedIn from one local app`。发帖后立刻在帖子下自己写**第一条评论**：讲讲为什么做、技术栈、遇到的难题、想要什么反馈，让读者有谈资。语气谦虚、技术细节具体，HN 读者喜欢听「为什么这么选」。提供一个不需要注册的 demo 链接或开源仓库，转化会好得多。\n\n**标题改写**。差：`Show HN: The best tool for social media posting ever` 。中：`Show HN: Postall – multi-platform posting tool`。好：`Show HN: Postall – Post to X, Reddit and LinkedIn from one local app`，**有名字、有破折号、讲清做什么、没有评价词**。**首条评论模板**：`Hi HN, I'm the author. I run four small projects and every launch meant rewriting the same announcement for each platform. Postall is a local app (Python + SQLite, no cloud account) that keeps drafts on disk and lets you review before each post. Things I'd love feedback on: 1) the draft editor, 2) how you'd handle Reddit's per-subreddit rules. Source/demo: …` 约 100–150 词。不要写「Please upvote」，不要写你的价格广告，价格写在落地页即可。"
+    },
+    {
+     "h": "什么时候发",
+     "md": "HN 的流量主要是美国用户，经验上**工作日美国太平洋时间上午**（约 6:00–10:00，对应北京时间晚上到深夜）发帖更容易在前期获得足够的互动。周末竞争小但流量也少。无论什么时候发，前 1–2 小时要守在电脑前回评论。如果发出去没起来，不要立刻重发同一个链接，官方允许隔一段时间后有实质新东西时再发，但频繁重发会被视为刷屏。以官方 FAQ 为准。\n\n**日期与时间算例**：太平洋时间（PT）周二上午 7:00 对应北京时间周二晚 22:00（夏令时，PDT=UTC−7，北京 UTC+8，差 15 小时）或 23:00（冬令时 PST=UTC−8，差 16 小时）。所以你要在北京时间晚上 22:00–23:00 发。别发周五晚或周末，除非你想靠竞争小来博运气。**怎么看流量曲线**：发帖前 1 小时的评论数和分数最关键；HN 的排名受到分数和时间衰减共同影响，具体算法以官方为准且不公开。如果 1 小时后仍为 1–3 分，别焦虑，没起来也很常见，把评论里的反馈收集下来，一个月后用新版本再试。"
+    },
+    {
+     "h": "评论区怎么回答",
+     "md": "HN 评论区以挑刺著称，这是你的免费用户研究。原则：① 第一时间感谢批评：「Thanks, that's fair」② 回答要具体、技术性，少用营销句式 ③ 承认缺点和不足，别辩解 ④ 有人问「和 X 有什么区别」，坦诚比较，不贬低 ⑤ 不要写「please upvote」，也不要在其它地方发「帮我顶一下」的消息，HN 会检测投票环和来自特定链接的异常流量，会把帖子压下去甚至封号。真实流量来自帖子本身的内容质量和你的响应速度。\n\n**三种常见评论的回复**。① 「How is this different from Buffer?」→ `Buffer is cloud-based and doesn't do Reddit; mine is local-first and manual-confirm per post. If you only need X + LinkedIn, Buffer's free tier may be enough.` ② 「Why Python?」→ 坦诚讲取舍。③ 「Doesn't this violate Reddit's rules?」→ `Good question. It never auto-submits to Reddit; it opens each post for review and you click submit. Batch auto-posting would get accounts banned, so I deliberately didn't build that.` 这条回答显示你有合规意识，是加分项。**不要**与批评者争论，也不要在评论里放过多链接。"
+    },
+    {
+     "h": "发完之后怎么用这波流量",
+     "md": "HN 流量一般 1–2 天就会过去，但能带来：反馈、早期用户、有时候还有博客转载和反链。上线前准备：能抗并发的页面（静态托管）、一个邮件收集框、清楚的 README、能让用户一分钟看到价值的 demo。用 UTM 标记链接，看有多少人来、多少人留下。把评论里的建议整理成 issue 列表，一周后写一篇「Show HN 之后的复盘」发到自己的博客和 Reddit（作为价值帖）。\n\n**流量后的 72 小时清单**：① 看日志：访问数、来源、热点页面；② 回复所有未回复评论，包括 2 天后的；③ 把评论里重复出现的 3 个问题改成 README 的 FAQ；④ 对留邮箱的人写一封欢迎邮件（带取消订阅链接）；⑤ 修最严重的 bug 并发一个 changelog；⑥ 一周后写复盘（见 sw-04 数据复盘格式）。记录：峰值时每分钟请求数，页面是否撑得住，这是下次上线前的容量测试数据。"
+    },
+    {
+     "h": "为什么 Show HN 经常失败，以及失败后怎么办",
+     "md": "多数 Show HN 没有上首页，这是常态，不是个人失败。常见原因：① 打开链接就要注册，读者还没看到产品就走了；② 标题像广告；③ 发在读者不活跃的时间；④ 产品对 HN 读者没有技术趣味，只是一个普通 CRUD 应用；⑤ 作者不在线，评论无人回复。**失败后的做法**：不要立刻重发同一链接，也不要找朋友顶，因为那是 vote manipulation（见 sw-08）。去看那些成功的 Show HN 帖子的评论区，了解读者在意什么；把你的项目里最有技术趣味的部分单独写成博客（例如「如何在本地用 SQLite 做跨平台队列」），发在你自己的博客上，并通过 Reddit 价值帖和 X 引流。几周到几个月后，有显著新内容（新版本、开源、新功能）再按官方允许的方式发一次。另外，HN 有 Ask HN 和普通帖，如果你的东西是教程、博客，应该以普通帖标题提交，不要硬套 Show HN。"
+    }
+   ],
+   "examples": [
+    {
+     "title": "Show HN 标题",
+     "bad": "Show HN: AMAZING new revolutionary posting tool — you will love it!!!",
+     "good": "Show HN: Postall – Post to X, Reddit and LinkedIn from one local app",
+     "why": "好标题直接说产品名和功能；差标题全是营销词。"
+    },
+    {
+     "title": "首条评论（作者）",
+     "bad": "Hi, please try my tool and upvote! It's the best: link",
+     "good": "Hi HN, author here. I kept losing an hour per launch rewriting the same post for five platforms, so I built a local app (Python + SQLite) that keeps drafts on disk and has me review each post before it goes out. It deliberately doesn't auto-post to Reddit — per-subreddit rules make that a good way to get banned. Would love feedback on the draft editor and on what you'd want in a local-first tool. Demo (no signup): …",
+     "why": "说清为什么做、用了什么技术、有什么取舍、想要什么反馈、有无注册门槛，没有请人投票。"
+    },
+    {
+     "title": "另一个标题对比",
+     "bad": "Show HN: My new startup — we're launching soon, join the waitlist",
+     "good": "Show HN: Flashcards for LeetCode — one page per problem, with animated solutions",
+     "why": "前者是需要邮箱的 waitlist，不符合 Show HN 的「可以试用」；后者别人可以直接打开体验。"
+    }
+   ],
+   "numbers": [
+    {
+     "k": "标题长度上限",
+     "v": "80 字符",
+     "note": "HN 标题限制 80 字符",
+     "src": "规则"
+    },
+    {
+     "k": "黄金时段",
+     "v": "美西工作日上午",
+     "note": "经验，流量主要来自美国",
+     "src": "经验"
+    },
+    {
+     "k": "守评论时间",
+     "v": "前 1–2 小时",
+     "note": "响应速度影响讨论热度",
+     "src": "经验"
+    }
+   ],
+   "steps": [
+    "读完 news.ycombinator.com/showhn.html 和 newsguidelines.html",
+    "准备一个无需注册的 demo 或开源仓库",
+    "写好标题和第一条评论的草稿",
+    "选一个工作日的美西上午发布并守候",
+    "发布后把评论里的建议整理成待办列表"
+   ],
+   "pitfalls": [
+    "让朋友帮忙顶：投票环被检测，帖子被压或被封",
+    "落地页当 Show HN：不符合规则，被 flag",
+    "和批评者吵架：整个帖子气氛变差"
+   ],
+   "quiz": [
+    {
+     "type": "pick",
+     "q": "下列哪个不符合 Show HN 规则？",
+     "opts": [
+      "自己做的小工具",
+      "开源仓库",
+      "可直接试用的 demo",
+      "需要注册才能看到内容的落地页"
+     ],
+     "ans": 3,
+     "why": "Show HN 要求是别人能实际试用的东西，而不是需要先注册或只有营销页。"
+    },
+    {
+     "type": "pick",
+     "q": "HN 里请人投票的后果？",
+     "opts": [
+      "可能被检测并压制/封号",
+      "没事",
+      "被置顶",
+      "加分"
+     ],
+     "ans": 0,
+     "why": "官方指南禁止拉票，反作弊会检测。"
+    },
+    {
+     "type": "scene",
+     "q": "你的 Show HN 发出 40 分钟，只有 3 分，你很想让朋友来点赞。怎么办？",
+     "opts": [
+      "删了重发 3 次",
+      "发群消息让朋友点赞",
+      "继续回答评论，改进 README，不拉票"
+     ],
+     "ans": 2,
+     "why": "拉票和重发都违规；改善内容与回复才是正解。"
+    },
+    {
+     "type": "write",
+     "q": "为 postall 写一个 Show HN 标题和第一条评论的要点。",
+     "ref": "标题：Show HN: Postall – Post to X, Reddit and LinkedIn from one local app。首评：说明做它的原因，技术栈（本地运行、数据保存在本地），已知局限（不自动发 Reddit），想听的反馈，披露价格 $10/年。",
+     "must": [
+      "Show HN",
+      "原因|why",
+      "局限|limitation|不足",
+      "反馈|feedback"
+     ]
+    },
+    {
+     "type": "scene",
+     "q": "一个评论说：「This is just a worse Buffer.」你的回复？",
+     "opts": [
+      "Fair take. Buffer is great if you're fine with cloud and don't need Reddit; mine is for people who want local-first with manual review. What would make it useful for you?",
+      "发朋友账号来反驳",
+      "它不懂，不回复"
+     ],
+     "ans": 0,
+     "why": "坦诚比较并邀请反馈，既保持礼貌也获得用户研究；回避或造假账号都损害信誉。"
+    },
+    {
+     "type": "write",
+     "q": "为你的刷题翻翻卡网站写一个 Show HN 标题（英文）和首条评论要点。",
+     "ref": "标题：Show HN: LC Cards – flashcards for solved LeetCode problems, one page per problem。首条评论要点：作者身份；为什么做（刷过的题容易忘）；技术（静态页面/生成流程）；取舍（只收自己做过的题）；想要的反馈；无需注册的 demo 链接。",
+     "must": [
+      "作者|author|I'm",
+      "反馈|feedback",
+      "demo|无需注册|no signup"
+     ]
+    }
+   ],
+   "terms": [
+    "Show HN",
+    "Hacker News",
+    "HN front page",
+    "flagging",
+    "vote manipulation",
+    "UTM"
+   ],
+   "links": [
+    {
+     "t": "Show HN 规则",
+     "u": "https://news.ycombinator.com/showhn.html"
+    },
+    {
+     "t": "HN 指南",
+     "u": "https://news.ycombinator.com/newsguidelines.html"
+    }
+   ]
+  },
+  {
+   "id": "sw-08",
+   "unit": "u3",
+   "title": "Product Hunt：准备清单、发布日节奏与不要刷票",
+   "mins": 35,
+   "hook": "你发布了，首页第 12 名，但全是朋友点的赞——一天后没有一个付费用户。",
+   "goals": [
+    "学完能列出 Product Hunt 发布前的准备清单",
+    "学完能规划发布日 24 小时节奏",
+    "学完能解释为何不能刷票以及怎么获取真实支持"
+   ],
+   "sections": [
+    {
+     "h": "Product Hunt 是什么，适合谁",
+     "md": "**Product Hunt（PH）** 是每日新产品榜单，用户投票排序。适合消费应用、开发者工具、SaaS，不适合很垂直的 B2B。带来的流量通常是**一次性爆发**加少量长期反链，能带来早期用户、媒体曝光和给产品一个「发布日」。经验上，PH 流量转化率偏低（很多是看热闹的人），不要指望它成为主渠道，把它当成一次集中的曝光和素材库。\n\n**适不适合你的小判断**：PH 的主要用户是创业者、开发者、产品经理和早期用户，他们爱试新工具，不爱为小工具付费。对 10 美元/年的 postall，PH 适合拿反馈、评论和外链；对日语 app，PH 用户不一定是目标人群，更适合小红书和商店。所以 PH 不是每个产品都要上，**把它当「集中曝光的一天」，而不是增长引擎**。具体规则（如是否允许某类产品、发布时间限制等）以 producthunt.com 的当前页面为准。"
+    },
+    {
+     "h": "发布前准备清单",
+     "md": "至少提前 2–4 周准备：① 清晰的产品名与 60 字符以内的 tagline ② 5 张左右的图片/GIF 和 30–60 秒的视频 ③ 一段「Maker comment」（首条评论，讲你的故事）④ 一个可以立刻试用的链接，最好有 PH 专属的优惠码 ⑤ 提前在 PH 上活跃几周：投票、评论，别的产品，账号太新可能被限制 ⑥ 通知你的受众：邮件列表、X 粉丝，让他们知道发布日。发布日（太平洋时间 0:00 开始一天的榜单）前一周，准备好所有文案，避免当天手忙脚乱。以官方 producthunt.com/launch 页面指南为准。\n\n**素材清单的具体规格**（以 PH 发布页当前要求为准）：产品名（≤ 40 字符左右）、tagline（官方限制约 60 字符）、描述（几行即可）、缩略图（方图，建议用 240×240 以上的 GIF 或图）、画廊图（建议 5 张左右，横向 1270×760 为常见建议尺寸）、一个视频链接（YouTube 或 Loom 均可）、话题标签 3 个以内、官网链接。**文案写法**：tagline 不是描述类别，而是描述收益，例如 \"Post once, publish everywhere — locally\"；**Maker comment 模板**：`Hey PH! I'm the maker of Postall. I built it because every launch I'd lose an hour re-writing the same post for five platforms. A few things I'd love feedback on... Launch day special: use code PH2026 for 30% off the first year.`（优惠码、折扣均为举例，按你的实际定价设定。）"
+    },
+    {
+     "h": "hunter 还需要吗",
+     "md": "过去需要有名的 **hunter**（帮你提交产品的人）。现在**你可以自己提交**，官方允许 maker 自己发布，大多数产品都是这样。找 hunter 的价值只在于对方有大量粉丝能带来初始曝光，但关键仍是产品和你自己的故事。不要为此付钱，也不要买「hunter 服务」，那类服务常常包含刷票，违反规则。\n\n**在 PH 上热身的具体做法**：账号建好后，每天花 10 分钟，给 3–5 个你真心觉得有趣的产品写一条评论（说清你用过什么、遇到什么问题），连续 3–4 周。**不要**每天突然给 50 个产品点赞，会被识别为异常；也不要为了互惠而交换投票。**怎么对待「请 hunter」**：若你有个真实认识的人，在 PH 上有长期活跃历史，并真的使用过你的产品，他愿意帮你提交也无妨，但本质没有变化。**不要**为此付费。"
+    },
+    {
+     "h": "发布日 24 小时节奏",
+     "md": "建议节奏（以太平洋时间 PT 为准）：0:00–1:00 发布，立刻发首条 maker comment；清晨在 X、LinkedIn、邮件列表通知受众，请他们**来试用并留下真实评论**，而不是单纯要赞；白天每 1–2 小时回复所有评论，并在评论里补充功能和使用案例；中午、傍晚各发一次进度更新（如「已有 N 人试用」要真实）；晚上总结感谢。榜单排名由投票和互动共同决定，PH 对异常投票有检测。\n\n**把 24 小时写成时间表**（PT）：00:01 发布（PH 当日榜单以 PT 零点开始，具体以官方为准）；00:05 发 Maker comment；06:00 邮件列表（这个邮件要在前一周写好，内容是「今天我在 PH 发布了 X，想听你的试用评价，附链接」，不是「请给我投票」）；08:00 X 发布推文，附 PH 链接和一个 GIF；10:00 在 Indie Hackers 发「我今天上 PH 了，说说我准备了什么」；每 2 小时回复所有评论；14:00 看数据，若有人提出 bug，现场修复并回复；20:00 发一条感谢帖；次日写复盘。**算例**：若发布日官网获得 400 次访问，转化到 waitlist 5% 就是 20 个邮箱，这些就是真实数据，不要追求榜单位置。"
+    },
+    {
+     "h": "为什么不能刷票",
+     "md": "刷票包括：买赞、买「保证首页」的服务、建立多个小号互相投票、组织投票互助群。Product Hunt 有反作弊机制，会降权或移除可疑投票和产品，严重的会限制账号，影响你的品牌（具体以官方社区准则为准）。更重要的是：刷出来的排名不会转化为用户，榜单第 12 名全是朋友点的赞，第二天依然零付费。正确做法：邀请真实用户来使用并留下评论；把 tagline、图片和 maker comment 打磨好；发布后把用户反馈整理成改进，写一篇复盘发到 Reddit、X 作为价值内容。对外说话也要诚实，别夸大数字。\n\n**具体合规做法**：邀请别人时措辞要坦诚：「我今天在 PH 发布了产品，如果你愿意试一试，有任何真实反馈我都会很感激」，这和「请帮我点赞」的区别是：前者邀请体验，后者请求票数。**不做的事**：付费刷榜服务、互投群（vote ring）、同一个人多个账号、「保证 Top 3」的承诺。收到这种私信时，可以直接忽略，或举报；以官方社区准则为准。如果你被指控刷票，对外说明：「我们没有购买任何投票服务，所有评论来自真实用户」，只有在你确实没有做的前提下才这样说。"
+    },
+    {
+     "h": "发布日之后：把一天的流量变成长期资产",
+     "md": "PH 的真正价值在发布后的两周内。**第 1–3 天**：整理所有评论，把问题分成「bug」「功能请求」「定位疑问」三类，各自生成一个待办。给每位评论者回复感谢；有人留了邮箱的，发一封个人化的欢迎邮件（带取消订阅链接，遵守邮件法规，如 CAN-SPAM 和 GDPR 的基本要求）。**第 1 周**：写一篇复盘，包含具体数字（访客、注册、付费、各来源占比，用 UTM 区分），发到你的博客，再作为价值帖发到 Reddit/IH（遵守版规，披露身份）。**长期**：PH 页面本身会被 Google 收录，也能成为外链；在官网放一个 \"As seen on Product Hunt\" 的徽章前，确认官方允许使用的方式（以 PH 提供的 badge 为准）。**常见错误**：发布日后什么也不做，下一次发新版本再上 PH 时，没有人记得你。把评论里的人组成一个小名单，下次发布可以直接联系他们，这才是真正的增量。"
+    }
+   ],
+   "examples": [
+    {
+     "title": "Tagline",
+     "bad": "The ultimate AI-powered revolutionary social media solution",
+     "good": "Post to X, Reddit and LinkedIn from one local app",
+     "why": "清晰的 tagline 告诉你它做什么；夸张词汇毫无信息。"
+    },
+    {
+     "title": "Maker comment",
+     "bad": "Hi everyone! Please upvote my product! Link: …",
+     "good": "Hey PH — I'm the maker. I run four small projects and lost an hour on every launch rewriting the same post for five platforms. Postall is a local app that keeps drafts on disk and has you review each post before it goes out. Would love your feedback on: 1) the draft editor, 2) what you'd want for Reddit. PH special: 30% off the first year with code PH30.",
+     "why": "讲清个人动机、产品是什么、想要什么反馈，并给真实的折扣，没有要赞。"
+    },
+    {
+     "title": "邀请邮件（给订阅者）",
+     "bad": "Subject: Vote for me on Product Hunt today!!!",
+     "good": "Subject: Postall is on Product Hunt today — would love your take\nBody: Hi, you joined the waitlist a few weeks ago. We launched today on Product Hunt. If you have 3 minutes to try it, I'd really value an honest comment — even a critical one. Link: …",
+     "why": "邀请体验和真实评论，而非请求投票，更符合社区规则。"
+    }
+   ],
+   "numbers": [
+    {
+     "k": "tagline 长度",
+     "v": "60 字符内",
+     "note": "PH 提交限制，以页面为准",
+     "src": "规则"
+    },
+    {
+     "k": "预热期",
+     "v": "2–4 周",
+     "note": "提前活跃并准备素材",
+     "src": "经验"
+    },
+    {
+     "k": "PH 转化率",
+     "v": "偏低",
+     "note": "适合曝光，不要当主渠道",
+     "src": "经验"
+    }
+   ],
+   "steps": [
+    "注册 Product Hunt 账号，连续 2 周每天活跃（投票、评论）",
+    "写 tagline 并找 3 个人测试是否看懂",
+    "准备 5 张图/GIF 和 1 个 30–60 秒视频",
+    "写 maker comment 草稿",
+    "发布日前一天通知受众，邮件里写「来试用和留言」，而不是「帮我投票」"
+   ],
+   "pitfalls": [
+    "买赞：被降权或封号",
+    "只叫朋友点赞不使用：排名是假象",
+    "没准备优惠或试用入口：流量白来"
+   ],
+   "quiz": [
+    {
+     "type": "pick",
+     "q": "现在发布产品需要找 hunter 吗？",
+     "opts": [
+      "不必须，maker 可自己提交",
+      "必须",
+      "必须花钱",
+      "必须是公司"
+     ],
+     "ans": 0,
+     "why": "官方允许 maker 自提交。"
+    },
+    {
+     "type": "pick",
+     "q": "PH 流量更适合作为？",
+     "opts": [
+      "SEO 来源",
+      "稳定主渠道",
+      "一次性曝光和反链素材",
+      "付费渠道"
+     ],
+     "ans": 2,
+     "why": "流量一次性，转化偏低。"
+    },
+    {
+     "type": "scene",
+     "q": "有人私信你说可以付 100 美元「保证首页前三」。怎么办？",
+     "opts": [
+      "买",
+      "分享给朋友",
+      "拒绝，刷票违规且无真实转化"
+     ],
+     "ans": 2,
+     "why": "买票是违规操作。"
+    },
+    {
+     "type": "write",
+     "q": "写出你在 PH 发布日的 24 小时节奏（至少 5 个时间点）。",
+     "ref": "0:00 发布并写首评；清晨通知受众来试用留言；白天每 1–2 小时回复评论；午后更新进度；晚上总结感谢。全程不刷票，强调真实互动。",
+     "must": [
+      "发布",
+      "评论|回复",
+      "通知|受众",
+      "不刷票|真实"
+     ]
+    },
+    {
+     "type": "scene",
+     "q": "发布后第 3 小时，你的排名第 15，一个朋友提议建 5 个小号给你投票。你怎么办？",
+     "opts": [
+      "用付费服务买票",
+      "拒绝，改为在评论里回答问题并在 X 邀请真实用户试用",
+      "同意，反正没人知道"
+     ],
+     "ans": 1,
+     "why": "小号投票属于 vote manipulation，会被降权或限制；真实互动才能转化。"
+    },
+    {
+     "type": "write",
+     "q": "写你的 PH 发布日时间表（至少 5 个时间点，PT 时间），并说明怎么邀请受众。",
+     "ref": "00:01 发布；00:05 Maker comment；06:00 发邮件给订阅者，邀请体验并留评论；08:00 X 发布推文带 GIF；10:00 Indie Hackers 发帖；每 2 小时回复评论；20:00 发感谢帖。邀请措辞：「欢迎试用并留下真实反馈」，不请求点赞。",
+     "must": [
+      "评论|comment",
+      "邮件|email|X",
+      "真实|honest|不请求"
+     ]
+    }
+   ],
+   "terms": [
+    "Product Hunt",
+    "hunter",
+    "maker",
+    "vote manipulation",
+    "landing page",
+    "tagline",
+    "Maker comment"
+   ],
+   "links": [
+    {
+     "t": "Product Hunt 发布指南",
+     "u": "https://www.producthunt.com/launch"
+    }
+   ]
+  },
+  {
+   "id": "sw-09",
+   "unit": "u3",
+   "title": "X / Twitter build in public 与 Indie Hackers",
+   "mins": 35,
+   "hook": "你每天发「今天写了 200 行代码」，三个月只有 12 个粉丝——因为没人关心你写了几行，只关心数字和故事。",
+   "goals": [
+    "学完能写出 build in public 的五类推文",
+    "学完能通过回复大号建立曝光",
+    "学完能制定 X 和 Indie Hackers 的节奏"
+   ],
+   "sections": [
+    {
+     "h": "build in public 是什么",
+     "md": "**build in public** 指公开自己做产品的过程：收入、用户数、失败、决策。它建立信任、积累受众，等产品发布时已有一批关注你的人。X（原 Twitter）和 Indie Hackers 是主要阵地。关键是**真实**：写真实的数字，哪怕很小（「今天第一个付费用户，$10」）。不造假、不夸大，读者会很快分辨。\n\n**公开什么、不公开什么**：可以公开的：注册数、付费数、MRR（月度经常性收入）、渠道数据、做错的决定、产品截图。**不要公开**：用户的个人信息（邮箱、姓名，需脱敏或取得同意）、客户的商业机密、你和第三方的保密条款内容。数字可以小，但要真：「Week 4: 31 signups, 3 paid, MRR $2.5」比「Crushing it!」更有说服力。**一个常见误区**：以为 build in public 就是每天发进度。其实读者关心的是**变化**：这周比上周多了什么、你学到什么。一周一条数字更新、两条过程、一条问题，比每天一条无差别的更新有效。"
+    },
+    {
+     "h": "发什么：五类内容",
+     "md": "① **数字**：MRR、用户数、转化率的周更 ② **过程**：一个功能怎么做出来的，附截图或 GIF ③ **教训**：踩过的坑 ④ **问题**：向受众求助，如「A 还是 B 命名？」⑤ **成果**：发布、里程碑。格式：第一行钩子，随后 3–6 行短句，带一张图。避免硬广告。一周 5–7 条原创，加每天 10 条有价值的回复。推特文案示例：`Week 3 of building postall: 14 signups, 2 paid ($20). Biggest lesson: nobody cares about features, they care about saving 3 hours a week.`\n\n**五类推文的具体模板**。① 数字：`Week 5 of Postall. Visitors 412 (↑18%), signups 38, paid 6 ($54). Best channel: Reddit comments (21 signups). Worst: PH (2).` ② 过程：`Why I stopped auto-posting to Reddit: [一张被 ban 的截图或错误日志]. Thread 🧵` ③ 教训：`3 mistakes in my first launch: 1) no UTM 2) landing page had 4 CTAs 3) ...` ④ 问题：`Postall name vs LocalPost. Which would you click? (Poll)` ⑤ 成果：`First paying customer from Japan. $10. Feels better than any dashboard.` **格式要点**：第一行 ≤ 15 个词，之后每行一件事，配一张图；链接放第一条回复里或不放（算法对外链的态度会变，以实际表现为准）；每条 4–8 行。每周留一天只回复，不原创。"
+    },
+    {
+     "h": "回复大号与互动",
+     "md": "早期粉丝少，**回复比原创更能带来曝光**。找 10–20 个你领域的账号（独立开发者、你的用户群），打开通知，他们发新推时在前 30 分钟内回复一条有信息量的评论：补充经验、提问或幽默，而不是「Great post!」。每天 15 分钟。别在大号推文下直接发自己的产品链接，那等于垃圾回复。保持这个习惯 2–3 个月，才会看到粉丝的复利增长。\n\n**具体做法**：① 用 X 的 List 功能建一个私密列表，叫「Targets」，放 15–20 个账号：7 个比你大 5–10 倍的独立开发者、7 个你的目标用户（创作者、日语学习者）、几个行业人物；② 每天早上和晚上各刷一次 List，不刷主 feed；③ 每次回复 2–4 句，加入你自己的数字或经验，如：「Same here. I tracked UTMs for 2 weeks and 70% of my signups came from reply-guy comments on Reddit, not posts.」；④ 每周数一下：有几个回复被作者点赞或回复了，这些人就是你的初始关系。**不要**：回复里贴产品链接、「Check my profile」、批量复制相同回复、用工具自动回复。这类行为平台明确反对，且账号会被限制。"
+    },
+    {
+     "h": "Indie Hackers 怎么玩",
+     "md": "**Indie Hackers**（indiehackers.com）是独立开发者社区。可以建立产品页，发帖分享里程碑（如「Hit $100 MRR」）、开放问题、回复他人帖子。社区氛围是互助的，推广要透明，别只丢链接。每周发 1 篇里程碑或教训帖，每天回复 3–5 个别人的帖子，会逐步被人记住。社区规则以官网为准。\n\n**IH 具体操作**：注册后「Add Product」填：名称、一句话、Revenue（可选，填真实的 MRR）、网站、创始人故事。发帖板块：Post → 选择 Group（如 Product Launches、Growth、Feedback）。里程碑帖模板：标题 `How I got my first 10 paying customers for a $10/year tool`；正文：背景（我是谁、做什么）、做了什么（渠道清单）、数字（表格）、没成功的东西、下一步、问题（想听建议）。**回复别人的帖子**：IH 的惯例是先回答问题再提自己；链接放个人简介或产品页。具体社区规则以 indiehackers.com 的页面为准。"
+    },
+    {
+     "h": "节奏与度量",
+     "md": "设置一个你能坚持的节奏：每周一发数字更新，周三发过程（截图或 GIF），周五发教训或提问。每月复盘三个数：粉丝数、各类推文的互动率、从 X 到落地页的点击（用 UTM 区分）。粉丝数本身并不重要，**能转化的受众**才重要：几百个精准的独立开发者，比 1 万个无关粉丝更有价值。不要买粉，也不要加入互关群，那些粉丝不会点你的链接，还会拉低你推文的互动率，让算法认为内容不受欢迎。至少坚持 12 周再评估效果。\n\n**度量表示例**（每月一次）：粉丝数 120 → 210；原创推文平均互动（点赞+回复+转发）8 → 15；某周 UTM `x-profile` 访问 64 次，注册 5；回复被作者互动的次数 12。**一个简单算例**：一个月 x 引来 250 次访问、注册率 4%，得到 10 个注册，如果付费转化 10%，约 1 个付费用户，对于 10 美元产品是 10 美元，看起来很少，但你同时积累了 90 个邮箱和 12 条真实对话。判断渠道价值时，别只看付费。**判断时机**：12 周后，若仍然没有任何从 X 来的注册，换渠道或换内容类型（例如从文字改成短视频），而不是加大发布频率。"
+    },
+    {
+     "h": "一条推文的拆解：为什么这样写",
+     "md": "以这条推文为例：\n\n`Week 4 building Postall (local multi-platform poster):\n\n• 412 visitors\n• 31 signups\n• 3 paid ($30)\n\nBiggest surprise: 21 of 31 signups came from 9 helpful Reddit comments, not my launch post.\n\nNext week: write 10 more comments, ship dark mode.\n\n[截图：UTM 报表]`\n\n逐行拆：第一行说明时间和产品，读者知道上下文；中间三行数字，扫一眼就懂；「surprise」是**教训**，让读者有可带走的东西；「Next week」让读者有期待，愿意回来看下周；图是证据。**什么样的数字有信息量**：对比（本周 vs 上周）、来源（哪个渠道）、转化（访问到注册）。**什么样不合适**：造假数字、把预期当成实际（「我今年要赚 10 万美元」不是数据）、只展示顺利的部分。真实地写失败反而更吸引人：`Week 6: 0 signups. Changed the headline from 'Social media tool' to 'Local post tool'. Result next week.` 一周只写 3–5 条质量高的，坚持 12 周，比一个月一阵猛发效果好。"
+    },
+    {
+     "h": "账号设置清单（15 分钟）",
+     "md": "**X 账号**：① 头像用清晰的人像或你的品牌 logo，不用默认头像；② 名字写你自己的名字加一个短描述，如「Evan · building Postall」；③ Bio 一句话：「Indie dev. Building local-first tools. Sharing numbers weekly.」；④ 置顶推文：放一条你最能代表自己的帖子，通常是一条带 GIF 的产品演示；⑤ Link 栏放落地页，带 `?utm_source=x&utm_medium=profile`。**Indie Hackers**：个人页放同样的头像和简介，产品页加截图；在 Groups 里关注 3–5 个相关小组。**每周度量**：每周日 10 分钟填表。这些细节很小，但粉丝点进你主页的 3 秒内，决定了会不会关注你。"
+    }
+   ],
+   "examples": [
+    {
+     "title": "推文",
+     "bad": "Working on my app today, so productive!",
+     "good": "Day 21: shipped dark mode for Postall. 3 users asked for it in the last week — building what people actually ask for. Here's the 20-line diff 👇",
+     "why": "好推文有具体天数、具体事件、证据和图。"
+    },
+    {
+     "title": "数字更新推文",
+     "bad": "Another busy week! Growing steadily. 🚀🚀🚀",
+     "good": "Week 5 of Postall: 412 visitors, 38 signups, 6 paid ($54). Reddit comments → 21 signups. PH → 2. Lesson: slow channels win. Next: 10 more helpful comments.",
+     "why": "有具体周数、数字、来源对比、教训和下一步，读者能学到东西。"
+    },
+    {
+     "title": "失败公开推文",
+     "bad": "Launch day was amazing!! Thanks everyone!!!",
+     "good": "Launched on Product Hunt today. Honest result: 83 visits, 2 signups, 0 paid. I think the tagline was too vague. Rewriting it tonight — what would you click? (A) Post once, publish everywhere (B) Local multi-platform poster",
+     "why": "诚实的结果加具体假设和一个让人参与的问题，比空泛的成功故事更容易引发互动。"
+    }
+   ],
+   "numbers": [
+    {
+     "k": "发帖频率",
+     "v": "每周 5–7 条原创",
+     "note": "加每天约 10 条回复",
+     "src": "经验"
+    },
+    {
+     "k": "回复时间窗口",
+     "v": "新推发出后 30 分钟内",
+     "note": "更容易被作者和读者看到",
+     "src": "经验"
+    },
+    {
+     "k": "受众规模",
+     "v": "几百个精准粉丝即可",
+     "note": "精准比数量重要",
+     "src": "经验"
+    }
+   ],
+   "steps": [
+    "建一个 X 账号，简介写清楚你做什么",
+    "列出 15 个同领域账号，开启通知",
+    "这周发 5 条原创（数字、过程、教训、问题、成果）",
+    "每天回复 5–10 条有价值的评论",
+    "在 Indie Hackers 建产品页并发一篇里程碑"
+   ],
+   "pitfalls": [
+    "只发代码进度：无人关心",
+    "在大号评论区贴链接：被举报为垃圾",
+    "买粉：无转化"
+   ],
+   "quiz": [
+    {
+     "type": "pick",
+     "q": "早期粉丝少时最有效的曝光方式？",
+     "opts": [
+      "发广告",
+      "删推重发",
+      "买粉",
+      "回复大号并提供价值"
+     ],
+     "ans": 3,
+     "why": "回复大号能被他们的受众看到。"
+    },
+    {
+     "type": "pick",
+     "q": "build in public 的核心是？",
+     "opts": [
+      "隐藏失败",
+      "只发好消息",
+      "真实公开数据和过程",
+      "表演成功"
+     ],
+     "ans": 2,
+     "why": "真实才有信任。"
+    },
+    {
+     "type": "scene",
+     "q": "你只有 30 个粉丝，想增长。",
+     "opts": [
+      "买 1000 粉",
+      "每天回复 10 条高质量评论，并每周发几条数字/教训",
+      "每天发 10 次广告"
+     ],
+     "ans": 1,
+     "why": "持续回复和有价值的原创才有复利。"
+    },
+    {
+     "type": "write",
+     "q": "写一条 build in public 推文（英文）报告本周数据，并写出该推文的结构。",
+     "ref": "结构：钩子（数字）+ 过程 + 教训 + 图。例如 Week 4: 31 signups, 3 paid. Biggest lesson: ...",
+     "must": [
+      "数字|数据",
+      "教训|lesson",
+      "图|image"
+     ]
+    },
+    {
+     "type": "scene",
+     "q": "你发了 12 周的 build in public，粉丝 200，但没有一个注册来自 X。你该怎么办？",
+     "opts": [
+      "继续每天发 10 条",
+      "买 5000 粉丝",
+      "检查内容与受众是否匹配：是否在发目标用户关心的内容？是否带 UTM？再调整，或把精力转移到更有效的渠道"
+     ],
+     "ans": 2,
+     "why": "12 周后应当评估并调整；买粉和盲目加量都不解决问题。"
+    },
+    {
+     "type": "write",
+     "q": "写一条英文 build in public 推文：包含周数、3 个数字、一个教训和下一步。再解释它的结构。",
+     "ref": "Week 3 of my Japanese phrases app: 18 TestFlight users, 6 daily actives, 0 paid. Lesson: people complete lesson 1 but drop at lesson 3 — the audio is too long. Next: shorten to 20 sec. 结构：周数（上下文）+ 数字（证据）+ 教训（价值）+ 下一步（期待）。",
+     "must": [
+      "数字|数据|number",
+      "教训|lesson",
+      "下一步|next"
+     ]
+    }
+   ],
+   "terms": [
+    "build in public",
+    "Indie Hackers",
+    "MRR",
+    "UTM",
+    "thread",
+    "engagement rate"
+   ],
+   "links": [
+    {
+     "t": "Indie Hackers",
+     "u": "https://www.indiehackers.com"
+    }
+   ]
+  },
+  {
+   "id": "sw-10",
+   "unit": "u3",
+   "title": "国内渠道：V2EX、即刻、少数派、小红书、掘金各自的调性",
+   "mins": 30,
+   "hook": "你把同一篇稿子原封不动发到 5 个国内平台，V2EX 被说像广告，小红书没人看，掘金审核不通过。",
+   "goals": [
+    "学完能说出五个国内平台的用户和调性",
+    "学完能为每个平台改写同一个产品故事",
+    "学完能避开各平台的常见雷区"
+   ],
+   "sections": [
+    {
+     "h": "V2EX：创造者节点",
+     "md": "**V2EX**（v2ex.com）是以程序员和设计师为主的社区。有「创造者」节点（/go/create），专门用来分享自己做的东西。风格直接、爱挑刺、反感夸张。标题写清楚功能，正文讲技术和动机，别写营销套话。可以发免费码或试用，帮助他人，通常会获得诚恳的回复。发帖前阅读节点和社区的规则（以站内规则为准），避免短时间重复发布。\n\n**具体做法**：在 V2EX 注册后，先在「程序员」「分享发现」等节点回复 1–2 周；发布时进入 /go/create（创造者），点「创作新主题」，标题以 `[分享创造]` 开头（站内常见写法，具体以节点说明为准），正文建议结构：**一句话说明做了什么 → 为什么做 → 技术栈 → 价格/试用方式 → 想听什么反馈**。不要放太多营销话术，也不要标题党。**回复评论**：V2EX 用户喜欢直接，被批评时不辩解，承认并给出改进计划。**常见问题**：链接是否会被审核？V2EX 对「纯广告、重复发布」较敏感，同一产品不要在短时间内发多次，除非有重大更新。社区规则以站内公告为准。"
+    },
+    {
+     "h": "即刻",
+     "md": "**即刻**（okjike.com / App）是兴趣圈子型社区，用户偏年轻的互联网从业者，有「独立开发者」「产品」之类的圈子。适合发短动态：开发进度、收入数据、一个想法。风格轻松、真诚，图文并茂，相当于 build in public 的中文版本。做法：先加入 3–5 个相关圈子，每天回复同圈的人，每周 3 条动态，附一张截图。别在动态里直接堆链接，圈子里的人看你是不是在认真做东西，而不是在拉流量。积累一两个月关注后，发布产品时才会有人愿意试用。\n\n**即刻的具体做法**：下载即刻 App → 搜索圈子「独立开发者」「出海」「产品设计」→ 加入后看置顶和精选，了解圈内语气。动态模板：`做了 postall 一个月：访客 412，注册 38，付费 6。最有意思的发现：Reddit 评论区比发帖更有效。截图 + 一句话问题：你们都怎么发多平台？` 配 1–3 张图（数据表、界面截图），文字 100–200 字。**互动**：回复别人动态时也带上自己的经验。**节奏**：每周 3 条，其中 1 条数字、1 条过程、1 条问题。圈子里的人彼此熟悉，持续一两个月会被「认脸」。不要在动态里连续发链接；放主页简介里即可。"
+    },
+    {
+     "h": "少数派",
+     "md": "**少数派**（sspai.com）偏效率工具、数码与生活方式，内容质量要求高，通常是**长文**：使用场景、对比、教程，经编辑审核后发布，被接收的稿件会有站内推荐曝光。适合个人效率类、写作类、学习类工具，比如日语学习 app、本地化的发布工具。写作要点：以「用户能解决什么问题」为主线，截图清晰，开头讲场景，中间讲步骤，结尾自然带产品；不要写成广告稿，编辑一眼就能看出来。投稿方式与要求以少数派官网的投稿说明为准，建议先投一篇不带强推广的教程类文章，建立作者身份。\n\n**投稿的具体流程**（以少数派官网「投稿」入口的当前说明为准）：先在 sspai.com 登录，进入「写文章」，写完提交审核；通常要求原创、有实际体验、有清晰截图。**选题方向**：① 解决具体场景的教程：「用 5 个步骤把一份稿子发到 5 个平台」；② 横向对比：「3 种本地工具的发布流程」；③ 个人使用心得。**结构**：场景引入 → 问题 → 方案对比 → 步骤 → 小结，产品放在方案里，不放在标题里。字数 1500–3000 字较常见（经验）。投稿后审核需要几天，不要催稿；被拒时礼貌询问修改意见，改完再投。"
+    },
+    {
+     "h": "小红书",
+     "md": "**小红书**是图文/短视频种草社区，用户以年轻女性和生活方式为主。适合日语学习、旅行规划这类消费产品。笔记形式：封面一句话+3–6 张图，标题带数字和场景（如「每天 10 分钟学日语的 3 个小技巧」），正文分点。平台对导流和营销有规则，不要在笔记里直接硬放外链、联系方式，以平台社区规范为准，企业号和个人号规则不同。\n\n**小红书具体做法**：① 注册个人号，简介写「独立开发者 / 日语学习 / 旅行规划」，不要写微信号；② 笔记封面：纯色底 + 大字一句话（如「每天 3 句日语，半年能开口」），字不超过 12 个；③ 笔记正文：开头 2 行讲场景，中间 3–5 点（用序号），结尾引导评论（如「你们最想学哪类场景？」）；④ 话题标签 3–5 个，如 #日语学习 #自学日语；⑤ 发布时间：晚上 8–10 点、周末更活跃（经验，需自己验证）。**如何引流到 App**：在简介里写 App 名称，评论里别硬放链接；具体规则以平台社区规范和商业推广规定为准，如果要做商业推广，需用官方的企业号/品牌合作通道。**不要**批量发相同笔记、用多个号互动，会被限流。"
+    },
+    {
+     "h": "掘金",
+     "md": "**掘金**（juejin.cn）是中文开发者技术社区，最受欢迎的是技术文章：教程、踩坑记录、源码解读、架构思考。适合发「我怎么做了这个工具」的技术细节，例如 postall 如何做到本地运行、如何适配各平台接口。另有「沸点」短动态可以发进展。文章标题要有信息量，如「用 Python 写一个本地多平台发布工具：踩过的 5 个坑」，文末自然附产品链接。平台对纯广告很严，内容需原创且有技术含量，建议先输出 3–5 篇不带推广的技术文，再带产品。\n\n**掘金具体做法**：先写 3–5 篇干货：例如《用 SQLite 做本地发布队列：我踩过的 5 个坑》《为什么我不做 Reddit 自动发帖》《从 0 做一个本地桌面应用的打包流程》。**标题公式**：`用 X 做 Y：踩过的 N 个坑` / `从 0 到 1：…`。**文章结构**：背景（为什么做）→ 方案对比 → 关键代码（带注释，可运行）→ 踩坑（具体报错信息和解决）→ 总结。放产品时：文末一段「这个项目已经开源/上线」，给一个 GitHub 或官网链接。**沸点**可以每周发 1–2 条进展。以掘金平台规则为准，广告类内容容易被限流或下架。"
+    },
+    {
+     "h": "五个平台怎么排：每周 3 小时的分配",
+     "md": "你不可能同时做五个。按**产品类型**分配：**postall（开发者/创作者工具）**：V2EX 创造者节点 + 掘金（技术文）；**刷题翻翻卡**：掘金 + V2EX（程序员群体）；**日语 app**：小红书 + 即刻 + 少数派；**旅行助手**：小红书 + 少数派。每周 3 小时的示例分配：周一 30 分钟看各平台热帖，写笔记；周三 60 分钟写一篇长文（掘金或少数派）；周五 30 分钟发即刻动态 + 回复评论；周日 60 分钟做小红书笔记或回复评论。每月复盘：用 UTM 看每个平台的访问和注册（链接格式 `?utm_source=v2ex&utm_medium=post&utm_campaign=launch`），砍掉最差的 1 个，加深最好的 1 个。**共同原则**：先贡献后推广；发布前读平台规则；不做批量发布、买量刷评、互赞群，这类做法违反平台规则，会被限流或封号。"
+    },
+    {
+     "h": "一个完整例子：同一个产品在四个平台上的四种说法",
+     "md": "产品：postall。**V2EX**：标题「[分享创造] 做了个本地运行的多平台发布工具 postall，不用云账号，$10/年，欢迎吐槽」；正文写动机、技术栈、局限。**即刻**：「做 postall 第 3 周：38 个注册，6 个付费。最没想到的是 Reddit 评论区比发帖有效。你们是怎么发多平台的？」。**掘金**：「用 Python + SQLite 写一个本地多平台发布工具：踩过的 5 个坑」，文末一段介绍。**小红书（面向创作者）**：「一个人运营 4 个项目，我怎么 10 分钟把内容发到 5 个平台」，配 4 张流程图。同一个产品，不同平台的**角度**完全不同：V2EX 讲技术和价格，即刻讲过程和人，掘金讲代码，小红书讲场景和结果。不要复制粘贴同一篇文章到所有平台，读者在不同平台之间是有重叠的，看到一模一样的内容会觉得敷衍。"
+    }
+   ],
+   "examples": [
+    {
+     "title": "V2EX 标题",
+     "bad": "【推荐】超好用的发布工具，大家快来试！",
+     "good": "[分享创造] 做了个本地运行的多平台发布工具 postall，不用云账号，$10/年，欢迎吐槽",
+     "why": "具体、低调、邀请吐槽。"
+    },
+    {
+     "title": "掘金标题",
+     "bad": "我做了个很牛的软件，大家快来用",
+     "good": "用 Python + SQLite 写一个本地多平台发布工具：踩过的 5 个坑",
+     "why": "有技术栈、有数量、有价值承诺，读者知道能学到什么。"
+    },
+    {
+     "title": "小红书笔记标题",
+     "bad": "推荐一个超好用的 app！！！",
+     "good": "每天 10 分钟｜自学日语 3 个月，我靠这 3 招开口说话了",
+     "why": "有时间场景、结果和数字；不过要写真实经历，不要编造效果。"
+    }
+   ],
+   "numbers": [
+    {
+     "k": "V2EX 创造者节点",
+     "v": "/go/create",
+     "note": "程序员群体，欢迎具体作品",
+     "src": "经验"
+    },
+    {
+     "k": "少数派",
+     "v": "长文为主",
+     "note": "编辑审核",
+     "src": "经验"
+    },
+    {
+     "k": "小红书",
+     "v": "图文+短视频",
+     "note": "图+标题带数字",
+     "src": "经验"
+    }
+   ],
+   "steps": [
+    "为同一个产品写 5 个版本的开头（V2EX、即刻、少数派、小红书、掘金）",
+    "每个平台注册账号并阅读社区规则",
+    "V2EX 发一条创造者节点帖",
+    "小红书发一条图文笔记",
+    "记录各平台来源（UTM）和转化"
+   ],
+   "pitfalls": [
+    "复制粘贴五平台：被识别为广告",
+    "小红书硬放外链：被限流",
+    "V2EX 夸张标题：被吐槽"
+   ],
+   "quiz": [
+    {
+     "type": "pick",
+     "q": "V2EX 的哪个节点适合分享自己做的东西？",
+     "opts": [
+      "设计",
+      "问与答",
+      "创造者",
+      "酷工作"
+     ],
+     "ans": 2,
+     "why": "创造者节点用于展示作品。"
+    },
+    {
+     "type": "pick",
+     "q": "掘金最受欢迎的内容？",
+     "opts": [
+      "技术文章",
+      "新闻",
+      "纯广告",
+      "段子"
+     ],
+     "ans": 0,
+     "why": "技术文章最受欢迎。"
+    },
+    {
+     "type": "scene",
+     "q": "你要在小红书推日语 app，最合适的做法？",
+     "opts": [
+      "买粉",
+      "发外链广告",
+      "发 3–6 张图的学习技巧笔记，数字标题，自然提到 app"
+     ],
+     "ans": 2,
+     "why": "种草式内容符合平台调性。"
+    },
+    {
+     "type": "write",
+     "q": "为 V2EX 和小红书各写一个标题，说明差异。",
+     "ref": "V2EX：[分享创造] 做了个本地运行的发布工具，欢迎吐槽。小红书：每天 10 分钟学日语的 3 个小技巧。差异：V2EX 偏技术和直接，小红书偏场景种草和数字。",
+     "must": [
+      "V2EX",
+      "小红书",
+      "差异|不同"
+     ]
+    },
+    {
+     "type": "scene",
+     "q": "你在小红书发了 3 条日语笔记，都带微信号引流，结果被限流。下一步？",
+     "opts": [
+      "去掉联系方式，改为纯内容笔记，并按平台规范走正规商业推广通道",
+      "删号重来",
+      "多开几个小号继续发"
+     ],
+     "ans": 0,
+     "why": "平台对引流有规定；多开小号和换号是规避，应遵守规则并用官方通道。"
+    },
+    {
+     "type": "write",
+     "q": "同一个日语 app，写一个即刻动态（100 字内）和一个少数派文章标题，并说明为什么不同。",
+     "ref": "即刻：做了一个月的日语 app：每天 3 句，已有 40 个内测用户，最大发现是用户喜欢听真人发音。附一张数据图。少数派标题：「每天 10 分钟，我是怎么用一个小 app 半年内能开口说日语的」。差异：即刻短、真实、过程感；少数派长文、场景和方法。",
+     "must": [
+      "即刻|短|动态",
+      "少数派|长文|场景",
+      "差异|不同"
+     ]
+    }
+   ],
+   "terms": [
+    "V2EX",
+    "即刻",
+    "少数派",
+    "小红书",
+    "掘金",
+    "UTM"
+   ],
+   "links": [
+    {
+     "t": "V2EX",
+     "u": "https://www.v2ex.com"
+    },
+    {
+     "t": "少数派",
+     "u": "https://sspai.com"
+    },
+    {
+     "t": "掘金",
+     "u": "https://juejin.cn"
+    }
+   ]
+  },
+  {
+   "id": "sw-11",
+   "unit": "u4",
+   "title": "内容 SEO：长尾问题、替代页、programmatic SEO",
+   "mins": 35,
+   "hook": "你的刷题翻翻卡网站有 441 个页面，却只有 3 个被 Google 收录——因为每个页面标题都叫「题解」，没有人会搜这个词。",
+   "goals": [
+    "学完能为产品找出问题型长尾关键词并写成页面",
+    "学完能做「X alternative」与对比页",
+    "学完能用模板加数据做 programmatic SEO，并避开垃圾批量页"
+   ],
+   "sections": [
+    {
+     "h": "SEO 对小产品意味着什么",
+     "md": "**SEO**（搜索引擎优化）是让人在 Google/Bing 搜索时找到你。它见效慢（通常 3–6 个月），但一旦页面排上去，流量**持续且免费**，非常适合 10 美元/年这种无法负担广告的产品。核心不是堆关键词，而是：**搜索的人想要什么（search intent），你的页面就给什么**。先做 10 个高质量页面，胜过 1000 个空洞页面。\n\n**小算例**：假设一个长尾词每月有 100 次搜索，你的页面排第 3，点击率约 10%（经验区间，会随位置和搜索结果形式变化），那么每月约 10 次访问；一百个这样的页面是 1000 次访问，再按 3% 注册率，30 个注册。这就是为什么 SEO 是累积游戏：单页价值小，但页面越多越稳定。**监控工具**：Google Search Console（search.google.com/search-console）免费，验证域名后可以看哪些词带来展示和点击；Bing Webmaster Tools 同理。每周花 15 分钟看「搜索结果」报表，把展示多但点击少的页面标题重写。"
+    },
+    {
+     "h": "问题型长尾：最适合新站",
+     "md": "**长尾关键词**是搜索量不大但意图很明确的长词组，如「how to post to multiple social media at once」「LeetCode 两数之和 Python 解法」。大词竞争激烈，新站排不上；长尾竞争小。找法：Google 搜索框的自动补全、「People also ask」、Reddit 吐槽帖的原话、Ahrefs/Semrush 免费版或 Google Search Console 的查询词报表。每个长尾写一个页面：标题含该词，开头 100 字直接回答，后面给步骤、截图、你的产品作为一种解法。\n\n**具体选词流程**：① 在 Google 搜索框输入你的主题，如 `post to multiple social media`，记下自动补全的 5–8 个后缀（如 `at once free`、`from one dashboard`）；② 搜完往下拉到「People also ask」，记下 4–5 个问题；③ 去 Reddit/IH 的吐槽帖找用户原话；④ 打开 Search Console 的查询词，找「展示 > 20 但排名 8–20 位」的词，就是一个提升最快的机会。**页面骨架**：H1 含关键词；开头 2–3 句直接回答；然后「Step 1…Step 5」；每步配截图；文末一个 FAQ 小节，把 People also ask 的问题放进去；最后一个与该主题相关的软件对比，包含你的产品。页面长度不用追求 3000 字，能把问题答完整即可。"
+    },
+    {
+     "h": "「X alternative」与对比页",
+     "md": "搜 `buffer alternative`、`X vs Y` 的人已经在比较，购买意图很强。做法：为每个主要竞品写一页 **「Competitor alternative」**：诚实对比功能、价格、适合谁，**承认对手的优点**，并说明你更适合哪类用户。表格比文字好用，加上截图。避免只夸自己，Google 与读者都会判断为广告。更新日期要写明，竞品价格变了要及时改。\n\n**替代页的 7 段模板**：① 标题 `Buffer alternative: Postall (local, one-time $10/year)`；② 一句话摘要（谁适合 Buffer，谁适合你）；③ 对比表（价格、平台、是否云端、是否支持 Reddit、数据存放）；④ 「选 Buffer 的情况」（诚实）；⑤ 「选 Postall 的情况」；⑥ 迁移指南（3 步导出/导入）；⑦ FAQ。**注意**：竞品的价格和功能经常变，每个数字写上「截至 2026 年 X 月，以官网为准」，并每季度更新。**不要**：抹黑竞品、编造对方缺点、使用对方的 logo 暗示合作。比较要可核实，Google 和读者都能识别软文。"
+    },
+    {
+     "h": "programmatic SEO：模板乘数据",
+     "md": "**programmatic SEO**（程序化 SEO）是用一个页面模板，配上结构化数据，生成大量页面。例如你的刷题翻翻卡站：每道题一页（题目、解法、复杂度）；旅行规划助手：每个城市一页「3 天行程」。前提：每页有**独特且有用的数据**，而不是只换一个城市名。Google 的 spam policies 明确反对「scaled content abuse」，即大量为排名而生成、对用户无价值的页面。所以先做 20 页验证有人搜、有人停留，再扩展。\n\n**一个 20 页验证计划**：第 1 周：选一个模板（如「LeetCode {题号} {题名} 题解」），用你已有的 20 道题，每页都有：题目描述、思路、复杂度、2 种语言代码、一张流程图或动画、「相关题目」内部链接。第 2 周：用 Search Console 提交 sitemap（站点地图，一个列出所有页面 URL 的 xml 文件）。第 3–6 周：观察「已编入索引」的页数（Search Console → 页面）、展示、点击。**判断线**（经验）：6 周后若 20 页中多数被收录，且有点击，可以扩到 100 页；若多数显示「已发现-尚未编入索引」，说明站点权重低或页面同质，先改善质量，别扩量。"
+    },
+    {
+     "h": "不要做垃圾 AI 批量页",
+     "md": "用 AI 一天生成 5000 页同质文章，短期可能被收录，但常在几周或几个月后被降权，整个域名受影响。判别标准：删掉页面，读者是否损失？如果不是，不要发。可以用 AI 起草，但要加入你的真实数据、截图、亲身经验，并人工审核。每个页面要有：明确的搜索意图、独特信息、内部链接、可读的结构。以 Google Search Central 的 spam policies 为准。\n\n**用 AI 起草的合规流程**：① 你提供独特数据（比如自己的解法思路、运行截图、实际使用中的坑）；② AI 起草结构和语句；③ 你逐段核对事实，删掉不确定的内容；④ 加上第一手内容（截图、真实数字、时间）；⑤ 发布前问：这页有什么是别的页面没有的？答不上来就不发。**警示信号**：批量生成的页面，段落几乎一样，只换了城市或题号；搜索意图不清；内容里出现不可核实的断言。对待 AI 生成的数字和链接要特别小心，务必人工核实。Google 对 helpful content 与垃圾内容的判断以官方 Search Central 为准。"
+    },
+    {
+     "h": "站内基础：让搜索引擎看懂你的页面",
+     "md": "内容再好，页面基础不对也排不上。**8 个必做项**：① `<title>` 含主关键词，50–60 字符内（太长会被截断）；② `meta description` 写 120–155 字符的摘要，它不直接影响排名，但影响点击；③ 每页只有一个 H1；④ URL 简短可读，如 `/leetcode/1-two-sum`；⑤ 图片写 alt 文本；⑥ 页面速度：用 PageSpeed Insights 检测，静态托管通常没问题；⑦ 手机适配；⑧ 提交 sitemap 并在 robots.txt 里引用。**内部链接**：每页至少链到 3 个相关页，如一道题链到同类题；孤立页面不容易被收录。**canonical（规范链接）**：如果同一内容有多个 URL，用 `<link rel=\"canonical\">` 指向主版本，避免重复内容。以上都是常规做法，你可以用 Search Console 的「网址检查」输入一个 URL，看 Google 怎么看这个页面。"
+    },
+    {
+     "h": "每周 SEO 工作表",
+     "md": "一周 2 小时的节奏：周一 30 分钟：Search Console 看展示/点击，挑 3 个「排名 8–20」的词；周二 60 分钟：写或升级一个页面（按页面骨架）；周三 15 分钟：给新页面加 3 个内部链接，并提交索引；周五 15 分钟：看有没有页面显示「已抓取—尚未编入索引」，记在表里，改善后重新提交。月度：看 10 个最有流量的页面，更新日期和内容。**不要**做的事：关键词堆砌；买链接（见 sw-12）；把同一篇文章换个标题发 10 次；抄别人。SEO 没有捷径，3–6 个月是常态，但回报是长期的。"
+    }
+   ],
+   "examples": [
+    {
+     "title": "页面标题",
+     "bad": "题解 - 第 1 题",
+     "good": "LeetCode 1 Two Sum 题解：哈希表 O(n) 解法（Python + 动画）",
+     "why": "好标题含搜索词和差异点。"
+    },
+    {
+     "title": "替代页标题",
+     "bad": "Best tool ever — better than Buffer!!!",
+     "good": "Buffer alternative for Reddit and LinkedIn: Postall (local-first, $10/year) — honest comparison",
+     "why": "包含读者搜索的词（Buffer alternative），说明差异和价格，用「honest comparison」承诺诚实对比。"
+    },
+    {
+     "title": "问题型页面开头",
+     "bad": "In today's fast-paced digital world, social media is more important than ever...",
+     "good": "You can post to X, Reddit and LinkedIn at once in 3 ways: a manual checklist (free), a cloud scheduler like Buffer, or a local app. Here's how each works, with screenshots.",
+     "why": "开头 2 句直接回答搜索问题，读者和搜索引擎都能立刻判断相关性。"
+    }
+   ],
+   "numbers": [
+    {
+     "k": "SEO 见效时间",
+     "v": "3–6 个月",
+     "note": "新站更久",
+     "src": "经验"
+    },
+    {
+     "k": "先做页数",
+     "v": "10–20 页",
+     "note": "验证后再扩",
+     "src": "经验"
+    },
+    {
+     "k": "开头回答",
+     "v": "前 100 字",
+     "note": "直接回答搜索意图",
+     "src": "经验"
+    }
+   ],
+   "steps": [
+    "打开 Google Search Console，添加你的网站",
+    "列出 20 个问题型长尾词",
+    "写 3 个替代页",
+    "做一个页面模板并生成 20 页，检查每页独特性",
+    "给每页写内部链接"
+   ],
+   "pitfalls": [
+    "所有页面标题相同",
+    "大批量 AI 内容，无独特价值",
+    "只夸自己的对比页"
+   ],
+   "quiz": [
+    {
+     "type": "pick",
+     "q": "新站最适合的关键词类型？",
+     "opts": [
+      "超大词",
+      "问题型长尾",
+      "随机词",
+      "品牌词"
+     ],
+     "ans": 1,
+     "why": "竞争小，意图清晰。"
+    },
+    {
+     "type": "pick",
+     "q": "programmatic SEO 的前提是？",
+     "opts": [
+      "隐藏文字",
+      "全用 AI",
+      "每页有独特有用数据",
+      "页面越多越好"
+     ],
+     "ans": 2,
+     "why": "独特有用的数据是关键。"
+    },
+    {
+     "type": "scene",
+     "q": "你想用 AI 一天生成 3000 页「城市行程」。",
+     "opts": [
+      "先做 20 页验证，确保每页有独特数据并人工审核",
+      "买外链",
+      "直接上线"
+     ],
+     "ans": 0,
+     "why": "避免 scaled content abuse。"
+    },
+    {
+     "type": "write",
+     "q": "为 postall 写一个替代页的大纲（针对某个竞品）。",
+     "ref": "标题：X alternative。包括：一句话差异；对比表（价格、平台、本地/云）；各自适合谁；承认对手优点；CTA。",
+     "must": [
+      "对比|表",
+      "适合",
+      "优点|承认",
+      "CTA"
+     ]
+    },
+    {
+     "type": "scene",
+     "q": "你准备了 500 个城市的行程页，只换城市名，其余几乎相同。该怎么做？",
+     "opts": [
+      "全部发布",
+      "先做 20 页，每页加独特数据（景点、交通、实际行程图），观察收录和停留，再扩展",
+      "买外链快速提升"
+     ],
+     "ans": 1,
+     "why": "薄内容大批量发布有被判定为 scaled content abuse 的风险；先验证再扩展。"
+    },
+    {
+     "type": "write",
+     "q": "为刷题翻翻卡站写一个 programmatic SEO 页面模板：包含哪些独特数据？再说明先发几页和为什么。",
+     "ref": "模板：标题（题号+题名+解法关键词）、题意白话、思路、复杂度、2 种语言代码、动画/流程图、相关题内链、我做错过的点。独特数据：自己的解题笔记与错误点。先发 20 页，观察收录、展示、停留，验证有人搜、有人看再扩展，避免被判为批量垃圾页。",
+     "must": [
+      "独特|原创",
+      "20|先验证|少量",
+      "内链|相关题"
+     ]
+    }
+   ],
+   "terms": [
+    "SEO",
+    "long-tail keyword",
+    "programmatic SEO",
+    "search intent",
+    "SERP",
+    "backlink",
+    "Google Search Console",
+    "title tag",
+    "sitemap"
+   ],
+   "links": [
+    {
+     "t": "Google 垃圾内容政策",
+     "u": "https://developers.google.com/search/docs/essentials/spam-policies"
+    }
+   ]
+  },
+  {
+   "id": "sw-12",
+   "unit": "u4",
+   "title": "目录站提交与外链：免费工具做诱饵，别买链接",
+   "mins": 35,
+   "hook": "你花 200 美元买了 100 个外链，两个月后站点被降权，流量腰斩。",
+   "goals": [
+    "学完能列出值得提交的目录站类型",
+    "学完能设计一个免费小工具作为外链诱饵",
+    "学完能区分自然外链和买链接，并避免后者"
+   ],
+   "sections": [
+    {
+     "h": "外链是什么、为什么重要",
+     "md": "**外链（backlink）**是别的网站指向你的链接，是搜索引擎判断页面可信度的重要信号之一。质量比数量重要：一条来自相关领域、有真实读者的站点的链接，胜过 100 条垃圾站链接。新站域名权重低，没有外链很难排上有竞争的词，所以需要稳步积累：每周几条自然来源的链接，比一次性冲量安全得多。链接的**锚文本（anchor text）**也有影响，但不要刻意让所有外链都用同一个关键词，那样看起来很不自然。\n\n**外链的三个来源层级**：第一层「编辑给的」（别人读了你的内容主动引用）最可靠；第二层「你申请的」（目录提交、客座文章、被邀请的采访）次之；第三层「你创造的」（论坛签名、评论链接、你自己的其他站）价值低且容易越界。**一个节奏**：每周 3–5 条第二层，加 1 次第一层的内容（如一个免费工具或一份数据）。**怎么判断外链质量**：来源站点是否与你相关、有真实读者、页面是否有其他外链（不是「友情链接」大杂烩）、链接是否在正文里。每条记录：日期 / 来源 / 类型 / 链接文字 / 目标页。"
+    },
+    {
+     "h": "值得提交的目录站类型",
+     "md": "目录站不是越多越好。类型：① AI/工具目录（如各类 AI tools directory）② 开发者目录（GitHub awesome 列表，需符合收录标准）③ 软件评测站（AlternativeTo、Product Hunt 等）④ 行业目录（日语学习、旅行工具）⑤ 创业者目录（Indie Hackers 产品页）。选择标准：有真实审核、站点本身有流量、与你主题相关。提交时信息保持一致：名称、一句话、图片、分类。每周提交 3–5 个，记录在表中。\n\n**提交清单与步骤**：准备一份统一的「提交素材」：名称 Postall；一句话（≤ 80 字符）；描述（150 字和 400 字两个版本）；Logo 方图 512×512；3 张截图；分类；价格；联系邮箱。**目录例子**（是否收录、收费、规则以各站官网为准）：AlternativeTo（软件替代品目录，提交产品时选择它替代哪些软件）、Product Hunt（见 sw-08）、Indie Hackers 产品页、各类 AI/工具目录、GitHub 的 awesome 列表（提 PR，要符合列表贡献规则）。**注意**：付费上榜的目录要谨慎，先看对方是否有真实流量；有些目录要求你放回链，这类互链交换大量做会被视为链接方案。每周 3–5 个，3 个月内约 40–60 个。"
+    },
+    {
+     "h": "免费工具做外链诱饵",
+     "md": "做一个**单一功能的免费小工具**，放在你的网站上，不需要注册就能用。例如：「Reddit 标题长度检查器」「UTM 链接生成器」「App Store 关键词字符计数器」。博客作者、论坛用户、目录站会自然引用这类工具，因为它直接有用，这种方式叫 link bait（外链诱饵）。小工具页面下方放一句话和按钮，引导到你的主产品。成本低（一个周末就能做完），并能持续带来外链和长尾搜索流量。注意：工具一定要真能用，不要做成只为收集邮箱的假工具。\n\n**三个小工具点子及实现**：① 「Reddit 标题长度检查器」：输入标题，显示字符数、是否含全大写/感叹号/广告词，给出评分；一个页面 + 50 行 JS。② 「UTM 链接生成器」：输入 URL、source、medium、campaign，生成链接并一键复制；还可以存最近 5 个。③ 「App Store 关键词字数计数器」：输入关键词字段，显示 100 字符使用情况并提示重复词。**页面结构**：H1 工具名；工具本身放首屏；下面写 300–500 字教程（怎么用、为什么）；再一个对产品的温和引导：「Want to publish to all platforms from one place? Try Postall」。**推广**：发到 Show HN（如果符合规则）、IH、相关 Reddit 版的周帖；不需要注册。要保证无需登录即可使用，否则外链意愿会大降。"
+    },
+    {
+     "h": "不要买链接",
+     "md": "Google 的 spam policies 把「买卖链接以操纵排名」列为违规做法；链接农场、PBN（私人博客网络）、大批互换链接、论坛签名和评论里批量灌链接，都属于此类，严重时会受到手动处罚，整个站点流量消失，恢复需要数月。正确的外链来源：好内容被自然引用、客座文章（署名并披露合作）、被媒体或博主报道、用户在博客里推荐你。如果你对某个做法拿不准，就问自己：「这条链接没有搜索引擎时，还会有人点吗？」没有的话就别做。以 Google Search Central 官方说明为准。\n\n**怎么回应卖外链的私信**：典型信息：「I can get you 100 high-DR backlinks for $50」。判断：价格极低、数量极多、承诺具体权重，必然是批量站、PBN 或自动化外链。风险：被 Google 手动处罚后，流量会下降，需提交「重新审核请求」，恢复需要时间。**回复模板（可选）**：`Thanks, not interested.` 并不再回复。**合规的替代**：① 写客座文章：在目标站点的 write for us 页面了解要求，文章含作者简介链接，并披露合作；② 参与采访或 podcast；③ 发布数据（如「我们分析了自己 6 个月的 Reddit 评论转化」），媒体和博主会引用；④ 让用户自愿在博客里提到你。Google 的链接政策（Search Central 的 link spam policies）以官方为准。"
+    },
+    {
+     "h": "怎么检查外链和进度",
+     "md": "用 Google Search Console 的 Links 报表查看谁链接了你、链接到哪些页面；Ahrefs、Semrush 的免费版也能看到大致的外链数量和来源域名。每月做一次记录：新增外链数、来源域名类型、对应页面的搜索流量变化。不用追求特定数字，关注质量与相关性。如果发现一些明显的垃圾链接（赌博、成人站点）指向你，可以用 Google 的 disavow 工具提交，但大多数情况下 Google 会自动忽略这些链接，不必过度紧张。\n\n**每月外链登记表**（建议用表格）：列：日期、来源 URL、域名类型（目录/博客/新闻/论坛）、链接位置（正文/侧栏/页脚）、锚文本、是否 nofollow（用浏览器「查看源代码」搜 `rel=\"nofollow\"`）、对应目标页、30 天后该页搜索流量变化。示例：本月新增 12 条，其中 3 条来自博客正文，6 条目录，3 条论坛；目标页 `/tools/utm` 的搜索点击 40 → 90。**怎么用 Search Console**：左侧 Links → External links → Top linking sites，可看到来源域名排行。若看到来路不明的大批链接（成百上千），先别慌，观察是否有「手动操作」警告（Security & Manual Actions）；没有就无需处理。disavow 是高级工具，用错可能伤害自己，只有在收到手动处罚通知时才考虑，具体操作以官方文档为准。"
+    },
+    {
+     "h": "nofollow、dofollow 与锚文本：别被术语吓住",
+     "md": "链接有一个属性 `rel`：`rel=\"nofollow\"` 表示发布者不想为该链接背书（常见于论坛评论、用户生成内容、广告），传统上不传递权重，但依然可能带来**真实点击流量**和品牌曝光，而且 Google 现在把 nofollow 作为一种提示（hint），所以不要因为 nofollow 就放弃。像 Reddit、Hacker News 上你自己的链接多数是 nofollow，价值在于人，不在于 SEO 权重。**dofollow** 其实不是正式属性，指没有 nofollow 的普通链接。**锚文本**：链接的可见文字，自然的分布是：品牌名（Postall）、URL、泛词（\"this tool\"）、描述性短语（\"local multi-platform poster\"）混合。如果 50 条外链全是同一个关键词短语，看起来就是人为操作。**一个实用判断**：问自己，如果没有搜索引擎，这条链接会不会被读者点？会，就是好链接。具体判断标准以 Google Search Central 的官方文档为准。"
+    }
+   ],
+   "examples": [
+    {
+     "title": "提交描述",
+     "bad": "Best tool ever for social media!!!",
+     "good": "Postall — a local app that posts one draft to X, Reddit and LinkedIn. No cloud account. $10/year.",
+     "why": "描述客观。"
+    },
+    {
+     "title": "客座文章作者简介",
+     "bad": "Visit the best social media tool: cheap-links.example/buy-now",
+     "good": "Evan builds Postall, a local-first app for publishing to X, Reddit and LinkedIn. He writes about launching small software products. (Guest post — author is the product's maker.)",
+     "why": "披露作者与产品关系，描述真实，不用夸张词；链接指向有价值的站点。"
+    },
+    {
+     "title": "免费工具页的引导语",
+     "bad": "Sign up now to unlock the tool!!!",
+     "good": "Free, no signup: paste your Reddit title and see if it trips common self-promo filters. Want to draft and publish to Reddit, X and LinkedIn from one place? Try Postall — it's a local app, $10/year.",
+     "why": "工具先给价值，后一句再温和引导，不强迫注册。"
+    }
+   ],
+   "numbers": [
+    {
+     "k": "目录提交节奏",
+     "v": "每周 3–5 个",
+     "note": "精挑细选",
+     "src": "经验"
+    },
+    {
+     "k": "外链质量",
+     "v": "相关度优先",
+     "note": "不是数量",
+     "src": "经验"
+    },
+    {
+     "k": "买链接",
+     "v": "违规",
+     "note": "Google 垃圾政策",
+     "src": "规则"
+    }
+   ],
+   "steps": [
+    "列出 20 个相关目录站，逐个确认审核与流量",
+    "准备统一的产品信息",
+    "做一个免费小工具并发布",
+    "每周提交 3–5 个",
+    "用 Search Console 看外链"
+   ],
+   "pitfalls": [
+    "买外链包",
+    "批量提交到垃圾目录",
+    "描述不一致"
+   ],
+   "quiz": [
+    {
+     "type": "pick",
+     "q": "哪种链接合规？",
+     "opts": [
+      "互刷",
+      "链接农场",
+      "好内容被自然引用",
+      "买链接"
+     ],
+     "ans": 2,
+     "why": "自然引用。"
+    },
+    {
+     "type": "pick",
+     "q": "免费小工具的作用？",
+     "opts": [
+      "没作用",
+      "取代主产品",
+      "吸引外链和搜索流量",
+      "降低成本"
+     ],
+     "ans": 2,
+     "why": "link bait。"
+    },
+    {
+     "type": "scene",
+     "q": "有人私信卖 100 个外链 50 美元。",
+     "opts": [
+      "买一半",
+      "买",
+      "拒绝，自己做内容和工具"
+     ],
+     "ans": 2,
+     "why": "违规风险。"
+    },
+    {
+     "type": "write",
+     "q": "设计一个免费小工具点子并说明如何引导到主产品。",
+     "ref": "点子：Reddit 标题检查器——免费小工具，粘贴标题就给出长度、是否像广告、可选改写。它本身就会被人分享、被博客和目录站链接，成为外链诱饵。引导：结果下方放一个 CTA「想把这条帖子一键发到 6 个平台？试试 postall」，并在工具页链接回主站的功能页，把工具带来的外链权重和流量都导到主产品。",
+     "must": [
+      "工具",
+      "引导|CTA",
+      "外链"
+     ]
+    },
+    {
+     "type": "scene",
+     "q": "一个 SEO 公司私信你：「50 美元 100 条高权重外链」。怎么办？",
+     "opts": [
+      "礼貌拒绝，并把时间投在免费工具、客座文章和内容上",
+      "要求退款保证",
+      "先买一次试试"
+     ],
+     "ans": 0,
+     "why": "批量买链接违反搜索引擎政策，风险大于收益；买前不值得试。"
+    },
+    {
+     "type": "write",
+     "q": "设计一个免费小工具：写出名称、功能、页面结构，以及如何温和引导到主产品。",
+     "ref": "名称：Reddit Title Checker。功能：输入标题，检查字数、全大写、感叹号、广告词并打分，无需注册。结构：H1、工具、300 字教程、一句引导（想一键发多平台可以试试 Postall，我是作者）。推广：Show HN、IH、相关周帖。",
+     "must": [
+      "无需注册|免费|no signup",
+      "引导|试试|CTA",
+      "披露|作者|author"
+     ]
+    }
+   ],
+   "terms": [
+    "backlink",
+    "link bait",
+    "SEO",
+    "nofollow",
+    "directory",
+    "anchor text",
+    "guest post"
+   ],
+   "links": [
+    {
+     "t": "Google 垃圾内容政策",
+     "u": "https://developers.google.com/search/docs/essentials/spam-policies"
+    }
+   ]
+  },
+  {
+   "id": "sw-13",
+   "unit": "u4",
+   "title": "ASO：App Store 与 Google Play 搜索优化",
+   "mins": 35,
+   "hook": "你的日语 app 评分 4.8，但每天只有 5 次下载——因为标题里没有任何人会搜的词。",
+   "goals": [
+    "学完能写出符合字数限制的标题、副标题与关键词字段",
+    "学完能优化截图与首屏",
+    "学完能选对评分请求时机"
+   ],
+   "sections": [
+    {
+     "h": "ASO 是什么",
+     "md": "**ASO**（App Store Optimization，应用商店优化）是让用户在商店搜索时找到你的 app，并提高页面转化。对消费 App，商店自然搜索往往是最大的单一来源，而且是免费的。它分两部分：**可见性**（标题、副标题、关键词，决定你能不能被搜到）和**转化**（图标、截图、评分、描述，决定看到的人会不会下载）。两者相乘才是下载量，只做一半没用：被搜到却没人点，或者很好看却没人搜到。ASO 要持续迭代，每次改动后观察 2–4 周数据。\n\n**小算例**：假设商店里某个词每月有 N 次搜索，你的排名从第 30 位提升到前 5，可见度提升很大，但最后下载量 = 展示 × 点击页面的比例 × 页面到下载的转化率。例如一周 1000 次展示，点击率 5%，页面转化 30%，则 15 次下载；把页面转化从 30% 提到 40%（改截图），下载变 20 次，相当于不用多拿一次展示。所以排名和页面要一起改。**看数据的地方**：App Store Connect → App Analytics（展示、产品页浏览、首次下载、转化率）；Google Play Console → Statistics 与 Store Listing 的获取报告。以后台当前版本的界面为准。"
+    },
+    {
+     "h": "App Store 的字段与字数",
+     "md": "iOS 的元数据：**标题 30 字符**、**副标题 30 字符**、**关键词字段 100 字符**（逗号分隔，不加空格，不要重复标题和副标题里已有的词）。标题放品牌名加最核心的搜索词，副标题放价值主张或次要关键词。关键词字段只有你自己看得到，用单数、省略连词，每个词都要有搜索价值。苹果的搜索会组合标题、副标题、关键词字段里的词，所以不要重复，省下的字符放更多词。具体限制以 App Store Connect 当前页面为准，会变。\n\n**关键词挖掘的操作**：① 在 App Store 搜索框里输入主题词，记下自动补全；② 看 5 个排名靠前的竞品，把它们标题和副标题里的词抄下来；③ 用 App Store Connect 的 App Analytics → Sources → App Store Search 看哪些搜索词带来了展示（上线后）；④ 候选词分三类：品牌词、核心词（learn japanese）、长尾词（japanese phrases for travel）。**填写示例**（日语 app）：标题（≤30）`Daily Japanese: Phrases`（23 字符）；副标题（≤30）`Speak in 6 months`；关键词字段（≤100，逗号分隔不加空格）`jp,nihongo,conversation,travel,anime,beginner,audio,flashcard,grammar,jlpt,n5,speaking`。**字符数检查**：不要把标题里已经出现的词再放关键词字段；复数和单数 Apple 通常都会匹配，单数即可（经验，以官方为准）；不要写竞品品牌名，违反审核规则。每次改关键词字段要随新版本提交审核，所以一个月最多改 1–2 次，并记录改前改后的数据。本地化：App Store Connect 支持多种语言的元数据，每种语言有各自的关键词字段，日语区的元数据可以单独写，对日本用户尤其重要。"
+    },
+    {
+     "h": "Google Play 的字段",
+     "md": "Google Play 的元数据：**标题 30 字符**、**简短说明 80 字符**、**完整说明 4000 字符**。与 iOS 不同，Google Play 会索引完整说明里的文字，所以关键词要自然地分布在描述里，但不要堆砌：关键词堆砌可能违反 Google Play 的元数据政策，导致下架。图标、截图、预览视频同样重要，用户在搜索结果里看到的是图标和标题。商店上线后，在 Play Console 里看「Store Listing Experiments」做 A/B 测试。具体限制以 Play Console 帮助中心为准。\n\n**Play 的具体操作**：Play Console → Grow → Store presence → Main store listing，填写：App name（30）、Short description（80）、Full description（4000）。短说明是搜索结果里最显眼的文字：`Learn 3 Japanese phrases a day with native audio. 6 months to real conversation.`（80 字符内）。完整说明：前 250 字符最重要（折叠前显示），把核心关键词自然写进前两段，并分段列功能。**不要**：堆关键词、写「#1 app」（除非有官方依据）、在描述里提竞品名、放不实的评分/奖项。**A/B 测试**：Grow → Store presence → Store listing experiments，每次测一个元素（图标、截图、短说明），建议跑 2 周以上，样本足够再下结论；具体门槛以 Play Console 当前说明为准。"
+    },
+    {
+     "h": "截图与图标",
+     "md": "前 2–3 张截图决定转化。做法：每张一句话大标题 + 界面，讲一个价值点；第一张放最核心的收益；风格一致。图标要简洁，在小尺寸可识别。可做 A/B 测试：App Store 的 Product Page Optimization 和 Play 的 Store Listing Experiments。\n\n**截图的具体制作**：iPhone 截图尺寸以 App Store Connect 当前要求为准（6.7 或 6.9 英寸机型的尺寸，上传时会提示）。每张图：上方一行大标题（≤ 6 个词，如「Learn 3 phrases a day」）+ 下方真实界面。顺序示例：① 核心收益（学一句话）② 发音和跟读 ③ 进度和复习 ④ 场景对话 ⑤ 价格或试用说明。工具：Figma、Sketch、Previewed、AppLaunchpad 等都可以，做一次模板，换文字和图即可。**每张截图只讲一件事**；背景色统一；中文和日文版本各做一套（本地化的截图转化往往更高，是经验判断）。**预览视频**：15–30 秒，开头 3 秒就展示核心功能，静音也能看懂。图标：不放文字，单一主体，纯色背景，缩到 60×60 仍能认出。App Store 的 Product Page Optimization 一次最多可以测 3 个替代版本，具体以官方为准。"
+    },
+    {
+     "h": "评分请求时机",
+     "md": "iOS 用系统的评分请求 API（`SKStoreReviewController`，较新系统也有 `requestReview` 接口）弹出评分窗，系统规定每个用户在 365 天内最多弹出 3 次，所以不能乱用。最佳时机：用户刚完成一次积极的体验之后，例如完成一课、保存了一份行程、导出了一个结果，而不是启动时。不要用奖励换好评，违反商店规则；也不要让用户先选「喜欢吗」只把喜欢的引到商店这类做法，苹果对此有限制，以官方指南为准。负面反馈应走内部反馈入口。\n\n**评分触发的实现思路**（iOS）：记录用户的「成功事件」次数（如完成 5 节课、导出 3 次行程）；达到阈值且距离上次请求超过 N 天，在**完成一个成功动作后**调用 `SKStoreReviewController.requestReview(in:)`（具体 API 以 Apple 文档当前版本为准）。系统会决定是否真的弹出，开发中调用不一定显示。**别做**：在启动时弹、在用户报错时弹、用「喜欢吗？」先筛选再决定是否引导到商店（Apple 对这种「评分过滤」有限制）、用折扣或奖励换好评（违反规则）。**负面评论**：在 App Store Connect → Ratings and Reviews 可以回复评论，及时、具体、礼貌地回复，修了 bug 就告诉用户，是转化的一部分。目标：4.5 分以上（经验线），低于 4.0 的 app 转化会明显受影响（经验）。"
+    },
+    {
+     "h": "上线后的 ASO 每周工作流",
+     "md": "ASO 不是上线时做一次，而是每周 30 分钟的小循环。**周一**：打开 App Store Connect 的 App Analytics，记 4 个数：展示、产品页浏览、首次下载、转化率（产品页浏览→下载）。**周二**：看搜索词：哪些词带来展示但排名低？把候选词写进表，列出你准备下次放进关键词字段的 5 个词。**周三**：看评论，回复 3–5 条，把重复出现的抱怨记入产品待办。**周四**（每月 1 次）：改一个元素——副标题或第一张截图，不要同时改多个；记下改动日期。**周五**：对比改动前后 2–4 周的数据，写一句结论。**一个示例**：改副标题前，产品页转化 24%；改后 3 周转化 29%，保留；若降低，就回退。所有数字应来自你自己的后台，不要引用别人的「行业平均」。**安全提醒**：不要买刷榜、刷评论、刷下载的服务，两大商店都明令禁止，被发现会下架整个 app；也不要在评论区回复里放不实的承诺。"
+    }
+   ],
+   "examples": [
+    {
+     "title": "iOS 标题与副标题",
+     "bad": "Japanese App",
+     "good": "Daily Japanese: 3 Phrases — Learn to speak in 6 months",
+     "why": "含关键词和价值。"
+    },
+    {
+     "title": "Google Play 短说明",
+     "bad": "Best Japanese app!!! Download now!!! #1 free!!!",
+     "good": "Learn 3 Japanese phrases a day with native audio. Speak in 6 months.",
+     "why": "80 字符内讲清价值和承诺，没有未经证实的排名断言。"
+    },
+    {
+     "title": "截图标题",
+     "bad": "Features: lessons, audio, quizzes, reviews, community, themes, settings",
+     "good": "Learn 3 phrases a day · Hear a native voice · Review at the right time",
+     "why": "每张截图一个收益点，比功能清单更容易理解。"
+    }
+   ],
+   "numbers": [
+    {
+     "k": "iOS 标题",
+     "v": "30 字符",
+     "note": "官方限制",
+     "src": "规则"
+    },
+    {
+     "k": "iOS 关键词字段",
+     "v": "100 字符",
+     "note": "官方限制",
+     "src": "规则"
+    },
+    {
+     "k": "评分弹窗",
+     "v": "365 天最多 3 次",
+     "note": "iOS 系统限制",
+     "src": "规则"
+    }
+   ],
+   "steps": [
+    "列出 20 个候选关键词",
+    "写标题、副标题、关键词字段",
+    "重做前三张截图",
+    "在积极时刻设置评分请求",
+    "一个月后对比自然下载"
+   ],
+   "pitfalls": [
+    "堆砌关键词",
+    "标题重复关键词",
+    "用奖励换好评"
+   ],
+   "quiz": [
+    {
+     "type": "pick",
+     "q": "iOS 关键词字段上限？",
+     "opts": [
+      "4000",
+      "30",
+      "80",
+      "100"
+     ],
+     "ans": 3,
+     "why": "100 字符。"
+    },
+    {
+     "type": "pick",
+     "q": "评分请求最佳时机？",
+     "opts": [
+      "崩溃后",
+      "随机",
+      "启动时",
+      "积极体验之后"
+     ],
+     "ans": 3,
+     "why": "体验好时。"
+    },
+    {
+     "type": "scene",
+     "q": "你想让用户给好评。",
+     "opts": [
+      "每次启动弹",
+      "在完成一课后触发系统评分弹窗",
+      "给优惠换五星"
+     ],
+     "ans": 1,
+     "why": "合规时机。"
+    },
+    {
+     "type": "write",
+     "q": "为日语 app 写标题、副标题和关键词字段（不超限）。",
+     "ref": "标题 Daily Japanese；副标题 Speak in 6 Months；关键词 learn,phrases,JLPT,grammar,anime,business,keigo",
+     "must": [
+      "标题",
+      "副标题",
+      "关键词"
+     ]
+    },
+    {
+     "type": "scene",
+     "q": "你的日语 app 页面有 1000 次/周产品页浏览，但转化只有 15%。同时你在想要不要加更多关键词。优先做什么？",
+     "opts": [
+      "先改前 3 张截图和副标题，提高页面转化，再回头做关键词",
+      "加更多关键词，让展示更多",
+      "买评论提升评分"
+     ],
+     "ans": 0,
+     "why": "转化低说明页面没有说服力，增加展示只会放大浪费；刷评论违反规则。"
+    },
+    {
+     "type": "write",
+     "q": "为日语 app 写 iOS 的标题、副标题（各 ≤30 字符）和关键词字段（≤100 字符），并说明不重复的原则。",
+     "ref": "标题：Daily Japanese: Phrases；副标题：Speak in 6 months；关键词：nihongo,conversation,travel,anime,beginner,audio,flashcard,grammar,jlpt,n5。原则：标题和副标题里已有的词不再放进关键词字段，用单数，用逗号分隔不加空格，不放竞品名。",
+     "must": [
+      "标题|title",
+      "关键词|keyword",
+      "不重复|重复|逗号"
+     ]
+    }
+   ],
+   "terms": [
+    "ASO",
+    "App Store Connect",
+    "metadata keyword field",
+    "screenshots",
+    "SKStoreReviewController",
+    "Product Page Optimization",
+    "Store Listing Experiments"
+   ],
+   "links": [
+    {
+     "t": "App Store 产品页",
+     "u": "https://developer.apple.com/app-store/product-page/"
+    }
+   ]
+  },
+  {
+   "id": "sw-14",
+   "unit": "u4",
+   "title": "短视频与 YouTube demo：30 秒演示脚本",
+   "mins": 35,
+   "hook": "你的功能很强，但文字描述 200 字没人看；一个 30 秒的屏幕录制，评论区全在问「哪里能下载」。",
+   "goals": [
+    "学完能写 30 秒演示脚本",
+    "学完能录制清晰的屏幕演示",
+    "学完能做 YouTube 搜索型视频"
+   ],
+   "sections": [
+    {
+     "h": "为什么视频有效",
+     "md": "软件的价值很难用文字描述，**演示**能让人在几秒内看懂「它能帮我省什么」。短视频平台（TikTok、小红书、YouTube Shorts、X 视频）适合被动发现，用户刷到你；YouTube 长视频适合**搜索**，用户搜「how to post to multiple platforms」时能找到你，并且视频会长期带来流量，不像社交动态几天就沉下去。对一个人做多个产品的开发者，一条屏幕录制的 demo 可以同时用在落地页、Reddit 帖子（若允许）、Product Hunt 和商店预览里，复用价值很高。\n\n**不同平台的分工**：TikTok / Reels / Shorts：被动发现，前 3 秒决定；小红书视频：场景和教程；YouTube 长视频：搜索，价值持续；X 视频：与 build in public 配合，展示进度。**算例**：一条 30 秒 demo 的制作成本约 2–3 小时（写脚本 30 分钟、录屏 30 分钟、剪辑 60 分钟、字幕 30 分钟）；若同一条被用在落地页、PH、商店预览、X、Reddit（若规则允许）、YouTube Shorts，一次制作 6 处使用，边际成本低。**注意**：不同平台的比例不同（竖屏 9:16 vs 横屏 16:9），先在剪辑软件里做两个版本的画布，核心操作放在中间，避免被裁。"
+    },
+    {
+     "h": "30 秒脚本结构",
+     "md": "一个可复用的 30 秒结构。**0–3 秒**：痛点钩子，例如「每次发帖都要复制粘贴 5 遍？」；**3–20 秒**：演示核心操作，一次只展示一个流程，鼠标放大，关键按钮高亮；**20–27 秒**：展示结果和收益，例如「3 小时变成 3 分钟」，用真实界面而非概念图；**27–30 秒**：行动号召，告诉观众去哪里试用，并在画面里显示网址。每一句话只讲一件事，删掉所有自我介绍。写脚本时先写字幕，再配画面；写完读一遍，如果超过 80 个字（中文）就删。\n\n**逐秒脚本示例（postall，30 秒）**：\n- 0–3s 画面：5 个浏览器标签页，字幕「Posting the same thing 5 times?」\n- 3–8s：打开 postall，粘贴一篇草稿，字幕「Write once」\n- 8–14s：点「Adapt」，展示 X、Reddit、LinkedIn 三个版本，字幕「Adapt per platform」\n- 14–20s：逐个点「Review」，字幕「You confirm each post」\n- 20–27s：屏幕显示 \"3 hours → 3 minutes\"，字幕同\n- 27–30s：网址 + 「Local · $10/year」\n**字数**：英文约 60–70 词/分钟的语速时 30 秒 ≈ 30–40 词；中文 30 秒约 120 字以内，不要塞满。**每个钩子写 3 个版本**（痛点式、数字式、好奇式），发 3 条测哪个留存最高。"
+    },
+    {
+     "h": "录屏技巧",
+     "md": "画质与细节决定专业度。用 1080p 或更高分辨率录制；关闭通知，隐藏桌面杂物和私人信息（邮箱、API key）；放大系统光标并在点击时加高亮；用 macOS 自带的录屏（Shift+Command+5）或 OBS 均可；用 ScreenFlow、CapCut、Final Cut 加缩放、字幕和速度调整。**一定要加字幕**，多数人在静音状态下观看短视频。背景音乐音量要低，必须使用有授权的音乐。一条 30 秒视频控制在 3 个剪辑点以内，否则节奏太碎。\n\n**具体设置**：录屏分辨率设 1920×1080；macOS 用 Shift+Command+5 → Options → 选 Microphone 与 Show Mouse Clicks；系统设置 → 辅助功能 → 显示 → 指针 → 放大指针大小；开「勿扰」模式防止通知；浏览器用一个干净的新 profile，不显示书签栏。**剪辑**：每个操作停留 1–1.5 秒让人看清；关键按钮用 CapCut 的「缩放」或 ScreenFlow 的 Callout；操作中的等待（加载、输入）用 2–4 倍速剪掉；字幕字号 ≥ 36px，放屏幕下 1/3，高对比。**导出**：H.264，30 帧，码率 8–12 Mbps 通常足够；文件名带 UTM 无关，但链接说明里要带。**授权**：背景音乐只能用授权的曲库，图片素材有版权的不要放；人物出镜要获同意。"
+    },
+    {
+     "h": "YouTube 搜索型视频",
+     "md": "YouTube 是第二大搜索引擎。做搜索型视频：标题包含用户真实会搜的问题，如「How to post to X, Reddit and LinkedIn at once」；前 30 秒直接给结论，再展开步骤；描述里放链接、时间戳和相关链接；缩略图用大字、高对比、不超过 4 个词。视频长度 3–8 分钟适合教程。结尾引导到你的网站或下载页，并在描述里用 UTM 标记链接。一条好的教程视频可以几个月甚至几年持续带来搜索流量，是长期资产。\n\n**搜索型视频制作流程**：选题（来自 sw-11 的长尾词）→ 写 5 个小标题 → 录屏 3–8 分钟 → 加章节时间戳（YouTube 描述里写 `0:00 Intro` 这样的行即可自动成章节）→ 缩略图（1280×720，大字、对比强）→ 描述前 2 行写关键信息（折叠前显示），再放链接，用 UTM。**标题例**：`How to post to X, Reddit and LinkedIn at once (free checklist + local tool)`（≤ 70 字符更易显示完整）。**视频内容结构**：0:00 先给结论；0:30 展示手动方法；2:00 展示工具；5:00 比较总结；结尾一个要求：「如果你有问题，评论区告诉我，我会回复」。互动：回复前 10 条评论，是推荐算法的好信号（经验）。**字幕**：YouTube 可上传 SRT 字幕，多语言可触及更多观众。"
+    },
+    {
+     "h": "发布与度量",
+     "md": "发布后看三个数据：**留存曲线**（前 30 秒掉了多少人，决定钩子是否有效）、**点击率**（缩略图与标题）、**链接点击与注册**（UTM）。短视频每周发 2–3 条，坚持 8 周再评估，不要看一条的数据就下结论。把表现最好的一条拆解：钩子是什么、第几秒达到高峰、评论里问了什么，下一条沿用。评论区的问题也是需求信号，可以整理成下一期的选题，或写成 FAQ 放在落地页。\n\n**读后台**：YouTube Studio → Analytics → Engagement 里的 Audience retention 曲线：看开头 30 秒有没有「断崖」；断崖说明钩子或开头铺垫问题。短视频平台后台同理看完播率、平均观看时长。**迭代规则**：每条视频发布后 48 小时记录一次数据；每周挑一个变量（钩子 / 封面 / 长度）做改变；每个变量至少测 3 条。**评论区变成选题**：用 Notion 或表格收集问题，每月做 1 条「评论回答」视频。**数据解读举例**：某条视频完播率 55%、但链接点击只有 0.3%，问题可能在结尾 CTA；另一条完播率 20%，说明钩子弱。不要拿别人的「行业平均」判断自己，只和自己的上一条比。"
+    },
+    {
+     "h": "三个钩子公式与可抄的开场句",
+     "md": "钩子的目的是让观众在 3 秒内判断「这与我有关」。**公式 1：痛点式** `Tired of [具体痛苦]?` 例：`Tired of copy-pasting the same post to 5 platforms?` **公式 2：数字/结果式** `I [达成结果] in [时间]` 例：`I cut my launch-day posting from 3 hours to 20 minutes.` **公式 3：好奇/反常识式** `Why I stopped [常见做法]` 例：`Why I never auto-post to Reddit.` 每个产品先各写 3 个，挑出最能真实对应产品价值的发布。**中文版**：「每次发帖都要复制 5 遍？」「我把发布时间从 3 小时压到 20 分钟」「为什么我不做 Reddit 自动发帖」。**不要**：用「you won't believe」式夸张；开头放 logo 动画、自我介绍；承诺产品做不到的结果。**检查表**：前 3 秒有没有画面变化？有没有字幕？是否一件事？是否能不看声音理解？四个都是才发布。"
+    }
+   ],
+   "examples": [
+    {
+     "title": "视频开头",
+     "bad": "Hi guys, today I'm going to show you my app.",
+     "good": "Tired of copy-pasting the same post to 5 platforms? Watch this.",
+     "why": "钩子在前 3 秒。"
+    },
+    {
+     "title": "30 秒视频的字幕脚本",
+     "bad": "Hi, I'm Evan, and today I want to introduce my new product. It has many features, such as…",
+     "good": "[0s] Posting the same thing 5 times?\n[3s] Write once.\n[8s] Adapt per platform.\n[14s] Review and post.\n[20s] 3 hours → 3 minutes.\n[27s] Postall — local, $10/year.",
+     "why": "每句只讲一件事，前 3 秒是痛点，最后给行动号召，字幕可静音观看。"
+    },
+    {
+     "title": "YouTube 搜索型标题与缩略图字",
+     "bad": "My video 12 / 新视频",
+     "good": "标题：How to post to X, Reddit and LinkedIn at once (2026 guide)；缩略图大字：POST ONCE",
+     "why": "标题含用户真实搜索词，缩略图文字不超过 4 个词，高对比。"
+    }
+   ],
+   "numbers": [
+    {
+     "k": "短视频时长",
+     "v": "30 秒",
+     "note": "经验",
+     "src": "经验"
+    },
+    {
+     "k": "发布频率",
+     "v": "每周 2–3 条",
+     "note": "连续 8 周",
+     "src": "经验"
+    },
+    {
+     "k": "字幕",
+     "v": "必加",
+     "note": "多数静音观看",
+     "src": "经验"
+    }
+   ],
+   "steps": [
+    "写 30 秒脚本",
+    "录制并加字幕",
+    "上传到 YouTube、小红书",
+    "用 UTM 记录",
+    "8 周复盘"
+   ],
+   "pitfalls": [
+    "开头废话",
+    "不加字幕",
+    "画面杂乱"
+   ],
+   "quiz": [
+    {
+     "type": "pick",
+     "q": "钩子应在？",
+     "opts": [
+      "中间",
+      "结尾",
+      "不需要",
+      "前 3 秒"
+     ],
+     "ans": 3,
+     "why": "前 3 秒。"
+    },
+    {
+     "type": "pick",
+     "q": "为什么加字幕？",
+     "opts": [
+      "版权",
+      "多数静音观看",
+      "压缩",
+      "好看"
+     ],
+     "ans": 1,
+     "why": "静音。"
+    },
+    {
+     "type": "scene",
+     "q": "视频前 10 秒用户流失 70%。",
+     "opts": [
+      "删除",
+      "改开头钩子",
+      "加长"
+     ],
+     "ans": 1,
+     "why": "开头是关键。"
+    },
+    {
+     "type": "write",
+     "q": "为你的旅行规划助手写 30 秒脚本。",
+     "ref": "0–3 秒痛点；3–20 演示；20–27 结果；27–30 CTA。",
+     "must": [
+      "痛点",
+      "演示",
+      "CTA"
+     ]
+    },
+    {
+     "type": "scene",
+     "q": "你的 30 秒 demo 在 10 秒内流失了 70% 的观众。你下一步最该改的是？",
+     "opts": [
+      "重写开头的 3–10 秒：先给痛点和结果，删掉自我介绍和 logo",
+      "买推广",
+      "把视频延长到 60 秒"
+     ],
+     "ans": 0,
+     "why": "前 10 秒大量流失说明钩子和开头有问题，延长视频只会更糟；买推广只是放大问题。"
+    },
+    {
+     "type": "write",
+     "q": "为旅行规划助手写 3 个不同类型的 3 秒钩子（痛点式、数字式、好奇式），并选一个说明理由。",
+     "ref": "痛点：「为日本 5 天行程查了 12 个网页？」；数字：「我用 3 分钟排好东京 5 天行程」；好奇：「为什么我不再用攻略 App 排行程」。选数字式：有具体结果和时间，容易让人想看演示，且可以在视频后半段真实证明。",
+     "must": [
+      "痛点|pain",
+      "数字|数据",
+      "理由|真实"
+     ]
+    }
+   ],
+   "terms": [
+    "demo",
+    "hook",
+    "UTM",
+    "SEO",
+    "retention curve",
+    "CTA"
+   ],
+   "links": [
+    {
+     "t": "YouTube 创作者学院",
+     "u": "https://www.youtube.com/creators/"
+    }
+   ]
+  },
+  {
+   "id": "sw-15",
+   "unit": "u5",
+   "title": "定价与包装：免费增值、试用、年付、锚定与本地化",
+   "mins": 35,
+   "hook": "你定价 10 美元/年，三个月后发现：每个付费用户要花 25 美元的广告才拿得到——便宜不等于好卖。",
+   "goals": [
+    "学完能在免费增值和免费试用之间做选择",
+    "学完能设计三档价格并用锚定提高中档转化",
+    "学完能解释 10 美元/年为什么要靠零边际成本，并做本地化定价"
+   ],
+   "sections": [
+    {
+     "h": "免费增值 vs 免费试用",
+     "md": "**免费增值（freemium）**：基础功能永久免费，高级功能付费。适合边际成本低、有传播性的产品，需要大量用户才能转化出 2–5% 的付费（经验区间）。**免费试用（free trial）**：7–30 天全功能，到期要付费。适合价值要靠使用才能体会、功能整体捆绑的产品。选择原则：免费用户会不会拖垮你的成本？你的 aha moment 能在一次试用里出现吗？postall 本地运行，免费用户几乎不增加服务器成本，所以可以给有限功能的免费版。\n\n**决策表**：问五个问题。① 每个免费用户的边际成本是否接近 0？（是 → 倾向 freemium）② aha moment 是否在 10 分钟内出现？（是 → 免费版更容易转化；否 → 试用）③ 价值是否来自完整功能的捆绑？（是 → 试用）④ 用户之间会不会互相传播？（会 → freemium）⑤ 你有没有能力支持大量免费用户的客服？（没有 → 试用或付费）。**算例**：freemium 转化率 3%（假设值），要得到 100 个付费用户需要 3300 个免费用户；若试用转化 15%，只需要 670 个试用用户，但获取试用用户的门槛更高。**折中方案**：免费版限制（如每月 10 次发布 / 2 个平台），既不拖垮成本，又让用户能到达 aha moment。"
+    },
+    {
+     "h": "年付折扣与计费周期",
+     "md": "提供月付和年付两种选择：年付通常相当于 10 个月的价格（约 17% 折扣，经验），能提前收到现金、显著降低流失率。对小工具，可以直接**只卖年付**，更简单：10 美元/年，没有每月续订失败带来的麻烦，也省了每月的支付手续费固定部分（如 0.3 美元）。页面上把年付标成默认选项，并显示折算价「相当于每月不到 1 美元」。续订前 7–14 天发邮件提醒，减少投诉与拒付；订阅可随时取消，这个入口不要藏。\n\n**具体操作**：在 Stripe Dashboard 的 Product catalog 里创建商品，添加两个 Price：Monthly $1.5 和 Yearly $10（示例）；支付页默认选年付。落地页写：`$10/year — about $0.83/month`。**算例**：月付 $1.5，年付 $10，月付一年合计 $18，年付折扣约 44%，对用户很明显；如果想用「相当于 10 个月」，则年付 = 月价 ×10。**流失**：年付第一年留存一般好于月付（经验），但第二年续订才是真正考验，所以在续订前 14 天和 3 天发两封提醒邮件，写清扣款金额和取消方式。**退款**：写 30 天退款政策（常见做法），反而降低拒付；政策要真实执行。"
+    },
+    {
+     "h": "锚定与三档价格",
+     "md": "**锚定（anchoring）**：人们判断价格时会参考第一个看到的数字。三档价格：基础 / 专业 / 团队，中档是你真正想卖的，高档做锚，让中档显得划算。例如 Free / Pro $10 年 / Team $49 年。每档功能清晰区分，不要超过 3–4 档。划线价（原价划掉）要真实，虚假促销会损害信任，部分地区有法律限制。\n\n**三档设计示例（postall）**：Free：2 个平台、每月 10 次发布、无云同步（目的：让用户体验到 aha）。**Pro $10/年**（目标档）：全部平台、无限发布、草稿历史、邮件支持。**Team $49/年**（锚）：5 个席位、共享模板、优先支持。页面上 Pro 默认高亮，写「Most popular」只在真实多数人选择它时使用，不要编造。**心理学**：人倾向选中间档（经验）；也可以在价格旁写「相当于一杯咖啡」的价值感类比，但别夸张。**测试**：每次只改一个因素，用 UTM 区分不同页面版本的流量，样本量至少上百访客再比较；少于此的数据不要下结论。**不要做**：虚假倒计时、假的「仅剩 3 个名额」，部分地区的法律和平台规则对此有约束，以当地法规为准。"
+    },
+    {
+     "h": "本地化定价与购买力平价",
+     "md": "**PPP**（Purchasing Power Parity，购买力平价）定价指在收入低的国家给更低价格。App Store 和 Google Play 提供各国价格档位；Stripe/Paddle/Lemon Squeezy 的工具能按国家设置价格。做法：先给 5–10 个主要地区调价，比如印度、巴西、东南亚、东欧给 30–60% 折扣（经验）。防止滥用：按账单国家而非 IP 判断。要在落地页写清楚「已显示你所在地区价格」。\n\n**具体做法**：App Store Connect → 你的 App → Pricing and Availability → Price Schedule，Apple 提供各国的价格档位，你可以逐个国家调整；Google Play Console → Monetize → Products → Subscriptions 里可设置各国价格；Stripe / Paddle / Lemon Squeezy 可以为每个国家设置不同价格或使用自动本地化（以各自后台为准）。**示例表**：美国 $10；欧盟 €9；印度 $4–5；巴西 $4–5；日本 ¥1,200 左右（按当日汇率与接受度调整）。**日本用户**：习惯用日元整数价和较明确的税后价格标示，以日文页面写出「税込」的做法较常见，具体规定以当地法规和平台说明为准。**防滥用**：根据账单国家或支付方式所在国，而不是 IP；对订阅用户需要的产品，不要让用户随便切换区域。"
+    },
+    {
+     "h": "为什么 10 美元/年要靠零边际成本",
+     "md": "10 美元/年扣掉支付手续费（常见约 3% + 0.3 美元，以服务商当前为准）和 MoR 抽成（Paddle、Lemon Squeezy 通常更高，约 5% + 0.5 美元，以官方为准）后，实收可能不到 9 美元。如果每个用户每年的云端成本（服务器、AI API、客服）超过 2–3 美元，几乎没利润。所以 postall 本地运行是关键：**边际成本接近 0**，才撑得起低价。反过来，调用 LLM 的产品不要定这么低。要算清楚：LTV = 年价 × 平均续订年数，CAC 必须低于它。\n\n**算例（postall）**：定价 $10/年。Stripe 费率假设 2.9% + $0.30，则手续费 ≈ $0.59，净收 $9.41；如果用 Paddle/Lemon Squeezy（假设 5% + $0.50，以官方为准），手续费 $1.00，净收 $9.00。每用户一年的云成本：服务器 0（本地运行）+ 邮件 $0.05 + 客服时间（假设 5% 的用户来问一次，每次 10 分钟）。毛利约 $9。若 CAC（获客成本）= $3（主要是你的时间折算与少量广告），则 CAC/LTV 比 1/3 以下，经验上是健康线。**对比**：LLM 产品，每用户每年 API 成本 $8，若定价 $10，毛利只剩 $1，并且重度用户可能亏钱，必须加使用上限或提价（例如 $10/月）。**LTV 计算**：LTV = 年价 × 预计续订年数；假设续订率 60%，则期望续订年数约 2.5（1/(1−0.6)），LTV ≈ $22。这些是估算的方法，用你自己的实际续订率替换。"
+    },
+    {
+     "h": "怎么调价：现有用户与新用户",
+     "md": "定价不是一次性的。**第一次定价**：用一个你觉得「略不好意思」的价格，因为独立开发者通常定价过低。**何时涨价**：每月新用户转化率稳定、没有太多「太贵了」反馈、有明显的新功能时。**怎么涨**：新价格对新用户生效，老用户保持原价 12 个月（俗称 grandfathering），并发邮件说明：`We're raising Pro from $10 to $15/year on March 1. As an existing customer you stay at $10 for your next renewal. Thank you for supporting us early.` **测试方式**：A/B 价格测试对小流量不可靠，更实际的是**顺序测试**：每次改价后观察 2–4 周的转化率，并记录。避免同一时间向不同用户展示不同价格而引起投诉。**折扣**：Black Friday 之类的促销，写真实的截止日期和原价，折扣幅度 20–40% 常见（经验）；不要经常打折，否则用户学会等折扣。**要问自己的三个问题**：价格是否覆盖成本和你的时间？用户愿意为此付多少（来自访谈）？对手价格是多少？三个答案画在一张图上，选区间交集。"
+    },
+    {
+     "h": "价格页该放什么：一个检查清单",
+     "md": "一个能转化的价格页至少包含：① 每档的名称、价格、计费周期（年/月）；② 每档 4–6 条功能，**用结果写，不写技术词**；③ 默认选中的目标档；④ 退款/试用说明（一行）；⑤ 常见问题（FAQ）5 条：能否取消、退款、发票、支持哪些付款方式、数据放在哪；⑥ 社会证明（真实用户评价，需有授权，不编造）；⑦ 一个 CTA 按钮，文案具体（\"Start free\" 或 \"Get Pro — $10/year\"）；⑧ 页脚放服务条款、隐私政策、退款政策链接。**价格页测试**：用 UTM 区分来源，用 Plausible 之类统计访问到点击 CTA 到付款的两步转化，找到掉人最多的一步。**不要**：隐藏最终价格、结账时才加税费而没说明、让取消比订阅难。"
+    }
+   ],
+   "examples": [
+    {
+     "title": "定价页文案",
+     "bad": "Pro – $10 per year (Best value!!!) Buy now or miss out forever!",
+     "good": "Pro — $10/year (≈ $0.83/month). Local app, no cloud account. 30-day refund, no questions asked.",
+     "why": "好文案给折算价、说明本地运行与退款，降低决策风险。"
+    },
+    {
+     "title": "三档价格页的文案",
+     "bad": "Basic $5 / Pro $10 / Enterprise Contact us — all features included in all plans!!!",
+     "good": "Free: 2 platforms, 10 posts/month. Pro $10/year (≈ $0.83/month): all platforms, unlimited posts, draft history. Team $49/year: 5 seats, shared templates. 30-day refund.",
+     "why": "每档有明确的结果与边界，目标档 Pro 价格对比清楚，并有退款说明。"
+    },
+    {
+     "title": "涨价邮件",
+     "bad": "Prices go up tomorrow. Buy now!!!",
+     "good": "We're raising Pro from $10 to $15/year on March 1. As an existing customer you keep $10 for your next renewal. Thanks for being early — reply to this email if you have any questions.",
+     "why": "提前通知、保护老用户、语气诚恳。"
+    }
+   ],
+   "numbers": [
+    {
+     "k": "免费增值付费转化",
+     "v": "约 2–5%",
+     "note": "经验区间，随产品差别很大",
+     "src": "经验"
+    },
+    {
+     "k": "年付折扣",
+     "v": "约 15–20%",
+     "note": "相当于月付 10 个月",
+     "src": "经验"
+    },
+    {
+     "k": "PPP 折扣",
+     "v": "30–60%",
+     "note": "低收入地区",
+     "src": "经验"
+    }
+   ],
+   "steps": [
+    "写出你每个产品的边际成本（每用户每年的服务器、API、客服）",
+    "决定免费增值还是免费试用，写下理由",
+    "设计三档价格，中档是目标档",
+    "对 5 个主要地区设置本地化价格",
+    "写定价页文案并加退款承诺"
+   ],
+   "pitfalls": [
+    "定价过低又有云成本：每卖一份亏一份",
+    "没有锚点只有一档：无对比",
+    "假促销：损害信任"
+   ],
+   "quiz": [
+    {
+     "type": "pick",
+     "q": "为什么 10 美元/年适合 postall？",
+     "opts": [
+      "云成本高",
+      "没有竞品",
+      "没有支付费用",
+      "本地运行边际成本近 0"
+     ],
+     "ans": 3,
+     "why": "边际成本低才有利润。"
+    },
+    {
+     "type": "pick",
+     "q": "锚定的作用？",
+     "opts": [
+      "让目标档显得划算",
+      "降低流失",
+      "提高成本",
+      "减少功能"
+     ],
+     "ans": 0,
+     "why": "用高档做参照。"
+    },
+    {
+     "type": "scene",
+     "q": "你的 LLM 产品每用户每年 API 成本 8 美元，你想定 10 美元/年。",
+     "opts": [
+      "重算成本，提价或限额度",
+      "照定",
+      "只卖给大客户"
+     ],
+     "ans": 0,
+     "why": "毛利不足。"
+    },
+    {
+     "type": "write",
+     "q": "给出一个三档定价设计，说明目标档与锚。",
+     "ref": "Free / Pro $10年 / Team $49年；目标 Pro，Team 做锚；每档功能区分。",
+     "must": [
+      "三档",
+      "目标|Pro",
+      "锚|anchor"
+     ]
+    },
+    {
+     "type": "scene",
+     "q": "你的 LLM 产品每用户每年平均 API 成本 8 美元，竞品定价 10 美元/年。你怎么定？",
+     "opts": [
+      "免费，靠广告",
+      "提高价格或设用量上限，如 $10/月或按用量档位，让毛利覆盖成本",
+      "跟着定 10 美元/年"
+     ],
+     "ans": 1,
+     "why": "毛利必须覆盖变动成本；跟价会让重度用户亏钱。"
+    },
+    {
+     "type": "write",
+     "q": "为 postall 设计一个涨价计划：新价、老用户处理、邮件要点、观察指标。",
+     "ref": "从 $10 涨到 $15/年；新用户新价，老用户下一次续订保持原价（grandfathering）；邮件提前 30 天通知，说明日期、老用户权益、感谢；观察转化率、退款和续订率 2–4 周，对比涨价前后。",
+     "must": [
+      "老用户|grandfather",
+      "通知|邮件",
+      "转化|续订|观察"
+     ]
+    }
+   ],
+   "terms": [
+    "freemium",
+    "free trial",
+    "anchoring",
+    "PPP",
+    "LTV",
+    "CAC",
+    "MoR",
+    "paywall",
+    "grandfathering",
+    "ARPU"
+   ],
+   "links": [
+    {
+     "t": "Paddle",
+     "u": "https://www.paddle.com"
+    },
+    {
+     "t": "Lemon Squeezy",
+     "u": "https://www.lemonsqueezy.com"
+    }
+   ]
+  },
+  {
+   "id": "sw-16",
+   "unit": "u5",
+   "title": "PLG：激活、onboarding、留存与推荐",
+   "mins": 30,
+   "hook": "一千个人注册，只有 80 人用过一次核心功能——流量不是问题，问题在第一次打开的 3 分钟。",
+   "goals": [
+    "学完能定义产品的 aha moment 和激活指标",
+    "学完能设计 onboarding 把注册→激活做到位",
+    "学完能读留存曲线并设计推荐机制"
+   ],
+   "sections": [
+    {
+     "h": "PLG 与 aha moment",
+     "md": "**PLG**（Product-Led Growth，产品驱动增长）：让产品自己完成获客、转化、留存，用户先用后买。核心是 **aha moment**：用户第一次体会到价值的那一刻。例如 postall 是「第一次一键发布到两个平台」，日语 app 是「第一次听懂并说出一句日语」。要找出它，并把用户尽快带到那里。\n\n**怎么找自己的 aha moment**：① 看已付费的用户，他们在第 1 周都做过什么？找共同动作；② 访谈 5 个活跃用户：「你第一次觉得『这个有用』是什么时候？」；③ 做对比：留存的人与流失的人，在第 1 天做过的动作有何不同。**示例**：发现 70% 付费的 postall 用户，在第 1 天完成了「连接 2 个平台并发出 1 条帖子」，而流失用户只完成了连接。aha 就是**第一次发出一条帖子并看到它出现在平台上**。有了这个定义，onboarding 的目标就是让新用户在 10 分钟内完成它。数据少时不要硬凑统计，用访谈和观察代替。"
+    },
+    {
+     "h": "激活指标与 onboarding",
+     "md": "**激活（activation）**指新用户完成关键动作（如发出第一条帖子）。写成指标：「注册后 24 小时内完成关键动作的用户占比」。onboarding 设计：减少步骤、用模板、示例数据让用户跳过空白页、清单式引导、延迟要求注册。每减少一步，转化通常上升。10 个用户看他们第一次使用并录屏，会发现很多问题。\n\n**激活率计算**：激活率 = 注册后 24 小时内完成关键动作的人数 ÷ 注册人数。例：本周注册 100，其中 28 人完成首条发布，激活率 28%。**onboarding 清单**：① 注册只要邮箱（或第三方登录），其他信息延后；② 空状态给示例数据：「我们为你预填了一条草稿，点发布试试」；③ 进度条或清单：3 步（连接平台 → 写草稿 → 发布）；④ 每一步只显示一个主按钮；⑤ 24 小时没完成，发一封邮件（带一个直接回到当前步骤的链接）。**用户观察**：找 5 个陌生人，用 Zoom 或本地录屏，让他们用 5 分钟内完成注册到首发，你只观察，不提示；记录每个停顿点，这样 5 个人就能发现大约 80% 的主要问题（经验说法，用于提醒小样本也有效）。"
+    },
+    {
+     "h": "留存曲线",
+     "md": "**留存（retention）**：某一天加入的用户群（cohort，同期群）在第 1、7、30 天还在使用的比例。曲线最后趋于平（不再往下掉）说明产品对一部分人有长期价值；一路掉到 0 说明没有。早期不需要复杂的数据平台，一个表格就够：每周一行 cohort，列出 D1、D7、D30。只看总用户数是虚荣指标。**流失（churn）**要问原因：用户取消订阅或卸载时，加一个单选问卷（太贵、功能不够、找到替代品、不需要了），用来决定改产品还是改定价。\n\n**cohort 表怎么做**：用表格，行是注册周，列是 D1、D7、D30 的留存率。示例：第 1 周 注册 100，D1 40，D7 22，D30 14；第 2 周注册 120，D1 45，D7 27，D30 —（数据还没到）。**阅读**：如果每周的 D7 在上升，说明 onboarding 改进有效；如果 D30 曲线趋平在 12–15%，说明有一批人长期用。**怎么记**：产品里在用户做关键动作时记录一个事件（事件名 + 用户 id + 时间），本地产品可以让用户同意后匿名上报，或只在你自己的服务器上记登录事件；使用 PostHog 或 Plausible 的自定义事件功能即可。**取消调研**：取消时显示 4 个选项：太贵 / 缺功能 / 找到替代品 / 不需要了，再加一个自由文本框；每月统计一次占比，只有占比最高的一两项才值得动手。"
+    },
+    {
+     "h": "推荐机制",
+     "md": "让满意用户自然传播：邀请奖励（双方各得额外额度）、产品内分享按钮、水印（免费版导出的内容带「Made with X」链接，要可关闭）、公开页面（如学习进度、行程分享页）。**K-factor**（病毒系数）= 每个用户带来的新用户数；大于 1 是理想，实际往往小于 0.3，也有价值。不要强迫用户导入通讯录或刷好评。\n\n**具体机制示例**：邀请机制：`Invite a friend: you both get 1 month free`（需要真实好友使用，防止同一人多次领取）；分享按钮：成果页（如「本周已发布 12 条」）上有「Share」按钮，生成一张图或一个公开页；水印：免费版导出的图片带小字 `Made with Postall`，付费版可关闭；公开页面：旅行助手的行程分享页，访客看到后可以一键复制到自己的账号。**算例**：假设 100 个用户，每人平均邀请 0.2 个新用户且都激活，则 K = 0.2，总增量 = 100 × (0.2 + 0.2² + ...) ≈ 25 人。K=0.2 看起来小，但它是免费的复利。**不要**：强迫导入通讯录、要求用户先转发才能使用、买好评，也不要在邀请里夸大。"
+    },
+    {
+     "h": "度量与迭代",
+     "md": "每周看三个数：注册→激活率、7 日留存、付费转化。每次只改一个点，观察两周再决定去留，避免同时改多处看不出因果。工具选择：PostHog、Plausible、Mixpanel 等，自己的小项目用 PostHog 免费额度就足够。隐私方面：收集行为数据要在隐私政策里写明，欧盟用户需要提供同意选项和取消选项。把「激活率」这个数字贴在显眼的地方，每次发版本都问：这个改动会让更多人更快到达 aha moment 吗？\n\n**周会表**（15 分钟）：本周访客、注册、激活、D7、付费，以及与上周的对比；一个假设：「如果我把 onboarding 的第 2 步删掉，激活率会从 28% 升到 35%」；一个实验：怎么上线、看什么数、多久后判断（2 周）。**样本量提醒**：每周只有几十个注册时，百分比波动很大（5 个人的变化就是 5%），不要在 1 周内下结论，至少看 2–4 周，或把用户访谈作为补充。**隐私**：事件里不放邮箱和个人内容，只放事件名和匿名 id；在隐私政策里写明收集了什么、保留多久、如何退出（见 sw-17）。"
+    },
+    {
+     "h": "一个完整的小案例：把日语 app 的激活率从 20% 提到 30%",
+     "md": "假设日语 app 每周注册 100，激活定义为「24 小时内完成并朗读第 1 句」。**诊断**：漏斗：注册 100 → 完成引导问卷 78 → 进入第一课 55 → 点击播放发音 40 → 完成跟读 20（激活率 20%）。最大掉人在「问卷→第一课」（23 人）和「播放→跟读」（20 人）。**假设 1**：问卷太长（8 个问题）。改为 2 个问题（学习目标、每天时间）。**假设 2**：跟读需要给麦克风权限，权限弹窗没有解释。改为先在弹窗前一屏写「我们需要麦克风来听你读，录音不会上传」。**上线与观察**：每次只改一个，先改问卷，两周后看「问卷→第一课」是否提高；再改权限说明。若激活率从 20% 到 30%，注册到 D7 留存很可能随之上升，但需再看 2–4 周的 cohort。**注意**：这是示意性的数字，用来演示方法，并非任何真实基准。**每一步都要写进日志**：改了什么、日期、前后数据，三个月后你会有一本自己的产品说明书。"
+    }
+   ],
+   "examples": [
+    {
+     "title": "空状态文案",
+     "bad": "Welcome! Click here to begin.",
+     "good": "Create your first post in 20 seconds — we pre-filled an example you can send to X and Reddit.",
+     "why": "预填示例，缩短到 aha moment。"
+    },
+    {
+     "title": "邀请机制文案",
+     "bad": "Invite 50 friends or you can't continue!",
+     "good": "Know someone who posts to multiple platforms? Send them your link — you both get 1 extra month free when they publish their first post.",
+     "why": "奖励双方、条件是对方真实使用，不强迫。"
+    },
+    {
+     "title": "取消订阅问卷",
+     "bad": "Are you sure? You'll lose everything! Click 'Keep my plan'.",
+     "good": "Sorry to see you go. Quick question — what's the main reason? ○ Too expensive ○ Missing features ○ Found an alternative ○ I don't need it anymore ○ Other: ____",
+     "why": "单选问卷收集可统计的原因，不做威胁和引导，保持取消入口清晰。"
+    }
+   ],
+   "numbers": [
+    {
+     "k": "留存观察",
+     "v": "第 1/7/30 天",
+     "note": "cohort 表",
+     "src": "经验"
+    },
+    {
+     "k": "免费增值转化",
+     "v": "约 2–5%",
+     "note": "经验",
+     "src": "经验"
+    },
+    {
+     "k": "K-factor",
+     "v": "常小于 1",
+     "note": "仍有价值",
+     "src": "经验"
+    }
+   ],
+   "steps": [
+    "写下你产品的 aha moment 和激活定义",
+    "画出从注册到 aha 的步骤，删掉不必要的",
+    "录 5 个用户的首次使用",
+    "建 cohort 表看 7 日留存",
+    "设计一个推荐入口"
+   ],
+   "pitfalls": [
+    "只看注册数",
+    "onboarding 太长",
+    "强迫分享"
+   ],
+   "quiz": [
+    {
+     "type": "pick",
+     "q": "aha moment 是？",
+     "opts": [
+      "第一次体会到价值",
+      "付款",
+      "卸载",
+      "注册"
+     ],
+     "ans": 0,
+     "why": "首次价值。"
+    },
+    {
+     "type": "pick",
+     "q": "留存曲线最后趋平意味着？",
+     "opts": [
+      "有长期价值",
+      "bug",
+      "广告多",
+      "没价值"
+     ],
+     "ans": 0,
+     "why": "趋平有核心用户。"
+    },
+    {
+     "type": "scene",
+     "q": "注册多、激活低。",
+     "opts": [
+      "换 logo",
+      "简化 onboarding，预填示例",
+      "加广告"
+     ],
+     "ans": 1,
+     "why": "缩短到价值。"
+    },
+    {
+     "type": "write",
+     "q": "为日语 app 定义 aha moment 和激活指标。",
+     "ref": "aha：第一次听懂并跟读一句日语；激活：注册 24 小时内完成第一课。",
+     "must": [
+      "aha",
+      "激活|activation",
+      "24"
+     ]
+    },
+    {
+     "type": "scene",
+     "q": "你的 cohort 表显示 D1 45%、D7 12%、D30 0%，没有趋平。该怎么理解？",
+     "opts": [
+      "很好，注册多就行",
+      "用户短期试用后都离开，说明没有形成长期价值，先找 aha 并改 onboarding，别急着买量",
+      "加大广告力度"
+     ],
+     "ans": 1,
+     "why": "曲线一路掉到 0 说明没有留下来的人群，买量只会加速浪费。"
+    },
+    {
+     "type": "write",
+     "q": "为 postall 定义 aha moment 和激活指标，并写一个周度实验（假设、改动、观察指标）。",
+     "ref": "aha：第一次连接平台并发出一条帖子，在平台上看到它。激活指标：注册后 24 小时内发出首条帖子的占比。实验：假设预填示例草稿能缩短首次发布时间；改动：新用户空状态预填草稿；观察：激活率与首次发布耗时，2 周后对比。",
+     "must": [
+      "aha|第一次",
+      "激活|24",
+      "实验|假设"
+     ]
+    }
+   ],
+   "terms": [
+    "PLG",
+    "aha moment",
+    "activation",
+    "onboarding",
+    "retention",
+    "cohort",
+    "churn",
+    "K-factor",
+    "empty state",
+    "funnel"
+   ],
+   "links": [
+    {
+     "t": "PostHog",
+     "u": "https://posthog.com"
+    }
+   ]
+  },
+  {
+   "id": "sw-17",
+   "unit": "u5",
+   "title": "出海收款与合规：Stripe、Paddle、Lemon Squeezy、税与隐私",
+   "mins": 35,
+   "hook": "你用 Stripe 收了一年款，才发现欧盟多国要你自己注册 VAT——一次补税和罚款比一年收入还多。",
+   "goals": [
+    "学完能区分 Stripe 与 Merchant of Record 的差别",
+    "学完能解释销售税/VAT 与 GDPR 基本要求",
+    "学完能写出隐私政策要素并理解 App Store 抽成"
+   ],
+   "sections": [
+    {
+     "h": "Stripe 与 MoR 的区别",
+     "md": "**Stripe** 是支付处理商：你是卖家，负责自己的税务合规（销售税、VAT 登记和申报）。**Merchant of Record（MoR，登记商户）** 如 **Paddle**、**Lemon Squeezy**：它们成为法律上的卖家，向用户收款并负责销售税/VAT 的计算、收取、申报，然后把扣除费用后的钱付给你。代价是手续费更高（通常 Paddle/LS 约 5% + 0.5 美元，Stripe 约 2.9% + 0.3 美元，均以官方当前为准），好处是省去全球税务。小团队、数字产品卖全球，MoR 通常更省心。Stripe 也提供 Stripe Tax 等工具，但申报仍由你负责（以官方说明为准）。\n\n**怎么选**：① 只卖本地软件的许可证（postall）：Paddle / Lemon Squeezy 这样的 MoR 省去税务麻烦，但每笔费用更高；以 $10 为例，Stripe 约损失 $0.59（按 2.9%+$0.30 估算），MoR 约 $1.00（按 5%+$0.50 估算），差 $0.4，对小额产品，省下税务的工作量通常更值得。② 服务高客单价的 B2B（$600/年）：费用差 $10 以上，但企业客户常要发票和合规文件，需要比较各家的发票、税号、退款处理。③ 大量中国大陆个人开发者的现实：是否能直接开通 Stripe、Paddle 或 Lemon Squeezy，取决于你所在地区、主体（个人/公司）、银行账户，请先到各平台官网查「supported countries」和注册要求（以官方为准）。**不要**：用别人的身份或账户收款，这既违反各平台条款，也有资金风险。"
+    },
+    {
+     "h": "税与 VAT",
+     "md": "数字产品卖给欧盟个人用户，通常要按**买家所在国**的 **VAT**（增值税）收税；英国、澳大利亚、加拿大和美国多个州也有类似的销售税规定。门槛和规则因地区而异，而且会变，**不要靠记忆，用 MoR 或咨询会计师**。你是以中国大陆个人还是公司身份收款，也会影响收款方式与结汇：个人收外汇有额度与申报规则，建议咨询当地银行和会计师。这一节不是税务建议，只是提醒你：这是上线前就要想好的事，而不是上线后补。\n\n**要做的事（顺序）**：① 判断你卖的是什么：软件许可证、订阅、虚拟商品；② 判断买家在哪：欧盟、英国、美国、日本、其他；③ 如用 MoR，就由其计算和代收，并在你的 Dashboard 里看到税额和净收入；④ 如用 Stripe，打开 Stripe Tax 设置，了解什么时候要登记；⑤ 咨询一次当地会计师，问清：个人开发者收外汇如何申报、是否需要主体、发票怎么开。**日本买家的注意点**：日本有消费税（对境外数字服务的提供者有相关规则），具体适用条件以日本国税庁官方信息和专业意见为准。**记录**：每一笔订单保存订单号、金额、税额、买家国家，以备对账。本课不是税务建议，数字与规则会变化，做法以当地税务机关和会计师为准。"
+    },
+    {
+     "h": "隐私政策与 GDPR 基本",
+     "md": "只要你收集邮箱，就需要**隐私政策**。要素：收集哪些数据、为什么、保存多久、与谁共享（第三方服务商）、用户权利（访问、删除、导出）、联系方式。**GDPR**（欧盟通用数据保护条例）适用于处理欧盟居民数据的任何人，要点：有合法依据（如同意）、最小收集、用户可要求删除、数据泄露要通知。营销邮件要有**取消订阅**链接。cookie 横幅：只要用了分析/广告 cookie 就需要同意。以官方法规与专业意见为准。\n\n**隐私政策结构模板**：1. 我们是谁（名称、邮箱）；2. 我们收集什么（邮箱、使用事件、支付信息由 Stripe/Paddle 处理，我们不保存卡号）；3. 为什么收集（提供服务、客服、产品改进）；4. 合法依据（同意、合同）；5. 保存多久（如：账户存续期间 + 注销后 X 天删除）；6. 与谁共享（支付服务商、邮件服务商、分析工具，列名称）；7. 用户权利与如何行使（访问、更正、删除、导出，写邮箱和回复时限）；8. Cookie；9. 儿童；10. 变更通知；11. 联系方式。**邮件营销**：每封邮件有取消订阅链接和发件人真实地址（CAN-SPAM 的基本要求）；对欧盟居民，要有明示同意（GDPR）。**cookie 横幅**：如果只用不设 cookie 的统计（如 Plausible 的说明里提到的无 cookie 方式），通常不需要；如果用 Google Analytics 或广告像素，需要给欧盟用户同意选项。具体以官方文档与专业意见为准。可使用像 Termly、iubenda 之类的生成器起草，但需要自己核对内容与实际一致。"
+    },
+    {
+     "h": "App Store / Google Play 抽成",
+     "md": "苹果 App Store 对数字商品和订阅通常抽 **30%**，满足条件（如 Small Business Program，年收入低于约 100 万美元）为 **15%**，订阅满一年后也降到 15%；Google Play 对订阅通常 15%，其他按规则 15%–30%。具体以官方当前政策为准。含义：同样 10 美元，商店渠道实收更少，所以网页版和商店版价格可能不同；注意商店规定应用内购买须用其支付，某些地区例外，以官方为准。\n\n**算例**：定价 $10/年。App Store 若按 30% 抽成（以官方政策为准），你实收约 $7；若满足 Small Business Program 按 15%，约 $8.5；订阅满一年后若降到 15%，次年同样 $8.5。Web 直卖（Stripe）约 $9.41，MoR 约 $9.00。**含义**：商店版若要与网页版实收相同，价格需要更高；但商店有自然流量和用户信任，网页版没有。**策略**：移动端必须用商店内购买的数字内容，不要引导绕过（以 Apple 和 Google 的当前指南为准，不同地区有例外条款，且政策在变化）；桌面软件（如 postall）可以网页销售，不受 App Store 约束，这是它定价低还能赚钱的原因。**操作**：加入 Apple Small Business Program 需要在 App Store Connect 申请并满足条件，具体条款以官方为准。"
+    },
+    {
+     "h": "退款、条款与拒付",
+     "md": "准备三份文件：**服务条款（ToS）**、**隐私政策**、**退款政策**（30 天无理由是常见低风险做法）。**chargeback（拒付）**：用户向银行申诉，你不仅退款还会被罚费用，拒付率高会被封账号。降低拒付：账单描述清晰（用户看得懂是谁扣的款）、续订前提醒、方便的退款入口、客服及时回复。\n\n**退款政策写法**：`30-day money-back guarantee. Email support@yourdomain.com within 30 days of purchase and we'll refund in full — no questions asked.` 说明如何申请、多久处理（如 5–10 个工作日，以支付渠道为准）。**拒付（chargeback）的处理**：收到通知后，在支付后台（Stripe Dashboard → Payments → Disputes）上传证据：订单记录、用户使用日志、沟通邮件、退款政策截图，在规定期限内提交；MoR 通常代你处理。**预防**：账单描述（statement descriptor）使用产品名，如 `POSTALL.APP`；续订前发提醒；客服在 24–48 小时内回复。**风险阈值**：支付平台对拒付率有要求（以官方为准），长期偏高可能受限。**ToS 要点**：服务范围、禁止行为、免责声明、责任限制、适用法律、终止条件；可以用模板并请律师审核一次，不要照抄别家文本并忘记修改。"
+    },
+    {
+     "h": "上线前合规清单（一页）",
+     "md": "在你收第一笔钱之前，逐项打钩。**收款**：① 已选 Stripe 或 MoR，并确认你所在地区可以开通；② 测试模式下完成一次购买、退款；③ 账单描述正确；④ 发票/收据模板存在，客户能自助下载。**法律页面**：⑤ 隐私政策（与实际收集一致）；⑥ 服务条款；⑦ 退款政策；⑧ 页脚链接齐全，结账页也有链接。**数据**：⑨ 列出你收集的所有数据与第三方，如邮件服务、分析工具、客服工具；⑩ 有删除用户数据的流程（至少是回复邮件后 X 天内处理）；⑪ 数据泄露时通知谁、怎么通知（写成一页纸）。**营销邮件**：⑫ 取消订阅链接、发件人真实信息；⑬ 欧盟用户的同意记录。**商店**：⑭ App Store 隐私营养标签（Privacy Nutrition Labels）与实际一致；⑮ Google Play 数据安全表单。**财务**：⑯ 每月记录收入、费用、税额；⑰ 咨询会计师一次。以上是通用清单，具体适用于你的法规与规则会不同，请以官方和专业意见为准。**最后一步**：把这页清单放进项目仓库的 docs/ 里，每次增加新的数据收集或新的付款方式时重新过一遍。"
+    }
+   ],
+   "examples": [
+    {
+     "title": "账单描述",
+     "bad": "PAY*XJ-TECH 8823",
+     "good": "POSTALL.APP $10.00 ANNUAL",
+     "why": "清晰描述降低拒付。"
+    },
+    {
+     "title": "退款政策",
+     "bad": "All sales final. No refunds under any circumstances.",
+     "good": "30-day money-back guarantee. Just email support@postall.app and we'll refund in full. Refunds take 5–10 business days depending on your bank.",
+     "why": "清晰、可执行、降低拒付，增加首次购买信心。"
+    },
+    {
+     "title": "隐私政策中的数据共享条款",
+     "bad": "We may share your data with partners.",
+     "good": "We share your email with Buttondown (to send product updates) and your payment details are handled by Stripe; we never see your card number. We don't sell your data.",
+     "why": "列出具体第三方和用途，比空泛声明更符合透明度要求，也更可信。"
+    }
+   ],
+   "numbers": [
+    {
+     "k": "Stripe 常见费率",
+     "v": "约 2.9% + 0.3 美元",
+     "note": "以官方为准",
+     "src": "规则"
+    },
+    {
+     "k": "MoR 常见费率",
+     "v": "约 5% + 0.5 美元",
+     "note": "以官方为准",
+     "src": "规则"
+    },
+    {
+     "k": "App Store 抽成",
+     "v": "15% 或 30%",
+     "note": "以官方为准",
+     "src": "规则"
+    }
+   ],
+   "steps": [
+    "决定用 Stripe 还是 MoR，并写理由",
+    "写隐私政策和退款政策",
+    "订阅邮件加取消订阅链接",
+    "设置清晰的账单描述",
+    "咨询一次会计师关于收款身份"
+   ],
+   "pitfalls": [
+    "只用 Stripe 不管税",
+    "没有隐私政策",
+    "忽略拒付"
+   ],
+   "quiz": [
+    {
+     "type": "pick",
+     "q": "MoR 的特点？",
+     "opts": [
+      "不收费",
+      "作为法律卖家负责税务",
+      "只处理支付",
+      "无退款"
+     ],
+     "ans": 1,
+     "why": "它是卖家。"
+    },
+    {
+     "type": "pick",
+     "q": "GDPR 适用于？",
+     "opts": [
+      "只欧盟公司",
+      "处理欧盟居民数据的任何人",
+      "仅 App",
+      "仅大公司"
+     ],
+     "ans": 1,
+     "why": "按用户所在地。"
+    },
+    {
+     "type": "scene",
+     "q": "你要卖 10 美元/年给全球用户，你是个人开发者。",
+     "opts": [
+      "不收税",
+      "用 Paddle 或 Lemon Squeezy 这种 MoR",
+      "Stripe 自己报税"
+     ],
+     "ans": 1,
+     "why": "省税务。"
+    },
+    {
+     "type": "write",
+     "q": "列出隐私政策必须有的要素。",
+     "ref": "收集什么、为什么、保存多久、共享给谁、用户权利、联系方式、cookie 说明。",
+     "must": [
+      "收集",
+      "权利",
+      "联系"
+     ]
+    },
+    {
+     "type": "scene",
+     "q": "你是中国大陆个人开发者，想卖 10 美元/年的本地软件给全球用户，你对税务一窍不通。第一步最合理的是？",
+     "opts": [
+      "先上线，卖了再说",
+      "借朋友的美国公司收款",
+      "选 MoR（Paddle/Lemon Squeezy 等）并先确认自己所在地区能否开通，同时咨询一次会计师"
+     ],
+     "ans": 2,
+     "why": "MoR 承担销售税/VAT 的收取与申报，更省心；先确认可开通与收款方式。借他人主体违反条款并有风险。"
+    },
+    {
+     "type": "write",
+     "q": "写出你的上线前合规清单（至少 6 项），覆盖收款、法律页面、数据与营销邮件。",
+     "ref": "收款：确认能开通 Stripe/MoR，测试购买与退款；法律页面：隐私政策、服务条款、退款政策并放页脚；数据：列出收集的数据和第三方，有删除流程；营销邮件：取消订阅链接、真实发件人、欧盟用户同意记录；商店：隐私标签与实际一致；财务：每月记录收入与税额。",
+     "must": [
+      "隐私政策|privacy",
+      "退款|refund",
+      "取消订阅|unsubscribe"
+     ]
+    }
+   ],
+   "terms": [
+    "Stripe",
+    "Paddle",
+    "Lemon Squeezy",
+    "MoR",
+    "VAT",
+    "GDPR",
+    "privacy policy",
+    "chargeback",
+    "ToS",
+    "Small Business Program",
+    "statement descriptor",
+    "grandfathering"
+   ],
+   "links": [
+    {
+     "t": "Stripe",
+     "u": "https://stripe.com"
+    },
+    {
+     "t": "GDPR 概览",
+     "u": "https://gdpr.eu"
+    }
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "t": "ASO",
+   "full": "App Store Optimization",
+   "zh": "应用商店优化",
+   "say": "A-S-O（逐个字母读）",
+   "plain": "白话：让 app 在商店搜索里排前、并让看到的人愿意下载的一整套做法：标题、关键词、截图、评分。"
+  },
+  {
+   "t": "App Store Connect",
+   "full": "App Store Connect",
+   "zh": "苹果开发者后台",
+   "say": "App Store Connect（按英文读）",
+   "plain": "白话：苹果给开发者的网页后台，在这里填 app 名称、关键词、截图、定价并看下载数据。"
+  },
+  {
+   "t": "AutoModerator",
+   "full": "AutoModerator",
+   "zh": "自动版主机器人",
+   "say": "奥托-莫德雷特（Auto-mod-er-ay-ter）",
+   "plain": "白话：Reddit 版主配置的机器人，按规则自动删帖或放行，比如账号太新就删，常常不通知你。"
+  },
+  {
+   "t": "B2B",
+   "full": "Business to Business",
+   "zh": "企业对企业",
+   "say": "B-to-B（逐个字母读）",
+   "plain": "白话：你的客户是公司，不是个人。决策慢、客单价高。"
+  },
+  {
+   "t": "B2C",
+   "full": "Business to Consumer",
+   "zh": "企业对个人",
+   "say": "B-to-C（逐个字母读）",
+   "plain": "白话：你的客户是普通个人，决策快、客单价低、靠量。"
+  },
+  {
+   "t": "CAC",
+   "full": "Customer Acquisition Cost",
+   "zh": "获客成本",
+   "say": "C-A-C（逐个字母读）",
+   "plain": "白话：平均拿下一个付费用户要花多少钱（广告费加时间折算）。必须小于 LTV 才赚钱。"
+  },
+  {
+   "t": "CTA",
+   "full": "Call To Action",
+   "zh": "行动号召",
+   "say": "C-T-A（逐个字母读）",
+   "plain": "白话：页面或视频里让用户做下一步的那句话或按钮，如「免费试用」。"
+  },
+  {
+   "t": "F5Bot",
+   "full": "F5Bot",
+   "zh": "关键词监控工具",
+   "say": "F-5-Bot（读作 F five bot）",
+   "plain": "白话：免费工具，输入关键词，Reddit 或 Hacker News 上一出现就给你发邮件，方便你第一时间回复。"
+  },
+  {
+   "t": "GDPR",
+   "full": "General Data Protection Regulation",
+   "zh": "欧盟通用数据保护条例",
+   "say": "G-D-P-R（逐个字母读）",
+   "plain": "白话：欧盟的隐私法：收集欧盟用户数据要有合法依据、最小收集、允许删除，泄露要通知。"
+  },
+  {
+   "t": "HN front page",
+   "full": "Hacker News front page",
+   "zh": "HN 首页",
+   "say": "H-N front page（读 front page）",
+   "plain": "白话：Hacker News 首页前 30 条，上去了能拿到大量技术读者的流量。"
+  },
+  {
+   "t": "Hacker News",
+   "full": "Hacker News",
+   "zh": "黑客新闻（技术社区）",
+   "say": "Hacker News（缩写 HN，读 H-N）",
+   "plain": "白话：Y Combinator 办的技术新闻社区，读者多是工程师和创业者，爱挑刺但很认真。"
+  },
+  {
+   "t": "ICP",
+   "full": "Ideal Customer Profile",
+   "zh": "理想客户画像",
+   "say": "I-C-P（逐个字母读）",
+   "plain": "白话：你最希望服务的那类人的清晰描述：做什么工作、有什么痛点、在哪活动。"
+  },
+  {
+   "t": "Indie Hackers",
+   "full": "Indie Hackers",
+   "zh": "独立开发者社区",
+   "say": "印地 哈克斯",
+   "plain": "白话：独立开发者分享收入、里程碑和经验的社区，氛围互助。"
+  },
+  {
+   "t": "K-factor",
+   "full": "K-factor",
+   "zh": "病毒系数",
+   "say": "K factor（读 K 因子）",
+   "plain": "白话：一个老用户平均带来几个新用户。大于 1 就会自己滚雪球，通常小于 1。"
+  },
+  {
+   "t": "LTV",
+   "full": "Lifetime Value",
+   "zh": "用户终身价值",
+   "say": "L-T-V（逐个字母读）",
+   "plain": "白话：一个用户从注册到离开，一共给你带来多少收入。"
+  },
+  {
+   "t": "Lemon Squeezy",
+   "full": "Lemon Squeezy",
+   "zh": "一家 MoR 支付平台",
+   "say": "莱蒙 斯奎兹",
+   "plain": "白话：代你收全球税的支付平台（登记商户），后来被 Stripe 收购，仍可独立使用。"
+  },
+  {
+   "t": "MRR",
+   "full": "Monthly Recurring Revenue",
+   "zh": "月经常性收入",
+   "say": "M-R-R（逐个字母读）",
+   "plain": "白话：每个月稳定进来的订阅收入。年付的按 12 个月折算。"
+  },
+  {
+   "t": "MVP",
+   "full": "Minimum Viable Product",
+   "zh": "最小可行产品",
+   "say": "M-V-P（逐个字母读）",
+   "plain": "白话：只含核心功能、足够拿去给人试的最小版本。"
+  },
+  {
+   "t": "MoR",
+   "full": "Merchant of Record",
+   "zh": "登记商户 / 法律卖家",
+   "say": "M-O-R（逐个字母读）",
+   "plain": "白话：法律上替你向用户卖东西的一方，由它负责算税、收税、报税，再把剩下的钱付给你。"
+  },
+  {
+   "t": "PLG",
+   "full": "Product-Led Growth",
+   "zh": "产品驱动增长",
+   "say": "P-L-G（逐个字母读）",
+   "plain": "白话：让产品本身去获客和转化：先免费用，用得爽自然付费。"
+  },
+  {
+   "t": "PPP",
+   "full": "Purchasing Power Parity",
+   "zh": "购买力平价定价",
+   "say": "P-P-P（逐个字母读）",
+   "plain": "白话：按各国收入水平调价：收入低的国家给折扣，让他们也买得起。"
+  },
+  {
+   "t": "Paddle",
+   "full": "Paddle",
+   "zh": "一家 MoR 支付平台",
+   "say": "帕多",
+   "plain": "白话：常用的登记商户平台，替你处理全球销售税和 VAT，手续费比 Stripe 高。"
+  },
+  {
+   "t": "Product Hunt",
+   "full": "Product Hunt",
+   "zh": "产品猎人（新品榜单）",
+   "say": "Product Hunt（按英文读）",
+   "plain": "白话：每天一个新产品榜单，用户投票排名，适合集中曝光。"
+  },
+  {
+   "t": "Reddit Ads",
+   "full": "Reddit Ads",
+   "zh": "Reddit 官方广告",
+   "say": "Reddit Ads（按英文读）",
+   "plain": "白话：Reddit 官方的付费广告平台，可以按版块和兴趣定向。合法、安全，但要算成本。"
+  },
+  {
+   "t": "SEO",
+   "full": "Search Engine Optimization",
+   "zh": "搜索引擎优化",
+   "say": "S-E-O（逐个字母读）",
+   "plain": "白话：让你的页面在 Google 之类的搜索里排得靠前，从而免费获得持续流量。"
+  },
+  {
+   "t": "SERP",
+   "full": "Search Engine Results Page",
+   "zh": "搜索结果页",
+   "say": "S-E-R-P 或「色普」",
+   "plain": "白话：你在 Google 搜一个词后看到的那一页。"
+  },
+  {
+   "t": "SKStoreReviewController",
+   "full": "SKStoreReviewController",
+   "zh": "苹果的评分弹窗接口",
+   "say": "S-K Store Review Controller",
+   "plain": "白话：iOS 里弹出系统评分框的接口，每人每年最多弹 3 次，所以要挑好时机。"
+  },
+  {
+   "t": "SaaS",
+   "full": "Software as a Service",
+   "zh": "软件即服务",
+   "say": "萨斯（sass）",
+   "plain": "白话：订阅制在线软件，用户按月或年付费使用，不是一次买断。"
+  },
+  {
+   "t": "Show HN",
+   "full": "Show HN",
+   "zh": "Hacker News 的作品展示",
+   "say": "Show H-N",
+   "plain": "白话：HN 上专门展示自己做的东西的标题前缀，必须是别人能试用的作品。"
+  },
+  {
+   "t": "Show-off",
+   "full": "Show-off",
+   "zh": "展示作品标签",
+   "say": "秀 奥夫",
+   "plain": "白话：很多 subreddit 里让你展示自己作品的帖子类型或标签。"
+  },
+  {
+   "t": "Showoff Saturday",
+   "full": "Showoff Saturday",
+   "zh": "周六作品展示帖",
+   "say": "Show-off Saturday",
+   "plain": "白话：部分版（如 r/webdev）每周六固定的作品展示帖，只在那里展示自己的项目。"
+  },
+  {
+   "t": "Small Business Program",
+   "full": "App Store Small Business Program",
+   "zh": "小企业计划",
+   "say": "Small Business Program（按英文读）",
+   "plain": "白话：苹果的优惠计划：符合收入条件的开发者，抽成从 30% 降到 15%，以官方为准。"
+  },
+  {
+   "t": "Stripe",
+   "full": "Stripe",
+   "zh": "一家支付处理商",
+   "say": "Stripe（斯揣普）",
+   "plain": "白话：最常用的在线收款服务，你是卖家，税务要自己负责。"
+  },
+  {
+   "t": "ToS",
+   "full": "Terms of Service",
+   "zh": "服务条款",
+   "say": "T-O-S 或 terms of service",
+   "plain": "白话：你和用户之间的使用协议：能做什么、不能做什么、退款怎么处理。"
+  },
+  {
+   "t": "UTM",
+   "full": "Urchin Tracking Module",
+   "zh": "链接追踪参数",
+   "say": "U-T-M（逐个字母读）",
+   "plain": "白话：加在链接后面的标记（如 utm_source=reddit），用来知道用户从哪个渠道来。"
+  },
+  {
+   "t": "V2EX",
+   "full": "V2EX",
+   "zh": "中文程序员社区",
+   "say": "V-2-E-X（读 V two E X）",
+   "plain": "白话：以程序员和设计师为主的中文社区，有「创造者」节点可展示作品。"
+  },
+  {
+   "t": "VAT",
+   "full": "Value Added Tax",
+   "zh": "增值税",
+   "say": "V-A-T 或「vat」",
+   "plain": "白话：欧洲等地对商品和数字服务征收的税，通常按买家所在国计算。"
+  },
+  {
+   "t": "activation",
+   "full": "activation",
+   "zh": "激活",
+   "say": "activation（按英文读）",
+   "plain": "白话：新用户完成了关键动作（如第一次成功发出一条帖子），算被激活。"
+  },
+  {
+   "t": "aha moment",
+   "full": "aha moment",
+   "zh": "顿悟时刻",
+   "say": "啊哈 moment",
+   "plain": "白话：用户第一次真正感受到产品价值的那一刻。"
+  },
+  {
+   "t": "anchoring",
+   "full": "price anchoring",
+   "zh": "价格锚定",
+   "say": "anchoring（按英文读）",
+   "plain": "白话：先让人看到一个高价，之后的价格显得更便宜，比如用高档做参照。"
+  },
+  {
+   "t": "astroturfing",
+   "full": "astroturfing",
+   "zh": "假草根营销",
+   "say": "阿斯特罗-特夫-ing",
+   "plain": "白话：假装自己是普通路人在推荐产品，其实是作者或雇人。被发现后信誉全无。"
+  },
+  {
+   "t": "backlink",
+   "full": "backlink",
+   "zh": "外链 / 反向链接",
+   "say": "backlink（按英文读）",
+   "plain": "白话：别的网站指向你的链接，搜索引擎把它当作信任票。"
+  },
+  {
+   "t": "ban evasion",
+   "full": "ban evasion",
+   "zh": "规避封禁",
+   "say": "ban evasion（按英文读）",
+   "plain": "白话：被封后换小号回来继续发。Reddit 视为严重违规，会连主号一起处理。"
+  },
+  {
+   "t": "build in public",
+   "full": "build in public",
+   "zh": "公开构建",
+   "say": "build in public（按英文读）",
+   "plain": "白话：公开分享自己做产品的过程、数据和教训，边做边积累受众。"
+  },
+  {
+   "t": "chargeback",
+   "full": "chargeback",
+   "zh": "拒付 / 退单",
+   "say": "chargeback（按英文读）",
+   "plain": "白话：用户直接向银行申诉要钱，银行会把钱退给用户并向你收费，拒付率高会被封账号。"
+  },
+  {
+   "t": "churn",
+   "full": "churn",
+   "zh": "流失",
+   "say": "churn（按英文读）",
+   "plain": "白话：用户停止使用或取消订阅的比例。"
+  },
+  {
+   "t": "cohort",
+   "full": "cohort",
+   "zh": "同期群",
+   "say": "cohort（按英文读）",
+   "plain": "白话：同一时间段加入的一批用户，用来比较留存。"
+  },
+  {
+   "t": "conversion rate",
+   "full": "conversion rate",
+   "zh": "转化率",
+   "say": "conversion rate（按英文读）",
+   "plain": "白话：做了目标动作的人占总访问量的比例，如 100 人访问 5 人留邮箱就是 5%。"
+  },
+  {
+   "t": "crosspost",
+   "full": "crosspost",
+   "zh": "交叉发帖",
+   "say": "crosspost（按英文读）",
+   "plain": "白话：把一个帖子分享到另一个 subreddit。大量同时 crosspost 容易被当成垃圾。"
+  },
+  {
+   "t": "demo",
+   "full": "demo",
+   "zh": "演示",
+   "say": "demo（按英文读）",
+   "plain": "白话：给人看产品怎么用的短演示或试用版。"
+  },
+  {
+   "t": "dev tool",
+   "full": "developer tool",
+   "zh": "开发者工具",
+   "say": "dev tool（按英文读）",
+   "plain": "白话：给程序员用的工具：库、API、命令行、插件。"
+  },
+  {
+   "t": "directory",
+   "full": "directory",
+   "zh": "目录站",
+   "say": "directory（按英文读）",
+   "plain": "白话：收录软件或网站的分类站点，提交后可以带来少量访问和外链。"
+  },
+  {
+   "t": "fake door test",
+   "full": "fake door test",
+   "zh": "假门测试",
+   "say": "fake door test（按英文读）",
+   "plain": "白话：产品还没做，先放一个按钮，看有多少人点，来测需求。"
+  },
+  {
+   "t": "flagging",
+   "full": "flagging",
+   "zh": "举报 / 标记",
+   "say": "flagging（按英文读）",
+   "plain": "白话：在 HN 上用户标记不合适的帖子，被多人 flag 会被压下去。"
+  },
+  {
+   "t": "flair",
+   "full": "flair",
+   "zh": "帖子标签",
+   "say": "flair（按英文读）",
+   "plain": "白话：Reddit 里贴在标题旁的分类标签，很多版强制必选。"
+  },
+  {
+   "t": "free trial",
+   "full": "free trial",
+   "zh": "免费试用",
+   "say": "free trial（按英文读）",
+   "plain": "白话：限时全功能免费用，到期要付费才能继续。"
+  },
+  {
+   "t": "freemium",
+   "full": "freemium",
+   "zh": "免费增值",
+   "say": "free-mium",
+   "plain": "白话：基础功能永久免费，高级功能付费。"
+  },
+  {
+   "t": "hook",
+   "full": "hook",
+   "zh": "钩子",
+   "say": "hook（按英文读）",
+   "plain": "白话：开头那一句，用来让人愿意继续看。"
+  },
+  {
+   "t": "hunter",
+   "full": "hunter",
+   "zh": "猎人（提交者）",
+   "say": "hunter（按英文读）",
+   "plain": "白话：Product Hunt 上帮别人提交产品的人。现在做者可以自己提交。"
+  },
+  {
+   "t": "karma",
+   "full": "karma",
+   "zh": "卡玛 / 声望分",
+   "say": "卡尔玛",
+   "plain": "白话：Reddit 里别人给你的赞同积分，分帖子和评论两种。"
+  },
+  {
+   "t": "landing page",
+   "full": "landing page",
+   "zh": "落地页",
+   "say": "landing page（按英文读）",
+   "plain": "白话：用户点广告或链接后落到的第一个页面，目标是让人行动。"
+  },
+  {
+   "t": "link bait",
+   "full": "link bait",
+   "zh": "外链诱饵",
+   "say": "link bait（按英文读）",
+   "plain": "白话：因为太有用而被别人自然引用的内容或小工具。"
+  },
+  {
+   "t": "long-tail keyword",
+   "full": "long-tail keyword",
+   "zh": "长尾关键词",
+   "say": "long-tail keyword（按英文读）",
+   "plain": "白话：搜索量小但意图很具体的长词组，新站最容易排上去。"
+  },
+  {
+   "t": "maker",
+   "full": "maker",
+   "zh": "做者",
+   "say": "maker（按英文读）",
+   "plain": "白话：在 Product Hunt 上指做出产品的人。"
+  },
+  {
+   "t": "metadata keyword field",
+   "full": "keyword field",
+   "zh": "关键词字段",
+   "say": "metadata keyword field（按英文读）",
+   "plain": "白话：App Store Connect 里 100 字符的隐藏关键词栏，只有你看得到。"
+  },
+  {
+   "t": "moderator",
+   "full": "moderator",
+   "zh": "版主",
+   "say": "moderator（按英文读）",
+   "plain": "白话：志愿管理 subreddit 的人，决定规则和删帖。"
+  },
+  {
+   "t": "modmail",
+   "full": "modmail",
+   "zh": "版主信箱",
+   "say": "mod-mail",
+   "plain": "白话：给某个 subreddit 版主团队发消息的官方渠道。"
+  },
+  {
+   "t": "nofollow",
+   "full": "nofollow",
+   "zh": "不传权重链接",
+   "say": "no-follow",
+   "plain": "白话：带这个标记的链接，告诉搜索引擎不要把它当作投票，论坛和评论里的链接常是它。"
+  },
+  {
+   "t": "onboarding",
+   "full": "onboarding",
+   "zh": "新手引导",
+   "say": "onboarding（按英文读）",
+   "plain": "白话：新用户从注册到第一次获得价值的引导流程。"
+  },
+  {
+   "t": "paywall",
+   "full": "paywall",
+   "zh": "付费墙",
+   "say": "paywall（按英文读）",
+   "plain": "白话：要付费才能继续使用的那一道关卡。"
+  },
+  {
+   "t": "privacy policy",
+   "full": "privacy policy",
+   "zh": "隐私政策",
+   "say": "privacy policy（按英文读）",
+   "plain": "白话：告诉用户你收集什么数据、为什么、怎么处理的公开文件。"
+  },
+  {
+   "t": "programmatic SEO",
+   "full": "programmatic SEO",
+   "zh": "程序化 SEO",
+   "say": "programmatic S-E-O",
+   "plain": "白话：用一个页面模板加大量数据，批量生成有价值的页面。"
+  },
+  {
+   "t": "reddiquette",
+   "full": "reddiquette",
+   "zh": "Reddit 礼仪指南",
+   "say": "reddiquette（red-i-quette）",
+   "plain": "白话：Reddit 官方的社区行为指南，9:1 自推比例就来源于这里。"
+  },
+  {
+   "t": "retention",
+   "full": "retention",
+   "zh": "留存",
+   "say": "retention（按英文读）",
+   "plain": "白话：用户在注册后第 1、7、30 天还在使用的比例。"
+  },
+  {
+   "t": "screenshots",
+   "full": "screenshots",
+   "zh": "商店截图",
+   "say": "screenshots（按英文读）",
+   "plain": "白话：App Store 或 Google Play 页面上展示产品的图片，对下载转化很关键。"
+  },
+  {
+   "t": "search intent",
+   "full": "search intent",
+   "zh": "搜索意图",
+   "say": "search intent（按英文读）",
+   "plain": "白话：一个人搜这个词时真正想要什么：学知识、买东西、还是找某个网站。"
+  },
+  {
+   "t": "self-promotion",
+   "full": "self-promotion",
+   "zh": "自我推广",
+   "say": "self-promotion（按英文读）",
+   "plain": "白话：发和自己产品相关的内容。很多版对它有限制。"
+  },
+  {
+   "t": "shadowban",
+   "full": "shadowban",
+   "zh": "影子封禁",
+   "say": "shadowban（按英文读）",
+   "plain": "白话：账号被限制，你自己看一切正常，别人看不到你的内容。"
+  },
+  {
+   "t": "subreddit",
+   "full": "subreddit",
+   "zh": "Reddit 版块",
+   "say": "sub-reddit",
+   "plain": "白话：Reddit 的子社区，写作 r/名字，每个有自己的规则。"
+  },
+  {
+   "t": "vote manipulation",
+   "full": "vote manipulation",
+   "zh": "操纵投票",
+   "say": "vote manipulation（按英文读）",
+   "plain": "白话：用小号、互赞群、买赞等手段刷票，违反 Reddit 内容政策，会被封。"
+  },
+  {
+   "t": "waitlist",
+   "full": "waitlist",
+   "zh": "候补名单",
+   "say": "wait-list",
+   "plain": "白话：产品上线前收集邮箱，上线后通知，用来验证需求和积累首批用户。"
+  },
+  {
+   "t": "即刻",
+   "full": "即刻",
+   "zh": "中文兴趣社区",
+   "say": "jí kè",
+   "plain": "白话：年轻互联网从业者聚集的圈子型社区，有独立开发者圈子。"
+  },
+  {
+   "t": "小红书",
+   "full": "小红书（RED）",
+   "zh": "中文图文种草平台",
+   "say": "xiǎo hóng shū",
+   "plain": "白话：以图文笔记和短视频为主的生活方式社区，适合消费产品。"
+  },
+  {
+   "t": "少数派",
+   "full": "少数派",
+   "zh": "效率工具媒体社区",
+   "say": "shǎo shù pài",
+   "plain": "白话：以效率工具和数码为主的中文社区，长文为主，编辑审核。"
+  },
+  {
+   "t": "掘金",
+   "full": "掘金",
+   "zh": "中文开发者社区",
+   "say": "jué jīn",
+   "plain": "白话：面向程序员的中文技术社区，技术文章最受欢迎。"
+  },
+  {
+   "t": "Stripe Payment Link",
+   "full": "Stripe Payment Link",
+   "zh": "Stripe 付款链接",
+   "say": "Stripe 配一下 Payment Link",
+   "plain": "白话：在 Stripe 后台生成的一个收款网址，不用写代码就能收订金或卖商品。"
+  },
+  {
+   "t": "removal reason",
+   "full": "Removal Reason",
+   "zh": "版主删除理由",
+   "say": "re-MOO-vul REE-zun",
+   "plain": "白话：版主删掉你帖子时给出的原因（通常是违反了哪一条版规），看它就知道怎么改。"
+  },
+  {
+   "t": "tagline",
+   "full": "Tagline",
+   "zh": "产品标语",
+   "say": "TAG-line",
+   "plain": "白话：产品名旁边的一句话，要说出收益而不是类别，Product Hunt 限制约 60 字符。"
+  },
+  {
+   "t": "Maker comment",
+   "full": "Maker Comment",
+   "zh": "作者首条评论",
+   "say": "MAY-ker KOM-ent",
+   "plain": "白话：在 Product Hunt 发布后，作者在帖子下写的第一条评论，讲为什么做、想听什么反馈。"
+  },
+  {
+   "t": "thread",
+   "full": "Thread",
+   "zh": "推文串",
+   "say": "thred",
+   "plain": "白话：X 上把多条推文连成一串的发法，适合讲过程和教训。"
+  },
+  {
+   "t": "engagement rate",
+   "full": "Engagement Rate",
+   "zh": "互动率",
+   "say": "en-GAYJ-ment rayt",
+   "plain": "白话：看到内容的人里有多少点赞、回复、转发，用来判断内容是否被喜欢。"
+  },
+  {
+   "t": "Google Search Console",
+   "full": "Google Search Console",
+   "zh": "谷歌搜索控制台",
+   "say": "GOO-gul surch KON-sole",
+   "plain": "白话：Google 提供的免费工具，能看到哪些搜索词让你的页面出现、被点击多少次、哪些页面没被收录。"
+  },
+  {
+   "t": "title tag",
+   "full": "Title Tag",
+   "zh": "标题标签",
+   "say": "TIE-tul tag",
+   "plain": "白话：网页 HTML 里的 <title>，是搜索结果里那行蓝色大标题，建议含关键词且 60 字符内。"
+  },
+  {
+   "t": "sitemap",
+   "full": "Sitemap",
+   "zh": "站点地图",
+   "say": "SITE-map",
+   "plain": "白话：一个列出你网站所有页面网址的文件（通常 sitemap.xml），提交给搜索引擎帮它发现页面。"
+  },
+  {
+   "t": "anchor text",
+   "full": "Anchor Text",
+   "zh": "锚文本",
+   "say": "ANG-ker tekst",
+   "plain": "白话：链接上能看到的那几个字。自然分布（品牌名、网址、描述）比全是同一个关键词更安全。"
+  },
+  {
+   "t": "guest post",
+   "full": "Guest Post",
+   "zh": "客座文章",
+   "say": "gest pohst",
+   "plain": "白话：你给别人的网站写一篇文章，署名并带回链，要披露自己与产品的关系。"
+  },
+  {
+   "t": "Product Page Optimization",
+   "full": "Product Page Optimization",
+   "zh": "产品页优化（App Store 的 A/B 测试）",
+   "say": "PRO-dukt payj op-ti-mi-ZAY-shun",
+   "plain": "白话：App Store Connect 里的功能，可以同时测几个不同的图标/截图/预览视频，看哪个转化更高。"
+  },
+  {
+   "t": "Store Listing Experiments",
+   "full": "Store Listing Experiments",
+   "zh": "商店详情页实验",
+   "say": "stor LIS-ting ek-SPEER-i-ments",
+   "plain": "白话：Google Play Console 里的 A/B 测试功能，测不同图标、截图、短说明的下载转化。"
+  },
+  {
+   "t": "retention curve",
+   "full": "Retention Curve",
+   "zh": "留存曲线",
+   "say": "ree-TEN-shun kurv",
+   "plain": "白话：画出同一批用户第 1、7、30 天还剩多少人，曲线最终变平才说明有人长期在用。"
+  },
+  {
+   "t": "grandfathering",
+   "full": "Grandfathering",
+   "zh": "老用户保留旧价",
+   "say": "GRAND-fah-ther-ing",
+   "plain": "白话：涨价时新用户按新价格，老用户在一段时间内继续按原价，减少流失和投诉。"
+  },
+  {
+   "t": "ARPU",
+   "full": "Average Revenue Per User",
+   "zh": "每用户平均收入",
+   "say": "A-R-P-U（逐个字母读）",
+   "plain": "白话：总收入除以用户数，用来比较不同渠道、不同价格档位的收入质量。"
+  },
+  {
+   "t": "empty state",
+   "full": "Empty State",
+   "zh": "空状态",
+   "say": "EMP-tee stayt",
+   "plain": "白话：用户刚注册、里面还没有任何内容时看到的那个页面，用示例或引导避免一片空白。"
+  },
+  {
+   "t": "funnel",
+   "full": "Funnel",
+   "zh": "漏斗",
+   "say": "FUN-ul",
+   "plain": "白话：把用户从注册到付费的每一步人数列出来，找出掉人最多的那一步先改。"
+  },
+  {
+   "t": "statement descriptor",
+   "full": "Statement Descriptor",
+   "zh": "账单描述",
+   "say": "STAYT-ment dis-KRIP-ter",
+   "plain": "白话：用户银行卡账单上显示的商家名称，写清楚产品名能减少看不懂而发起的拒付。"
+  }
+ ]
+}

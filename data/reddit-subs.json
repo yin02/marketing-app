@@ -1,0 +1,817 @@
+[
+ {
+  "name": "SideProject",
+  "fit": [
+   "saas",
+   "devtool",
+   "consumer",
+   "edu",
+   "creator",
+   "general"
+  ],
+  "size": "大",
+  "promo": "宽松",
+  "rule": "专门展示自己做的项目，可以直接发",
+  "fmt": "截图/GIF + 做了什么 + 技术栈 + 求反馈",
+  "gap": 7,
+  "note": "标题写清楚解决什么问题，别只丢链接"
+ },
+ {
+  "name": "indiehackers",
+  "fit": [
+   "saas",
+   "devtool",
+   "consumer",
+   "general"
+  ],
+  "size": "中",
+  "promo": "宽松",
+  "rule": "鼓励分享自己的产品和数据，可以直接发",
+  "fmt": "里程碑复盘：数字 + 做对/做错了什么",
+  "gap": 7,
+  "note": "带真实收入或用户数的帖子更容易被顶"
+ },
+ {
+  "name": "SaaS",
+  "fit": [
+   "saas",
+   "devtool",
+   "general"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "可以分享自己的 SaaS，但纯广告会被删",
+  "fmt": "经验帖 + 末尾轻带产品",
+  "gap": 14,
+  "note": "纯发链接会被 mod 删"
+ },
+ {
+  "name": "microsaas",
+  "fit": [
+   "saas",
+   "devtool",
+   "general"
+  ],
+  "size": "小",
+  "promo": "宽松",
+  "rule": "小而美的 SaaS 创始人社区，可展示自己的产品",
+  "fmt": "产品展示 + 定价 + 求反馈",
+  "gap": 7,
+  "note": ""
+ },
+ {
+  "name": "startups",
+  "fit": [
+   "saas",
+   "consumer",
+   "general"
+  ],
+  "size": "大",
+  "promo": "严格",
+  "rule": "自推只能在每周固定的主题帖里，平时发帖要有价值",
+  "fmt": "经验/提问帖，自推放固定帖",
+  "gap": 30,
+  "note": "大版，发帖前必读侧栏的每周主题帖安排"
+ },
+ {
+  "name": "Entrepreneur",
+  "fit": [
+   "saas",
+   "consumer",
+   "ecom",
+   "apparel",
+   "general"
+  ],
+  "size": "大",
+  "promo": "严格",
+  "rule": "禁止直接推广，只能发经验、提问、故事",
+  "fmt": "故事/教训帖，不放链接",
+  "gap": 30,
+  "note": "最好账号有 karma 再发；评论区答疑比发帖有效"
+ },
+ {
+  "name": "smallbusiness",
+  "fit": [
+   "ecom",
+   "apparel",
+   "general"
+  ],
+  "size": "大",
+  "promo": "严格",
+  "rule": "面向小企业主，自推限制很严，只能答疑和讨论",
+  "fmt": "提问或经验分享",
+  "gap": 30,
+  "note": "对服装厂找客户的经验分享比较适合"
+ },
+ {
+  "name": "EntrepreneurRideAlong",
+  "fit": [
+   "saas",
+   "consumer",
+   "general"
+  ],
+  "size": "中",
+  "promo": "宽松",
+  "rule": "记录创业过程的版，适合 build-in-public 式更新",
+  "fmt": "周更日志：做了什么 + 数据 + 下一步",
+  "gap": 7,
+  "note": ""
+ },
+ {
+  "name": "alphaandbetausers",
+  "fit": [
+   "saas",
+   "devtool",
+   "consumer",
+   "edu",
+   "creator"
+  ],
+  "size": "中",
+  "promo": "宽松",
+  "rule": "专门找早期测试用户，可以直接发",
+  "fmt": "一句话产品 + 测试入口 + 想要什么反馈",
+  "gap": 7,
+  "note": "按版规的格式写标题"
+ },
+ {
+  "name": "roastmystartup",
+  "fit": [
+   "saas",
+   "consumer",
+   "general"
+  ],
+  "size": "小",
+  "promo": "宽松",
+  "rule": "让大家吐槽你的创业想法/落地页，可直接发",
+  "fmt": "落地页链接 + 目标用户 + 想被吐槽什么",
+  "gap": 7,
+  "note": "心态要稳，别和评论吵"
+ },
+ {
+  "name": "IMadeThis",
+  "fit": [
+   "saas",
+   "devtool",
+   "consumer",
+   "creator",
+   "general"
+  ],
+  "size": "小",
+  "promo": "宽松",
+  "rule": "展示自己做的东西，可以直接发",
+  "fmt": "作品图 + 一句话说明",
+  "gap": 7,
+  "note": ""
+ },
+ {
+  "name": "InternetIsBeautiful",
+  "fit": [
+   "consumer",
+   "edu",
+   "creator",
+   "general"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "分享有趣、好用的网站，只收对用户免费且有意思的站",
+  "fmt": "网站名 + 一句话说明为什么好玩",
+  "gap": 14,
+  "note": "不接受付费墙、纯营销站，容易被删"
+ },
+ {
+  "name": "GrowthHacking",
+  "fit": [
+   "saas",
+   "consumer",
+   "creator",
+   "general"
+  ],
+  "size": "中",
+  "promo": "有限",
+  "rule": "增长策略讨论，案例分享可以，赤裸广告不行",
+  "fmt": "增长实验复盘（做法 + 结果）",
+  "gap": 14,
+  "note": ""
+ },
+ {
+  "name": "startup_ideas",
+  "fit": [
+   "saas",
+   "consumer",
+   "general"
+  ],
+  "size": "中",
+  "promo": "宽松",
+  "rule": "讨论和验证想法，可以发自己的想法求验证",
+  "fmt": "问题假设 + 目标用户 + 问大家是否会用",
+  "gap": 7,
+  "note": ""
+ },
+ {
+  "name": "juststart",
+  "fit": [
+   "saas",
+   "creator",
+   "general"
+  ],
+  "size": "中",
+  "promo": "有限",
+  "rule": "做小网站和 SEO 的版，经验帖欢迎，推广需克制",
+  "fmt": "网站/内容实验复盘",
+  "gap": 14,
+  "note": ""
+ },
+ {
+  "name": "webdev",
+  "fit": [
+   "devtool",
+   "saas",
+   "consumer"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "只有周六的展示帖（Showoff Saturday）可以放自己的项目",
+  "fmt": "Showoff Saturday 帖里发 + 技术细节",
+  "gap": 14,
+  "note": "平时发推广会被删"
+ },
+ {
+  "name": "programming",
+  "fit": [
+   "devtool"
+  ],
+  "size": "大",
+  "promo": "严格",
+  "rule": "禁止自推式发帖，只收技术文章和讨论",
+  "fmt": "技术深度文章，不带营销",
+  "gap": 30,
+  "note": "不适合推产品，别在这里发"
+ },
+ {
+  "name": "selfhosted",
+  "fit": [
+   "devtool",
+   "saas",
+   "consumer"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "可以分享自托管项目，但需符合版规格式（如开源、说明 AI 使用情况）",
+  "fmt": "开源项目介绍 + 部署方式 + 截图",
+  "gap": 14,
+  "note": "不开源/纯 SaaS 的东西容易被删，以侧栏为准"
+ },
+ {
+  "name": "opensource",
+  "fit": [
+   "devtool"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "可以展示开源项目，需有实质内容",
+  "fmt": "项目介绍 + 解决什么 + 求贡献者",
+  "gap": 14,
+  "note": ""
+ },
+ {
+  "name": "learnprogramming",
+  "fit": [
+   "devtool",
+   "edu"
+  ],
+  "size": "大",
+  "promo": "严格",
+  "rule": "新手问答版，禁止推广",
+  "fmt": "只答疑，不发自己的东西",
+  "gap": 30,
+  "note": "评论区回答新手问题可以积累信誉"
+ },
+ {
+  "name": "coolgithubprojects",
+  "fit": [
+   "devtool"
+  ],
+  "size": "中",
+  "promo": "宽松",
+  "rule": "专门分享 GitHub 项目，可直接发",
+  "fmt": "仓库链接 + 一句话 + 截图/GIF",
+  "gap": 7,
+  "note": "README 要做好再发"
+ },
+ {
+  "name": "reactjs",
+  "fit": [
+   "devtool"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "React 相关项目可在指定展示帖里发",
+  "fmt": "展示帖里发 + 技术细节",
+  "gap": 14,
+  "note": ""
+ },
+ {
+  "name": "Python",
+  "fit": [
+   "devtool"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "项目展示有固定帖或要求有技术内容，直接推广会被删",
+  "fmt": "技术角度的项目介绍",
+  "gap": 14,
+  "note": "以侧栏为准的地方很多"
+ },
+ {
+  "name": "iOSProgramming",
+  "fit": [
+   "devtool",
+   "consumer"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "可发自己的 App 开发过程，推广需在指定帖",
+  "fmt": "开发经验 + 截图",
+  "gap": 14,
+  "note": "上架推广帖有专门的限制"
+ },
+ {
+  "name": "androiddev",
+  "fit": [
+   "devtool",
+   "consumer"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "开发者版，发自己的 App 要有技术内容",
+  "fmt": "开发心得 + 小截图",
+  "gap": 14,
+  "note": ""
+ },
+ {
+  "name": "macapps",
+  "fit": [
+   "consumer",
+   "devtool",
+   "creator"
+  ],
+  "size": "中",
+  "promo": "宽松",
+  "rule": "鼓励开发者展示 Mac 应用，需按版规带 flair 和说明",
+  "fmt": "截图 + 功能 + 价格 + 限免码",
+  "gap": 7,
+  "note": "说明价格和试用，写清楚免费部分"
+ },
+ {
+  "name": "iosapps",
+  "fit": [
+   "consumer",
+   "creator",
+   "edu"
+  ],
+  "size": "中",
+  "promo": "有限",
+  "rule": "可分享自己的 iOS App，需按版规披露开发者身份",
+  "fmt": "截图 + 一句话 + 说明你是开发者",
+  "gap": 14,
+  "note": ""
+ },
+ {
+  "name": "androidapps",
+  "fit": [
+   "consumer",
+   "creator",
+   "edu"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "分享新 App 需按版规，不能刷屏",
+  "fmt": "截图 + 功能 + Play 链接",
+  "gap": 14,
+  "note": ""
+ },
+ {
+  "name": "chrome_extensions",
+  "fit": [
+   "devtool",
+   "consumer",
+   "creator"
+  ],
+  "size": "小",
+  "promo": "宽松",
+  "rule": "浏览器扩展开发者与用户的小版，可展示自己的扩展",
+  "fmt": "截图 + 解决什么 + 链接",
+  "gap": 7,
+  "note": ""
+ },
+ {
+  "name": "ChatGPTCoding",
+  "fit": [
+   "devtool",
+   "saas"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "AI 辅助编程版，可以展示用 AI 做的项目，有版规要求",
+  "fmt": "做了什么 + 怎么用 AI 做的 + 提示词经验",
+  "gap": 14,
+  "note": ""
+ },
+ {
+  "name": "socialmedia",
+  "fit": [
+   "creator",
+   "saas",
+   "consumer"
+  ],
+  "size": "大",
+  "promo": "严格",
+  "rule": "社媒从业者讨论版，禁止自推",
+  "fmt": "提问/经验讨论",
+  "gap": 30,
+  "note": "可以在评论区给建议，慢慢建立信誉"
+ },
+ {
+  "name": "NewTubers",
+  "fit": [
+   "creator",
+   "consumer"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "新手 YouTuber 版，反馈帖要先给别人反馈，自推限制多",
+  "fmt": "Feedback 帖，先评论别人",
+  "gap": 14,
+  "note": "按版规的反馈互换规则"
+ },
+ {
+  "name": "Instagram",
+  "fit": [
+   "creator",
+   "apparel",
+   "consumer"
+  ],
+  "size": "大",
+  "promo": "严格",
+  "rule": "以 Instagram 使用问题为主，禁止推广",
+  "fmt": "只答疑",
+  "gap": 30,
+  "note": "对服装工厂做 IG 内容的经验可作评论"
+ },
+ {
+  "name": "TikTokHelp",
+  "fit": [
+   "creator",
+   "consumer"
+  ],
+  "size": "中",
+  "promo": "严格",
+  "rule": "TikTok 使用问题求助，不是推广版",
+  "fmt": "提问/回答",
+  "gap": 30,
+  "note": "不要发推广"
+ },
+ {
+  "name": "content_marketing",
+  "fit": [
+   "creator",
+   "saas",
+   "ecom"
+  ],
+  "size": "中",
+  "promo": "有限",
+  "rule": "内容营销讨论，案例分享可以，直接发链接不行",
+  "fmt": "案例复盘 + 数据",
+  "gap": 14,
+  "note": ""
+ },
+ {
+  "name": "marketing",
+  "fit": [
+   "creator",
+   "saas",
+   "ecom",
+   "apparel",
+   "general"
+  ],
+  "size": "大",
+  "promo": "严格",
+  "rule": "营销讨论大版，自推严格受限",
+  "fmt": "提问/经验帖，不带链接",
+  "gap": 30,
+  "note": ""
+ },
+ {
+  "name": "SEO",
+  "fit": [
+   "saas",
+   "creator",
+   "ecom",
+   "general"
+  ],
+  "size": "大",
+  "promo": "严格",
+  "rule": "SEO 讨论，禁止自推和链接推广",
+  "fmt": "技术问题 + 实验数据，不带链接",
+  "gap": 30,
+  "note": ""
+ },
+ {
+  "name": "bigseo",
+  "fit": [
+   "saas",
+   "creator",
+   "ecom"
+  ],
+  "size": "中",
+  "promo": "严格",
+  "rule": "专业 SEO 版，要求高质量讨论，禁推广",
+  "fmt": "深度问题或实验分享",
+  "gap": 30,
+  "note": ""
+ },
+ {
+  "name": "digital_marketing",
+  "fit": [
+   "saas",
+   "creator",
+   "ecom",
+   "general"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "数字营销讨论，推广帖受限",
+  "fmt": "案例/提问",
+  "gap": 14,
+  "note": ""
+ },
+ {
+  "name": "PPC",
+  "fit": [
+   "saas",
+   "ecom"
+  ],
+  "size": "中",
+  "promo": "严格",
+  "rule": "付费广告从业者版，自推受限",
+  "fmt": "投放问题 + 数据",
+  "gap": 30,
+  "note": ""
+ },
+ {
+  "name": "EmailMarketing",
+  "fit": [
+   "saas",
+   "ecom",
+   "apparel"
+  ],
+  "size": "中",
+  "promo": "严格",
+  "rule": "邮件营销版，不能直接推广",
+  "fmt": "问答/经验",
+  "gap": 30,
+  "note": "对服装开发信的送达率问题可以问"
+ },
+ {
+  "name": "coldemail",
+  "fit": [
+   "saas",
+   "apparel",
+   "general"
+  ],
+  "size": "小",
+  "promo": "有限",
+  "rule": "讲冷邮件的版，经验可分享，广告不行",
+  "fmt": "冷邮件实验 + 回复率数据",
+  "gap": 14,
+  "note": "对服装厂发开发信特别相关"
+ },
+ {
+  "name": "languagelearning",
+  "fit": [
+   "edu",
+   "consumer"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "语言学习者社区，产品推广需遵守自推规则，通常有固定的比例限制",
+  "fmt": "学习方法分享，附带说明自己做的工具",
+  "gap": 14,
+  "note": "自己做的学习 App 要诚实说明身份，以侧栏为准"
+ },
+ {
+  "name": "LearnJapanese",
+  "fit": [
+   "edu",
+   "consumer"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "日语学习版，可以按规则分享学习资源，禁止纯推广",
+  "fmt": "资源/方法分享 + 说明是自己做的",
+  "gap": 14,
+  "note": "有 Weekly 资源帖，优先走固定帖"
+ },
+ {
+  "name": "Anki",
+  "fit": [
+   "edu",
+   "devtool",
+   "consumer"
+  ],
+  "size": "中",
+  "promo": "有限",
+  "rule": "Anki 社区，可分享自制卡组与插件",
+  "fmt": "卡组/插件介绍 + 截图",
+  "gap": 14,
+  "note": ""
+ },
+ {
+  "name": "leetcode",
+  "fit": [
+   "edu",
+   "devtool"
+  ],
+  "size": "大",
+  "promo": "严格",
+  "rule": "刷题讨论版，自推基本不允许",
+  "fmt": "解题思路讨论",
+  "gap": 30,
+  "note": ""
+ },
+ {
+  "name": "cscareerquestions",
+  "fit": [
+   "edu",
+   "devtool"
+  ],
+  "size": "大",
+  "promo": "严格",
+  "rule": "职业问答版，禁止推广",
+  "fmt": "只提问或回答",
+  "gap": 30,
+  "note": ""
+ },
+ {
+  "name": "ecommerce",
+  "fit": [
+   "ecom",
+   "apparel",
+   "saas"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "电商讨论版，自推有限，服务商推广受限",
+  "fmt": "经验/提问帖",
+  "gap": 14,
+  "note": "发推广会被当成服务商广告"
+ },
+ {
+  "name": "shopify",
+  "fit": [
+   "ecom",
+   "apparel",
+   "saas"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "Shopify 店主和开发者社区，应用推广需在指定帖或遵守版规",
+  "fmt": "店铺复盘/问答",
+  "gap": 14,
+  "note": "以侧栏为准，有时有固定推广帖"
+ },
+ {
+  "name": "FulfillmentByAmazon",
+  "fit": [
+   "ecom",
+   "apparel"
+  ],
+  "size": "大",
+  "promo": "严格",
+  "rule": "亚马逊卖家社区，禁止推广服务",
+  "fmt": "问答",
+  "gap": 30,
+  "note": "发服务推广会被封"
+ },
+ {
+  "name": "dropship",
+  "fit": [
+   "ecom",
+   "apparel"
+  ],
+  "size": "大",
+  "promo": "有限",
+  "rule": "代发货讨论，禁止拉人头式推广",
+  "fmt": "问答 + 经验",
+  "gap": 14,
+  "note": ""
+ },
+ {
+  "name": "Etsy",
+  "fit": [
+   "ecom",
+   "apparel",
+   "creator"
+  ],
+  "size": "大",
+  "promo": "严格",
+  "rule": "Etsy 卖家买家版，自推有严格限制",
+  "fmt": "问答",
+  "gap": 30,
+  "note": "店铺评论和推广放固定帖"
+ },
+ {
+  "name": "PrintOnDemand",
+  "fit": [
+   "ecom",
+   "apparel",
+   "creator"
+  ],
+  "size": "中",
+  "promo": "有限",
+  "rule": "POD 卖家版，经验讨论为主，服务推广受限",
+  "fmt": "POD 经验/问题",
+  "gap": 14,
+  "note": "服装工厂可以在回答里提供 OEM 视角"
+ },
+ {
+  "name": "streetwearstartup",
+  "fit": [
+   "apparel",
+   "ecom",
+   "creator"
+  ],
+  "size": "中",
+  "promo": "宽松",
+  "rule": "街头服饰创业者的版，展示品牌和求反馈比较常见",
+  "fmt": "新品图 + 品牌故事 + 求反馈",
+  "gap": 7,
+  "note": "这里的人就是你的潜在客户，多互动"
+ },
+ {
+  "name": "fashiondesign",
+  "fit": [
+   "apparel",
+   "creator"
+  ],
+  "size": "中",
+  "promo": "有限",
+  "rule": "设计学生和从业者版，作品展示可以，广告受限",
+  "fmt": "设计稿/作品 + 说明",
+  "gap": 14,
+  "note": "适合展示打样过程"
+ },
+ {
+  "name": "sewing",
+  "fit": [
+   "apparel",
+   "creator"
+  ],
+  "size": "大",
+  "promo": "严格",
+  "rule": "缝纫爱好者版，不是商业版，禁止推广",
+  "fmt": "作品/问答",
+  "gap": 30,
+  "note": "只看不推，适合做内容灵感"
+ },
+ {
+  "name": "malefashionadvice",
+  "fit": [
+   "apparel",
+   "consumer"
+  ],
+  "size": "大",
+  "promo": "严格",
+  "rule": "男装穿搭大版，禁止推广",
+  "fmt": "只做穿搭讨论",
+  "gap": 30,
+  "note": "不要推品牌"
+ },
+ {
+  "name": "femalefashionadvice",
+  "fit": [
+   "apparel",
+   "consumer"
+  ],
+  "size": "大",
+  "promo": "严格",
+  "rule": "女装穿搭大版，禁止推广",
+  "fmt": "只做穿搭讨论",
+  "gap": 30,
+  "note": "不要推品牌"
+ },
+ {
+  "name": "manufacturing",
+  "fit": [
+   "apparel",
+   "ecom",
+   "general"
+  ],
+  "size": "中",
+  "promo": "严格",
+  "rule": "制造业从业者版，不适合推广",
+  "fmt": "行业讨论/问答",
+  "gap": 30,
+  "note": "了解欧美买家对供应链的痛点"
+ }
+]

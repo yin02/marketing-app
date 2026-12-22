@@ -1,0 +1,654 @@
+{
+ "track": "software",
+ "title": "30 days: from zero to your first paying users",
+ "weeks": [
+  {
+   "w": 1,
+   "goal": "Get your positioning clear, launch a landing page, and warm up your Reddit account"
+  },
+  {
+   "w": 2,
+   "goal": "Start commenting and posting with real value, get your first feedback, and do a Show HN"
+  },
+  {
+   "w": 3,
+   "goal": "Try Product Hunt, SEO comparison pages, and Chinese channels once each"
+  },
+  {
+   "w": 4,
+   "goal": "Review removed posts, improve pricing, and lock in a weekly routine"
+  }
+ ],
+ "days": [
+  {
+   "d": 1,
+   "tasks": [
+    {
+     "t": "Read the marketing map, then write down 3 candidate channels for your product",
+     "min": 25,
+     "lesson": "sw-01",
+     "kind": "learn"
+    },
+    {
+     "t": "Write a one-page ICP card (ideal customer profile): who they are, what situation they're in, and how they cope today",
+     "min": 35,
+     "lesson": "bs-01",
+     "kind": "do"
+    },
+    {
+     "t": "List 10 places your target users hang out (communities, forums, groups)",
+     "min": 20,
+     "lesson": "bs-07",
+     "kind": "do"
+    }
+   ]
+  },
+  {
+   "d": 2,
+   "tasks": [
+    {
+     "t": "List 5 people to interview and write 6 open-ended questions",
+     "min": 35,
+     "lesson": "bs-02",
+     "kind": "do"
+    },
+    {
+     "t": "Book 2 people for a 15-minute chat (WeChat, Discord, or Reddit DMs all work)",
+     "min": 30,
+     "lesson": "bs-02",
+     "kind": "reach"
+    },
+    {
+     "t": "Read about validating before launch, then write down the one assumption you worry about most",
+     "min": 20,
+     "lesson": "sw-02",
+     "kind": "learn"
+    }
+   ]
+  },
+  {
+   "d": 3,
+   "tasks": [
+    {
+     "t": "Write 3 versions of a one-line value proposition (what your product gives people) and pick one",
+     "min": 30,
+     "lesson": "bs-03",
+     "kind": "do"
+    },
+    {
+     "t": "Use a copywriting formula to write your landing page's top section: headline, subheadline, 3 selling points, CTA (call to action: the button you want people to click)",
+     "min": 40,
+     "lesson": "bs-04",
+     "kind": "do"
+    },
+    {
+     "t": "Read the landing page tips and list what your page is missing",
+     "min": 20,
+     "lesson": "bs-06",
+     "kind": "learn"
+    }
+   ]
+  },
+  {
+   "d": 4,
+   "tasks": [
+    {
+     "t": "Launch your landing page (with screenshots or a demo GIF, pricing, and a way to pay)",
+     "min": 60,
+     "lesson": "bs-06",
+     "kind": "do"
+    },
+    {
+     "t": "Install GA4 (Google Analytics 4, a free tool that counts visitors) and make a table of UTM links (tagged links that show which channel each visit came from) for every channel",
+     "min": 30,
+     "lesson": "bs-12",
+     "kind": "do"
+    }
+   ]
+  },
+  {
+   "d": 5,
+   "tasks": [
+    {
+     "t": "Read about building up a Reddit account, then set your avatar and bio, and remove any signature that looks like marketing",
+     "min": 20,
+     "lesson": "sw-03",
+     "kind": "learn"
+    },
+    {
+     "t": "Join 8 target subreddits and copy each one's self-promotion rules into your post planner",
+     "min": 35,
+     "lesson": "sw-06",
+     "kind": "do"
+    },
+    {
+     "t": "Leave 1 helpful comment (no link) in each target subreddit",
+     "min": 30,
+     "lesson": "sw-03",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 6,
+   "tasks": [
+    {
+     "t": "Read about finding customers in Reddit comments, then write 3 reusable reply structures",
+     "min": 25,
+     "lesson": "sw-05",
+     "kind": "learn"
+    },
+    {
+     "t": "Search keywords to find 5 posts where people are asking for help, and write a helpful reply to each (no link)",
+     "min": 45,
+     "lesson": "sw-05",
+     "kind": "reach"
+    },
+    {
+     "t": "Reply to the follow-up comments on your last reply to keep the conversation going",
+     "min": 15,
+     "lesson": "sw-03",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 7,
+   "tasks": [
+    {
+     "t": "Review week 1: interview findings, landing page numbers, Reddit karma (the score for upvotes you've earned)",
+     "min": 30,
+     "lesson": "bs-11",
+     "kind": "review"
+    },
+    {
+     "t": "Change one thing in your value proposition or landing page top section",
+     "min": 30,
+     "lesson": "bs-04",
+     "kind": "review"
+    },
+    {
+     "t": "Write down the 3 subreddits to focus on in week 2 and 1 topic for a value post",
+     "min": 20,
+     "lesson": "sw-06",
+     "kind": "review"
+    }
+   ]
+  },
+  {
+   "d": 8,
+   "tasks": [
+    {
+     "t": "Answer 3-5 questions in comments. Give only value, and mention your product only if someone asks",
+     "min": 45,
+     "lesson": "sw-05",
+     "kind": "reach"
+    },
+    {
+     "t": "Write the first draft of a value post: a mistake you made, plus specific numbers",
+     "min": 45,
+     "lesson": "sw-04",
+     "kind": "do"
+    }
+   ]
+  },
+  {
+   "d": 9,
+   "tasks": [
+    {
+     "t": "Read about how to write Reddit posts, then rewrite your value post title in 3 versions",
+     "min": 25,
+     "lesson": "sw-04",
+     "kind": "learn"
+    },
+    {
+     "t": "Publish your first value post in a subreddit whose gap (the minimum days between your posts) allows it, and reply to every comment within 2 hours",
+     "min": 30,
+     "lesson": "sw-04",
+     "kind": "post"
+    },
+    {
+     "t": "Answer 3 questions in comments",
+     "min": 30,
+     "lesson": "sw-05",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 10,
+   "tasks": [
+    {
+     "t": "Answer 3-5 questions in comments, and reply to new comments on yesterday's post",
+     "min": 40,
+     "lesson": "sw-05",
+     "kind": "reach"
+    },
+    {
+     "t": "Turn the questions from your value post's comments into 3 feature or content ideas",
+     "min": 25,
+     "lesson": "bs-05",
+     "kind": "do"
+    },
+    {
+     "t": "Post a build in public update (sharing your progress openly) on X or Jike",
+     "min": 20,
+     "lesson": "sw-09",
+     "kind": "post"
+    }
+   ]
+  },
+  {
+   "d": 11,
+   "tasks": [
+    {
+     "t": "Read about how Hacker News works, then write 3 versions of a Show HN title (the tag for sharing your own project) and your first comment",
+     "min": 40,
+     "lesson": "sw-07",
+     "kind": "learn"
+    },
+    {
+     "t": "Record a 60-second product demo video or GIF",
+     "min": 40,
+     "lesson": "sw-08",
+     "kind": "do"
+    },
+    {
+     "t": "Answer 3 comments",
+     "min": 20,
+     "lesson": "sw-05",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 12,
+   "tasks": [
+    {
+     "t": "Read about directory sites and backlinks (links from other sites to yours), then submit your product to 5 directory sites",
+     "min": 40,
+     "lesson": "sw-12",
+     "kind": "do"
+    },
+    {
+     "t": "Answer 3-5 comments",
+     "min": 35,
+     "lesson": "sw-05",
+     "kind": "reach"
+    },
+    {
+     "t": "Read about build in public, then list 3 numbers you'll share next week",
+     "min": 15,
+     "lesson": "sw-09",
+     "kind": "learn"
+    }
+   ]
+  },
+  {
+   "d": 13,
+   "tasks": [
+    {
+     "t": "Post your Show HN (on a weekday, US morning) and stay to answer replies for 2 hours",
+     "min": 60,
+     "lesson": "sw-07",
+     "kind": "post"
+    },
+    {
+     "t": "Write the feedback from the HN comments into an issue list",
+     "min": 30,
+     "lesson": "sw-07",
+     "kind": "review"
+    }
+   ]
+  },
+  {
+   "d": 14,
+   "tasks": [
+    {
+     "t": "Review the Show HN and Reddit posts: traffic, sign-ups, conversion rate (the share of visitors who sign up)",
+     "min": 35,
+     "lesson": "bs-11",
+     "kind": "review"
+    },
+    {
+     "t": "Check the GA4 UTM report to find your strongest channel",
+     "min": 30,
+     "lesson": "bs-12",
+     "kind": "review"
+    },
+    {
+     "t": "Decide which channels to double down on or drop in week 3, and write why",
+     "min": 20,
+     "lesson": "bs-07",
+     "kind": "review"
+    }
+   ]
+  },
+  {
+   "d": 15,
+   "tasks": [
+    {
+     "t": "Read about how Product Hunt works, then write your tagline, description, and first comment",
+     "min": 40,
+     "lesson": "sw-08",
+     "kind": "learn"
+    },
+    {
+     "t": "Prepare your PH (Product Hunt) assets: thumbnail, 3-5 images, video",
+     "min": 50,
+     "lesson": "sw-08",
+     "kind": "do"
+    }
+   ]
+  },
+  {
+   "d": 16,
+   "tasks": [
+    {
+     "t": "Contact 10 friends or users who are willing to support you on launch day (don't use vote-trading groups)",
+     "min": 35,
+     "lesson": "sw-08",
+     "kind": "reach"
+    },
+    {
+     "t": "Pick a PH launch day and write a launch-day schedule",
+     "min": 25,
+     "lesson": "sw-08",
+     "kind": "do"
+    },
+    {
+     "t": "Answer 3 comments",
+     "min": 25,
+     "lesson": "sw-05",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 17,
+   "tasks": [
+    {
+     "t": "Read about content SEO (writing pages so people find you on Google), then pick 3 keywords for competitor comparisons",
+     "min": 30,
+     "lesson": "sw-11",
+     "kind": "learn"
+    },
+    {
+     "t": "Write your first \"your product vs a competitor\" page, and be honest about pros and cons",
+     "min": 70,
+     "lesson": "bs-08",
+     "kind": "do"
+    }
+   ]
+  },
+  {
+   "d": 18,
+   "tasks": [
+    {
+     "t": "Publish the comparison page and submit it to Search Console (Google's free tool for site owners)",
+     "min": 25,
+     "lesson": "bs-08",
+     "kind": "post"
+    },
+    {
+     "t": "Write a second tutorial page: \"how to solve a certain problem\"",
+     "min": 55,
+     "lesson": "sw-11",
+     "kind": "do"
+    },
+    {
+     "t": "Answer 3 comments",
+     "min": 20,
+     "lesson": "sw-05",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 19,
+   "tasks": [
+    {
+     "t": "Read about Chinese channels, then write a V2EX share post (a Chinese developer forum): what you built and what went wrong",
+     "min": 50,
+     "lesson": "sw-10",
+     "kind": "learn"
+    },
+    {
+     "t": "Post on V2EX following the forum rules, and reply to comments",
+     "min": 30,
+     "lesson": "sw-10",
+     "kind": "post"
+    },
+    {
+     "t": "Answer 3 comments",
+     "min": 20,
+     "lesson": "sw-05",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 20,
+   "tasks": [
+    {
+     "t": "Post one Jike update (a Chinese social app) with a screenshot and numbers",
+     "min": 30,
+     "lesson": "sw-10",
+     "kind": "post"
+    },
+    {
+     "t": "Publish a second value post on Reddit (in a different subreddit, and follow the gap)",
+     "min": 50,
+     "lesson": "sw-06",
+     "kind": "post"
+    },
+    {
+     "t": "Reply to all comments",
+     "min": 25,
+     "lesson": "sw-05",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 21,
+   "tasks": [
+    {
+     "t": "Launch on Product Hunt (goes live at 12:00 am Pacific Time) and stay with the comments",
+     "min": 70,
+     "lesson": "sw-08",
+     "kind": "post"
+    },
+    {
+     "t": "Write the feedback from the PH comments into an issue list",
+     "min": 30,
+     "lesson": "sw-08",
+     "kind": "review"
+    }
+   ]
+  },
+  {
+   "d": 22,
+   "tasks": [
+    {
+     "t": "Review week 3: combine the numbers from PH, Reddit, V2EX, and SEO",
+     "min": 40,
+     "lesson": "bs-11",
+     "kind": "review"
+    },
+    {
+     "t": "Work out each channel's customer acquisition cost and conversion rate",
+     "min": 35,
+     "lesson": "bs-11",
+     "kind": "review"
+    },
+    {
+     "t": "Decide to keep only 2 main channels for week 4",
+     "min": 20,
+     "lesson": "bs-07",
+     "kind": "review"
+    }
+   ]
+  },
+  {
+   "d": 23,
+   "tasks": [
+    {
+     "t": "Read about pricing, then check whether your pricing page is clear (yearly plan, free plan)",
+     "min": 30,
+     "lesson": "sw-15",
+     "kind": "learn"
+    },
+    {
+     "t": "Answer 3-5 comments",
+     "min": 35,
+     "lesson": "sw-05",
+     "kind": "reach"
+    },
+    {
+     "t": "Contact 5 people who already use your product and ask each for a one-sentence review",
+     "min": 25,
+     "lesson": "bs-14",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 24,
+   "tasks": [
+    {
+     "t": "Read about reviewing removed posts, then list your posts that were removed or hidden, and compare them with the subreddit rules to find why",
+     "min": 40,
+     "lesson": "sw-04",
+     "kind": "review"
+    },
+    {
+     "t": "Send the mods (moderators: the people who run a subreddit) a polite question (no arguing, just ask about the rules)",
+     "min": 25,
+     "lesson": "sw-04",
+     "kind": "reach"
+    },
+    {
+     "t": "Rewrite the removed post to follow the rules, and post it in a different subreddit",
+     "min": 40,
+     "lesson": "sw-04",
+     "kind": "post"
+    }
+   ]
+  },
+  {
+   "d": 25,
+   "tasks": [
+    {
+     "t": "Read about PLG (product-led growth: the product itself brings in new users), then add an invite or share button inside your product",
+     "min": 50,
+     "lesson": "sw-16",
+     "kind": "learn"
+    },
+    {
+     "t": "Answer 3-5 comments",
+     "min": 35,
+     "lesson": "sw-05",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 26,
+   "tasks": [
+    {
+     "t": "Read about ASO (App Store Optimization: making your store listing easier to find) or directory sites, then improve your app store or directory descriptions",
+     "min": 40,
+     "lesson": "sw-13",
+     "kind": "learn"
+    },
+    {
+     "t": "Write a monthly build in public update: numbers, lessons, next steps",
+     "min": 40,
+     "lesson": "sw-09",
+     "kind": "post"
+    }
+   ]
+  },
+  {
+   "d": 27,
+   "tasks": [
+    {
+     "t": "Read about trust signals, then add reviews, privacy info, and contact details to your page",
+     "min": 30,
+     "lesson": "bs-14",
+     "kind": "learn"
+    },
+    {
+     "t": "Check that your payment and refund policies are compliant",
+     "min": 30,
+     "lesson": "sw-17",
+     "kind": "do"
+    },
+    {
+     "t": "Follow up with people who haven't replied in the comments of your Reddit value post",
+     "min": 25,
+     "lesson": "sw-05",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 28,
+   "tasks": [
+    {
+     "t": "Publish a third value post or case study post (different subreddit, follow the gap)",
+     "min": 50,
+     "lesson": "sw-06",
+     "kind": "post"
+    },
+    {
+     "t": "Answer 3-5 comments",
+     "min": 35,
+     "lesson": "sw-05",
+     "kind": "reach"
+    }
+   ]
+  },
+  {
+   "d": 29,
+   "tasks": [
+    {
+     "t": "Read about short-video marketing, then record a 30-second product demo",
+     "min": 50,
+     "lesson": "sw-14",
+     "kind": "learn"
+    },
+    {
+     "t": "Write down a weekly routine you can repeat",
+     "min": 30,
+     "lesson": "bs-13",
+     "kind": "do"
+    }
+   ]
+  },
+  {
+   "d": 30,
+   "tasks": [
+    {
+     "t": "30-day review: sign-ups, paying users, ROI (return on investment) of each channel, biggest lesson",
+     "min": 45,
+     "lesson": "bs-11",
+     "kind": "review"
+    },
+    {
+     "t": "Write down the 3 channels and the weekly routine for the next 30 days",
+     "min": 35,
+     "lesson": "bs-07",
+     "kind": "review"
+    },
+    {
+     "t": "Send a thank-you and a feedback request to 5 early users",
+     "min": 20,
+     "lesson": "bs-14",
+     "kind": "reach"
+    }
+   ]
+  }
+ ]
+}

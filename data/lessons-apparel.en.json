@@ -1,0 +1,1052 @@
+{
+ "track": "apparel",
+ "units": [
+  {
+   "id": "u1",
+   "title": "外贸基本功",
+   "desc": "价值链位置、贸易术语与付款、报价、打样到大货"
+  },
+  {
+   "id": "u2",
+   "title": "找客户",
+   "desc": "客户画像、海关数据与搜索、开发信、LinkedIn"
+  },
+  {
+   "id": "u3",
+   "title": "平台与流量",
+   "desc": "阿里国际站、独立站 SEO、IG/TikTok 工厂内容、展会"
+  },
+  {
+   "id": "u4",
+   "title": "成交与复购",
+   "desc": "日本专题、询盘到成交、合规认证、复购与转介绍"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "ap-01",
+   "unit": "u1",
+   "title": "OEM / ODM / OBM / CMT: Which box on the value chain are you in?",
+   "mins": 30,
+   "hook": "If you can't tell these four words apart, a customer asks 'Are you OEM or ODM?', you casually say 'Both,' and they assume you can handle everything. In the end the blame for design, fabric and pattern problems all lands on you.",
+   "goals": [
+    "Be able to explain your factory's model and its limits to a customer in one sentence",
+    "Be able to tell CMT, OEM, ODM and OBM apart, including how each is priced and what risks each carries",
+    "Be able to explain what 'small orders, quick response' means and what it really demands from a factory",
+    "Be able to pick one main model for your factory and write it on your homepage"
+   ],
+   "sections": [
+    {
+     "h": "The four acronyms are really asking: who handles design, fabric and brand?",
+     "md": "**CMT** (Cut-Make-Trim — the customer supplies fabric, trims and patterns): the factory only cuts, sews, presses and packs. You are paid a processing fee.\n**OEM** (Original Equipment Manufacturer — build to the customer's design): the customer gives you the design and a tech pack (a design instruction document). The factory makes the pattern, buys fabric and trims, produces, and ships under the customer's brand.\n**ODM** (Original Design Manufacturer — the factory supplies the design): the factory has its own style library or designers. The customer picks a style, changes some details and puts their own label on it.\n**OBM** (Own Brand Manufacturer): the factory builds its own brand and sells it itself.\nRule of thumb: **whoever supplies the design carries the design risk; whoever buys the fabric carries the fabric risk.**"
+    },
+    {
+     "h": "The closer you get to the brand end of the chain, the higher the margin, but also the higher the risk and the cash you tie up",
+     "md": "The apparel chain roughly runs: design → pattern making → fabric buying → cutting → sewing → finishing → inspection → logistics → brand marketing → retail.\n\nAs a rule of thumb, CMT earns only a processing fee. Margins are thin, and customers can switch factories easily. OEM adds fabric buying and pattern making, so profit and stickiness go up a level. With ODM the customer depends on your styles, so you have more bargaining power. OBM has the highest gross margin, but you carry the stock, the marketing and the returns yourself.\n\nFor a small factory with only a few people, **I do not recommend jumping straight into OBM.** Stock ties up your cash, and what you lack most is a way to find customers. Get OEM/ODM stable first. Then think about making your own styles as a way to attract customers."
+    },
+    {
+     "h": "Where your family's factory sits: mostly OEM, plus fabric stock that makes you half an ODM",
+     "md": "Your real situation: a Japanese designer supplies the design, and your factory has fabric in stock and can produce. That is **OEM + fabric supply**. It is not pure CMT.\n\nThe benefit: the customer doesn't have to hunt for fabric all over the world, which is the biggest headache for small Japanese brands. You can turn your stock into a 'fabric library' for customers to choose from, then produce to their design. That makes you **half an ODM**: the design belongs to the customer, while fabric and construction advice come from you.\n\nIn your quotes, keep three pricing bases separate: **CMT processing price** (the customer brings their own fabric), **FOB all-in price** (FOB = Free On Board; includes fabric, trims and export port charges), and **ODM style price** (your own styles). Say clearly on your homepage and in inquiry replies which ones you offer. Otherwise people will treat you as a middleman who 'does everything.'\n\n**Small orders, quick response (小单快反): small batches, many styles, fast reorders. This is how you stand apart from big factories.**\n\nThe typical shape of it: **30–300 pieces per style, 3–10 styles at a time, samples in 7–15 days, reorders in 10–25 days** (rule-of-thumb ranges; use your factory's real schedule).\n\nTo pull it off, the factory needs:\n- Fabric in stock, so you skip waiting for cloth and dyeing\n- A flexible cutting table that can spread and cut small batches\n- Sewing teams that can switch styles quickly, to cut downtime\n- One fixed contact person who replies fast\n\nThe price you pay: **the cost per piece is higher than on big orders.** Changing styles causes stoppages, machine adjustments and pattern costs. So small orders must come with a 'minimum order value' or tiered pricing. Don't just write 'small orders welcome,' or you will take orders at a loss."
+    },
+    {
+     "h": "How different markets say the same thing",
+     "md": "- **Japan**: the keywords are 小ロット (small lot — a small order), 生地在庫あり (fabric in stock) and 仕様書 (specification sheet — the Japanese tech pack). Give concrete numbers, like 「1型30枚から」 (from 30 pieces per style), and don't exaggerate.\n- **USA**: buyers like to say private label (selling your product under their own brand) and low MOQ (minimum order quantity). Many are small Shopify sellers. Be ready to do hangtags, polybags and FBA labels (FBA = Fulfillment by Amazon; Amazon's warehouse program).\n- **Europe**: buyers care more about certifications and sustainability (OEKO-TEX, GOTS, GRS) and about stable lead times.\n\nThe **first sentence** you say to each of the three markets can be different. But the description of your real capability must stay the same. Don't tell a Japanese customer your MOQ is 30 pieces and tell an American customer it is 300. If they compare notes, you're caught."
+    },
+    {
+     "h": "Three questions to find out which box your factory is really in",
+     "md": "Don't label yourself by gut feeling. Answer these three questions about your own factory:\n\n1. **Who supplies the fabric?** The customer ships you cloth = CMT. You use your own stock or buy it yourself = at least OEM.\n2. **Who supplies the drawings?** The customer gives a 仕様書 / tech pack / sample garment = OEM. The customer gives only an inspiration photo or says 'make something like this,' and you handle the pattern and construction = you are starting to move into ODM.\n3. **Whose brand is on the label?** The customer's brand on the hangtag = OEM / ODM. Your own brand = OBM.\n\n**A small worked example (teaching assumption)**: for the same T-shirt, in CMT mode you charge only about ¥12–18 per piece for processing (cutting, sewing, packing). In OEM mode you also supply fabric at ¥25–30 and trims at ¥2–3, so the quote reaches ¥45–55. Part of that gap pays you back for fronting the fabric money and for wastage risk. It is not all profit. So never put an OEM quote and a CMT processing fee side by side in one comparison table.\n\n**What to do**: take your last 10 orders. In a spreadsheet, give each one three ticks (fabric / drawings / brand). Count which combination is most common. That box is the positioning for the first line of your homepage. Write the others as 'also possible.'"
+    },
+    {
+     "h": "Four questions to ask first when a customer arrives (original English / Japanese wording)",
+     "md": "When a customer says 'OEM,' 'ODM' or 'private label,' the meaning is often different each time. Don't guess. Ask with the exact sentences below. The answers decide how you quote:\n\n- English: `Do you already have a tech pack or reference samples?` (Do they have documents ready?)\n- English: `Will you supply the fabric, or would you like us to source it from our stock?` (Who supplies the fabric?)\n- English: `Is this a one-off, or do you plan to re-order the same style?` (Will they reorder? This decides whether it's worth building a proper pattern.)\n- Japanese: `仕様書はお持ちでしょうか？ない場合は参考サンプルや画像でも進められます。` (Do you have a spec sheet? If not, we can also start from a reference sample or images.)\n- Japanese: `生地は弊社在庫からのご提案も可能です。ご希望の素材感はございますか？` (We can also suggest fabric from our own stock. What kind of feel do you want?)\n\nWith all four answers, you can tell whether this is CMT, OEM or ODM, and decide whether to charge a **pattern fee / sample fee** (the real cost of making samples). In an ODM project, say in the quotation notes who owns the pattern you develop: 'Patterns developed by us remain our property unless otherwise agreed in writing.'\n\n**A common misunderstanding**: when an American Shopify seller says 'I want private label,' they usually mean 'use your existing styles and put my label on them.' That is the lightest form of ODM. A Japanese designer who says 「OEM でお願いします」 usually means 'I give the design, you follow it.' Same word, two expectations. Ask before you answer."
+    },
+    {
+     "h": "Write your positioning in three places where people can find it",
+     "md": "Once your positioning is clear, it has to land in three specific places, or customers won't see it:\n\n1. **Instagram bio** (Japanese example, under 280 characters): `中国の縫製工場｜アパレルOEM・ODM / 1型30枚から / 生地在庫あり / サンプル最短◯日`. Tap Edit profile → Bio and paste it. Also put keywords in the Name field (for example 「○○縫製｜アパレルOEM」), because the Name field is indexed by search.\n2. **LinkedIn headline** (the line under your name; it appears first in search results): `Small-batch apparel OEM/ODM | Own fabric stock | MOQ 50 pcs`.\n3. **Website homepage H1** (the main heading): `Small-Batch Clothing Manufacturer in China — MOQ 50 pcs per Style`.\n\nUse the same numbers in all three places, and they must be numbers you **can really deliver** (is the MOQ per style or per color? How many days for a sample?). If you write numbers that are too big, customers lose trust the moment they check. If you write them a little conservatively, you can beat expectations when you deliver.\n\n**Exercise**: write these three lines and send them to a friend who knows nothing about clothing. Ask: 'What does this factory do? Who is it for?' If they can't answer, rewrite."
+    }
+   ],
+   "examples": [
+    {
+     "title": "One-line positioning on your homepage",
+     "bad": "We are a professional garment factory with rich experience, high quality and low price. OEM/ODM welcome.",
+     "good": "Small-batch apparel OEM in China. 30 pcs per style, our own fabric stock, samples in 7–10 days. You bring the design, we make it.",
+     "why": "The good version states the model (OEM), the minimum order, the fabric advantage and the lead time. A buyer knows within 3 seconds whether you are who they are looking for. In the bad version, every adjective is filler."
+    },
+    {
+     "title": "Replying when a customer asks 'OEM or ODM?'",
+     "bad": "We are OEM and ODM both. We can do everything you want.",
+     "good": "Mostly OEM: you send us a tech pack or a sample and we build it with fabric from our own stock. For simple basics we can also offer ODM — we share our existing patterns, you choose fabric and put your label on. Which is closer to what you need?",
+     "why": "First separate the two models, then give the customer a choice, and finish with a question. 'We can do everything' only makes people think you have no specialty."
+    }
+   ],
+   "numbers": [
+    {
+     "k": "Pieces per style in small orders, quick response",
+     "v": "30–300 pcs",
+     "note": "Rule-of-thumb range; depends on product type and fabric stock",
+     "src": "rule of thumb"
+    },
+    {
+     "k": "Sample time for quick response",
+     "v": "7–15 days",
+     "note": "Assumes fabric is in stock and the pattern maker isn't backed up",
+     "src": "rule of thumb"
+    },
+    {
+     "k": "Reorder time",
+     "v": "10–25 days",
+     "note": "Use the low end when the fabric is in stock",
+     "src": "rule of thumb"
+    },
+    {
+     "k": "Gap between CMT processing fee and OEM quote",
+     "v": "about 2–3x",
+     "note": "Teaching assumption: T-shirt CMT ¥12–18 vs OEM ¥45–55; the gap includes fronting fabric money and risk",
+     "src": "estimate"
+    }
+   ],
+   "steps": [
+    "Open your factory's homepage or Instagram bio and write one sentence that says: CMT, OEM or ODM, your minimum order, and your lead time.",
+    "List your top 10 fabrics in stock (composition, weight, width, meters left). This is your hidden card for being half an ODM.",
+    "Write one line of explanation for each of your three pricing bases (processing price / FOB all-in price / style price) and save them as templates.",
+    "Agree with your family on the real floor for small orders: the minimum pieces per style and the minimum order value."
+   ],
+   "pitfalls": [
+    "Mixing up CMT and OEM: the customer thinks fabric is included, and you end up arguing over who pays for it.",
+    "Promising 'small orders, anything goes' with no floor: a 30-piece order with a style change causes stoppages, and one order can wipe out a month's profit.",
+    "Quoting different MOQs to customers in different markets: once they find out, trust drops to zero."
+   ],
+   "quiz": [
+    {
+     "type": "pick",
+     "q": "The customer buys the fabric and trims themselves and ships them to you. You only cut, sew and pack. What is this called?",
+     "opts": [
+      "FOB",
+      "OBM",
+      "ODM",
+      "CMT"
+     ],
+     "ans": 3,
+     "why": "CMT means the customer supplies the materials and you only charge a processing fee. ODM means the factory supplies the design. OBM means your own brand. FOB is a trade term, not a production model."
+    },
+    {
+     "type": "pick",
+     "q": "A Japanese designer gives you a design drawing. You make samples and produce with your own stock fabric, and ship under the designer's brand. Which description fits best?",
+     "opts": [
+      "Distribution",
+      "Pure CMT",
+      "OEM + fabric supply",
+      "OBM"
+     ],
+     "ans": 2,
+     "why": "The design belongs to the customer and the fabric comes from you, so this is OEM with fabric supply. It isn't pure CMT because you supply the fabric, and it isn't OBM."
+    },
+    {
+     "type": "pick",
+     "q": "Which of these best shows the real cost of small orders, quick response for a factory?",
+     "opts": [
+      "Higher cost per piece, with more downtime and machine adjustments from style changes",
+      "No quality inspection is needed",
+      "No fabric stock is needed",
+      "No sampling is needed"
+     ],
+     "ans": 0,
+     "why": "Small batches with many styles mean frequent style changes. Downtime and machine adjustments get spread over very few pieces, so the cost per piece is higher."
+    },
+    {
+     "type": "scene",
+     "q": "A US Shopify seller asks: 'Are you OEM or ODM? I want to build my own brand and I need you to help me choose styles.' Your factory can only work from the customer's drawings or samples. What is the best reply?",
+     "opts": [
+      "'We do both, anything is possible'",
+      "Explain that you are OEM: they provide the design and tech pack, and you handle fabric advice, pattern making and production. Ask them for reference photos for the styles, and you can make a sample from the references",
+      "Refuse outright and say you don't take this kind of order"
+     ],
+     "ans": 1,
+     "why": "State your limits clearly: OEM ability plus willingness to sample from reference photos. You don't over-promise design ability, and you don't lose the order. 'We do both' blurs who is responsible."
+    },
+    {
+     "type": "write",
+     "q": "In 80–120 words, write a short self-introduction of your factory for a Japanese customer. It must include your model, MOQ, fabric advantage and lead time (you can use placeholder numbers).",
+     "ref": "We are a sewing factory in China. As an apparel OEM, we produce from the designer's drawings and specification sheet (仕様書). Our small lot starts at 30 pieces per style, and because we keep our own fabric stock, you don't have to start by hunting for fabric. A sample takes as little as 7 days. You deal directly with the factory, so there is no trading-company margin. Please feel free to message us on LINE to talk it over first.",
+     "must": [
+      "OEM|tech pack|specification|仕様書",
+      "30|small lot|小ロット|MOQ",
+      "fabric|stock|生地",
+      "sample|7 days|サンプル"
+     ]
+    },
+    {
+     "type": "scene",
+     "q": "A Japanese designer sends a hand-drawn sketch and one line: 「このイメージで作れますか？」 ('Can you make this?'). There is no 仕様書 and no measurements. What is your first step?",
+     "opts": [
+      "Tell them they must provide a full tech pack first, or you can't talk",
+      "Reply that you can do it, explain that you still need measurements and fabric requirements, offer to start with a pattern and a sample (sample fee charged separately), and ask if they have a reference garment",
+      "Quote a price right away, estimated from the sketch, to win the order first"
+     ],
+     "ans": 1,
+     "why": "Quoting from incomplete information (option 3) always ends in a dispute later. Demanding a full tech pack (option 1) scares off new designers, who are often your most loyal customers. Option 2 accepts the request and also states what is missing and that the sample fee is separate."
+    }
+   ],
+   "terms": [
+    "OEM",
+    "ODM",
+    "OBM",
+    "CMT",
+    "Small orders, quick response",
+    "小ロット",
+    "仕様書",
+    "FOB",
+    "private label",
+    "MOQ"
+   ],
+   "links": [
+    {
+     "t": "ICC official: Incoterms rules",
+     "u": "https://iccwbo.org/business-solutions/incoterms-rules/"
+    }
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "t": "ABC 分级",
+   "full": "ABC classification",
+   "zh": "客户分级",
+   "say": "A-B-C 分级",
+   "plain": "白话：按订单金额和复购把客户分 A/B/C 三档，A 档多投入时间。"
+  },
+  {
+   "t": "AQL",
+   "full": "Acceptable Quality Limit",
+   "zh": "可接受质量水平 / 抽检标准",
+   "say": "A-Q-L（逐个字母读）",
+   "plain": "白话：抽检时允许的不良上限。服装常用 Major 2.5、Minor 4.0，抽到的不良数超过允收数就整批不合格。"
+  },
+  {
+   "t": "BOM",
+   "full": "Bill of Materials",
+   "zh": "物料清单",
+   "say": "B-O-M（逐个字母读）",
+   "plain": "白话：一件衣服用到的所有面料辅料清单，含规格、用量、位置。"
+  },
+  {
+   "t": "BSCI",
+   "full": "amfori Business Social Compliance Initiative",
+   "zh": "amfori 社会责任审核",
+   "say": "B-S-C-I（逐个字母读）",
+   "plain": "白话：审核工厂工时、薪酬、安全等劳工条件，欧洲品牌常要求。"
+  },
+  {
+   "t": "CAN-SPAM",
+   "full": "CAN-SPAM Act",
+   "zh": "美国反垃圾邮件法",
+   "say": "坎斯潘（can-spam）",
+   "plain": "白话：美国商业邮件规则：不能伪造发件人和主题，要有物理地址和退订方式，收到退订 10 个工作日内处理。"
+  },
+  {
+   "t": "CBP",
+   "full": "U.S. Customs and Border Protection",
+   "zh": "美国海关与边境保护局",
+   "say": "C-B-P（逐个字母读）",
+   "plain": "白话：美国海关，查货、扣货、要求溯源文件的就是它。"
+  },
+  {
+   "t": "CIF",
+   "full": "Cost, Insurance and Freight",
+   "zh": "成本加保险费加运费",
+   "say": "C-I-F（逐个字母读）",
+   "plain": "白话：卖家付到目的港的海运费和保险，但风险在装船时就转给买家。仅限海运。"
+  },
+  {
+   "t": "CMT",
+   "full": "Cut-Make-Trim",
+   "zh": "来料加工 / 裁剪缝制整烫",
+   "say": "C-M-T（逐个字母读）",
+   "plain": "白话：客户给面料辅料，工厂只负责裁剪、缝制、整烫、包装，收工费。"
+  },
+  {
+   "t": "CRM",
+   "full": "Customer Relationship Management",
+   "zh": "客户关系管理",
+   "say": "C-R-M（逐个字母读）",
+   "plain": "白话：记录每个客户做过什么、下次该联系谁的表或软件，一张 Excel 就能起步。"
+  },
+  {
+   "t": "D2C",
+   "full": "Direct to Consumer",
+   "zh": "品牌直营消费者",
+   "say": "D-to-C（逐个字母读）",
+   "plain": "白话：品牌自己做、自己在官网或社交平台卖给消费者，没有中间批发。"
+  },
+  {
+   "t": "DDP",
+   "full": "Delivered Duty Paid",
+   "zh": "完税后交货",
+   "say": "D-D-P（逐个字母读）",
+   "plain": "白话：卖家把货送到买家门口，并负责进口清关和关税，一切费用风险都在卖家。"
+  },
+  {
+   "t": "DKIM",
+   "full": "DomainKeys Identified Mail",
+   "zh": "域名密钥邮件签名",
+   "say": "D-K-I-M（逐个字母读）",
+   "plain": "白话：给邮件盖电子印章，证明确实来自你的域名，提升送达率。"
+  },
+  {
+   "t": "DMARC",
+   "full": "Domain-based Message Authentication, Reporting and Conformance",
+   "zh": "基于域名的邮件认证策略",
+   "say": "D-MARC（迪玛克）",
+   "plain": "白话：告诉收件方，通不过 SPF/DKIM 的邮件该怎么处理，配合前两者使用。"
+  },
+  {
+   "t": "EXW",
+   "full": "Ex Works",
+   "zh": "工厂交货",
+   "say": "E-X-W（逐个字母读）",
+   "plain": "白话：卖家在自己工厂把货备好就算完事，装车、出口清关都归买家。对中国工厂风险大。"
+  },
+  {
+   "t": "FOB",
+   "full": "Free On Board",
+   "zh": "离岸价 / 船上交货",
+   "say": "F-O-B（逐个字母读）",
+   "plain": "白话：货装上买家指定的船之前，费用和风险归卖家，之后归买家。外贸报价最常用。"
+  },
+  {
+   "t": "FTC",
+   "full": "Federal Trade Commission",
+   "zh": "美国联邦贸易委员会",
+   "say": "F-T-C（逐个字母读）",
+   "plain": "白话：管美国广告和标签规则的机构，纺织品成分、原产国、洗涤标签都归它管。"
+  },
+  {
+   "t": "Fashion World Tokyo",
+   "full": "Fashion World Tokyo",
+   "zh": "东京服装展",
+   "say": "ファッションワールド東京（fasshon wārudo tōkyō）",
+   "plain": "白话：日本最大的服装产业展会之一，有 OEM・ODM 生产专区，日本买家多。"
+  },
+  {
+   "t": "Fit sample",
+   "full": "Fit sample",
+   "zh": "试穿样",
+   "say": "费特 sample",
+   "plain": "白话：用正确面料做的样衣，穿在人台上核对尺寸和版型，通常做 1–3 轮。"
+  },
+  {
+   "t": "GDPR",
+   "full": "General Data Protection Regulation",
+   "zh": "欧盟通用数据保护条例",
+   "say": "G-D-P-R（逐个字母读）",
+   "plain": "白话：欧盟的个人数据保护法，发冷邮件要透明、给退订、尊重删除请求。"
+  },
+  {
+   "t": "GOTS",
+   "full": "Global Organic Textile Standard",
+   "zh": "全球有机纺织品标准",
+   "say": "戈兹（gots）",
+   "plain": "白话：有机纤维含量达标且整条供应链都通过认证，才能挂 GOTS 标。"
+  },
+  {
+   "t": "GRS",
+   "full": "Global Recycled Standard",
+   "zh": "全球回收标准",
+   "say": "G-R-S（逐个字母读）",
+   "plain": "白话：认证成品里的再生材料含量和供应链，不能随便写 recycled。"
+  },
+  {
+   "t": "GSM",
+   "full": "Grams per Square Meter",
+   "zh": "克重（克/平方米）",
+   "say": "G-S-M（逐个字母读）",
+   "plain": "白话：面料每平方米多重，T 恤常见 140–240gsm，数字越大越厚。"
+  },
+  {
+   "t": "Google Business Profile",
+   "full": "Google Business Profile",
+   "zh": "谷歌商家资料",
+   "say": "Google Business Profile",
+   "plain": "白话：在谷歌搜索和地图上显示你工厂地址、电话、照片和评价的免费资料页。"
+  },
+  {
+   "t": "Hunter",
+   "full": "Hunter",
+   "zh": "邮箱查找工具",
+   "say": "Hunter（亨特）",
+   "plain": "白话：输入公司域名就能查到常用邮箱格式和公开邮箱的工具。"
+  },
+  {
+   "t": "ImportYeti",
+   "full": "ImportYeti",
+   "zh": "美国进口提单查询网站",
+   "say": "ImportYeti（因波特耶提）",
+   "plain": "白话：免费查美国进口商从哪个工厂进什么货的网站，用来找客户。"
+  },
+  {
+   "t": "Incoterms",
+   "full": "International Commercial Terms",
+   "zh": "国际贸易术语解释通则",
+   "say": "Incoterms（因科特姆斯）",
+   "plain": "白话：国际商会定的 11 条规则，说清买卖双方谁出运费、谁办清关、风险在哪转移。2020 版最新。"
+  },
+  {
+   "t": "L/C",
+   "full": "Letter of Credit",
+   "zh": "信用证",
+   "say": "L-C（逐个字母读）",
+   "plain": "白话：银行担保付款，但单据必须与信用证严格相符，差一点银行就能拒付。"
+  },
+  {
+   "t": "LINE公式アカウント",
+   "full": "LINE Official Account",
+   "zh": "LINE 官方账号",
+   "say": "ライン こうしき アカウント（rain kōshiki akaunto）",
+   "plain": "白话：企业版 LINE，可设欢迎语、菜单、群发，是日本 B2B 最主要的沟通入口。"
+  },
+  {
+   "t": "LinkedIn",
+   "full": "LinkedIn",
+   "zh": "领英",
+   "say": "リンクトイン / LinkedIn",
+   "plain": "白话：全球职场社交平台，用来找品牌创始人和采购、做工厂名片。"
+  },
+  {
+   "t": "MAGIC",
+   "full": "MAGIC",
+   "zh": "美国拉斯维加斯服装展",
+   "say": "MAGIC（麦吉克）",
+   "plain": "白话：美国最大的服装服饰展会之一，Sourcing at MAGIC 面向采购。"
+  },
+  {
+   "t": "MOQ",
+   "full": "Minimum Order Quantity",
+   "zh": "最小起订量",
+   "say": "M-O-Q（逐个字母读）",
+   "plain": "白话：工厂接单的最低数量，可以按款、按色或按总金额算。"
+  },
+  {
+   "t": "NDA",
+   "full": "Non-Disclosure Agreement",
+   "zh": "保密协议",
+   "say": "N-D-A（逐个字母读）",
+   "plain": "白话：双方约定不外泄对方设计和商业信息的书面协议。"
+  },
+  {
+   "t": "OBM",
+   "full": "Own Brand Manufacturer",
+   "zh": "自有品牌制造",
+   "say": "O-B-M（逐个字母读）",
+   "plain": "白话：工厂自己做品牌自己卖，毛利高但要自担库存和营销。"
+  },
+  {
+   "t": "ODM",
+   "full": "Original Design Manufacturer",
+   "zh": "原创设计制造",
+   "say": "O-D-M（逐个字母读）",
+   "plain": "白话：工厂出款式，客户挑款改细节贴自己的牌。"
+  },
+  {
+   "t": "OEKO-TEX",
+   "full": "OEKO-TEX Standard 100",
+   "zh": "生态纺织品认证",
+   "say": "エコテックス / O-E-K-O tex（奥科-特克斯）",
+   "plain": "白话：检测面料和成衣里有害物质是否超标，分 I–IV 级，证书通常一年有效。"
+  },
+  {
+   "t": "OEM",
+   "full": "Original Equipment Manufacturer",
+   "zh": "来样/来图代工",
+   "say": "O-E-M（逐个字母读）",
+   "plain": "白话：客户给设计和 tech pack，工厂负责打版、采购、生产，用客户牌子出货。"
+  },
+  {
+   "t": "P4P",
+   "full": "Pay for Performance",
+   "zh": "按效果付费（直通车）",
+   "say": "P-four-P（逐个字母读）",
+   "plain": "白话：阿里国际站的关键词广告，按点击付费。"
+  },
+  {
+   "t": "PP sample",
+   "full": "Pre-Production sample",
+   "zh": "产前样",
+   "say": "P-P sample",
+   "plain": "白话：用大货面料辅料做的最终确认样，客户签字后才能开裁大货。"
+  },
+  {
+   "t": "Panjiva",
+   "full": "Panjiva",
+   "zh": "全球海关数据平台",
+   "say": "パンジバ / Panjiva（潘吉瓦）",
+   "plain": "白话：付费海关数据库，可查多国进出口记录，覆盖比 ImportYeti 更广。"
+  },
+  {
+   "t": "PayPal",
+   "full": "PayPal",
+   "zh": "贝宝",
+   "say": "PayPal（佩普）",
+   "plain": "白话：适合收样衣费和小额款，手续费较高，有买家争议风险。"
+  },
+  {
+   "t": "Première Vision",
+   "full": "Première Vision",
+   "zh": "巴黎面料展",
+   "say": "プルミエール・ヴィジョン（Première Vision）",
+   "plain": "白话：巴黎的高端面料和供应链大展，偏面料和设计。"
+  },
+  {
+   "t": "Proto sample",
+   "full": "Prototype sample",
+   "zh": "原型样",
+   "say": "プロト / Proto sample",
+   "plain": "白话：第一轮快速打的样衣，验证版型和工艺，可用替代面料。"
+  },
+  {
+   "t": "RFQ",
+   "full": "Request for Quotation",
+   "zh": "询价单",
+   "say": "R-F-Q（逐个字母读）",
+   "plain": "白话：买家在平台发的采购需求，卖家用额度去报价。"
+  },
+  {
+   "t": "RN 号",
+   "full": "Registered Identification Number",
+   "zh": "美国 FTC 注册标识号",
+   "say": "R-N number",
+   "plain": "白话：美国服装标签上代替公司名的注册编号，由品牌方向 FTC 注册。"
+  },
+  {
+   "t": "SEO",
+   "full": "Search Engine Optimization",
+   "zh": "搜索引擎优化",
+   "say": "S-E-O（逐个字母读）",
+   "plain": "白话：让官网在谷歌搜索结果里排名靠前的方法，通常 3–6 个月见效。"
+  },
+  {
+   "t": "SPF",
+   "full": "Sender Policy Framework",
+   "zh": "发件人策略框架",
+   "say": "S-P-F（逐个字母读）",
+   "plain": "白话：声明哪些服务器有权代表你的域名发邮件，防止被冒充。"
+  },
+  {
+   "t": "Sales Navigator",
+   "full": "LinkedIn Sales Navigator",
+   "zh": "领英销售导航",
+   "say": "Sales Navigator（塞尔斯 纳维盖特）",
+   "plain": "白话：LinkedIn 付费销售工具，按国家、行业、职位、公司规模精确筛选客户。"
+  },
+  {
+   "t": "Search Console",
+   "full": "Google Search Console",
+   "zh": "谷歌搜索控制台",
+   "say": "Search Console",
+   "plain": "白话：谷歌免费工具，提交 sitemap、看官网被什么词搜到。"
+  },
+  {
+   "t": "Shopify",
+   "full": "Shopify",
+   "zh": "跨境电商建站平台",
+   "say": "ショッピファイ / Shopify（肖皮法伊）",
+   "plain": "白话：全球最常用的独立站建站平台，很多小品牌的官网就是它。"
+  },
+  {
+   "t": "Sourcing at MAGIC",
+   "full": "Sourcing at MAGIC",
+   "zh": "MAGIC 采购展区",
+   "say": "Sourcing at MAGIC",
+   "plain": "白话：MAGIC 展会里面向供应商的区域，美国买家在这里找工厂。"
+  },
+  {
+   "t": "T/T",
+   "full": "Telegraphic Transfer",
+   "zh": "电汇",
+   "say": "T-T（逐个字母读）",
+   "plain": "白话：银行转账，外贸最常见的付款方式，常见 30% 定金 + 70% 尾款。"
+  },
+  {
+   "t": "TOP sample",
+   "full": "Top of Production sample",
+   "zh": "大货头版",
+   "say": "TOP sample",
+   "plain": "白话：大货开始生产后最早做出的几件，寄给客户确认大货质量。"
+  },
+  {
+   "t": "Texworld",
+   "full": "Texworld",
+   "zh": "国际纺织面料服装展",
+   "say": "Texworld（特克斯沃尔德）",
+   "plain": "白话：在纽约、巴黎等地举办的面料与成衣供应商展。"
+  },
+  {
+   "t": "Trade Assurance",
+   "full": "Trade Assurance",
+   "zh": "阿里信保",
+   "say": "Trade Assurance（特雷德 阿须兰斯）",
+   "plain": "白话：阿里国际站订单的平台担保，交期和质量没达标时买家有保障。"
+  },
+  {
+   "t": "Transaction Certificate",
+   "full": "Transaction Certificate",
+   "zh": "交易证书（GOTS）",
+   "say": "Transaction Certificate",
+   "plain": "白话：GOTS 每批货出货时开具的证书，证明这批货符合有机标准。"
+  },
+  {
+   "t": "UCP 600",
+   "full": "Uniform Customs and Practice for Documentary Credits",
+   "zh": "跟单信用证统一惯例",
+   "say": "U-C-P 六百",
+   "plain": "白话：信用证的国际通用规则，规定审单时限等细节。"
+  },
+  {
+   "t": "UFLPA",
+   "full": "Uyghur Forced Labor Prevention Act",
+   "zh": "维吾尔强迫劳动预防法",
+   "say": "U-F-L-P-A（逐个字母读）",
+   "plain": "白话：美国法律：与新疆相关的货物被推定为强迫劳动产品，不得入境，除非进口商能证明。"
+  },
+  {
+   "t": "Lead time",
+   "full": "Lead time",
+   "zh": "交货周期",
+   "say": "Lead time（利德 泰姆）",
+   "plain": "白话：从下单（或确认样）到出货需要的天数。"
+  },
+  {
+   "t": "headline",
+   "full": "Headline",
+   "zh": "领英标题",
+   "say": "headline",
+   "plain": "白话：LinkedIn 姓名下面那一行，搜索结果里最先被看到，要写你能帮谁解决什么。"
+  },
+  {
+   "t": "private label",
+   "full": "Private label",
+   "zh": "贴牌 / 自有品牌定制",
+   "say": "private label（普莱维特 莱波）",
+   "plain": "白话：品牌用自己的牌子卖由工厂生产的产品，欧美买家常用说法。"
+  },
+  {
+   "t": "swatch",
+   "full": "Swatch",
+   "zh": "面料小样 / 色卡",
+   "say": "swatch（斯瓦奇）",
+   "plain": "白话：剪一小块面料寄给客户摸手感看颜色，开发信里很好用的低门槛赠品。"
+  },
+  {
+   "t": "tech pack",
+   "full": "Technical package",
+   "zh": "工艺单 / 技术包",
+   "say": "tech pack（特克 派克）",
+   "plain": "白话：一份说清款式、尺寸、面料、工艺的设计说明书，日本叫仕様書。"
+  },
+  {
+   "t": "セレクトショップ",
+   "full": "Select shop",
+   "zh": "买手店 / 精选店",
+   "say": "せれくとしょっぷ（serekuto shoppu）",
+   "plain": "白话：日本的买手店，常做自有线，量小、复购稳。"
+  },
+  {
+   "t": "ブランド立ち上げ",
+   "full": "Brand launch",
+   "zh": "创立品牌",
+   "say": "ぶらんどたちあげ（burando tachiage）",
+   "plain": "白话：日本人说起步做自己品牌的词，常用作 IG 标签，用来找新客户。"
+  },
+  {
+   "t": "一斉配信",
+   "full": "Broadcast",
+   "zh": "群发消息",
+   "say": "いっせいはいしん（issei haishin）",
+   "plain": "白话：LINE 公式アカウント 的群发功能，用来推新面料，别太频繁。"
+  },
+  {
+   "t": "买手店",
+   "full": "Boutique / select shop",
+   "zh": "买手店",
+   "say": "買手店（mǎishǒu diàn）",
+   "plain": "白话：精选多个品牌销售、也可能做自有线的小店，对款式面料很挑。"
+  },
+  {
+   "t": "交期倒排",
+   "full": "Backward scheduling",
+   "zh": "从上架日往回推交期",
+   "say": "jiāoqī dàopái",
+   "plain": "白话：从客户要的到货日往前推：出货、检品、大货、PP 样、fit 样各需几天，把每个节点写给客户。"
+  },
+  {
+   "t": "仕様書",
+   "full": "Specification sheet",
+   "zh": "规格说明书（日本）",
+   "say": "しようしょ（shiyōsho）",
+   "plain": "白话：日本设计师给工厂的设计规格书，含寸法、付属、縫製仕様，相当于 tech pack。"
+  },
+  {
+   "t": "付属表",
+   "full": "Trims list",
+   "zh": "辅料表（日本）",
+   "say": "ふぞくひょう（fuzokuhyō）",
+   "plain": "白话：仕様書里列纽扣、拉链、衬、唛头、吊牌的那一栏。"
+  },
+  {
+   "t": "决策人",
+   "full": "Decision maker",
+   "zh": "决策人",
+   "say": "juécè rén",
+   "plain": "白话：能拍板选工厂的人，小品牌多是创始人，写给他本人比写 info@ 回复率高。"
+  },
+  {
+   "t": "冷邮件",
+   "full": "Cold email",
+   "zh": "陌生开发邮件",
+   "say": "cold email（寇尔德 伊梅尔）",
+   "plain": "白话：给没打过交道的潜在客户发的第一封邮件，要个性化、短、合规。"
+  },
+  {
+   "t": "单耗",
+   "full": "Consumption per piece",
+   "zh": "单件面料用量",
+   "say": "dān hào",
+   "plain": "白话：做一件衣服用多少面料，针织按公斤、梭织按米，以排料结果为准。"
+  },
+  {
+   "t": "原产国",
+   "full": "Country of origin",
+   "zh": "原产国",
+   "say": "yuán chǎn guó",
+   "plain": "白话：成衣在哪个国家制造，美国要求标签写 Made in China。"
+  },
+  {
+   "t": "名刺",
+   "full": "Business card",
+   "zh": "名片（日语）",
+   "say": "めいし（meishi）",
+   "plain": "白话：日本人交换名片要双手递、双手接，是见面的第一步。"
+  },
+  {
+   "t": "家庭用品品質表示法",
+   "full": "Household Goods Quality Labeling Act",
+   "zh": "日本家庭用品品质表示法",
+   "say": "かていようひんひんしつひょうじほう（katei yōhin hinshitsu hyōji hō）",
+   "plain": "白话：日本规定成衣要标纤维组成、洗涤方法、表示者名及联系方式。"
+  },
+  {
+   "t": "寸法表",
+   "full": "Measurement table",
+   "zh": "尺寸表",
+   "say": "すんぽうひょう（sunpōhyō）",
+   "plain": "白话：写着胸围、衣长、肩宽等各部位完成尺寸及公差的表，日本是完成尺寸。"
+  },
+  {
+   "t": "小ロット",
+   "full": "Small lot",
+   "zh": "小批量",
+   "say": "しょうろっと（shō rotto）",
+   "plain": "白话：日本人说的小订单，要给具体数字，如「1型30枚から」。"
+  },
+  {
+   "t": "小单快反",
+   "full": "Small orders, quick response",
+   "zh": "小批量快速返单",
+   "say": "xiǎodān kuàifǎn",
+   "plain": "白话：单款几十到几百件、样衣和翻单都很快的生产模式，成本比大单高。"
+  },
+  {
+   "t": "展示会",
+   "full": "Exhibition",
+   "zh": "展会（日语）",
+   "say": "てんじかい（tenjikai）",
+   "plain": "白话：日本的展会，见面建立信任的好机会，会后要发礼状邮件。"
+  },
+  {
+   "t": "年賀状",
+   "full": "New Year card",
+   "zh": "新年贺卡",
+   "say": "ねんがじょう（nengajō）",
+   "plain": "白话：日本新年寄给客户的贺卡，也是维护关系的小礼节。"
+  },
+  {
+   "t": "广交会",
+   "full": "Canton Fair",
+   "zh": "中国进出口商品交易会",
+   "say": "guǎngjiāohuì",
+   "plain": "白话：中国最大的综合进出口展，春秋两届，客户来源多、量级偏大。"
+  },
+  {
+   "t": "批发商",
+   "full": "Wholesaler",
+   "zh": "批发商",
+   "say": "pīfā shāng",
+   "plain": "白话：成批买货转卖给零售店的买家，量大但极度看价格。"
+  },
+  {
+   "t": "报价单",
+   "full": "Quotation",
+   "zh": "报价单",
+   "say": "bàojià dān",
+   "plain": "白话：写清规格、单价、数量基准、阶梯价、交期、付款和有效期的一页文件。"
+  },
+  {
+   "t": "损耗率",
+   "full": "Wastage rate",
+   "zh": "损耗率",
+   "say": "sǔnhào lǜ",
+   "plain": "白话：裁剪、疵点、排料余量占面料的比例，针织约 3–6%，梭织约 4–8%（经验）。"
+  },
+  {
+   "t": "提单",
+   "full": "Bill of Lading",
+   "zh": "提单",
+   "say": "tídān",
+   "plain": "白话：承运人签发的货物凭证，海关数据库里就是它。"
+  },
+  {
+   "t": "敬語",
+   "full": "Keigo",
+   "zh": "敬语",
+   "say": "けいご（keigo）",
+   "plain": "白话：日语里表示尊重的说法，商务邮件要用丁寧语加适度的尊敬语、谦让语。"
+  },
+  {
+   "t": "星等级",
+   "full": "Star level",
+   "zh": "店铺星级",
+   "say": "xīng děngjí",
+   "plain": "白话：阿里国际站按交易、服务、响应等给店铺打的 1–5 星，星越高曝光越多。"
+  },
+  {
+   "t": "样衣费",
+   "full": "Sample fee",
+   "zh": "样衣费",
+   "say": "yàngyī fèi",
+   "plain": "白话：打样的真实成本收费，常设「订单达 N 件时退还」。"
+  },
+  {
+   "t": "検品",
+   "full": "Inspection",
+   "zh": "检品 / 质检",
+   "say": "けんぴん（kenpin）",
+   "plain": "白话：逐件检查成品，日本买家最在意的环节，拍检品过程能直接建立信任。"
+  },
+  {
+   "t": "橱窗",
+   "full": "Showcase",
+   "zh": "阿里国际站橱窗",
+   "say": "chúchuāng",
+   "plain": "白话：把重点产品放在优先展示位，数量有限，放转化最好的。"
+  },
+  {
+   "t": "汇率缓冲",
+   "full": "Exchange-rate buffer",
+   "zh": "汇率缓冲",
+   "say": "huìlǜ huǎnchōng",
+   "plain": "白话：按比当前汇率更保守的值折算报价，防止人民币升值吃掉利润。"
+  },
+  {
+   "t": "洗标",
+   "full": "Care label",
+   "zh": "洗涤标签",
+   "say": "xǐbiāo",
+   "plain": "白话：缝在衣服里的永久标签，写洗涤方式，美国日本都有要求。"
+  },
+  {
+   "t": "生地",
+   "full": "Fabric",
+   "zh": "面料（日语）",
+   "say": "きじ（kiji）/ 在业内也读 せいち",
+   "plain": "白话：日语里的面料，常说「生地在庫あり」。读音以业内为准，常读「きじ」。"
+  },
+  {
+   "t": "电放",
+   "full": "Telex Release",
+   "zh": "电放提单",
+   "say": "diànfàng",
+   "plain": "白话：不寄正本提单，电子通知目的港放货；必须确认尾款到账后再放。"
+  },
+  {
+   "t": "確認シート",
+   "full": "Confirmation sheet",
+   "zh": "确认表（日语）",
+   "say": "かくにんしーと（kakunin shīto）",
+   "plain": "白话：收到仕様書后逐栏回写、列出疑问的表，证明你看懂了。"
+  },
+  {
+   "t": "稟議",
+   "full": "Ringi",
+   "zh": "日本公司的逐级批准流程",
+   "say": "りんぎ（ringi）",
+   "plain": "白话：一份提案由下往上逐级盖章批准的决策方式，所以日本决策慢。"
+  },
+  {
+   "t": "翻单",
+   "full": "Reorder",
+   "zh": "返单 / 追加订单",
+   "say": "fāndān",
+   "plain": "白话：老客户在上一单基础上再次下单，成本最低的订单。"
+  },
+  {
+   "t": "询盘",
+   "full": "Inquiry",
+   "zh": "询盘",
+   "say": "xúnpán",
+   "plain": "白话：买家问价、问 MOQ 的第一条消息，24 小时内要给实质回复。"
+  },
+  {
+   "t": "询盘表单",
+   "full": "Inquiry form",
+   "zh": "询盘表单",
+   "say": "xúnpán biǎodān",
+   "plain": "白话：官网上让买家留需求的表单，字段 5–7 个最合适。"
+  },
+  {
+   "t": "货代",
+   "full": "Freight forwarder",
+   "zh": "货运代理",
+   "say": "huòdài",
+   "plain": "白话：帮你订舱、报关、运输的公司，报 FOB 或 CIF 时要先问他们港杂。"
+  },
+  {
+   "t": "转介绍",
+   "full": "Referral",
+   "zh": "老客户介绍新客户",
+   "say": "zhuǎn jièshào",
+   "plain": "白话：在客户最满意的时候轻轻请他介绍朋友，不施压。"
+  },
+  {
+   "t": "辅料",
+   "full": "Trims",
+   "zh": "辅料",
+   "say": "fǔliào",
+   "plain": "白话：除了面料之外的纽扣、拉链、衬、线、唛头、吊牌。"
+  },
+  {
+   "t": "退信率",
+   "full": "Bounce rate",
+   "zh": "退信率",
+   "say": "tuìxìn lǜ",
+   "plain": "白话：发出的邮件里被退回的比例，要压在 2% 以下，所以发前要验证邮箱。"
+  },
+  {
+   "t": "长尾词",
+   "full": "Long-tail keyword",
+   "zh": "长尾关键词",
+   "say": "chángwěi cí",
+   "plain": "白话：又长又具体的搜索词，如 small batch linen shirt manufacturer，竞争小、意图明确。"
+  },
+  {
+   "t": "阶梯价",
+   "full": "Tiered pricing",
+   "zh": "阶梯报价",
+   "say": "jiētī jià",
+   "plain": "白话：数量越多单价越低的报价，把小单的高成本摆在明面上。"
+  },
+  {
+   "t": "预热",
+   "full": "Warm-up",
+   "zh": "邮箱预热",
+   "say": "yùrè",
+   "plain": "白话：新域名发信前 2–3 周每天少量发、逐步增加，建立发件信誉。"
+  },
+  {
+   "t": "meta description",
+   "full": "Meta description",
+   "zh": "页面描述",
+   "say": "meta description",
+   "plain": "白话：谷歌搜索结果里页面标题下面那两行小字，要写数字和行动。"
+  },
+  {
+   "t": "CTA",
+   "full": "Call to Action",
+   "zh": "行动号召",
+   "say": "C-T-A（逐个字母读）",
+   "plain": "白话：邮件或帖子里让对方做的那一件事，如「要不要我寄面料卡？」，一封只放一个。"
+  },
+  {
+   "t": "港杂",
+   "full": "Port charges",
+   "zh": "港杂费",
+   "say": "gǎngzá",
+   "plain": "白话：出口报关、拖车、码头费等，FOB 价里要含，报价时按单件分摊。"
+  },
+  {
+   "t": "排料",
+   "full": "Marker making",
+   "zh": "排料",
+   "say": "páiliào",
+   "plain": "白话：版师在面料上排纸样，算出真实单耗和损耗，报价要以它为准。"
+  },
+  {
+   "t": "尺寸表",
+   "full": "Spec sheet",
+   "zh": "尺寸表",
+   "say": "chǐcùn biǎo",
+   "plain": "白话：各部位尺寸和公差的表，英文 spec sheet / POM。"
+  },
+  {
+   "t": "Packing List",
+   "full": "Packing List",
+   "zh": "装箱单",
+   "say": "派金 里斯特（Packing List 逐词读）",
+   "plain": "白话：每箱装了什么、几件、几公斤的清单，报关和客户收货都要对。"
+  },
+  {
+   "t": "Commercial Invoice",
+   "full": "Commercial Invoice",
+   "zh": "商业发票",
+   "say": "康默尔肖 因沃伊斯",
+   "plain": "白话：卖家给买家的正式账单，报关、清关用，品名、单价、总额必须与合同一致。"
+  },
+  {
+   "t": "Pantone",
+   "full": "Pantone Matching System",
+   "zh": "潘通色号",
+   "say": "潘通（Pantone）",
+   "plain": "白话：全球通用的颜色编号，客户给 Pantone 号，你才能对准同一个颜色。"
+  },
+  {
+   "t": "FBA",
+   "full": "Fulfillment by Amazon",
+   "zh": "亚马逊物流",
+   "say": "F-B-A（逐个字母读）",
+   "plain": "白话：卖家把货寄到亚马逊仓库，由亚马逊配送；对商品包装、条码有硬要求，规则以亚马逊官方为准。"
+  },
+  {
+   "t": "SKU",
+   "full": "Stock Keeping Unit",
+   "zh": "库存单位 / 商品编号",
+   "say": "S-K-U 或 skyu",
+   "plain": "白话：店里一个具体商品（某款某色某码）的编号；数 SKU 就能看出品牌大致体量。"
+  },
+  {
+   "t": "特定電子メール法",
+   "full": "特定電子メールの送信の適正化等に関する法律",
+   "zh": "日本特定电子邮件法",
+   "say": "とくていでんしメールほう / tokutei denshi mēru hō",
+   "plain": "白话：日本关于营销邮件的法律，原则上要对方事先同意；细节以当前法规为准。"
+  },
+  {
+   "t": "sitemap",
+   "full": "XML Sitemap",
+   "zh": "网站地图",
+   "say": "赛特麦普",
+   "plain": "白话：一个列出网站所有页面的文件，提交给 Google 让它更快收录。"
+  },
+  {
+   "t": "Reels",
+   "full": "Instagram Reels",
+   "zh": "Instagram 短视频",
+   "say": "里尔斯",
+   "plain": "白话：Instagram 的竖屏短视频功能，和 TikTok 类似。"
+  },
+  {
+   "t": "完播率",
+   "full": "Completion rate",
+   "zh": "看完比例",
+   "say": "わんぼーりつ（中文：wán bō lǜ）",
+   "plain": "白话：看完整条视频的人占比，是判断内容好不好的关键指标之一。"
+  }
+ ]
+}

@@ -1,0 +1,369 @@
+/* 出海获客训练营 — 主程序：数据加载、路由、今天、课程、课、测验、术语表 */
+window.App = (() => {
+const TRACKS = {
+  base: {name: '通用营销底座', short: '通用', color: '#4fb3d9'},
+  apparel: {name: '服装外贸获客', short: '服装外贸', color: '#ff2e7e'},
+  software: {name: '软件产品营销', short: '软件', color: '#7a6cff'}
+};
+const D = {lessons: [], byId: {}, units: {}, gloss: {}, glossList: [], plans: {}, subs: []};
+const KEY = 'mk1';
+let P = load();
+
+function load() {
+  let p = {};
+  try { p = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) {}
+  return Object.assign({track: 'both', done: {}, quiz: {}, steps: {}, tasks: {}, xp: 0, days: [], wrong: [], last: '', pd: {apparel: 1, software: 1}, draft: {}, tf: 'all'}, p);
+}
+function save() { try { localStorage.setItem(KEY, JSON.stringify(P)); } catch (e) {} side(); }
+function today() { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+function touch() { const t = today(); if (!P.days.includes(t)) { P.days.push(t); P.days = P.days.slice(-400); } }
+function xp(n) { P.xp += n; touch(); }
+function streak() {
+  const s = new Set(P.days); let n = 0; const d = new Date();
+  if (!s.has(today())) d.setDate(d.getDate() - 1);
+  for (;;) { const k = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); if (!s.has(k)) break; n++; d.setDate(d.getDate() - 1); }
+  return n;
+}
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const $ = s => document.querySelector(s);
+function toast(t) { const e = document.createElement('div'); e.className = 'toast'; e.textContent = t; document.body.appendChild(e); setTimeout(() => e.remove(), 1800); }
+
+/* ---------- 轻量 markdown ---------- */
+function inline(s) {
+  return esc(s)
+    .replace(/`([^`]+)`/g, '<code>$1</code>')
+    .replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>')
+    .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (m, t, u) => '<a href="' + u + '" target="_blank" rel="noopener">' + t + '</a>');
+}
+function md(src) {
+  const lines = String(src || '').split(/\n/); let out = '', list = '';
+  const close = () => { if (list) { out += '</' + list + '>'; list = ''; } };
+  for (const raw of lines) {
+    const l = raw.trim();
+    let m;
+    if (!l) { close(); continue; }
+    if ((m = l.match(/^[-*•]\s+(.*)/))) { if (list !== 'ul') { close(); out += '<ul>'; list = 'ul'; } out += '<li>' + inline(m[1]) + '</li>'; continue; }
+    if ((m = l.match(/^\d+[.)、]\s*(.*)/))) { if (list !== 'ol') { close(); out += '<ol>'; list = 'ol'; } out += '<li>' + inline(m[1]) + '</li>'; continue; }
+    if ((m = l.match(/^#{1,4}\s+(.*)/))) { close(); out += '<h3>' + inline(m[1]) + '</h3>'; continue; }
+    close(); out += '<p>' + inline(l) + '</p>';
+  }
+  close(); return out;
+}
+function markTerms(html, terms) {
+  if (!terms || !terms.length) return html;
+  const seen = new Set();
+  const list = terms.filter(t => D.gloss[t.toLowerCase()]).sort((a, b) => b.length - a.length);
+  const parts = html.split(/(<[^>]+>)/); let inA = 0;
+  for (let i = 0; i < parts.length; i++) {
+    const p = parts[i];
+    if (p.startsWith('<')) { if (/^<(a|code)\b/i.test(p)) inA++; else if (/^<\/(a|code)>/i.test(p)) inA--; continue; }
+    if (inA > 0 || !p) continue;
+    let s = p;
+    for (const t of list) {
+      if (seen.has(t)) continue;
+      const ascii = /^[\x00-\x7f]+$/.test(t);
+      const re = new RegExp((ascii ? '(?<![A-Za-z0-9])' : '') + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + (ascii ? '(?![A-Za-z0-9])' : ''));
+      const m = s.match(re);
+      if (m) { seen.add(t); s = s.slice(0, m.index) + '\u0001' + t + '\u0002' + s.slice(m.index + t.length); }
+    }
+    parts[i] = s.replace(/\u0001([^\u0002]+)\u0002/g, (m, t) => '<span class="term" tabindex="0" data-t="' + esc(t) + '">' + t + '</span>');
+  }
+  return parts.join('');
+}
+
+/* ---------- 数据 ---------- */
+async function getJSON(f) {
+  try { const r = await fetch('data/' + f, {cache: 'no-cache'}); if (!r.ok) return null; return await r.json(); } catch (e) { return null; }
+}
+async function loadData() {
+  const files = await Promise.all(['lessons-base.json', 'lessons-apparel.json', 'lessons-software.json', 'plan-apparel.json', 'plan-software.json', 'reddit-subs.json'].map(getJSON));
+  for (const f of files.slice(0, 3)) {
+    if (!f) continue;
+    for (const u of f.units || []) D.units[f.track + ':' + u.id] = u;
+    for (const l of f.lessons || []) { l.track = f.track; D.lessons.push(l); D.byId[l.id] = l; }
+    for (const g of f.glossary || []) {
+      const k = String(g.t).toLowerCase();
+      if (!D.gloss[k]) { D.gloss[k] = g; D.glossList.push(Object.assign({track: f.track}, g)); }
+    }
+  }
+  D.glossList.sort((a, b) => a.t.localeCompare(b.t, 'zh'));
+  if (files[3]) D.plans.apparel = files[3];
+  if (files[4]) D.plans.software = files[4];
+  D.subs = files[5] || [];
+}
+const lessonsOf = t => D.lessons.filter(l => l.track === t);
+function lessonState(l) {
+  if (P.done[l.id]) return 'ok';
+  const qs = (l.quiz || []).map((q, i) => P.quiz[l.id + '#' + i]).filter(Boolean);
+  return qs.length ? 'part' : '';
+}
+function myTracks() { return P.track === 'both' ? ['apparel', 'software'] : [P.track]; }
+function nextLesson() {
+  const order = ['base'].concat(myTracks());
+  // 先交替：通用底座和所选线混着推，优先上次那条线的下一课
+  if (P.last && D.byId[P.last]) {
+    const L = D.byId[P.last], arr = lessonsOf(L.track), i = arr.indexOf(L);
+    for (let j = i + 1; j < arr.length; j++) if (!P.done[arr[j].id]) return arr[j];
+  }
+  for (const t of order) for (const l of lessonsOf(t)) if (!P.done[l.id]) return l;
+  return null;
+}
+
+/* ---------- 侧栏 ---------- */
+function side() {
+  const n = D.lessons.length, d = D.lessons.filter(l => P.done[l.id]).length;
+  const f = $('#sidefoot');
+  if (f) f.innerHTML = '<span class="num">' + P.xp + '</span>经验值 · 连续 ' + streak() + ' 天<div class="bar" style="margin-top:10px;background:#0f3a4c"><i style="width:' + (n ? d / n * 100 : 0) + '%"></i></div><div style="margin-top:6px">课程 ' + d + ' / ' + n + '</div>';
+}
+
+/* ---------- 路由 ---------- */
+const views = {};
+function route() {
+  const h = (location.hash || '#today').slice(1);
+  let v = h, arg = '';
+  if (h.startsWith('l-')) { v = 'lesson'; arg = h.slice(2); }
+  else if (h.startsWith('tool-')) { v = 'tool'; arg = h.slice(5); }
+  const nav = v === 'lesson' ? 'learn' : v === 'tool' ? 'tools' : v;
+  document.querySelectorAll('[data-v]').forEach(a => a.classList.toggle('on', a.dataset.v === nav));
+  const fn = views[v] || views.today;
+  const m = $('#main');
+  m.innerHTML = fn(arg);
+  if (fn.after) fn.after(arg);
+  if (!h.includes('#')) window.scrollTo(0, 0);
+}
+
+/* ---------- 今天 ---------- */
+views.today = () => {
+  const tr = myTracks();
+  const hp = tr.includes(P.hp) ? P.hp : tr[0];
+  const planHtml = (tr.length > 1 ? '<div class="row small" style="margin-top:14px;gap:6px">' + tr.map(t => '<button data-hp="' + t + '" style="min-height:36px;background:' + (t === hp ? TRACKS[t].color : '#0c3242') + ';color:#fff">' + TRACKS[t].name + ' · 第 ' + (P.pd[t] || 1) + ' 天</button>').join('') + '</div>' : '') + planCard(hp);
+  const nl = nextLesson();
+  const wrong = P.wrong.slice(-3).reverse().map(id => { const [lid, i] = id.split('#'); const l = D.byId[lid]; return l && l.quiz && l.quiz[+i] ? {l, i: +i} : null; }).filter(Boolean);
+  const stat = ['base', 'apparel', 'software'].map(t => {
+    const ls = lessonsOf(t), d = ls.filter(l => P.done[l.id]).length, mins = ls.reduce((a, l) => a + (+l.mins || 0), 0);
+    return '<div class="t"><div class="row" style="justify-content:space-between"><b>' + TRACKS[t].name + '</b><span class="small" style="color:#9cc3d1">' + (mins / 60).toFixed(1) + ' 小时</span></div><div class="num">' + d + '<span style="font-size:16px;color:#9cc3d1"> / ' + ls.length + ' 课</span></div><div class="bar" style="background:#174a5e"><i style="width:' + (ls.length ? d / ls.length * 100 : 0) + '%;background:' + TRACKS[t].color + '"></i></div></div>';
+  }).join('');
+  return '<section class="hero"><div>' +
+    '<div class="row" style="justify-content:space-between"><h1>今天做什么</h1>' + trackPicker() + '</div>' +
+    planHtml + '</div><div class="trk">' + stat +
+    (nl ? '<a class="t" style="text-decoration:none;background:var(--hot);color:#fff" href="#l-' + nl.id + '"><div class="small">接着学 · ' + TRACKS[nl.track].short + ' · ' + (nl.mins || 25) + ' 分钟</div><div class="num" style="font-size:22px;margin-top:4px">' + esc(nl.title) + '</div></a>' : '<div class="t">全部课程都学完了。去沙盘里打个 S 吧。</div>') +
+    '</div></section>' +
+    '<section class="sec grid2"><div class="card"><h2>错题复习</h2>' + (wrong.length ? wrong.map(w => '<a class="lrow" href="#l-' + w.l.id + '"><span class="dot part">!</span><span>' + esc(w.l.quiz[w.i].q).slice(0, 80) + '…<div class="tiny mute">' + esc(w.l.title) + '</div></span><span class="tag">重做</span></a>').join('') : '<p class="mute">还没有错题。答错的题会出现在这里，答对一次就消掉。</p>') +
+    '</div><div class="card"><h2>动手练</h2><p class="mute small">学一课就到沙盘里试一次，比读三遍记得牢。</p>' +
+    '<a class="lrow" href="#sim"><span class="dot">▶</span><span><b>增长沙盘 · 12 周</b><div class="tiny mute">分配时间和预算，看询盘/用户怎么来，踩坑会被封号</div></span><span></span></a>' +
+    '<a class="lrow" href="#tool-reddit"><span class="dot">R</span><span><b>Reddit 发帖计划器</b><div class="tiny mute">按版规间隔排 4 周日历 + 发帖记录自动查比例</div></span><span></span></a>' +
+    '<a class="lrow" href="#tool-quote"><span class="dot">¥</span><span><b>外贸报价计算器</b><div class="tiny mute">面料单耗到 EXW / FOB / CIF / DDP</div></span><span></span></a></div></section>';
+};
+views.today.after = () => {
+  document.querySelectorAll('[data-track]').forEach(b => b.onclick = () => { P.track = b.dataset.track; save(); route(); });
+  document.querySelectorAll('[data-hp]').forEach(b => b.onclick = () => { P.hp = b.dataset.hp; save(); route(); });
+  document.querySelectorAll('.tasks .chk').forEach(c => c.onchange = () => {
+    const k = c.dataset.k; if (c.checked) { P.tasks[k] = 1; xp(5); } else delete P.tasks[k]; save(); c.closest('li').classList.toggle('done', c.checked);
+    const t = k.split(':')[0], plan = D.plans[t]; if (!plan) return;
+    const day = plan.days.find(x => x.d === P.pd[t]);
+    if (day && day.tasks.every((x, i) => P.tasks[t + ':' + day.d + ':' + i])) toast('第 ' + day.d + ' 天做完了 +5');
+  });
+  document.querySelectorAll('[data-day]').forEach(b => b.onclick = () => { const [t, d] = b.dataset.day.split(':'); P.pd[t] = Math.max(1, Math.min(30, +d)); save(); route(); });
+};
+function trackPicker() {
+  const o = [['both', '两条都学'], ['apparel', '服装外贸'], ['software', '软件']];
+  return '<div class="pill" style="background:#0c3242">' + o.map(([k, n]) => '<button data-track="' + k + '" class="' + (P.track === k ? 'on' : '') + '" style="color:' + (P.track === k ? 'var(--ink)' : '#cfe8f1') + '">' + n + '</button>').join('') + '</div>';
+}
+function planCard(t) {
+  const plan = D.plans[t];
+  if (!plan) return '<p class="mute">' + TRACKS[t].name + ' 的 30 天计划还在生成。</p>';
+  const d = P.pd[t] || 1, day = plan.days.find(x => x.d === d) || plan.days[0];
+  const wk = (plan.weeks || []).find(w => w.w === Math.ceil(d / 7));
+  const all = day.tasks.every((x, i) => P.tasks[t + ':' + day.d + ':' + i]);
+  const mins = day.tasks.reduce((a, x) => a + (+x.min || 0), 0);
+  const KN = {learn: '学', do: '做', post: '发', reach: '联系', review: '复盘'};
+  return '<div style="margin-top:16px"><div class="row" style="gap:16px;align-items:flex-end"><div class="day">' + day.d + '</div><div><div class="small" style="color:#9cc3d1">' + TRACKS[t].name + ' · 30 天计划 · 第 ' + Math.ceil(d / 7) + ' 周 · 约 ' + mins + ' 分钟</div><div style="font-size:18px">' + esc(wk ? wk.goal : plan.title) + '</div></div></div>' +
+    '<ul class="tasks">' + day.tasks.map((x, i) => {
+      const k = t + ':' + day.d + ':' + i, on = !!P.tasks[k], L = x.lesson && D.byId[x.lesson];
+      return '<li class="' + (on ? 'done' : '') + '"><input type="checkbox" class="chk" data-k="' + k + '" ' + (on ? 'checked' : '') + ' aria-label="完成"><div><div class="tt"><span class="k">' + (KN[x.kind] || '做') + '</span>' + esc(x.t) + '</div><div class="tiny" style="color:#9cc3d1">' + (x.min || '') + ' 分钟' + (L ? ' · <a href="#l-' + L.id + '">' + esc(L.title) + '</a>' : '') + '</div></div></li>';
+    }).join('') + '</ul>' +
+    '<div class="row" style="margin-top:12px"><button class="ghost" style="color:#cfe8f1;border-color:#2b5d71" data-day="' + t + ':' + (d - 1) + '" ' + (d <= 1 ? 'disabled' : '') + '>← 前一天</button><button class="' + (all ? 'go' : 'ghost') + '" style="' + (all ? '' : 'color:#cfe8f1;border-color:#2b5d71') + '" data-day="' + t + ':' + (d + 1) + '" ' + (d >= 30 ? 'disabled' : '') + '>' + (all ? '做完了，进入第 ' + (d + 1) + ' 天 →' : '跳到下一天 →') + '</button></div></div>';
+}
+
+/* ---------- 课程地图 ---------- */
+views.learn = () => {
+  const tf = P.tf || 'all';
+  const show = tf === 'all' ? ['base', 'apparel', 'software'] : [tf];
+  const totalMin = D.lessons.reduce((a, l) => a + (+l.mins || 0), 0);
+  const quizN = D.lessons.reduce((a, l) => a + (l.quiz || []).length, 0);
+  let h = '<div class="row" style="justify-content:space-between"><div><h1>课程</h1><p class="mute">' + D.lessons.length + ' 课 · ' + quizN + ' 道题 · 约 ' + (totalMin / 60).toFixed(1) + ' 小时。每课读完做题，七成答对就算过。</p></div>' +
+    '<div class="pill">' + [['all', '全部'], ['base', '通用'], ['apparel', '服装外贸'], ['software', '软件']].map(([k, n]) => '<button data-tf="' + k + '" class="' + (tf === k ? 'on' : '') + '">' + n + '</button>').join('') + '</div></div>' +
+    '<input id="lsearch" placeholder="搜课名或内容，比如 Reddit、FOB、开发信（按 / 聚焦）" style="margin-top:14px" value="' + esc(P.ls || '') + '">' +
+    '<div id="lmap"></div>';
+  return h;
+};
+views.learn.after = () => {
+  document.querySelectorAll('[data-tf]').forEach(b => b.onclick = () => { P.tf = b.dataset.tf; save(); route(); });
+  const s = $('#lsearch'); s.oninput = () => { P.ls = s.value; save(); drawMap(); };
+  drawMap();
+};
+function drawMap() {
+  const tf = P.tf || 'all', q = (P.ls || '').trim().toLowerCase();
+  const show = tf === 'all' ? ['base', 'apparel', 'software'] : [tf];
+  const hit = l => !q || JSON.stringify([l.title, l.hook, l.sections, l.terms]).toLowerCase().includes(q);
+  let h = '';
+  for (const t of show) {
+    const ls = lessonsOf(t).filter(hit); if (!ls.length) continue;
+    const d = lessonsOf(t).filter(l => P.done[l.id]).length;
+    h += '<section class="sec"><div class="row" style="justify-content:space-between"><h2 style="color:' + TRACKS[t].color + '">' + TRACKS[t].name + '</h2><span class="mute small">' + d + ' / ' + lessonsOf(t).length + ' 已过</span></div>';
+    const units = [...new Set(ls.map(l => l.unit))];
+    for (const u of units) {
+      const U = D.units[t + ':' + u] || {title: u};
+      h += '<div class="unit"><h3>' + esc(U.title) + '<span class="mute small" style="font-weight:400">' + esc(U.desc || '') + '</span></h3>' +
+        ls.filter(l => l.unit === u).map(l => { const st = lessonState(l); return '<a class="lrow" href="#l-' + l.id + '"><span class="dot ' + st + '">' + (st === 'ok' ? '✓' : l.id.slice(-2)) + '</span><span><b>' + esc(l.title) + '</b><div class="tiny mute">' + esc(l.hook || '') + '</div></span><span class="tag">' + (l.mins || 25) + ' 分</span></a>'; }).join('') + '</div>';
+    }
+    h += '</section>';
+  }
+  $('#lmap').innerHTML = h || '<p class="mute sec">没搜到。换个词试试。</p>';
+}
+
+/* ---------- 一课 ---------- */
+views.lesson = id => {
+  const l = D.byId[id];
+  if (!l) return '<p>没找到这一课。<a href="#learn">回课程</a></p>';
+  P.last = id; save();
+  const arr = lessonsOf(l.track), i = arr.indexOf(l), prev = arr[i - 1], next = arr[i + 1];
+  const U = D.units[l.track + ':' + l.unit] || {};
+  const T = l.terms || [];
+  const steps = P.steps[id] || [];
+  const toc = (l.sections || []).map((s, k) => '<a href="#l-' + id + '" data-jump="s' + k + '">' + esc(s.h) + '</a>').join('') +
+    '<a href="#l-' + id + '" data-jump="sx">正反例</a><a href="#l-' + id + '" data-jump="sd">今天就做</a><a href="#l-' + id + '" data-jump="sq">测验 · ' + (l.quiz || []).length + ' 题</a>';
+  return '<header class="lhead"><div class="small" style="color:#9cc3d1"><a href="#learn" style="color:#9cc3d1">课程</a> / ' + TRACKS[l.track].name + ' / ' + esc(U.title || '') + ' · ' + (l.mins || 25) + ' 分钟' + (P.done[id] ? ' · <span class="tag ok">已过</span>' : '') + '</div>' +
+    '<h1 style="margin-top:10px">' + esc(l.title) + '</h1><div class="hook">' + esc(l.hook || '') + '</div>' +
+    (l.goals && l.goals.length ? '<ul>' + l.goals.map(g => '<li>' + esc(g) + '</li>').join('') + '</ul>' : '') + '</header>' +
+    '<div class="body"><article>' +
+    (l.numbers && l.numbers.length ? '<div class="nums">' + l.numbers.map(n => '<div class="n"><div class="num">' + esc(n.v) + '</div><b>' + esc(n.k) + '</b><div class="tiny mute">' + esc(n.note || '') + (n.src ? ' · ' + esc(n.src) : '') + '</div></div>').join('') + '</div>' : '') +
+    (l.sections || []).map((s, k) => '<h2 id="s' + k + '">' + esc(s.h) + '</h2>' + markTerms(md(s.md), T)).join('') +
+    (l.examples && l.examples.length ? '<h2 id="sx">正反例</h2>' + l.examples.map(e => '<h3 style="margin-top:16px">' + esc(e.title || '') + '</h3><div class="ex"><div class="b"><b class="l">✗ 反例</b>' + esc(e.bad) + '</div><div class="g"><b class="l">✓ 正例</b>' + esc(e.good) + '</div></div><p class="small mute">' + esc(e.why || '') + '</p>').join('') : '') +
+    (l.pitfalls && l.pitfalls.length ? '<h2>新手最常踩的坑</h2><ul>' + l.pitfalls.map(p => '<li>' + inline(p) + '</li>').join('') + '</ul>' : '') +
+    '<h2 id="sd">今天就做</h2><ul class="steps">' + (l.steps || []).map((s, k) => '<li><input type="checkbox" class="chk" data-step="' + k + '" ' + (steps.includes(k) ? 'checked' : '') + ' aria-label="做完"><span>' + inline(s) + '</span></li>').join('') + '</ul>' +
+    (l.links && l.links.length ? '<p class="small">延伸：' + l.links.map(x => '<a href="' + esc(x.u) + '" target="_blank" rel="noopener">' + esc(x.t) + '</a>').join(' · ') + '</p>' : '') +
+    '<h2 id="sq">测验</h2><p class="mute small">选择题点一下就判；开放题写完点「交卷」，按关键点判分，写出一半以上关键点就过。答错的会进首页错题复习。</p>' +
+    (l.quiz || []).map((q, k) => quizHtml(l, q, k)).join('') +
+    '<div id="lres"></div>' +
+    '<div class="row sec" style="justify-content:space-between">' + (prev ? '<a href="#l-' + prev.id + '"><button class="ghost">← ' + esc(prev.title) + '</button></a>' : '<span></span>') + (next ? '<a href="#l-' + next.id + '"><button class="go">下一课：' + esc(next.title) + ' →</button></a>' : '') + '</div>' +
+    '</article><aside class="toc">' + toc + (T.length ? '<div class="card" style="margin-top:10px;padding:14px"><b class="small">本课术语</b><div class="row" style="margin-top:8px;gap:6px">' + T.filter(t => D.gloss[t.toLowerCase()]).map(t => '<span class="tag term" tabindex="0" data-t="' + esc(t) + '">' + esc(t) + '</span>').join('') + '</div></div>' : '') + '</aside></div>';
+};
+views.lesson.after = id => {
+  const l = D.byId[id]; if (!l) return;
+  document.querySelectorAll('[data-jump]').forEach(a => a.onclick = e => { e.preventDefault(); const t = document.getElementById(a.dataset.jump); if (t) t.scrollIntoView({behavior: 'smooth'}); });
+  document.querySelectorAll('[data-step]').forEach(c => c.onchange = () => {
+    const k = +c.dataset.step; let s = P.steps[id] || [];
+    if (c.checked) { if (!s.includes(k)) { s.push(k); xp(5); } } else s = s.filter(x => x !== k);
+    P.steps[id] = s; save();
+  });
+  (l.quiz || []).forEach((q, k) => bindQuiz(l, q, k));
+  result(l);
+};
+function quizHtml(l, q, k) {
+  const qid = l.id + '#' + k, st = P.quiz[qid];
+  const kind = {pick: '选择', scene: '场景', write: '开放题'}[q.type] || '题';
+  let h = '<div class="q" id="q' + k + '"><div class="row" style="justify-content:space-between"><span class="tag ' + (q.type === 'write' ? 'hot' : '') + '">' + kind + ' ' + (k + 1) + '</span>' + (st ? '<span class="tag ' + (st.ok ? 'ok' : '') + '">' + (st.ok ? '答对' : '没过') + '</span>' : '') + '</div><p style="font-weight:600;margin-top:10px">' + inline(q.q) + '</p>';
+  if (q.type === 'write') {
+    const v = P.draft[qid] != null ? P.draft[qid] : (st && st.text) || '';
+    h += '<textarea id="w-' + l.id + '-' + k + '" placeholder="写你的答案和理由。别只写结论。">' + esc(v) + '</textarea><div class="row" style="margin-top:8px"><button class="go" data-sub="' + k + '">交卷</button><button class="ghost" data-ref="' + k + '">直接看参考答案</button></div><div class="fbw"></div>';
+  } else {
+    h += '<div class="opts">' + q.opts.map((o, j) => '<button data-o="' + j + '">' + String.fromCharCode(65 + j) + '. ' + inline(o) + '</button>').join('') + '</div><div class="fbw"></div>';
+  }
+  return h + '</div>';
+}
+function grade(q, text) {
+  const t = text.toLowerCase();
+  const res = (q.must || []).map(g => ({g, hit: g.split('|').some(w => w.trim() && t.includes(w.trim().toLowerCase()))}));
+  const n = res.filter(r => r.hit).length;
+  const need = Math.max(1, Math.ceil(res.length / 2));
+  return {res, ok: text.trim().length >= 15 && n >= need, n, need};
+}
+function setQuiz(l, k, ok, extra) {
+  const qid = l.id + '#' + k, prev = P.quiz[qid];
+  P.quiz[qid] = Object.assign({ok, t: Date.now()}, extra || {});
+  if (ok) { P.wrong = P.wrong.filter(x => x !== qid); if (!prev || !prev.ok) xp(l.quiz[k].type === 'write' ? 20 : 10); }
+  else if (!P.wrong.includes(qid)) P.wrong.push(qid);
+  touch(); save(); result(l);
+}
+function bindQuiz(l, q, k) {
+  const box = document.getElementById('q' + k), fbw = box.querySelector('.fbw'), qid = l.id + '#' + k, st = P.quiz[qid];
+  if (q.type === 'write') {
+    const ta = box.querySelector('textarea');
+    ta.oninput = () => { P.draft[qid] = ta.value; save(); };
+    const show = (g, text) => {
+      fbw.innerHTML = '<div class="fb ' + (g ? (g.ok ? 'ok' : 'no') : '') + '">' + (g ? '<b>' + (g.ok ? '过了' : '还差一点') + '</b> · 关键点命中 ' + g.n + ' / ' + g.res.length + '（要 ' + g.need + '）：' + g.res.map(r => '<span class="' + (r.hit ? 'hit' : 'miss') + '">' + (r.hit ? '✓ ' : '✗ ') + esc(r.g.split('|')[0]) + '</span>').join('、') + '<br><br>' : '') + '<b>参考答案</b><br>' + md(q.ref) + (g && !g.ok ? '<div class="row" style="margin-top:8px"><button class="ghost" data-self="' + k + '">我的意思其实对，算我过</button></div>' : '') + '</div>';
+      const sb = fbw.querySelector('[data-self]'); if (sb) sb.onclick = () => { setQuiz(l, k, true, {text, self: 1}); show(null); toast('已记为通过'); };
+    };
+    box.querySelector('[data-sub]').onclick = () => { const text = ta.value; const g = grade(q, text); setQuiz(l, k, g.ok, {text}); delete P.draft[qid]; save(); show(g, text); };
+    box.querySelector('[data-ref]').onclick = () => show(null);
+    if (st && st.text) show(grade(q, st.text), st.text);
+  } else {
+    const btns = box.querySelectorAll('[data-o]');
+    const reveal = pick => {
+      btns.forEach((b, j) => { b.classList.toggle('right', j === q.ans); b.classList.toggle('wrong', j === pick && pick !== q.ans); });
+      fbw.innerHTML = '<div class="fb ' + (pick === q.ans ? 'ok' : 'no') + '"><b>' + (pick === q.ans ? '对' : '正确答案是 ' + String.fromCharCode(65 + q.ans)) + '</b> · ' + inline(q.why || '') + '</div>';
+    };
+    btns.forEach(b => b.onclick = () => { const j = +b.dataset.o; setQuiz(l, k, j === q.ans, {pick: j}); reveal(j); });
+    if (st && st.pick != null) reveal(st.pick);
+  }
+}
+function result(l) {
+  const n = (l.quiz || []).length; if (!n) return;
+  const sts = l.quiz.map((q, k) => P.quiz[l.id + '#' + k]);
+  const ans = sts.filter(Boolean).length, ok = sts.filter(s => s && s.ok).length;
+  const pass = ans === n && ok >= Math.ceil(n * 0.7);
+  if (pass && !P.done[l.id]) { P.done[l.id] = Date.now(); xp(50); save(); toast('这一课过了 +50'); }
+  const el = $('#lres'); if (!el) return;
+  el.innerHTML = '<div class="card sec" style="display:flex;gap:18px;align-items:center;flex-wrap:wrap"><div class="big">' + ok + '/' + n + '</div><div>' + (P.done[l.id] ? '<b>这一课过了。</b>实操那几步做完，才算真的学会。' : ans < n ? '还有 ' + (n - ans) + ' 题没做。' : '要答对 ' + Math.ceil(n * 0.7) + ' 题才过，错的可以重做。') + '</div></div>';
+}
+
+/* ---------- 术语表 ---------- */
+views.glossary = () => '<h1>术语表</h1><p class="mute">' + D.glossList.length + ' 个词，每个都有全称、中文、怎么读和白话解释。课里虚线下划线的词点一下也能看。</p><input id="gq" placeholder="搜：MOQ、shadowban、仕様書…（按 / 聚焦）" value="' + esc(P.gq || '') + '"><div class="pill" style="margin-top:10px" id="gt">' + [['all', '全部'], ['base', '通用'], ['apparel', '服装外贸'], ['software', '软件']].map(([k, n]) => '<button data-gt="' + k + '" class="' + ((P.gt || 'all') === k ? 'on' : '') + '">' + n + '</button>').join('') + '</div><div class="gl sec" id="gl"></div>';
+views.glossary.after = () => {
+  const draw = () => {
+    const q = (P.gq || '').toLowerCase(), t = P.gt || 'all';
+    const L = D.glossList.filter(g => (t === 'all' || g.track === t) && (!q || JSON.stringify(g).toLowerCase().includes(q)));
+    $('#gl').innerHTML = L.map(g => '<div class="card"><b>' + esc(g.t) + '</b> <span class="tag">' + TRACKS[g.track].short + '</span><div class="small mute">' + esc(g.full || '') + (g.zh ? ' · ' + esc(g.zh) : '') + '</div><div class="small" style="margin-top:4px">读法：' + esc(g.say || '') + '</div><p class="small">' + esc(g.plain || '') + '</p></div>').join('') || '<p class="mute">没有这个词。</p>';
+  };
+  const i = $('#gq'); i.oninput = () => { P.gq = i.value; save(); draw(); };
+  document.querySelectorAll('[data-gt]').forEach(b => b.onclick = () => { P.gt = b.dataset.gt; save(); route(); });
+  draw();
+};
+
+/* ---------- 术语气泡 ---------- */
+function popTerm(el) {
+  closePop();
+  const g = D.gloss[(el.dataset.t || '').toLowerCase()]; if (!g) return;
+  const p = document.createElement('div'); p.className = 'pop'; p.id = 'pop';
+  p.innerHTML = '<b>' + esc(g.t) + '</b><div style="color:#9cc3d1">' + esc(g.full || '') + (g.zh ? ' · ' + esc(g.zh) : '') + '</div><div style="margin-top:6px">读法：' + esc(g.say || '') + '</div><div style="margin-top:6px">' + esc(g.plain || '') + '</div>';
+  document.body.appendChild(p);
+  const r = el.getBoundingClientRect(), w = p.offsetWidth, hgt = p.offsetHeight;
+  let x = Math.min(window.innerWidth - w - 10, Math.max(10, r.left)), y = r.bottom + 8;
+  if (y + hgt > window.innerHeight - 10) y = r.top - hgt - 8;
+  p.style.left = x + 'px'; p.style.top = Math.max(10, y) + 'px';
+}
+function closePop() { const p = $('#pop'); if (p) p.remove(); }
+
+/* ---------- 启动 ---------- */
+async function boot() {
+  await loadData();
+  side();
+  window.addEventListener('hashchange', route);
+  document.addEventListener('click', e => { const t = e.target.closest('.term'); if (t) { popTerm(t); e.stopPropagation(); } else if (!e.target.closest('.pop')) closePop(); });
+  document.addEventListener('mouseover', e => { const t = e.target.closest('.term'); if (t && matchMedia('(hover:hover)').matches) popTerm(t); });
+  document.addEventListener('mouseout', e => { if (e.target.closest('.term')) closePop(); });
+  document.addEventListener('focusin', e => { const t = e.target.closest('.term'); if (t) popTerm(t); });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') closePop();
+    if (/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) return;
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    const m = {'1': 'today', '2': 'learn', '3': 'sim', '4': 'tools', '5': 'glossary'}[e.key];
+    if (m) { location.hash = m; }
+    if (e.key === '/') { const s = $('#lsearch') || $('#gq'); if (s) { e.preventDefault(); s.focus(); } }
+  });
+  addEventListener('claude:export', e => e.detail.setRows('#main', D.lessons.map(l => ({课程线: TRACKS[l.track].name, 课: l.title, 分钟: l.mins, 状态: P.done[l.id] ? '已过' : '', 一句话: l.hook}))));
+  route();
+}
+return {boot, D, get P() { return P; }, save, esc, md, inline, toast, views, route, TRACKS, xp, touch};
+})();
