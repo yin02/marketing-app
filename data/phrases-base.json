@@ -1,0 +1,2359 @@
+{
+ "track": "base",
+ "topics": [
+  {
+   "id": "positioning",
+   "zh": "定位与客户",
+   "en": "Positioning & customers",
+   "ja": "ポジショニング・顧客像"
+  },
+  {
+   "id": "copy",
+   "zh": "文案与落地页",
+   "en": "Copy & landing pages",
+   "ja": "コピー・LP"
+  },
+  {
+   "id": "ads",
+   "zh": "广告与渠道",
+   "en": "Ads & channels",
+   "ja": "広告・チャネル"
+  },
+  {
+   "id": "email",
+   "zh": "冷邮件与合规",
+   "en": "Cold email & compliance",
+   "ja": "コールドメール・法令"
+  },
+  {
+   "id": "data",
+   "zh": "数据与指标",
+   "en": "Data & metrics",
+   "ja": "データ・指標"
+  },
+  {
+   "id": "content",
+   "zh": "内容与 SEO",
+   "en": "Content & SEO",
+   "ja": "コンテンツ・SEO"
+  }
+ ],
+ "items": [
+  {
+   "id": "bs-pos-positioning",
+   "topic": "positioning",
+   "zh": "定位",
+   "en": "positioning",
+   "ja": "ポジショニング",
+   "also": {
+    "en": [
+     "market positioning"
+    ],
+    "ja": [
+     "位置づけ"
+    ]
+   },
+   "gloss": "Positioning",
+   "where": "产品页首屏、官网 About、pitch deck 第 2 页、和营销外包的 brief 文档",
+   "when": "开新品牌/新产品，或和外包、同事对齐「我们到底卖给谁、比谁强」时",
+   "lines": [
+    {
+     "who": "你 → 营销外包（Slack）",
+     "zh": "我们的定位是什么？先写成一句话再做文案。",
+     "en": "What's our positioning? Let's write it as one sentence before we do the copy.",
+     "ja": "弊社のポジショニングは何ですか。コピーの前に一文にまとめましょう。"
+    },
+    {
+     "who": "外包",
+     "zh": "目前是「日本小众品牌的小批量代工」，我再打磨一下。",
+     "en": "Right now it's 'small-batch manufacturing for niche Japanese brands'. I'll refine it.",
+     "ja": "今は「日本のニッチブランド向け小ロット生産」です。もう少し磨きます。"
+    }
+   ]
+  },
+  {
+   "id": "bs-pos-icp",
+   "topic": "positioning",
+   "zh": "理想客户画像",
+   "en": "ICP (ideal customer profile)",
+   "ja": "理想顧客プロファイル",
+   "kana": "りそうこきゃくぷろふぁいる",
+   "also": {
+    "en": [
+     "ideal customer profile"
+    ],
+    "ja": [
+     "ICP",
+     "理想的な顧客像"
+    ]
+   },
+   "gloss": "ICP",
+   "where": "营销 brief、CRM 的客户筛选条件、冷邮件名单的筛选表（Apollo/Sheets）",
+   "when": "建名单、投广告选受众之前，先把「什么行业、多大规模、谁拍板」定下来",
+   "lines": [
+    {
+     "who": "老板 → 你（周会）",
+     "zh": "这个季度的 ICP 是哪类客户？",
+     "en": "Who is our ICP this quarter?",
+     "ja": "今期のICPはどんな顧客ですか。"
+    },
+    {
+     "who": "你",
+     "zh": "员工 10 到 50 人、自有品牌的日本服装店。",
+     "en": "Japanese apparel brands with 10 to 50 employees and their own label.",
+     "ja": "従業員10〜50名で自社ブランドを持つ日本のアパレルです。"
+    }
+   ]
+  },
+  {
+   "id": "bs-pos-anti-icp",
+   "topic": "positioning",
+   "zh": "反向客户画像（不做的客户）",
+   "en": "Anti-ICP",
+   "ja": "アンチICP",
+   "kana": "あんちあいしーぴー",
+   "gloss": "Anti-ICP",
+   "where": "销售/营销对齐文档、名单筛选的排除条件、报价前的客户筛查",
+   "when": "发现某类客户总砍价、MOQ 太小、沟通成本高，要明文写进「不接」清单时",
+   "lines": [
+    {
+     "who": "你 → 老板（Slack）",
+     "zh": "要不要把 MOQ 低于 50 件的客户列为 Anti-ICP？",
+     "en": "Should we list clients under 50 pieces MOQ as Anti-ICP?",
+     "ja": "最小ロット50点未満のお客様はアンチICPにしませんか。"
+    },
+    {
+     "who": "老板",
+     "zh": "可以，名单里先排除掉。",
+     "en": "Yes, exclude them from the list for now.",
+     "ja": "はい、まずリストから外しましょう。"
+    }
+   ]
+  },
+  {
+   "id": "bs-pos-pain",
+   "topic": "positioning",
+   "zh": "痛点",
+   "en": "pain point",
+   "ja": "ペインポイント",
+   "also": {
+    "en": [
+     "problem",
+     "challenge"
+    ],
+    "ja": [
+     "課題",
+     "悩み"
+    ]
+   },
+   "gloss": "Pain point",
+   "where": "客户访谈记录、落地页首屏文案、冷邮件第一句、广告素材 brief",
+   "when": "写文案或做客户访谈前，先列出客户最烦的 3 件事",
+   "lines": [
+    {
+     "who": "你 → 日本客户（访谈）",
+     "zh": "目前找代工厂，最让您头疼的是什么？",
+     "en": "What's your biggest pain point when working with factories?",
+     "ja": "工場とのやり取りで、一番お困りのことは何ですか。"
+    },
+    {
+     "who": "客户",
+     "zh": "交期总是不准，沟通也慢。",
+     "en": "Delivery dates are never reliable, and communication is slow.",
+     "ja": "納期が守られないことと、連絡が遅いことです。"
+    }
+   ]
+  },
+  {
+   "id": "bs-pos-jtbd",
+   "topic": "positioning",
+   "zh": "待办任务（客户雇用产品去完成的事）",
+   "en": "JTBD (jobs to be done)",
+   "ja": "ジョブ理論（JTBD）",
+   "kana": "じょぶりろん",
+   "also": {
+    "en": [
+     "jobs to be done",
+     "job story"
+    ]
+   },
+   "gloss": "JTBD",
+   "where": "产品/营销策略文档、客户访谈提纲、定位工作坊",
+   "when": "想弄清客户「为了完成什么事才买你」，而不是只看人口特征时",
+   "lines": [
+    {
+     "who": "同事（会议）",
+     "zh": "这个客户的 job to be done 是什么？",
+     "en": "What's the job to be done for this customer?",
+     "ja": "このお客様のジョブは何ですか。"
+    },
+    {
+     "who": "你",
+     "zh": "是「用最少的库存风险试卖新款」。",
+     "en": "It's testing new styles with minimal inventory risk.",
+     "ja": "在庫リスクを最小限に新作を試し売りすることです。"
+    }
+   ]
+  },
+  {
+   "id": "bs-pos-momtest",
+   "topic": "positioning",
+   "zh": "妈妈测试（访谈提问法）",
+   "en": "Mom Test",
+   "ja": "マム・テスト",
+   "kana": "まむてすと",
+   "gloss": "Mom Test",
+   "where": "客户访谈提纲、用户调研记录、产品验证阶段",
+   "when": "做早期访谈，要问对方过去的真实行为，而不是「你会不会买」时",
+   "lines": [
+    {
+     "who": "你 → 同事（Slack）",
+     "zh": "这份提纲符合 Mom Test 吗？",
+     "en": "Does this interview guide pass the Mom Test?",
+     "ja": "このインタビュー項目はマム・テストに沿っていますか。"
+    },
+    {
+     "who": "同事",
+     "zh": "还不行，把「您会买吗」改成「上次是怎么选的」。",
+     "en": "Not yet. Change 'Would you buy it?' to 'How did you choose last time?'",
+     "ja": "まだです。「買いますか」を「前回はどう選びましたか」に変えましょう。"
+    }
+   ]
+  },
+  {
+   "id": "bs-pos-vp",
+   "topic": "positioning",
+   "zh": "价值主张",
+   "en": "value proposition",
+   "ja": "バリュープロポジション",
+   "also": {
+    "en": [
+     "value prop",
+     "UVP"
+    ],
+    "ja": [
+     "提供価値",
+     "価値提案"
+    ]
+   },
+   "gloss": "Value Proposition",
+   "where": "官网首屏、pitch deck、销售话术文档、广告的主标题",
+   "when": "写首屏标题、介绍产品前，要说清「你得到什么好处、为什么选我们」",
+   "lines": [
+    {
+     "who": "你 → 营销外包（Notion）",
+     "zh": "首屏的 value proposition 还不够具体。",
+     "en": "The value proposition on the hero section isn't specific enough.",
+     "ja": "ファーストビューのバリュープロポジションがまだ具体的ではありません。"
+    },
+    {
+     "who": "外包",
+     "zh": "那我加上数字：「最快 14 天交样品」。",
+     "en": "I'll add a number: 'Samples in as little as 14 days'.",
+     "ja": "では数字を入れます。「最短14日でサンプル納品」。"
+    }
+   ]
+  },
+  {
+   "id": "bs-pos-vpc",
+   "topic": "positioning",
+   "zh": "价值主张画布",
+   "en": "Value Proposition Canvas",
+   "ja": "バリュープロポジション・キャンバス",
+   "gloss": "Value Proposition Canvas",
+   "where": "工作坊白板（Miro）、策略文档附图、和团队对齐用的一页纸",
+   "when": "新产品或新客群，要把客户任务/痛点/收益与你的方案一一对应时",
+   "lines": [
+    {
+     "who": "你 → 老板（会议）",
+     "zh": "我用 Value Proposition Canvas 把痛点和方案对上了。",
+     "en": "I mapped pains to our solution with the Value Proposition Canvas.",
+     "ja": "バリュープロポジション・キャンバスで課題と解決策を対応させました。"
+    },
+    {
+     "who": "老板",
+     "zh": "好，发我看一下。",
+     "en": "Good, send it over.",
+     "ja": "いいですね。見せてください。"
+    }
+   ]
+  },
+  {
+   "id": "bs-pos-diff",
+   "topic": "positioning",
+   "zh": "差异化",
+   "en": "differentiation",
+   "ja": "差別化",
+   "kana": "さべつか",
+   "also": {
+    "en": [
+     "USP",
+     "unique selling point"
+    ],
+    "ja": [
+     "強み"
+    ]
+   },
+   "gloss": "Differentiation",
+   "where": "pitch deck 竞品页、官网「为什么选我们」板块、销售 call 里被问「你和别家有什么不同」",
+   "when": "客户说「别家也能做」，要拿出一句话讲清独特点时",
+   "lines": [
+    {
+     "who": "客户 → 你（电话）",
+     "zh": "和别的代工厂相比，你们的差别在哪？",
+     "en": "How are you different from other factories?",
+     "ja": "他の工場と比べて、御社の違いは何ですか。"
+    },
+    {
+     "who": "你",
+     "zh": "我们只做小批量，50 件起订，还能一对一沟通。",
+     "en": "We only do small batches, from 50 pieces, with one-on-one communication.",
+     "ja": "小ロット専門で50点から承り、担当者が直接やり取りします。"
+    }
+   ]
+  },
+  {
+   "id": "bs-pos-alt",
+   "topic": "positioning",
+   "zh": "竞争替代方案",
+   "en": "competitive alternatives",
+   "ja": "競合の代替手段",
+   "kana": "きょうごうのだいたいしゅだん",
+   "also": {
+    "en": [
+     "competitors",
+     "status quo"
+    ],
+    "ja": [
+     "競合"
+    ]
+   },
+   "gloss": "Competitive alternatives",
+   "where": "定位文档的竞品表、客户访谈（问「现在用什么解决」）",
+   "when": "别只看同行，连「自己做」「什么都不做」也算竞品时",
+   "lines": [
+    {
+     "who": "你 → 客户（访谈）",
+     "zh": "目前您是怎么解决这个问题的？",
+     "en": "What are you using today to solve this?",
+     "ja": "今はどのように解決していますか。"
+    },
+    {
+     "who": "客户",
+     "zh": "用 Excel 手工管理，也考虑过外包。",
+     "en": "We manage it in Excel by hand, and we've considered outsourcing.",
+     "ja": "エクセルで手作業で管理していて、外注も検討しました。"
+    }
+   ]
+  },
+  {
+   "id": "bs-pos-oem",
+   "topic": "positioning",
+   "zh": "OEM（贴牌代工）",
+   "en": "OEM",
+   "ja": "OEM（相手先ブランド生産）",
+   "kana": "おーいーえむ あいてさきぶらんどせいさん",
+   "also": {
+    "en": [
+     "private label"
+    ]
+   },
+   "gloss": "OEM",
+   "where": "客户询盘邮件、报价单、工厂介绍页",
+   "when": "日本品牌拿着自己的设计，让你按图生产、挂他们的牌子时",
+   "lines": [
+    {
+     "who": "日本客户（邮件）",
+     "zh": "能按 OEM 方式帮我们生产吗？",
+     "en": "Can you produce this on an OEM basis?",
+     "ja": "OEMで生産をお願いできますか。"
+    },
+    {
+     "who": "你",
+     "zh": "可以，请发 tech pack 和目标数量。",
+     "en": "Yes, please send the tech pack and target quantity.",
+     "ja": "可能です。テックパックと目標数量をお送りください。"
+    }
+   ]
+  },
+  {
+   "id": "bs-pos-odm",
+   "topic": "positioning",
+   "zh": "ODM（设计代工）",
+   "en": "ODM",
+   "ja": "ODM（設計・生産受託）",
+   "kana": "おーでぃーえむ せっけいせいさんじゅたく",
+   "gloss": "ODM",
+   "where": "工厂目录册、客户询盘、样衣选款会",
+   "when": "客户没有设计，要从你家现成款里选、改一改再贴牌时",
+   "lines": [
+    {
+     "who": "日本客户（LINE）",
+     "zh": "如果走 ODM，你们有基础版型吗？",
+     "en": "If we go ODM, do you have base patterns?",
+     "ja": "ODMの場合、ベースになる型はありますか。"
+    },
+    {
+     "who": "你",
+     "zh": "有，这是现成款目录，可以改领子和面料。",
+     "en": "Yes, here's the catalog. We can change the collar and fabric.",
+     "ja": "はい、こちらがカタログです。襟や生地は変更できます。"
+    }
+   ]
+  },
+  {
+   "id": "bs-pos-moq",
+   "topic": "positioning",
+   "zh": "最小起订量",
+   "en": "MOQ (minimum order quantity)",
+   "ja": "最小ロット（MOQ）",
+   "kana": "さいしょうろっと",
+   "also": {
+    "ja": [
+     "ミニマムロット",
+     "MOQ"
+    ]
+   },
+   "gloss": "MOQ",
+   "where": "报价单、询盘回复邮件、官网 FAQ",
+   "when": "客户问「最少能做多少件」，或你要说明小批量政策时",
+   "lines": [
+    {
+     "who": "日本客户（邮件）",
+     "zh": "最小起订量是多少件？",
+     "en": "What's the minimum order quantity?",
+     "ja": "最小ロットは何点からですか。"
+    },
+    {
+     "who": "你",
+     "zh": "每个款 50 件起，混色也可以。",
+     "en": "50 pieces per style, mixed colors are fine.",
+     "ja": "1型50点からで、色の混合も可能です。"
+    }
+   ]
+  },
+  {
+   "id": "bs-pos-saas",
+   "topic": "positioning",
+   "zh": "SaaS（软件即服务，订阅制软件）",
+   "en": "SaaS",
+   "ja": "SaaS（サース）",
+   "kana": "さーす",
+   "gloss": "SaaS",
+   "where": "pitch deck、定价页、融资/商业模式文档",
+   "when": "介绍自己的软件是按月订阅、云端使用的产品时",
+   "lines": [
+    {
+     "who": "日本客户（会议）",
+     "zh": "你们的服务是 SaaS 吗？",
+     "en": "Is your product a SaaS?",
+     "ja": "御社のサービスはSaaSですか。"
+    },
+    {
+     "who": "你",
+     "zh": "是的，按月订阅，不用安装。",
+     "en": "Yes, it's a monthly subscription, no installation.",
+     "ja": "はい、月額課金で、インストールは不要です。"
+    }
+   ]
+  },
+  {
+   "id": "bs-copy-pas",
+   "topic": "copy",
+   "zh": "PAS 文案框架（问题—放大—解决）",
+   "en": "PAS (Problem-Agitate-Solve)",
+   "ja": "PASの法則",
+   "kana": "ぱすのほうそく",
+   "gloss": "PAS",
+   "where": "冷邮件正文、落地页首段、广告文案 brief",
+   "when": "写销售文案，先点出问题、再放大后果、最后给方案时",
+   "lines": [
+    {
+     "who": "你 → 营销外包（Slack）",
+     "zh": "冷邮件用 PAS 写吧：问题、放大、解决。",
+     "en": "Let's write the cold email in PAS: problem, agitate, solve.",
+     "ja": "コールドメールはPASで書きましょう。問題、深掘り、解決策の順です。"
+    },
+    {
+     "who": "外包",
+     "zh": "好，第一句先抓交期延误的问题。",
+     "en": "OK, I'll open with the late-delivery problem.",
+     "ja": "了解です。最初に納期遅れの問題を出します。"
+    }
+   ]
+  },
+  {
+   "id": "bs-copy-aida",
+   "topic": "copy",
+   "zh": "AIDA 框架（注意—兴趣—欲望—行动）",
+   "en": "AIDA",
+   "ja": "AIDA（アイダ）",
+   "kana": "あいだ",
+   "gloss": "AIDA",
+   "where": "落地页结构、广告脚本、邮件文案",
+   "when": "需要一条从吸引注意到下单的完整文案顺序时",
+   "lines": [
+    {
+     "who": "同事（会议）",
+     "zh": "这个页面按 AIDA 排的吗？",
+     "en": "Is this page structured with AIDA?",
+     "ja": "このページはAIDAの順で構成していますか。"
+    },
+    {
+     "who": "你",
+     "zh": "是，标题抓注意，案例引起兴趣，最后放按钮。",
+     "en": "Yes. Headline for attention, case study for interest, button at the end.",
+     "ja": "はい。見出しで注意を引き、事例で関心を高め、最後にボタンを置きます。"
+    }
+   ]
+  },
+  {
+   "id": "bs-copy-bab",
+   "topic": "copy",
+   "zh": "BAB 框架（之前—之后—桥梁）",
+   "en": "BAB (Before-After-Bridge)",
+   "ja": "BAB（ビフォー・アフター・ブリッジ）",
+   "kana": "びーえーびー",
+   "gloss": "BAB",
+   "where": "落地页对比段落、案例文案、销售邮件",
+   "when": "要对比「用之前的麻烦」和「用之后的轻松」，再引出你的产品时",
+   "lines": [
+    {
+     "who": "你 → 营销外包（Notion）",
+     "zh": "这段按 BAB：之前、之后，再加桥梁。",
+     "en": "Write this section in BAB: before, after, then the bridge.",
+     "ja": "この段落はBABで。前、後、そして橋渡しの順にしてください。"
+    },
+    {
+     "who": "外包",
+     "zh": "明白，桥梁就是我们的打样服务。",
+     "en": "Got it. The bridge is our sampling service.",
+     "ja": "分かりました。橋渡しは弊社のサンプル制作サービスですね。"
+    }
+   ]
+  },
+  {
+   "id": "bs-copy-headline",
+   "topic": "copy",
+   "zh": "标题",
+   "en": "headline",
+   "ja": "見出し（ヘッドライン）",
+   "kana": "みだし",
+   "also": {
+    "en": [
+     "title"
+    ],
+    "ja": [
+     "キャッチコピー"
+    ]
+   },
+   "gloss": "Headline",
+   "where": "落地页首屏、广告主标题、邮件主题行、博客文章标题",
+   "when": "写任何文案的第一步；标题决定别人看不看后面",
+   "lines": [
+    {
+     "who": "你 → 营销外包（Slack）",
+     "zh": "这个 headline 太平了，再试 3 个版本。",
+     "en": "This headline is flat. Try three more versions.",
+     "ja": "このヘッドラインは平凡です。あと3案出してください。"
+    },
+    {
+     "who": "外包",
+     "zh": "好，下午发您 A/B 两组。",
+     "en": "Sure, I'll send two A/B sets this afternoon.",
+     "ja": "承知しました。午後にA/Bの2案をお送りします。"
+    }
+   ]
+  },
+  {
+   "id": "bs-copy-hook",
+   "topic": "copy",
+   "zh": "钩子（开头抓人的一句）",
+   "en": "hook",
+   "ja": "フック",
+   "also": {
+    "ja": [
+     "つかみ"
+    ]
+   },
+   "gloss": "Hook",
+   "where": "短视频前 3 秒、冷邮件第一句、社媒帖子首行",
+   "when": "要在 3 秒内让人停下来继续看/读时",
+   "lines": [
+    {
+     "who": "你 → 视频剪辑（LINE）",
+     "zh": "前 3 秒的 hook 再强一点。",
+     "en": "Make the hook in the first three seconds stronger.",
+     "ja": "最初の3秒のフックをもっと強くしてください。"
+    },
+    {
+     "who": "剪辑",
+     "zh": "那我把成品对比图放到最前面。",
+     "en": "Then I'll put the before-and-after shot first.",
+     "ja": "では、仕上がりの比較カットを冒頭に持ってきます。"
+    }
+   ]
+  },
+  {
+   "id": "bs-copy-cta",
+   "topic": "copy",
+   "zh": "行动号召（按钮/引导语）",
+   "en": "CTA (call to action)",
+   "ja": "CTA（行動喚起）",
+   "kana": "こうどうかんき",
+   "also": {
+    "en": [
+     "call-to-action"
+    ],
+    "ja": [
+     "行動喚起",
+     "コールトゥアクション"
+    ]
+   },
+   "gloss": "CTA",
+   "where": "落地页按钮、邮件末尾、广告素材最后一屏",
+   "when": "每个页面/邮件只放一个明确动作，例如「预约演示」「索取样品」时",
+   "lines": [
+    {
+     "who": "你 → 营销外包（Slack）",
+     "zh": "每页只留一个 CTA，就是「预约演示」。",
+     "en": "Keep one CTA per page: 'Book a demo'.",
+     "ja": "1ページにCTAは1つだけ、「デモを予約」にしてください。"
+    },
+    {
+     "who": "外包",
+     "zh": "好，其它按钮改成文字链接。",
+     "en": "OK, I'll turn the other buttons into text links.",
+     "ja": "了解です。ほかのボタンはテキストリンクにします。"
+    }
+   ]
+  },
+  {
+   "id": "bs-copy-lp",
+   "topic": "copy",
+   "zh": "落地页",
+   "en": "landing page",
+   "ja": "ランディングページ（LP）",
+   "kana": "らんでぃんぐぺーじ",
+   "also": {
+    "ja": [
+     "LP"
+    ]
+   },
+   "gloss": "Landing page",
+   "where": "广告点击后跳转的页面；Unbounce/Webflow/WordPress 等建站工具里的一个单页",
+   "when": "投广告或发邮件前，要给流量一个专门承接、只有一个目标的页面时",
+   "lines": [
+    {
+     "who": "你 → 营销外包（Slack）",
+     "zh": "广告要跳到专门的 landing page，不要跳首页。",
+     "en": "Ads should go to a dedicated landing page, not the homepage.",
+     "ja": "広告はトップではなく専用のLPに飛ばしてください。"
+    },
+    {
+     "who": "外包",
+     "zh": "明白，我这周做好 LP 初稿。",
+     "en": "Understood. I'll have a first draft of the LP this week.",
+     "ja": "了解です。今週中にLPの初稿を作ります。"
+    }
+   ]
+  },
+  {
+   "id": "bs-copy-atf",
+   "topic": "copy",
+   "zh": "首屏（不用滚动就能看到的区域）",
+   "en": "above the fold",
+   "ja": "ファーストビュー",
+   "gloss": "Above the fold",
+   "where": "落地页/官网设计稿（Figma）、热力图报告",
+   "when": "检查最重要的标题、价值点、按钮是否在没滚动时就可见时",
+   "lines": [
+    {
+     "who": "你 → 设计师（Figma 评论）",
+     "zh": "CTA 按钮要放在 above the fold。",
+     "en": "The CTA button needs to be above the fold.",
+     "ja": "CTAボタンはファーストビューに置いてください。"
+    },
+    {
+     "who": "设计师",
+     "zh": "手机上放不下，我把标题缩短。",
+     "en": "It doesn't fit on mobile. I'll shorten the headline.",
+     "ja": "スマホだと収まらないので、見出しを短くします。"
+    }
+   ]
+  },
+  {
+   "id": "bs-copy-proof",
+   "topic": "copy",
+   "zh": "社会证明",
+   "en": "social proof",
+   "ja": "ソーシャルプルーフ",
+   "also": {
+    "ja": [
+     "社会的証明",
+     "実績"
+    ]
+   },
+   "gloss": "Social proof",
+   "where": "落地页的 logo 墙/评价区、广告素材、销售 deck 的客户页",
+   "when": "客户不信你时，用「别人也在用」来增加信任时",
+   "lines": [
+    {
+     "who": "你 → 营销外包（Slack）",
+     "zh": "首屏下面加一行 social proof，放合作品牌 logo。",
+     "en": "Add a social proof strip below the hero with client logos.",
+     "ja": "ヒーロー部分の下にソーシャルプルーフとして取引先ロゴを並べましょう。"
+    },
+    {
+     "who": "外包",
+     "zh": "好，再加上「已合作 40 个品牌」。",
+     "en": "Okay, plus 'Worked with 40 brands'.",
+     "ja": "はい、「取引ブランド40社」も添えます。"
+    }
+   ]
+  },
+  {
+   "id": "bs-copy-leadmagnet",
+   "topic": "copy",
+   "zh": "引流磁铁（留邮箱换取的免费资料）",
+   "en": "lead magnet",
+   "ja": "リードマグネット",
+   "gloss": "Lead magnet",
+   "where": "落地页的下载表单、广告投放的内容、官网弹窗",
+   "when": "想收集潜在客户邮箱，用免费清单/报告/样品交换时",
+   "lines": [
+    {
+     "who": "你 → 同事（周会）",
+     "zh": "做一份「小批量下单清单」当 lead magnet 怎么样？",
+     "en": "How about a 'small-batch ordering checklist' as a lead magnet?",
+     "ja": "「小ロット発注チェックリスト」をリードマグネットにしてはどうですか。"
+    },
+    {
+     "who": "同事",
+     "zh": "可以，邮箱换 PDF，做成落地页。",
+     "en": "Sure, email in exchange for a PDF on a landing page.",
+     "ja": "いいですね。メールアドレスと引き換えにPDFを渡すLPにしましょう。"
+    }
+   ]
+  },
+  {
+   "id": "bs-copy-testimonial",
+   "topic": "copy",
+   "zh": "客户评价/推荐语",
+   "en": "testimonial",
+   "ja": "お客様の声",
+   "kana": "おきゃくさまのこえ",
+   "also": {
+    "en": [
+     "review",
+     "customer quote"
+    ],
+    "ja": [
+     "推薦文"
+    ]
+   },
+   "gloss": "Testimonial",
+   "where": "落地页、官网「客户评价」板块、销售 deck",
+   "when": "拿到满意客户的原话，要放在购买决策点旁边时",
+   "lines": [
+    {
+     "who": "你 → 日本客户（邮件）",
+     "zh": "可以把您的评价放到我们官网吗？",
+     "en": "May we feature your testimonial on our website?",
+     "ja": "お客様の声として、御社のコメントを当社サイトに掲載してもよろしいでしょうか。"
+    },
+    {
+     "who": "客户",
+     "zh": "可以，请先让我确认文字。",
+     "en": "Yes, but please let me review the text first.",
+     "ja": "はい、ただし先に文面を確認させてください。"
+    }
+   ]
+  },
+  {
+   "id": "bs-copy-case",
+   "topic": "copy",
+   "zh": "客户案例",
+   "en": "case study",
+   "ja": "導入事例",
+   "kana": "どうにゅうじれい",
+   "also": {
+    "en": [
+     "success story"
+    ],
+    "ja": [
+     "事例",
+     "成功事例"
+    ]
+   },
+   "gloss": "Case study",
+   "where": "官网案例页、销售邮件附件、pitch deck 的成果页",
+   "when": "要用「某客户用了之后有这些数字」证明效果时",
+   "lines": [
+    {
+     "who": "你 → 营销外包（Slack）",
+     "zh": "下周写一篇 case study，要有前后数据。",
+     "en": "Write a case study next week with before-and-after numbers.",
+     "ja": "来週、前後の数字入りで導入事例を書いてください。"
+    },
+    {
+     "who": "外包",
+     "zh": "好，我需要客户的数据和授权。",
+     "en": "OK, I need the client's data and permission.",
+     "ja": "承知しました。お客様のデータと許可が必要です。"
+    }
+   ]
+  },
+  {
+   "id": "bs-copy-brand",
+   "topic": "copy",
+   "zh": "品牌一致性",
+   "en": "brand consistency",
+   "ja": "ブランドの一貫性",
+   "kana": "ぶらんどのいっかんせい",
+   "gloss": "Brand consistency",
+   "where": "品牌指南（brand guideline）、各平台头像/配色/语气的核对表",
+   "when": "官网、社媒、邮件、广告的颜色和口吻对不上，需要统一时",
+   "lines": [
+    {
+     "who": "你 → 营销外包（Slack）",
+     "zh": "官网和 Instagram 的 brand consistency 要统一。",
+     "en": "We need brand consistency across the website and Instagram.",
+     "ja": "ウェブサイトとインスタでブランドの一貫性を揃える必要があります。"
+    },
+    {
+     "who": "外包",
+     "zh": "我做一份 brand guideline 给您。",
+     "en": "I'll prepare a brand guideline for you.",
+     "ja": "ブランドガイドラインを作成してお渡しします。"
+    }
+   ]
+  },
+  {
+   "id": "bs-ads-ppc",
+   "topic": "ads",
+   "zh": "按点击付费广告",
+   "en": "PPC (pay-per-click)",
+   "ja": "リスティング広告（PPC）",
+   "kana": "りすてぃんぐこうこく",
+   "also": {
+    "en": [
+     "search ads"
+    ]
+   },
+   "gloss": "PPC",
+   "where": "Google Ads、Yahoo!広告 后台；和广告代理的月度报告",
+   "when": "按点击付费的搜索/展示广告，要和代理谈预算和关键词时",
+   "lines": [
+    {
+     "who": "你 → 广告代理（会议）",
+     "zh": "先小预算试跑 PPC，看哪个关键词有效。",
+     "en": "Let's test PPC with a small budget and see which keywords work.",
+     "ja": "まず少額でPPCを試し、効果的なキーワードを見ましょう。"
+    },
+    {
+     "who": "代理",
+     "zh": "好，我先提一份关键词提案。",
+     "en": "Sure, I'll send a keyword proposal first.",
+     "ja": "承知しました。先にキーワードの提案をお送りします。"
+    }
+   ]
+  },
+  {
+   "id": "bs-ads-ctr",
+   "topic": "ads",
+   "zh": "点击率",
+   "en": "CTR (click-through rate)",
+   "ja": "クリック率（CTR）",
+   "kana": "くりっくりつ",
+   "gloss": "CTR",
+   "where": "Google Ads / Meta 广告后台的指标列、周报",
+   "when": "看广告素材吸不吸引人：展示多少次、点了多少次时",
+   "lines": [
+    {
+     "who": "你 → 广告代理（Slack）",
+     "zh": "这条素材的 CTR 只有 0.5%，换图吧。",
+     "en": "This creative's CTR is only 0.5%. Let's swap the image.",
+     "ja": "このクリエイティブのCTRは0.5%しかありません。画像を変えましょう。"
+    },
+    {
+     "who": "代理",
+     "zh": "好，明天上两个新版本。",
+     "en": "OK, I'll put up two new versions tomorrow.",
+     "ja": "了解です。明日、新バージョンを2つ出します。"
+    }
+   ]
+  },
+  {
+   "id": "bs-ads-cpc",
+   "topic": "ads",
+   "zh": "单次点击成本",
+   "en": "CPC (cost per click)",
+   "ja": "クリック単価（CPC）",
+   "kana": "くりっくたんか",
+   "gloss": "CPC",
+   "where": "广告后台出价设置、预算规划表",
+   "when": "出价、估算预算时，算一个点击要花多少钱",
+   "lines": [
+    {
+     "who": "广告代理（周报）",
+     "zh": "本周的 CPC 是 120 日元。",
+     "en": "This week's CPC was 120 yen.",
+     "ja": "今週のCPCは120円でした。"
+    },
+    {
+     "who": "你",
+     "zh": "偏高，关键词再收窄一点。",
+     "en": "That's high. Let's narrow the keywords.",
+     "ja": "高めですね。キーワードをもう少し絞りましょう。"
+    }
+   ]
+  },
+  {
+   "id": "bs-ads-cpa",
+   "topic": "ads",
+   "zh": "单次获客/转化成本",
+   "en": "CPA (cost per acquisition)",
+   "ja": "顧客獲得単価（CPA）",
+   "kana": "こきゃくかくとくたんか",
+   "also": {
+    "en": [
+     "cost per lead (CPL)"
+    ],
+    "ja": [
+     "CPA",
+     "獲得単価"
+    ]
+   },
+   "gloss": "CPA",
+   "where": "广告后台转化列、月度投放复盘表",
+   "when": "算「拿到一个询盘/订单，广告花了多少钱」，和利润对比时",
+   "lines": [
+    {
+     "who": "老板 → 你（会议）",
+     "zh": "CPA 现在是多少？",
+     "en": "What's our CPA now?",
+     "ja": "今のCPAはいくらですか。"
+    },
+    {
+     "who": "你",
+     "zh": "一个询盘 4,500 日元，目标是 3,000。",
+     "en": "4,500 yen per inquiry. Target is 3,000.",
+     "ja": "問い合わせ1件あたり4,500円で、目標は3,000円です。"
+    }
+   ]
+  },
+  {
+   "id": "bs-ads-roas",
+   "topic": "ads",
+   "zh": "广告支出回报率",
+   "en": "ROAS (return on ad spend)",
+   "ja": "広告費用対効果（ROAS）",
+   "kana": "こうこくひようたいこうか",
+   "gloss": "ROAS",
+   "where": "Meta/Google 广告后台、投放复盘文档",
+   "when": "判断广告值不值得继续投：花 1 元带来多少销售额时",
+   "lines": [
+    {
+     "who": "广告代理（会议）",
+     "zh": "ROAS 是 3.2 倍。",
+     "en": "ROAS is 3.2x.",
+     "ja": "ROASは3.2倍です。"
+    },
+    {
+     "who": "你",
+     "zh": "毛利扣下来够吗？先别加预算。",
+     "en": "Is that enough after margin? Don't raise the budget yet.",
+     "ja": "粗利を引いても足りますか。まだ予算は増やさないでください。"
+    }
+   ]
+  },
+  {
+   "id": "bs-ads-retarget",
+   "topic": "ads",
+   "zh": "再营销（追投访问过的人）",
+   "en": "retargeting",
+   "ja": "リターゲティング",
+   "also": {
+    "en": [
+     "remarketing"
+    ],
+    "ja": [
+     "リマーケティング"
+    ]
+   },
+   "gloss": "Retargeting",
+   "where": "Meta Pixel / Google Ads 受众设置",
+   "when": "访客看了落地页没留信息，要再给他们展示广告时",
+   "lines": [
+    {
+     "who": "你 → 广告代理（Slack）",
+     "zh": "访问过定价页的人做 retargeting 吧。",
+     "en": "Let's retarget people who visited the pricing page.",
+     "ja": "料金ページを訪れた人にリターゲティングしましょう。"
+    },
+    {
+     "who": "代理",
+     "zh": "好，先设 30 天的受众，预算每天 1,000 日元。",
+     "en": "Okay, a 30-day audience with 1,000 yen per day.",
+     "ja": "承知しました。30日間のオーディエンスで、1日1,000円で設定します。"
+    }
+   ]
+  },
+  {
+   "id": "bs-ads-bullseye",
+   "topic": "ads",
+   "zh": "靶心框架（渠道测试法）",
+   "en": "Bullseye Framework",
+   "ja": "ブルズアイ・フレームワーク",
+   "gloss": "Bullseye Framework",
+   "where": "渠道策略文档、季度营销规划会",
+   "when": "要在十几个渠道里先选 3 个小测试，再押注一个时",
+   "lines": [
+    {
+     "who": "你 → 同事（会议）",
+     "zh": "用 Bullseye Framework 把渠道排个序吧。",
+     "en": "Let's rank channels with the Bullseye Framework.",
+     "ja": "ブルズアイ・フレームワークでチャネルの優先順位を付けましょう。"
+    },
+    {
+     "who": "同事",
+     "zh": "行，先测冷邮件、SEO、社媒。",
+     "en": "OK, test cold email, SEO and social first.",
+     "ja": "いいですね。まずコールドメール、SEO、SNSを試しましょう。"
+    }
+   ]
+  },
+  {
+   "id": "bs-ads-cpf",
+   "topic": "ads",
+   "zh": "渠道与产品匹配",
+   "en": "channel-product fit",
+   "ja": "チャネルとプロダクトの適合",
+   "kana": "ちゃねるとぷろだくとのてきごう",
+   "gloss": "Channel-product fit",
+   "where": "渠道复盘文档、广告预算分配会",
+   "when": "判断你的产品适合哪个渠道（B2B 软件适合冷邮件，服装适合 Instagram）时",
+   "lines": [
+    {
+     "who": "老板 → 你（周会）",
+     "zh": "这个产品和 TikTok 匹配吗？",
+     "en": "Is this product a fit for TikTok?",
+     "ja": "この商品はTikTokと相性がいいですか。"
+    },
+    {
+     "who": "你",
+     "zh": "channel-product fit 不太好，B2B 更适合邮件。",
+     "en": "The channel-product fit is weak. B2B suits email better.",
+     "ja": "チャネルとの適合は弱く、B2Bはメールのほうが向いています。"
+    }
+   ]
+  },
+  {
+   "id": "bs-ads-traction",
+   "topic": "ads",
+   "zh": "牵引力（有增长的实证）",
+   "en": "traction",
+   "ja": "トラクション",
+   "gloss": "Traction",
+   "where": "pitch deck 的数据页、投资人更新邮件、月度增长报告",
+   "when": "向投资人/合作方证明「已经有人在用、数字在涨」时",
+   "lines": [
+    {
+     "who": "投资人（会议）",
+     "zh": "目前有什么增长实证？",
+     "en": "What traction do you have so far?",
+     "ja": "これまでのトラクションはどうですか。"
+    },
+    {
+     "who": "你",
+     "zh": "3 个月 12 个付费客户，月增 20%。",
+     "en": "12 paying customers in three months, growing 20% monthly.",
+     "ja": "3か月で有料顧客12社、月20%成長です。"
+    }
+   ]
+  },
+  {
+   "id": "bs-ads-budget",
+   "topic": "ads",
+   "zh": "广告预算",
+   "en": "ad budget",
+   "ja": "広告予算",
+   "kana": "こうこくよさん",
+   "also": {
+    "en": [
+     "daily budget",
+     "spend"
+    ]
+   },
+   "gloss": null,
+   "where": "广告后台的日预算/总预算设置、和代理签的投放计划",
+   "when": "开投之前定每天/每月最多花多少，并约定何时追加或停止时",
+   "lines": [
+    {
+     "who": "你 → 广告代理（会议）",
+     "zh": "预算先定每月 10 万日元，两周后再复盘。",
+     "en": "Set the budget at 100,000 yen a month and review in two weeks.",
+     "ja": "予算はまず月10万円、2週間後に見直しましょう。"
+    },
+    {
+     "who": "代理",
+     "zh": "明白，到时再看要不要追加。",
+     "en": "Understood, we'll decide on an increase then.",
+     "ja": "承知しました。その時に増額するか判断しましょう。"
+    }
+   ]
+  },
+  {
+   "id": "bs-ads-campaign",
+   "topic": "ads",
+   "zh": "广告活动（系列）",
+   "en": "campaign",
+   "ja": "キャンペーン",
+   "also": {
+    "en": [
+     "ad set",
+     "ad group"
+    ],
+    "ja": [
+     "広告グループ"
+    ]
+   },
+   "gloss": null,
+   "where": "广告后台最上层结构：Campaign > Ad set > Ad；投放计划表",
+   "when": "要按目标（询盘/流量）分开管理和预算，新建一个投放时",
+   "lines": [
+    {
+     "who": "你 → 广告代理（Slack）",
+     "zh": "新品要单独建一个 campaign。",
+     "en": "Create a separate campaign for the new product.",
+     "ja": "新商品は別のキャンペーンとして作成してください。"
+    },
+    {
+     "who": "代理",
+     "zh": "好，目标设成「询盘」。",
+     "en": "OK, I'll set the objective to leads.",
+     "ja": "承知しました。目的は「リード獲得」にします。"
+    }
+   ]
+  },
+  {
+   "id": "bs-em-cold",
+   "topic": "email",
+   "zh": "陌生开发邮件（冷邮件）",
+   "en": "cold email",
+   "ja": "コールドメール",
+   "also": {
+    "ja": [
+     "営業メール",
+     "新規開拓メール"
+    ]
+   },
+   "gloss": "Cold email",
+   "where": "Apollo/Instantly/Gmail 发件；开发新客户的第一封邮件",
+   "when": "对从没联系过的潜在客户做第一次触达，要短、要有针对性时",
+   "lines": [
+    {
+     "who": "你 → 同事（Slack）",
+     "zh": "这封 cold email 太长了，砍到 5 句。",
+     "en": "This cold email is too long. Cut it to five sentences.",
+     "ja": "このコールドメールは長すぎます。5文に絞りましょう。"
+    },
+    {
+     "who": "同事",
+     "zh": "好，只留痛点、方案和一个问题。",
+     "en": "OK, only the pain point, the solution and one question.",
+     "ja": "はい、課題と解決策、質問を1つだけ残します。"
+    }
+   ]
+  },
+  {
+   "id": "bs-em-seq",
+   "topic": "email",
+   "zh": "邮件序列（自动跟进）",
+   "en": "email sequence",
+   "ja": "メールシーケンス",
+   "also": {
+    "en": [
+     "drip sequence",
+     "follow-up sequence"
+    ],
+    "ja": [
+     "ステップメール"
+    ]
+   },
+   "gloss": "Sequence",
+   "where": "Instantly/Lemlist/HubSpot 的 Sequence 功能；一封首发加 2–3 封跟进",
+   "when": "对没回复的人，隔几天自动发下一封，直到回复或退订时",
+   "lines": [
+    {
+     "who": "你 → 营销外包（Slack）",
+     "zh": "sequence 设成 4 封，间隔 3、5、7 天。",
+     "en": "Set the sequence to four emails, spaced 3, 5 and 7 days.",
+     "ja": "シーケンスは4通で、間隔は3日、5日、7日にしてください。"
+    },
+    {
+     "who": "外包",
+     "zh": "好，回复后自动停止。",
+     "en": "OK, it stops automatically once they reply.",
+     "ja": "承知しました。返信があれば自動で止まります。"
+    }
+   ]
+  },
+  {
+   "id": "bs-em-reply",
+   "topic": "email",
+   "zh": "回复率",
+   "en": "reply rate",
+   "ja": "返信率",
+   "kana": "へんしんりつ",
+   "gloss": "Reply rate",
+   "where": "冷邮件工具的统计页、周报",
+   "when": "判断一轮外发邮件有没有效：发出多少、有多少人回复时",
+   "lines": [
+    {
+     "who": "老板 → 你（周会）",
+     "zh": "这周的 reply rate 是多少？",
+     "en": "What was the reply rate this week?",
+     "ja": "今週の返信率はどのくらいでしたか。"
+    },
+    {
+     "who": "你",
+     "zh": "200 封发出，回复 9 封，约 4.5%。",
+     "en": "200 sent, nine replies, about 4.5%.",
+     "ja": "200通送信して返信は9通、約4.5%です。"
+    }
+   ]
+  },
+  {
+   "id": "bs-em-deliv",
+   "topic": "email",
+   "zh": "送达率/能否进收件箱",
+   "en": "deliverability",
+   "ja": "到達率（デリバラビリティ）",
+   "kana": "とうたつりつ",
+   "gloss": "Deliverability",
+   "where": "邮箱服务商设置、Google Postmaster Tools、冷邮件工具的健康检查",
+   "when": "邮件进了垃圾箱、打开率突然掉时，要查送达问题",
+   "lines": [
+    {
+     "who": "你 → 营销外包（Slack）",
+     "zh": "打开率掉了，先查 deliverability。",
+     "en": "Open rates dropped. Check deliverability first.",
+     "ja": "開封率が落ちたので、まず到達率を確認してください。"
+    },
+    {
+     "who": "外包",
+     "zh": "好，我看一下 SPF 和 DKIM 的设置。",
+     "en": "OK, I'll look at the SPF and DKIM settings.",
+     "ja": "承知しました。SPFとDKIMの設定を確認します。"
+    }
+   ]
+  },
+  {
+   "id": "bs-em-warmup",
+   "topic": "email",
+   "zh": "域名/邮箱预热",
+   "en": "domain warm-up",
+   "ja": "ドメインのウォームアップ",
+   "kana": "どめいんのうぉーむあっぷ",
+   "gloss": "Domain warm-up",
+   "where": "冷邮件工具的 Warm-up 功能；新域名/新邮箱开始群发前的 2–4 周",
+   "when": "新买的发信域名，要从每天几封慢慢加到正常量，避免被判垃圾时",
+   "lines": [
+    {
+     "who": "你 → 同事（Slack）",
+     "zh": "新域名先 warm-up 三周再群发。",
+     "en": "Warm up the new domain for three weeks before sending in bulk.",
+     "ja": "新しいドメインは3週間ウォームアップしてから一斉送信しましょう。"
+    },
+    {
+     "who": "同事",
+     "zh": "好，每天先从 10 封开始。",
+     "en": "OK, starting with ten per day.",
+     "ja": "はい、1日10通から始めます。"
+    }
+   ]
+  },
+  {
+   "id": "bs-em-spf",
+   "topic": "email",
+   "zh": "SPF（发信服务器授权记录）",
+   "en": "SPF",
+   "ja": "SPF",
+   "kana": "えすぴーえふ",
+   "gloss": "SPF",
+   "where": "域名 DNS 管理后台（Cloudflare/お名前.com）里的一条 TXT 记录",
+   "when": "设置新发信域名时，声明「哪些服务器可以替我的域名发邮件」",
+   "lines": [
+    {
+     "who": "你 → 技术同事（Slack）",
+     "zh": "请在 DNS 里加上 SPF 记录。",
+     "en": "Please add the SPF record in DNS.",
+     "ja": "DNSにSPFレコードを追加してください。"
+    },
+    {
+     "who": "同事",
+     "zh": "已添加，生效大概要一小时。",
+     "en": "Done. It takes about an hour to take effect.",
+     "ja": "追加しました。反映まで1時間ほどかかります。"
+    }
+   ]
+  },
+  {
+   "id": "bs-em-dkim",
+   "topic": "email",
+   "zh": "DKIM（邮件数字签名）",
+   "en": "DKIM",
+   "ja": "DKIM",
+   "kana": "でぃーきむ",
+   "gloss": "DKIM",
+   "where": "DNS 的 TXT/CNAME 记录；邮箱服务商（Google Workspace）后台生成密钥",
+   "when": "防止邮件被篡改、证明确实是你的域名发出的时",
+   "lines": [
+    {
+     "who": "你 → 技术同事（Slack）",
+     "zh": "DKIM 的密钥在 Google Workspace 后台生成。",
+     "en": "Generate the DKIM key in the Google Workspace admin.",
+     "ja": "DKIMの鍵はGoogle Workspaceの管理画面で生成します。"
+    },
+    {
+     "who": "同事",
+     "zh": "明白，生成后我贴到 DNS。",
+     "en": "Got it. I'll paste it into DNS after.",
+     "ja": "分かりました。生成後にDNSへ貼り付けます。"
+    }
+   ]
+  },
+  {
+   "id": "bs-em-dmarc",
+   "topic": "email",
+   "zh": "DMARC（验证失败时的处理策略）",
+   "en": "DMARC",
+   "ja": "DMARC",
+   "kana": "でぃーまーく",
+   "gloss": "DMARC",
+   "where": "DNS 的 TXT 记录（_dmarc）；Gmail/Yahoo 对群发方的硬性要求",
+   "when": "SPF/DKIM 设好后，规定验证失败的邮件怎么处理、并接收报告时",
+   "lines": [
+    {
+     "who": "你 → 技术同事（Slack）",
+     "zh": "DMARC 先设成 p=none，观察报告。",
+     "en": "Set DMARC to p=none first and watch the reports.",
+     "ja": "DMARCはまずp=noneにしてレポートを見ましょう。"
+    },
+    {
+     "who": "同事",
+     "zh": "好，一个月后再改成 quarantine。",
+     "en": "OK, we'll switch to quarantine after a month.",
+     "ja": "はい、1か月後にquarantineへ変更します。"
+    }
+   ]
+  },
+  {
+   "id": "bs-em-spam",
+   "topic": "email",
+   "zh": "垃圾邮件投诉率",
+   "en": "spam complaint rate",
+   "ja": "迷惑メール報告率",
+   "kana": "めいわくめーるほうこくりつ",
+   "gloss": "Spam complaint rate",
+   "where": "Google Postmaster Tools、邮件工具的发信健康面板",
+   "when": "必须低于 0.3%（最好 0.1% 以下），超了就会被限流/进垃圾箱时",
+   "lines": [
+    {
+     "who": "你 → 营销外包（Slack）",
+     "zh": "spam complaint rate 不能超过 0.3%。",
+     "en": "The spam complaint rate must stay under 0.3%.",
+     "ja": "迷惑メール報告率は0.3%を超えないようにしてください。"
+    },
+    {
+     "who": "外包",
+     "zh": "目前 0.08%，我继续监控。",
+     "en": "It's 0.08% now. I'll keep monitoring.",
+     "ja": "現在は0.08%です。引き続き監視します。"
+    }
+   ]
+  },
+  {
+   "id": "bs-em-unsub",
+   "topic": "email",
+   "zh": "一键退订",
+   "en": "one-click unsubscribe",
+   "ja": "ワンクリック配信停止",
+   "kana": "わんくりっくはいしんていし",
+   "gloss": "One-click unsubscribe",
+   "where": "邮件头 List-Unsubscribe、正文底部的退订链接；Gmail/Yahoo 2024 年起对群发方要求",
+   "when": "发群发邮件必须一键退订，不让人登录或填表时",
+   "lines": [
+    {
+     "who": "你 → 技术同事（Slack）",
+     "zh": "退订要做成 one-click，不要让人再登录。",
+     "en": "Make unsubscribe one-click, no login required.",
+     "ja": "配信停止はワンクリックにして、ログインは不要にしてください。"
+    },
+    {
+     "who": "同事",
+     "zh": "好，我加上 List-Unsubscribe 头。",
+     "en": "OK, I'll add the List-Unsubscribe header.",
+     "ja": "承知しました。List-Unsubscribeヘッダーを追加します。"
+    }
+   ]
+  },
+  {
+   "id": "bs-em-canspam",
+   "topic": "email",
+   "zh": "CAN-SPAM 法（美国商业邮件法规）",
+   "en": "CAN-SPAM",
+   "ja": "CAN-SPAM法",
+   "kana": "きゃんすぱむほう",
+   "gloss": "CAN-SPAM",
+   "where": "向美国客户发商业邮件的合规清单、邮件模板的页脚",
+   "when": "给美国收件人发营销邮件，要有真实发件人、地址、退订方式时",
+   "lines": [
+    {
+     "who": "你 → 同事（Slack）",
+     "zh": "发美国客户要符合 CAN-SPAM，页脚要有地址。",
+     "en": "US sends must follow CAN-SPAM, so the footer needs an address.",
+     "ja": "米国向けはCAN-SPAM法に従い、フッターに住所が必要です。"
+    },
+    {
+     "who": "同事",
+     "zh": "好，我加上公司地址和退订链接。",
+     "en": "OK, I'll add the company address and unsubscribe link.",
+     "ja": "はい、会社の住所と配信停止リンクを入れます。"
+    }
+   ]
+  },
+  {
+   "id": "bs-em-gdpr",
+   "topic": "email",
+   "zh": "GDPR（欧盟个人数据保护法）",
+   "en": "GDPR",
+   "ja": "GDPR（EU一般データ保護規則）",
+   "kana": "いーゆーいっぱんでーたほごきそく",
+   "gloss": "GDPR",
+   "where": "隐私政策页、Cookie 弹窗、向欧洲客户群发前的合规检查",
+   "when": "联系欧盟居民、收集他们的数据（邮箱、Cookie）时",
+   "lines": [
+    {
+     "who": "你 → 老板（会议）",
+     "zh": "给欧洲客户发邮件前要确认 GDPR 的同意。",
+     "en": "Before emailing European clients we must confirm GDPR consent.",
+     "ja": "欧州のお客様にメールする前に、GDPRの同意を確認する必要があります。"
+    },
+    {
+     "who": "老板",
+     "zh": "好，表单里加勾选同意。",
+     "en": "OK, add a consent checkbox to the form.",
+     "ja": "はい、フォームに同意のチェックボックスを入れましょう。"
+    }
+   ]
+  },
+  {
+   "id": "bs-em-tokutei",
+   "topic": "email",
+   "zh": "日本特定电子邮件法",
+   "en": "Act on Specified Commercial Email (Japan)",
+   "ja": "特定電子メール法",
+   "kana": "とくていでんしめーるほう",
+   "also": {
+    "en": [
+     "Japan anti-spam law"
+    ],
+    "ja": [
+     "迷惑メール防止法"
+    ]
+   },
+   "gloss": null,
+   "where": "日本总务省/消费者厅的规定；给日本个人和个体户发广告邮件前的合规检查",
+   "when": "向日本收件人发营销邮件，通常要事先同意（opt-in），并写明发件人和退订方式时",
+   "lines": [
+    {
+     "who": "你 → 日本合伙人（LINE）",
+     "zh": "面向日本，需要按特定电子邮件法取得事先同意（opt-in）吗？",
+     "en": "Do we need opt-in for Japan under the Act on Specified Commercial Email?",
+     "ja": "日本向けは特定電子メール法のオプトインが必要ですか。"
+    },
+    {
+     "who": "合伙人",
+     "zh": "是的，原则上需要事先同意。",
+     "en": "Yes, in principle prior consent is required.",
+     "ja": "はい、原則として事前の同意が必要です。"
+    }
+   ]
+  },
+  {
+   "id": "bs-da-funnel",
+   "topic": "data",
+   "zh": "漏斗",
+   "en": "funnel",
+   "ja": "ファネル",
+   "also": {
+    "en": [
+     "sales funnel"
+    ],
+    "ja": [
+     "コンバージョンファネル"
+    ]
+   },
+   "gloss": "Funnel",
+   "where": "GA4 的漏斗探索报告、周会的增长看板",
+   "when": "看客户从看到广告到下单每一步掉了多少人时",
+   "lines": [
+    {
+     "who": "你 → 同事（周会）",
+     "zh": "漏斗里，从落地页到表单掉得最多。",
+     "en": "In the funnel, the biggest drop is from landing page to form.",
+     "ja": "ファネルでは、LPからフォームの間の離脱が最も多いです。"
+    },
+    {
+     "who": "同事",
+     "zh": "那先改表单字段，减少到 3 个。",
+     "en": "Then fix the form first and cut it to three fields.",
+     "ja": "ではまずフォームの項目を3つに減らしましょう。"
+    }
+   ]
+  },
+  {
+   "id": "bs-da-aarrr",
+   "topic": "data",
+   "zh": "海盗指标 AARRR（获取、激活、留存、收入、推荐）",
+   "en": "AARRR",
+   "ja": "AARRR（パイレーツメトリクス）",
+   "kana": "あーる",
+   "also": {
+    "en": [
+     "pirate metrics"
+    ]
+   },
+   "gloss": "AARRR",
+   "where": "增长看板、产品/增长周报的指标分层",
+   "when": "要把增长拆成获取、激活、留存、收入、推荐五段来诊断时",
+   "lines": [
+    {
+     "who": "老板 → 你（会议）",
+     "zh": "AARRR 哪一段最弱？",
+     "en": "Which stage of AARRR is weakest?",
+     "ja": "AARRRのどの段階が一番弱いですか。"
+    },
+    {
+     "who": "你",
+     "zh": "激活，注册后只有 20% 用到核心功能。",
+     "en": "Activation. Only 20% use the core feature after signing up.",
+     "ja": "アクティベーションです。登録後に主要機能を使うのは20%だけです。"
+    }
+   ]
+  },
+  {
+   "id": "bs-da-cvr",
+   "topic": "data",
+   "zh": "转化率",
+   "en": "conversion rate",
+   "ja": "コンバージョン率（CVR）",
+   "kana": "こんばーじょんりつ",
+   "also": {
+    "ja": [
+     "CVR"
+    ]
+   },
+   "gloss": "Conversion rate",
+   "where": "GA4、广告后台、落地页工具的核心指标",
+   "when": "落地页访客里多少比例留了询盘/下单时",
+   "lines": [
+    {
+     "who": "你 → 营销外包（Slack）",
+     "zh": "落地页 CVR 现在 2%，目标 4%。",
+     "en": "The landing page conversion rate is 2%. The goal is 4%.",
+     "ja": "LPのCVRは今2%で、目標は4%です。"
+    },
+    {
+     "who": "外包",
+     "zh": "我先改标题和按钮文字。",
+     "en": "I'll start by changing the headline and button text.",
+     "ja": "まず見出しとボタンの文言を変えます。"
+    }
+   ]
+  },
+  {
+   "id": "bs-da-cac",
+   "topic": "data",
+   "zh": "获客成本",
+   "en": "CAC (customer acquisition cost)",
+   "ja": "顧客獲得コスト（CAC）",
+   "kana": "こきゃくかくとくこすと",
+   "gloss": "CAC",
+   "where": "月度经营会的增长表、投资人更新、定价决策文档",
+   "when": "算「拿下一个付费客户总共花了多少营销+销售费用」时",
+   "lines": [
+    {
+     "who": "老板 → 你（会议）",
+     "zh": "CAC 是多少？",
+     "en": "What's our CAC?",
+     "ja": "CACはいくらですか。"
+    },
+    {
+     "who": "你",
+     "zh": "一个付费客户约 3 万日元，含广告和人工。",
+     "en": "About 30,000 yen per paying customer, including ads and labor.",
+     "ja": "広告費と人件費を含め、有料顧客1社あたり約3万円です。"
+    }
+   ]
+  },
+  {
+   "id": "bs-da-ltv",
+   "topic": "data",
+   "zh": "客户终身价值",
+   "en": "LTV (lifetime value)",
+   "ja": "顧客生涯価値（LTV）",
+   "kana": "こきゃくしょうがいかち",
+   "also": {
+    "en": [
+     "CLV",
+     "customer lifetime value"
+    ],
+    "ja": [
+     "LTV",
+     "ライフタイムバリュー"
+    ]
+   },
+   "gloss": "LTV",
+   "where": "增长看板、定价页决策、投资人 deck 的单位经济页",
+   "when": "估算一个客户在整个合作期间会带来多少毛利时",
+   "lines": [
+    {
+     "who": "你 → 同事（会议）",
+     "zh": "LTV 按平均合作 18 个月算。",
+     "en": "Calculate LTV on an average 18-month relationship.",
+     "ja": "LTVは平均取引期間18か月で計算しましょう。"
+    },
+    {
+     "who": "同事",
+     "zh": "好，我用毛利算，不用销售额。",
+     "en": "OK, I'll use gross margin, not revenue.",
+     "ja": "はい、売上ではなく粗利で計算します。"
+    }
+   ]
+  },
+  {
+   "id": "bs-da-ltvcac",
+   "topic": "data",
+   "zh": "LTV 与 CAC 之比",
+   "en": "LTV:CAC ratio",
+   "ja": "LTV/CAC比率",
+   "kana": "えるてぃーぶいたいきゃっくひりつ",
+   "gloss": "LTV:CAC",
+   "where": "投资人 deck、经营会的单位经济表",
+   "when": "判断获客划不划算；一般要 3 倍以上才健康时",
+   "lines": [
+    {
+     "who": "投资人（会议）",
+     "zh": "你们的 LTV 和 CAC 之比是多少？",
+     "en": "What's your LTV to CAC ratio?",
+     "ja": "LTV/CAC比率はいくつですか。"
+    },
+    {
+     "who": "你",
+     "zh": "目前 3.5 倍，高于 3 倍的基准。",
+     "en": "Currently 3.5x, above the 3x benchmark.",
+     "ja": "現在3.5倍で、基準の3倍を超えています。"
+    }
+   ]
+  },
+  {
+   "id": "bs-da-payback",
+   "topic": "data",
+   "zh": "回本周期",
+   "en": "payback period",
+   "ja": "投資回収期間（ペイバック期間）",
+   "kana": "とうしかいしゅうきかん",
+   "gloss": "Payback period",
+   "where": "单位经济表、广告预算审批会",
+   "when": "获客花的钱要几个月的毛利才能赚回来时",
+   "lines": [
+    {
+     "who": "老板 → 你（会议）",
+     "zh": "获客的 payback period 是几个月？",
+     "en": "What's the payback period on acquisition?",
+     "ja": "獲得コストのペイバック期間は何か月ですか。"
+    },
+    {
+     "who": "你",
+     "zh": "大约 5 个月，目标是 6 个月内。",
+     "en": "About five months. The goal is under six.",
+     "ja": "約5か月で、目標は6か月以内です。"
+    }
+   ]
+  },
+  {
+   "id": "bs-da-gm",
+   "topic": "data",
+   "zh": "毛利率",
+   "en": "gross margin",
+   "ja": "粗利率",
+   "kana": "あらりりつ",
+   "also": {
+    "en": [
+     "gross profit margin"
+    ],
+    "ja": [
+     "粗利益率"
+    ]
+   },
+   "gloss": "Gross margin",
+   "where": "报价单、损益表（P&L）、定价会议",
+   "when": "算收入扣掉直接成本后还剩多少，决定能花多少广告费时",
+   "lines": [
+    {
+     "who": "你 → 老板（会议）",
+     "zh": "这款毛利率只有 25%，广告空间很小。",
+     "en": "This style has only a 25% gross margin, so there's little ad room.",
+     "ja": "この商品は粗利率が25%しかなく、広告に使える余地が小さいです。"
+    },
+    {
+     "who": "老板",
+     "zh": "那先提价 10%。",
+     "en": "Then raise the price by 10% first.",
+     "ja": "ではまず価格を10%上げましょう。"
+    }
+   ]
+  },
+  {
+   "id": "bs-da-churn",
+   "topic": "data",
+   "zh": "流失率",
+   "en": "churn",
+   "ja": "解約率（チャーン）",
+   "kana": "かいやくりつ",
+   "also": {
+    "en": [
+     "churn rate",
+     "cancellation rate"
+    ],
+    "ja": [
+     "チャーン",
+     "離脱率"
+    ]
+   },
+   "gloss": "Churn",
+   "where": "SaaS 月度经营报表、客户成功会议",
+   "when": "订阅软件里每月有多少客户取消、不再续费时",
+   "lines": [
+    {
+     "who": "老板 → 你（会议）",
+     "zh": "本月的 churn 是多少？",
+     "en": "What was this month's churn?",
+     "ja": "今月の解約率はいくつですか。"
+    },
+    {
+     "who": "你",
+     "zh": "月流失 3.2%，主要是试用后没有激活。",
+     "en": "3.2% monthly. Mostly users who never activated after the trial.",
+     "ja": "月3.2%で、主にトライアル後に使い始めなかった方です。"
+    }
+   ]
+  },
+  {
+   "id": "bs-da-utm",
+   "topic": "data",
+   "zh": "UTM 参数（给链接打来源标记）",
+   "en": "UTM parameters",
+   "ja": "UTMパラメータ",
+   "kana": "ゆーてぃーえむぱらめーた",
+   "gloss": "UTM",
+   "where": "链接末尾的 ?utm_source=...；GA4 的流量来源报告；Google 的 Campaign URL Builder",
+   "when": "给每个渠道/每封邮件的链接打标签，之后在 GA4 区分来源时",
+   "lines": [
+    {
+     "who": "你 → 营销外包（Slack）",
+     "zh": "所有外链都要带 UTM，邮件和广告分开。",
+     "en": "Every external link needs UTM parameters, separate for email and ads.",
+     "ja": "外部リンクにはすべてUTMを付け、メールと広告を分けてください。"
+    },
+    {
+     "who": "外包",
+     "zh": "好，我做一张 UTM 命名表。",
+     "en": "OK, I'll make a UTM naming sheet.",
+     "ja": "承知しました。UTMの命名ルール表を作ります。"
+    }
+   ]
+  },
+  {
+   "id": "bs-da-ga4",
+   "topic": "data",
+   "zh": "谷歌分析 4",
+   "en": "GA4 (Google Analytics 4)",
+   "ja": "GA4（Googleアナリティクス4）",
+   "kana": "じーえーふぉー",
+   "gloss": "GA4",
+   "where": "analytics.google.com；官网上装的 GA4 标签；周报里的流量/转化数据",
+   "when": "看网站流量来源、页面行为和转化时",
+   "lines": [
+    {
+     "who": "你 → 营销外包（Slack）",
+     "zh": "GA4 的流量来源报告发我一份。",
+     "en": "Send me the GA4 traffic acquisition report.",
+     "ja": "GA4の集客レポートを送ってください。"
+    },
+    {
+     "who": "外包",
+     "zh": "好，已导出，请看这张表。",
+     "en": "Sure, I've exported it. Please check this sheet.",
+     "ja": "承知しました。エクスポートしたのでこちらの表をご確認ください。"
+    }
+   ]
+  },
+  {
+   "id": "bs-da-event",
+   "topic": "data",
+   "zh": "事件（用户行为记录）",
+   "en": "event",
+   "ja": "イベント",
+   "gloss": "Event",
+   "where": "GA4 的 Events 页、Google Tag Manager 的触发器",
+   "when": "记录点击按钮、提交表单、播放视频这类具体行为时",
+   "lines": [
+    {
+     "who": "你 → 技术同事（Slack）",
+     "zh": "点击「索取样品」按钮要记成一个 event。",
+     "en": "Log the 'Request sample' button click as an event.",
+     "ja": "「サンプル請求」ボタンのクリックをイベントとして記録してください。"
+    },
+    {
+     "who": "同事",
+     "zh": "好，事件名叫 request_sample。",
+     "en": "OK, I'll name the event request_sample.",
+     "ja": "承知しました。イベント名はrequest_sampleにします。"
+    }
+   ]
+  },
+  {
+   "id": "bs-da-keyevent",
+   "topic": "data",
+   "zh": "关键事件（原「转化」）",
+   "en": "key event",
+   "ja": "キーイベント",
+   "gloss": "Key event",
+   "where": "GA4 的管理 > 事件，把某个事件勾选为「关键事件」",
+   "when": "把表单提交、下单这类真正的成果标成目标，用来算转化和投放优化时",
+   "lines": [
+    {
+     "who": "你 → 技术同事（Slack）",
+     "zh": "把 request_sample 标成 key event。",
+     "en": "Mark request_sample as a key event.",
+     "ja": "request_sampleをキーイベントに設定してください。"
+    },
+    {
+     "who": "同事",
+     "zh": "好，已设置，明天开始统计。",
+     "en": "Done. It'll be counted from tomorrow.",
+     "ja": "設定しました。明日から計測されます。"
+    }
+   ]
+  },
+  {
+   "id": "bs-da-ab",
+   "topic": "data",
+   "zh": "A/B 测试",
+   "en": "A/B test",
+   "ja": "A/Bテスト",
+   "kana": "えーびーてすと",
+   "also": {
+    "en": [
+     "split test"
+    ],
+    "ja": [
+     "スプリットテスト"
+    ]
+   },
+   "gloss": "A/B test",
+   "where": "Google Optimize 替代品（VWO、Optimizely）、邮件工具的 A/B 功能、广告后台实验",
+   "when": "同时跑两个版本的标题/按钮/主题行，看哪个效果更好时",
+   "lines": [
+    {
+     "who": "你 → 营销外包（Slack）",
+     "zh": "邮件主题行做个 A/B test。",
+     "en": "Run an A/B test on the email subject line.",
+     "ja": "メールの件名でA/Bテストをしましょう。"
+    },
+    {
+     "who": "外包",
+     "zh": "好，各发 100 个人，周五看结果。",
+     "en": "OK, 100 recipients each, results on Friday.",
+     "ja": "承知しました。各100人に送り、金曜に結果を見ます。"
+    }
+   ]
+  },
+  {
+   "id": "bs-da-sig",
+   "topic": "data",
+   "zh": "统计显著性",
+   "en": "statistical significance",
+   "ja": "統計的有意性",
+   "kana": "とうけいてきゆういせい",
+   "gloss": "Statistical significance",
+   "where": "A/B 测试工具结果页、测试复盘文档",
+   "when": "判断 A 比 B 好是真有差别，还是只是碰巧时",
+   "lines": [
+    {
+     "who": "同事（周会）",
+     "zh": "B 版高 10%，但是不是 statistically significant？",
+     "en": "Version B is 10% higher, but is it statistically significant?",
+     "ja": "B案が10%高いですが、統計的に有意ですか。"
+    },
+    {
+     "who": "你",
+     "zh": "还没到 95%，再跑一周。",
+     "en": "Not at 95% yet. Run it another week.",
+     "ja": "まだ95%に達していないので、もう1週間続けましょう。"
+    }
+   ]
+  },
+  {
+   "id": "bs-da-sample",
+   "topic": "data",
+   "zh": "样本量",
+   "en": "sample size",
+   "ja": "サンプルサイズ",
+   "gloss": "Sample size",
+   "where": "A/B 测试前的样本量计算器、测试方案文档",
+   "when": "测试开始前要定好每个版本至少要多少人/多少次展示时",
+   "lines": [
+    {
+     "who": "你 → 同事（Slack）",
+     "zh": "每个版本的 sample size 至少要 1,000。",
+     "en": "Each version needs a sample size of at least 1,000.",
+     "ja": "各バージョンのサンプルサイズは最低1,000必要です。"
+    },
+    {
+     "who": "同事",
+     "zh": "那得跑两周，流量不够快。",
+     "en": "That'd take two weeks. Traffic is slow.",
+     "ja": "それだと2週間かかります。トラフィックが少ないので。"
+    }
+   ]
+  },
+  {
+   "id": "bs-da-completion",
+   "topic": "data",
+   "zh": "完播率/完成率",
+   "en": "completion rate",
+   "ja": "完了率（視聴完了率）",
+   "kana": "かんりょうりつ",
+   "also": {
+    "en": [
+     "watch-through rate"
+    ]
+   },
+   "gloss": "Completion rate",
+   "where": "TikTok/YouTube 数据后台、表单分析、教程视频报告",
+   "when": "看视频被看完的比例，或表单被填完的比例时",
+   "lines": [
+    {
+     "who": "你 → 剪辑（Slack）",
+     "zh": "这条视频的 completion rate 只有 18%。",
+     "en": "This video's completion rate is only 18%.",
+     "ja": "この動画の視聴完了率は18%しかありません。"
+    },
+    {
+     "who": "剪辑",
+     "zh": "那我把时长剪到 30 秒以内。",
+     "en": "Then I'll cut it under 30 seconds.",
+     "ja": "では30秒以内にカットします。"
+    }
+   ]
+  },
+  {
+   "id": "bs-ct-cal",
+   "topic": "content",
+   "zh": "内容日历",
+   "en": "content calendar",
+   "ja": "コンテンツカレンダー",
+   "gloss": "Content calendar",
+   "where": "Notion/Google Sheets/Trello 里按周排的发布表；每月初的内容策划会",
+   "when": "提前排好每周发什么、发到哪、谁负责，避免临时没东西发时",
+   "lines": [
+    {
+     "who": "你 → 营销外包（Slack）",
+     "zh": "下个月的 content calendar 周五前给我。",
+     "en": "Send me next month's content calendar by Friday.",
+     "ja": "来月のコンテンツカレンダーを金曜までにください。"
+    },
+    {
+     "who": "外包",
+     "zh": "好，每周三篇，Instagram 和博客各半。",
+     "en": "OK, three posts a week, split between Instagram and the blog.",
+     "ja": "承知しました。週3本で、インスタとブログを半々にします。"
+    }
+   ]
+  },
+  {
+   "id": "bs-ct-pillar",
+   "topic": "content",
+   "zh": "支柱内容（主干长文）",
+   "en": "pillar content",
+   "ja": "ピラーコンテンツ",
+   "gloss": "Pillar content",
+   "where": "官网博客的长篇指南页，周围挂一圈相关短文",
+   "when": "围绕一个大主题写一篇完整长文，再拆出很多小内容时",
+   "lines": [
+    {
+     "who": "你 → 营销外包（Notion）",
+     "zh": "先写一篇「小批量代工完整指南」当 pillar content。",
+     "en": "First write a full 'small-batch manufacturing guide' as pillar content.",
+     "ja": "まず「小ロット生産の完全ガイド」をピラーコンテンツとして書いてください。"
+    },
+    {
+     "who": "外包",
+     "zh": "好，之后拆成 10 条短帖。",
+     "en": "OK, then I'll split it into ten short posts.",
+     "ja": "承知しました。その後10本の短い投稿に分けます。"
+    }
+   ]
+  },
+  {
+   "id": "bs-ct-repurpose",
+   "topic": "content",
+   "zh": "内容再利用（一稿多发）",
+   "en": "repurposing",
+   "ja": "コンテンツの再利用（リパーパス）",
+   "kana": "こんてんつのさいりよう",
+   "also": {
+    "en": [
+     "content recycling"
+    ]
+   },
+   "gloss": "Repurposing",
+   "where": "内容日历的「来源」列；把长文改成短视频、轮播图、邮件",
+   "when": "一篇长文/一段视频，改写后分发到不同平台时",
+   "lines": [
+    {
+     "who": "你 → 剪辑（Slack）",
+     "zh": "这段访谈做 repurposing，剪成 3 条短视频。",
+     "en": "Repurpose this interview into three short videos.",
+     "ja": "このインタビューをリパーパスして、ショート動画3本にしましょう。"
+    },
+    {
+     "who": "剪辑",
+     "zh": "好，再配字幕发 Reels 和 TikTok。",
+     "en": "OK, I'll add subtitles for Reels and TikTok.",
+     "ja": "はい、字幕を付けてリールとTikTokに出します。"
+    }
+   ]
+  },
+  {
+   "id": "bs-ct-engage",
+   "topic": "content",
+   "zh": "互动率",
+   "en": "engagement rate",
+   "ja": "エンゲージメント率",
+   "kana": "えんげーじめんとりつ",
+   "gloss": "Engagement rate",
+   "where": "Instagram/TikTok/LinkedIn 的数据后台、社媒月报",
+   "when": "看帖子被点赞、评论、转发、收藏的比例，而不是只看粉丝数时",
+   "lines": [
+    {
+     "who": "你 → 营销外包（Slack）",
+     "zh": "这个月 engagement rate 是多少？",
+     "en": "What's the engagement rate this month?",
+     "ja": "今月のエンゲージメント率はどのくらいですか。"
+    },
+    {
+     "who": "外包",
+     "zh": "平均 3.8%，轮播图最高。",
+     "en": "3.8% on average, carousels were highest.",
+     "ja": "平均3.8%で、カルーセル投稿が最も高いです。"
+    }
+   ]
+  },
+  {
+   "id": "bs-ct-algo",
+   "topic": "content",
+   "zh": "推荐算法",
+   "en": "algorithm",
+   "ja": "アルゴリズム",
+   "gloss": "Algorithm",
+   "where": "Instagram、TikTok、YouTube 的内容推荐机制；社媒策略会",
+   "when": "解释为什么某类内容突然没流量，或要迎合平台的推荐规则时",
+   "lines": [
+    {
+     "who": "你 → 营销外包（Slack）",
+     "zh": "最近流量掉了，是算法变了吗？",
+     "en": "Reach dropped lately. Did the algorithm change?",
+     "ja": "最近リーチが落ちましたが、アルゴリズムが変わりましたか。"
+    },
+    {
+     "who": "外包",
+     "zh": "可能，现在更偏好短视频。",
+     "en": "Possibly. It now favors short videos.",
+     "ja": "おそらくそうです。今は短い動画が優遇されています。"
+    }
+   ]
+  },
+  {
+   "id": "bs-ct-seo",
+   "topic": "content",
+   "zh": "搜索引擎优化",
+   "en": "SEO (search engine optimization)",
+   "ja": "SEO（検索エンジン最適化）",
+   "kana": "けんさくえんじんさいてきか",
+   "gloss": "SEO",
+   "where": "官网博客、产品页、Google Search Console、Ahrefs/Semrush",
+   "when": "想让客户在 Google/Yahoo! 搜到你，不靠付费广告时",
+   "lines": [
+    {
+     "who": "你 → 营销外包（会议）",
+     "zh": "我们想用 SEO 获取日本的搜索流量。",
+     "en": "We want to use SEO to get search traffic in Japan.",
+     "ja": "SEOで日本の検索流入を獲得したいです。"
+    },
+    {
+     "who": "外包",
+     "zh": "那要先做关键词调研，三个月才见效。",
+     "en": "Then keyword research first. It takes about three months.",
+     "ja": "ではまずキーワード調査です。効果が出るまで3か月ほどかかります。"
+    }
+   ]
+  },
+  {
+   "id": "bs-ct-intent",
+   "topic": "content",
+   "zh": "搜索意图",
+   "en": "search intent",
+   "ja": "検索意図",
+   "kana": "けんさくいと",
+   "also": {
+    "ja": [
+     "検索インテント"
+    ]
+   },
+   "gloss": "Search intent",
+   "where": "关键词调研表（「意图」列）；对比搜索结果页判断该写什么类型的内容",
+   "when": "判断搜这个词的人是想了解、想比较，还是想买时",
+   "lines": [
+    {
+     "who": "你 → 营销外包（Notion）",
+     "zh": "这个关键词的 search intent 是比较，不是购买。",
+     "en": "The search intent for this keyword is comparison, not purchase.",
+     "ja": "このキーワードの検索意図は比較で、購入ではありません。"
+    },
+    {
+     "who": "外包",
+     "zh": "那就写对比文章，不放落地页。",
+     "en": "Then I'll write a comparison article, not a landing page.",
+     "ja": "では比較記事を書き、LPにはしません。"
+    }
+   ]
+  },
+  {
+   "id": "bs-ct-keyword",
+   "topic": "content",
+   "zh": "关键词",
+   "en": "keyword",
+   "ja": "キーワード",
+   "gloss": "Keyword",
+   "where": "Google Ads 关键词规划师、SEO 工具（Ahrefs、Semrush）、关键词调研表",
+   "when": "决定文章要写什么、广告要投什么词时",
+   "lines": [
+    {
+     "who": "你 → 营销外包（Slack）",
+     "zh": "先列 20 个核心 keyword 给我。",
+     "en": "First list 20 core keywords for me.",
+     "ja": "まず主要キーワードを20個挙げてください。"
+    },
+    {
+     "who": "外包",
+     "zh": "好，按搜索量排序发您。",
+     "en": "Sure, I'll send them sorted by search volume.",
+     "ja": "承知しました。検索ボリューム順にお送りします。"
+    }
+   ]
+  },
+  {
+   "id": "bs-ct-longtail",
+   "topic": "content",
+   "zh": "长尾关键词",
+   "en": "long-tail keyword",
+   "ja": "ロングテールキーワード",
+   "gloss": "Long-tail keyword",
+   "where": "关键词调研表；小站做 SEO 的起点",
+   "when": "搜索量小但意图明确、竞争少的词，如「小ロット アパレル OEM 50点」",
+   "lines": [
+    {
+     "who": "你 → 营销外包（Slack）",
+     "zh": "小站先抢 long-tail keyword。",
+     "en": "As a small site, start with long-tail keywords.",
+     "ja": "小規模サイトは、まずロングテールキーワードを狙いましょう。"
+    },
+    {
+     "who": "外包",
+     "zh": "好，比如「小批量 OEM 日本」。",
+     "en": "OK, for example 'small-lot OEM Japan'.",
+     "ja": "はい、例えば「小ロット OEM 日本」です。"
+    }
+   ]
+  },
+  {
+   "id": "bs-ct-volume",
+   "topic": "content",
+   "zh": "搜索量",
+   "en": "search volume",
+   "ja": "検索ボリューム",
+   "kana": "けんさくぼりゅーむ",
+   "gloss": "Search volume",
+   "where": "Google 关键词规划师、Ahrefs/Semrush 的 Volume 列",
+   "when": "评估一个词每月大概有多少人搜时",
+   "lines": [
+    {
+     "who": "你 → 营销外包（Slack）",
+     "zh": "这个词的 search volume 才 50，值得写吗？",
+     "en": "This term's search volume is only 50. Worth writing?",
+     "ja": "この語の検索ボリュームは50しかありませんが、書く価値がありますか。"
+    },
+    {
+     "who": "外包",
+     "zh": "意图很准，转化可能高，值得。",
+     "en": "The intent is precise and conversion may be high, so yes.",
+     "ja": "意図が明確でCVRが高そうなので、価値はあります。"
+    }
+   ]
+  },
+  {
+   "id": "bs-ct-kd",
+   "topic": "content",
+   "zh": "关键词难度",
+   "en": "keyword difficulty",
+   "ja": "キーワード難易度",
+   "kana": "きーわーどなんいど",
+   "gloss": "Keyword difficulty",
+   "where": "Ahrefs/Semrush 的 KD 列（0–100）",
+   "when": "判断新站能不能排上去：数字越高，大站越多、越难时",
+   "lines": [
+    {
+     "who": "你 → 营销外包（Slack）",
+     "zh": "keyword difficulty 超过 40 的先不做。",
+     "en": "Skip anything with keyword difficulty above 40 for now.",
+     "ja": "キーワード難易度が40を超えるものは今回は見送りましょう。"
+    },
+    {
+     "who": "外包",
+     "zh": "明白，我筛一份 KD 30 以下的清单。",
+     "en": "Got it. I'll make a list under KD 30.",
+     "ja": "了解です。KD30以下のリストを作ります。"
+    }
+   ]
+  },
+  {
+   "id": "bs-ct-backlink",
+   "topic": "content",
+   "zh": "反向链接（外链）",
+   "en": "backlink",
+   "ja": "被リンク",
+   "kana": "ひりんく",
+   "also": {
+    "en": [
+     "inbound link",
+     "external link"
+    ],
+    "ja": [
+     "バックリンク"
+    ]
+   },
+   "gloss": "Backlink",
+   "where": "Ahrefs 的 Backlinks 报告、Google Search Console 的链接页",
+   "when": "别的网站链到你的网站，是 SEO 排名的重要因素时",
+   "lines": [
+    {
+     "who": "你 → 营销外包（会议）",
+     "zh": "backlink 要靠行业媒体和客户官网来拿。",
+     "en": "We should earn backlinks from trade media and client sites.",
+     "ja": "被リンクは業界メディアや取引先のサイトから獲得しましょう。"
+    },
+    {
+     "who": "外包",
+     "zh": "好，我列一份可以投稿的媒体。",
+     "en": "OK, I'll list media we can contribute to.",
+     "ja": "承知しました。寄稿できるメディアをリストアップします。"
+    }
+   ]
+  },
+  {
+   "id": "bs-ct-gsc",
+   "topic": "content",
+   "zh": "谷歌搜索控制台",
+   "en": "Google Search Console",
+   "ja": "Googleサーチコンソール",
+   "kana": "ぐーぐるさーちこんそーる",
+   "also": {
+    "ja": [
+     "サーチコンソール"
+    ]
+   },
+   "gloss": "Google Search Console",
+   "where": "search.google.com/search-console；验证网站所有权、看搜索词和点击",
+   "when": "看网站在 Google 上被哪些词搜到、有没有被收录、有没有报错时",
+   "lines": [
+    {
+     "who": "你 → 技术同事（Slack）",
+     "zh": "官网要先在 Search Console 做所有权验证。",
+     "en": "Verify site ownership in Search Console first.",
+     "ja": "サイトはまずサーチコンソールで所有権を確認してください。"
+    },
+    {
+     "who": "同事",
+     "zh": "好，我用 DNS 记录验证。",
+     "en": "OK, I'll verify with a DNS record.",
+     "ja": "はい、DNSレコードで確認します。"
+    }
+   ]
+  },
+  {
+   "id": "bs-ct-title",
+   "topic": "content",
+   "zh": "标题标签",
+   "en": "title tag",
+   "ja": "タイトルタグ",
+   "gloss": "Title tag",
+   "where": "网页 HTML 的 <title>；WordPress 的 SEO 插件（Yoast）里的 SEO title",
+   "when": "要让 Google 搜索结果里显示的蓝色标题带上关键词、不超过约 30 个日文字时",
+   "lines": [
+    {
+     "who": "你 → 营销外包（Slack）",
+     "zh": "title tag 里要放主关键词，别太长。",
+     "en": "Put the main keyword in the title tag and keep it short.",
+     "ja": "タイトルタグにはメインキーワードを入れ、長くしすぎないでください。"
+    },
+    {
+     "who": "外包",
+     "zh": "好，日文控制在 32 字以内。",
+     "en": "OK, within 32 Japanese characters.",
+     "ja": "承知しました。日本語で32文字以内に収めます。"
+    }
+   ]
+  },
+  {
+   "id": "bs-ct-meta",
+   "topic": "content",
+   "zh": "元描述（搜索结果里的摘要）",
+   "en": "meta description",
+   "ja": "メタディスクリプション",
+   "gloss": "Meta description",
+   "where": "网页 HTML 的 meta 标签；Yoast 的 Meta description 栏",
+   "when": "写搜索结果标题下面那两行摘要，让人愿意点进来时",
+   "lines": [
+    {
+     "who": "你 → 营销外包（Slack）",
+     "zh": "meta description 写成能让人想点的样子。",
+     "en": "Write the meta description so people want to click.",
+     "ja": "メタディスクリプションは、クリックしたくなる内容にしてください。"
+    },
+    {
+     "who": "外包",
+     "zh": "好，120 字以内，结尾带一个行动词。",
+     "en": "OK, under 120 characters, ending with an action word.",
+     "ja": "承知しました。120文字以内で、最後に行動を促す一言を入れます。"
+    }
+   ]
+  }
+ ]
+}

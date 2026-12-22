@@ -120,6 +120,27 @@ article ul,article ol{padding-inline-start:22px}article li{margin:4px 0}
 .scene .say.o{font-size:16px;color:var(--ink);font-weight:500}
 .scene .say.o>i{background:var(--hot);color:#fff}
 .scene .stip{margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--soft);font-size:14px}
+/* 朗读按钮 + 词汇卡 */
+.spk{display:inline-flex;align-items:center;gap:4px;vertical-align:-3px;margin-inline-start:6px;padding:2px 3px;border-radius:7px;color:var(--hot);cursor:pointer;opacity:.8}
+.spk:hover,.spk:focus-visible{opacity:1;background:var(--soft);outline:none}
+.spk.on{opacity:1;background:var(--hot);color:#fff}
+.spk.all{font:600 12px Inter,"Noto Sans SC",sans-serif;border:1px solid var(--line);padding:3px 10px;border-radius:999px;margin:0}
+.lhead .spk,.pop .spk{color:#ffd0e2}
+.phr{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-top:12px}
+.phr .w3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.phr .w3>div{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.phr .w3 b{font-size:18px}.phr .kana{display:block;width:100%;font-size:12px;color:var(--mute);font-weight:400}
+.phr .w3 i,.phr .say>i{font:600 10.5px Inter;font-style:normal;padding:1px 6px;border-radius:5px;background:var(--soft);color:var(--mute)}
+.phr .ww{display:grid;gap:4px;margin:10px 0 4px;font-size:14px}
+.phr .ww .k{font:600 12px Inter,"Noto Sans SC",sans-serif;color:var(--hot);margin-inline-end:8px}
+.phr .pl{border-top:1px solid var(--line);padding:8px 0 2px;margin-top:6px}
+.phr .pl .who{font:600 12px Inter,"Noto Sans SC",sans-serif;color:var(--mute)}
+.phr .pl .zh{font-size:14px;color:var(--mute);margin:2px 0}
+.phr .say{display:flex;gap:6px;align-items:baseline;font-size:15px;margin-top:2px}
+.pop .phr{background:none;border:0;padding:0;margin:0;color:var(--ice)}.pop .phr .w3{grid-template-columns:1fr}.pop .phr .ww .k{color:#ff8fb8}.pop .phr .pl .zh,.pop .phr .pl .who{color:#9cc3d1}
+.pop{max-width:380px;width:min(380px,calc(100vw - 20px))}
+.tp{min-height:32px;padding:0 12px;font-size:13px;background:var(--soft);color:var(--ink)}.tp.on{background:var(--ink);color:var(--bg)}
+@media(max-width:700px){.phr .w3{grid-template-columns:1fr}}
 /* sim */
 .simtop{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:18px}
 .acts{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
@@ -168,14 +189,14 @@ nav.tabs{display:none}
   <a href="#learn" data-v="learn">课程<kbd>2</kbd></a>
   <a href="#sim" data-v="sim">增长沙盘<kbd>3</kbd></a>
   <a href="#tools" data-v="tools">工具箱<kbd>4</kbd></a>
-  <a href="#glossary" data-v="glossary">术语表<kbd>5</kbd></a>
+  <a href="#glossary" data-v="glossary">词汇 · 表达<kbd>5</kbd></a>
   <div class="foot" id="sidefoot"></div>
   <div class="lang" data-langbox></div>
  </nav>
  <main id="main"><p class="mute">正在加载课程…</p></main>
 </div>
 <nav class="tabs" id="tabs">
- <a href="#today" data-v="today">今天</a><a href="#learn" data-v="learn">课程</a><a href="#sim" data-v="sim">沙盘</a><a href="#tools" data-v="tools">工具</a><a href="#glossary" data-v="glossary">术语</a>
+ <a href="#today" data-v="today">今天</a><a href="#learn" data-v="learn">课程</a><a href="#sim" data-v="sim">沙盘</a><a href="#tools" data-v="tools">工具</a><a href="#glossary" data-v="glossary">词汇</a>
 </nav>
 <script src="i18n-dict.js"></script>
 <script src="i18n.js"></script>

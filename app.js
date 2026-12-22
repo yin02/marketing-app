@@ -5,7 +5,7 @@ const TRACKS = {
   apparel: {name: tx('服装外贸获客'), short: tx('服装外贸'), color: '#ff2e7e'},
   software: {name: tx('软件产品营销'), short: tx('软件'), color: '#7a6cff'}
 };
-const D = {lessons: [], byId: {}, units: {}, gloss: {}, glossList: [], plans: {}, subs: [], scenes: {},
+const D = {lessons: [], byId: {}, units: {}, gloss: {}, glossList: [], plans: {}, subs: [], scenes: {}, phr: {items: [], topics: {}, byGloss: {}, byWord: {}},
   alt: {en: {byId: {}, units: {}, gloss: {}, plans: {}}, ja: {byId: {}, units: {}, gloss: {}, plans: {}}}};
 const KEY = 'mk1';
 let P = load();
@@ -95,6 +95,17 @@ async function loadData() {
   D.subs = files[5] || [];
   const sc = await Promise.all(['base', 'apparel', 'software'].map(t => getJSON('scenes-' + t + '.json')));
   sc.forEach(f => { if (f) Object.assign(D.scenes, f.scenes || {}); });
+  const ph = await Promise.all(['phrases-base.json', 'phrases-apparel1.json', 'phrases-apparel2.json', 'phrases-software.json'].map(getJSON));
+  ph.forEach(f => {
+    if (!f) return;
+    for (const t of f.topics || []) D.phr.topics[f.track + ':' + t.id] = Object.assign({track: f.track}, t);
+    for (const it of f.items || []) {
+      it.track = f.track; it.tkey = f.track + ':' + it.topic; D.phr.items.push(it);
+      if (it.gloss) D.phr.byGloss[String(it.gloss).toLowerCase()] = it;
+      // 术语表里没直接对上的词（尺寸表、长尾词…），按中 / 英 / 日 / 别名再对一次
+      for (const w of [it.zh, it.en, it.ja].concat(it.also ? [].concat(it.also.en || [], it.also.ja || []) : [])) { const k = String(w || '').toLowerCase(); if (k && !D.phr.byWord[k]) D.phr.byWord[k] = it; }
+    }
+  });
   if (MIX) await loadAlt();
 }
 // 三语对照：另外把英文、日文两份也载进来，按课 id 对齐
@@ -121,13 +132,70 @@ function altGloss(lg, g) { const A = D.alt[lg].gloss; return (g.full && A['f:' +
 /* 三语对照的渲染：roots = [中文, 英文, 日文] 三份同结构的对象，get 取同一个位置的字符串。
    非对照模式只出第一份；跟中文一样的（比如原文例句）不重复出。 */
 const LGN = {zh: '中', en: 'EN', ja: '日'};
+/* ---------- 朗读：英文 / 日文旁边都有 🔊。先放预生成的本地 TTS 音频（data/audio.json 索引：「语言|原文」→ 文件），
+   没有就用浏览器自带语音。点同一个按钮再点一次 = 停。 ---------- */
+const SPK = '<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M3 10v4h4l5 4V6L7 10H3zm13.5 2a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>';
+function plain(s) { return String(s == null ? '' : s).replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/[*_`#>|]+/g, ' ').replace(/\s+/g, ' ').trim(); }
+function detectLang(s) { if (/[\u3040-\u30ff]/.test(s)) return 'ja'; const h = (s.match(/[\u4e00-\u9fff]/g) || []).length, a = (s.match(/[A-Za-z]/g) || []).length; return h * 2 > a ? 'zh' : 'en'; }
+function spk(text, lg) { const t = plain(text); if (!t) return ''; lg = lg || detectLang(t); return '<span class="spk" role="button" tabindex="0" aria-label="' + tx('朗读') + '" data-sl="' + lg + '" data-st="' + esc(t) + '">' + SPK + '</span>'; }
+const spkIf = t => (t && detectLang(plain(t)) !== 'zh' ? spk(t) : '');
+const PAGES = 'https://yin02.github.io/marketing-app/';
+const AUDIO_BASE = /github\.io$|railway\.app$|^localhost$|^127\./.test(location.hostname) ? 'audio/' : PAGES + 'audio/';
+const Speak = (() => {
+  let man = null, cur = null, token = 0;
+  const au = new Audio();
+  async function manifest() {
+    if (man) return man; man = {};
+    try { let r = await fetch('data/audio.json'); if (!r.ok) r = await fetch(PAGES + 'data/audio.json'); if (r.ok) man = await r.json(); } catch (e) {}
+    return man;
+  }
+  function voice(lg) {
+    const vs = ('speechSynthesis' in window ? speechSynthesis.getVoices() : []).filter(v => v.lang.toLowerCase().replace('_', '-').startsWith(lg));
+    const pref = {ja: ['Kyoko', 'O-ren', 'Google 日本語', 'Nanami', 'Haruka'], en: ['Samantha', 'Google US English', 'Ava', 'Jenny', 'Aria'], zh: ['Tingting', 'Google 普通话', 'Xiaoxiao', 'Meijia']}[lg] || [];
+    for (const n of pref) { const v = vs.find(x => x.name.includes(n)); if (v) return v; }
+    return vs[0];
+  }
+  function parts(t) { const a = t.match(/[^。！？!?.\n]+[。！？!?.]*\s*/g) || [t], out = []; for (const x of a) { if (out.length && (out[out.length - 1] + x).length < 160) out[out.length - 1] += x; else out.push(x); } return out; }
+  function tts(text, lg, my) {
+    return new Promise(res => {
+      if (!('speechSynthesis' in window)) return res();
+      const ps = parts(text); let i = 0;
+      const next = () => {
+        if (my !== token || i >= ps.length) return res();
+        const u = new SpeechSynthesisUtterance(ps[i++]); u.lang = {ja: 'ja-JP', en: 'en-US', zh: 'zh-CN'}[lg] || lg;
+        const v = voice(lg); if (v) u.voice = v; u.rate = lg === 'zh' ? 1 : 0.92; u.onend = next; u.onerror = next; speechSynthesis.speak(u);
+      };
+      next();
+    });
+  }
+  async function one(text, lg, my) {
+    const m = await manifest(), f = m[lg + '|' + text];
+    if (my !== token) return;
+    if (!f) return tts(text, lg, my);
+    return new Promise(res => {
+      let done = false; const fin = () => { if (!done) { done = true; res(); } };
+      au.onended = fin; au.onerror = () => { if (!done) { done = true; tts(text, lg, my).then(res); } };
+      au.src = AUDIO_BASE + f; au.play().catch(() => au.onerror());
+    });
+  }
+  function stop() { token++; au.pause(); if ('speechSynthesis' in window) speechSynthesis.cancel(); if (cur) cur.classList.remove('on'); cur = null; }
+  async function play(el, items) {
+    const same = cur === el; stop(); if (same) return;
+    cur = el; el.classList.add('on'); const my = token;
+    for (const it of items) { if (my !== token) return; await one(it.t, it.lg, my); }
+    if (my === token) { el.classList.remove('on'); cur = null; }
+  }
+  if ('speechSynthesis' in window) speechSynthesis.getVoices();
+  return {play, stop};
+})();
 function alts(roots, get, render, block) {
   if (!MIX) return '';
   const v = roots.map(r => { try { return r ? get(r) : ''; } catch (e) { return ''; } });
   return [['en', v[1]], ['ja', v[2]]].filter(([, x]) => x && x !== v[0]).map(([lg, x]) =>
-    block ? '<div class="alt" lang="' + lg + '"><i>' + LGN[lg] + '</i>' + render(x, lg) + '</div>' : '<span class="alt-i" lang="' + lg + '"><i>' + LGN[lg] + '</i>' + render(x, lg) + '</span>').join('');
+    block ? '<div class="alt" lang="' + lg + '"><i>' + LGN[lg] + '</i>' + spk(x, lg) + render(x, lg) + '</div>' : '<span class="alt-i" lang="' + lg + '"><i>' + LGN[lg] + '</i>' + render(x, lg) + spk(x, lg) + '</span>').join('');
 }
-function tri(roots, get, render, block) { let z = ''; try { z = get(roots[0]) || ''; } catch (e) {} return render(z, 'zh') + alts(roots, get, render, block); }
+// 主语言那一份如果本身是英文 / 日文（原文例句、英文 / 日文界面），也给它配 🔊
+function tri(roots, get, render, block) { let z = ''; try { z = get(roots[0]) || ''; } catch (e) {} return render(z, 'zh') + spkIf(z) + alts(roots, get, render, block); }
 const LR = l => [l, MIX && D.alt.en.byId[l.id], MIX && D.alt.ja.byId[l.id]];
 const PR = t => [D.plans[t], MIX && D.alt.en.plans[t], MIX && D.alt.ja.plans[t]];
 function glossAlts(g) { return MIX ? ['en', 'ja'].map(lg => { const a = altGloss(lg, g); return a && a.plain ? '<span class="alt-i" lang="' + lg + '"><i>' + LGN[lg] + '</i>' + esc(a.plain) + '</span>' : ''; }).join('') : ''; }
@@ -136,12 +204,13 @@ function scenesHtml(l) {
   const S = D.scenes[l.id]; if (!S || !S.length) return '';
   const pri = MIX ? 'zh' : LANG;
   const one = o => (o && (o[pri] || o.zh)) || '';
-  const allE = o => MIX ? esc(o.zh || '') + ['en', 'ja'].filter(lg => o && o[lg]).map(lg => '<span class="alt-i" lang="' + lg + '"><i>' + LGN[lg] + '</i>' + esc(o[lg]) + '</span>').join('') : esc(one(o));
-  return tx('<h2 id="sc">实际场景</h2><p class="mute small">这一课的东西在真实工作里长这样。每句都有中文、English、日本語，标 ★ 的是这段对话实际用的语言。</p>') + S.map(s => {
+  const allE = o => MIX ? esc(o.zh || '') + ['en', 'ja'].filter(lg => o && o[lg]).map(lg => '<span class="alt-i" lang="' + lg + '"><i>' + LGN[lg] + '</i>' + esc(o[lg]) + spk(o[lg], lg) + '</span>').join('') : esc(one(o)) + spkIf(one(o));
+  return tx('<h2 id="sc">实际场景</h2><p class="mute small">这一课的东西在真实工作里长这样。每句都有中文、English、日本語，标 ★ 的是这段对话实际用的语言。</p>') + S.map((s, n) => {
     const order = [s.orig].concat(MIX ? ['zh', 'en', 'ja'] : [pri, 'zh', 'en', 'ja']).filter((x, i, a) => x && a.indexOf(x) === i);
     return '<div class="scene"><div class="row" style="gap:8px;align-items:baseline;flex-wrap:nowrap"><span class="tag hot">' + esc(s.where || '') + '</span><b class="st">' + allE(s.title || {}) + '</b></div>' +
       '<p class="small mute" style="margin:8px 0 4px">' + allE(s.setup || {}) + '</p>' +
-      (s.lines || []).map(ln => '<div class="ln"><div class="who">' + esc(one(ln.who)) + '</div>' + order.map(lg => ln[lg] ? '<div class="say' + (lg === s.orig ? ' o' : '') + '" lang="' + lg + '"><i>' + LGN[lg] + (lg === s.orig ? ' ★' : '') + '</i><span>' + esc(ln[lg]) + '</span></div>' : '').join('') + '</div>').join('') +
+      '<div class="row" style="gap:6px;margin:4px 0 6px">' + ['en', 'ja'].map(lg => '<span class="spk all" role="button" tabindex="0" data-scene="' + l.id + '|' + n + '|' + lg + '">' + SPK + (lg === 'en' ? tx('英文整段连读') : tx('日文整段连读')) + '</span>').join('') + '</div>' +
+      (s.lines || []).map(ln => '<div class="ln"><div class="who">' + esc(one(ln.who)) + '</div>' + order.map(lg => ln[lg] ? '<div class="say' + (lg === s.orig ? ' o' : '') + '" lang="' + lg + '"><i>' + LGN[lg] + (lg === s.orig ? ' ★' : '') + '</i><span>' + esc(ln[lg]) + (lg !== 'zh' ? spk(ln[lg], lg) : '') + '</span></div>' : '').join('') + '</div>').join('') +
       (s.tip ? '<div class="stip"><b>' + tx('抄走这一招') + '</b> ' + allE(s.tip) + '</div>' : '') + '</div>';
   }).join('');
 }
@@ -378,24 +447,44 @@ function result(l) {
 }
 
 /* ---------- 术语表 ---------- */
-views.glossary = () => tx('<h1>术语表</h1><p class="mute">') + D.glossList.length + tx(' 个词，每个都有全称、中文、怎么读和白话解释。课里虚线下划线的词点一下也能看。</p><input id="gq" placeholder="搜：MOQ、shadowban、仕様書…（按 / 聚焦）" value="') + esc(P.gq || '') + '"><div class="pill" style="margin-top:10px" id="gt">' + [['all', tx('全部')], ['base', tx('通用')], ['apparel', tx('服装外贸')], ['software', tx('软件')]].map(([k, n]) => '<button data-gt="' + k + '" class="' + ((P.gt || 'all') === k ? 'on' : '') + '">' + n + '</button>').join('') + '</div><div class="gl sec" id="gl"></div>';
+/* ---------- 词汇 · 表达：中文 / English / 日本語 + 用在哪 + 什么时候 + 对话，不讲白话 ---------- */
+function phraseCard(it, compact) {
+  const ja = esc(it.ja) + (it.kana && it.kana !== it.ja ? '<small class="kana">' + esc(it.kana) + '</small>' : '');
+  const also = it.also ? [].concat(it.also.en || [], it.also.ja || []).map(esc).join(' · ') : '';
+  return '<div class="phr' + (compact ? ' c' : '') + '"><div class="w3"><div><i>中</i><b>' + esc(it.zh) + '</b></div><div lang="en"><i>EN</i><b>' + esc(it.en) + '</b>' + spk(it.en, 'en') + '</div><div lang="ja"><i>日</i><b>' + ja + '</b>' + spk(it.ja, 'ja') + '</div></div>' +
+    (also && !compact ? '<div class="tiny mute" style="margin-top:4px">' + tx('也叫：') + also + '</div>' : '') +
+    '<div class="ww"><div><span class="k">' + tx('用在哪') + '</span>' + esc(it.where) + '</div><div><span class="k">' + tx('什么时候') + '</span>' + esc(it.when) + '</div></div>' +
+    (it.lines || []).slice(0, compact ? 1 : 3).map(ln => '<div class="pl"><div class="who">' + esc(ln.who) + '</div><div class="zh">' + esc(ln.zh) + '</div><div class="say o" lang="en"><i>EN</i><span>' + esc(ln.en) + spk(ln.en, 'en') + '</span></div><div class="say o" lang="ja"><i>日</i><span>' + esc(ln.ja) + spk(ln.ja, 'ja') + '</span></div></div>').join('') + '</div>';
+}
+views.glossary = () => {
+  if (!D.phr.items.length) return tx('<h1>词汇 · 表达</h1><p class="mute">词汇还在生成。</p>');
+  const t = P.gt || 'all';
+  const tps = Object.entries(D.phr.topics).filter(([, v]) => t === 'all' || v.track === t);
+  return tx('<h1>词汇 · 表达</h1><p class="mute">') + D.phr.items.length + tx(' 个词。每个都有中文、English、日本語，写了用在哪、什么时候用，配几句对话；英文、日文点 🔊 就读。</p>') +
+    tx('<input id="gq" placeholder="搜中文、英文或日文：辅料表、trims、付属…（按 / 聚焦）" value="') + esc(P.gq || '') + '">' +
+    '<div class="pill" style="margin-top:10px" id="gt">' + [['all', tx('全部')], ['base', tx('通用')], ['apparel', tx('服装外贸')], ['software', tx('软件')]].map(([k, n]) => '<button data-gt="' + k + '" class="' + (t === k ? 'on' : '') + '">' + n + '</button>').join('') + '</div>' +
+    '<div class="row small" style="margin-top:10px;gap:6px;flex-wrap:wrap" id="gtp"><button class="tp' + (!P.gtp ? ' on' : '') + '" data-tp="">' + tx('全部话题') + '</button>' + tps.map(([k, v]) => '<button class="tp' + (P.gtp === k ? ' on' : '') + '" data-tp="' + esc(k) + '">' + esc(MIX || LANG === 'zh' ? v.zh : v[LANG] || v.zh) + '</button>').join('') + '</div>' +
+    '<div class="sec" id="gl"></div>';
+};
 views.glossary.after = () => {
   const draw = () => {
-    const q = (P.gq || '').toLowerCase(), t = P.gt || 'all';
-    const L = D.glossList.filter(g => (t === 'all' || g.track === t) && (!q || JSON.stringify(g).toLowerCase().includes(q)));
-    $('#gl').innerHTML = L.map(g => '<div class="card"><b>' + esc(g.t) + '</b> <span class="tag">' + TRACKS[g.track].short + '</span><div class="small mute">' + esc(g.full || '') + (g.zh ? ' · ' + esc(g.zh) : '') + tx('</div><div class="small" style="margin-top:4px">读法：') + esc(g.say || '') + '</div><p class="small">' + esc(g.plain || '') + glossAlts(g) + '</p></div>').join('') || tx('<p class="mute">没有这个词。</p>');
+    const q = (P.gq || '').toLowerCase().trim(), t = P.gt || 'all', tp = P.gtp || '';
+    const L = D.phr.items.filter(it => (t === 'all' || it.track === t) && (!tp || it.tkey === tp) && (!q || JSON.stringify([it.zh, it.en, it.ja, it.kana, it.also, it.where]).toLowerCase().includes(q)));
+    $('#gl').innerHTML = L.slice(0, 120).map(it => phraseCard(it)).join('') + (L.length > 120 ? '<p class="mute">' + tx('还有 {0} 个，搜一下或选个话题缩小范围。').replace('{0}', L.length - 120) + '</p>' : '') || tx('<p class="mute">没有这个词。</p>');
   };
   const i = $('#gq'); i.oninput = () => { P.gq = i.value; save(); draw(); };
-  document.querySelectorAll('[data-gt]').forEach(b => b.onclick = () => { P.gt = b.dataset.gt; save(); route(); });
+  document.querySelectorAll('[data-gt]').forEach(b => b.onclick = () => { P.gt = b.dataset.gt; P.gtp = ''; save(); route(); });
+  document.querySelectorAll('[data-tp]').forEach(b => b.onclick = () => { P.gtp = b.dataset.tp; save(); route(); });
   draw();
 };
 
 /* ---------- 术语气泡 ---------- */
 function popTerm(el) {
   closePop();
-  const g = D.gloss[(el.dataset.t || '').toLowerCase()]; if (!g) return;
+  const key = (el.dataset.t || '').toLowerCase(), g = D.gloss[key], ph = D.phr.byGloss[key] || D.phr.byWord[key]; if (!g && !ph) return;
   const p = document.createElement('div'); p.className = 'pop'; p.id = 'pop';
-  p.innerHTML = '<b>' + esc(g.t) + '</b><div style="color:#9cc3d1">' + esc(g.full || '') + (g.zh ? ' · ' + esc(g.zh) : '') + tx('</div><div style="margin-top:6px">读法：') + esc(g.say || '') + '</div><div style="margin-top:6px">' + esc(g.plain || '') + glossAlts(g) + '</div>';
+  if (ph && (LANG === 'zh' || MIX)) p.innerHTML = phraseCard(ph, true);
+  else p.innerHTML = '<b>' + esc(g.t) + '</b><div style="color:#9cc3d1">' + esc(g.full || '') + (g.zh ? ' · ' + esc(g.zh) : '') + tx('</div><div style="margin-top:6px">读法：') + esc(g.say || '') + '</div><div style="margin-top:6px">' + esc(g.plain || '') + glossAlts(g) + '</div>';
   document.body.appendChild(p);
   const r = el.getBoundingClientRect(), w = p.offsetWidth, hgt = p.offsetHeight;
   let x = Math.min(window.innerWidth - w - 10, Math.max(10, r.left)), y = r.bottom + 8;
@@ -422,7 +511,7 @@ function syncPush() {
 }
 
 async function boot() {
-  const NAV = {today: [tx('今天'), tx('今天')], learn: [tx('课程'), tx('课程')], sim: [tx('增长沙盘'), tx('沙盘')], tools: [tx('工具箱'), tx('工具')], glossary: [tx('术语表'), tx('术语')]};
+  const NAV = {today: [tx('今天'), tx('今天')], learn: [tx('课程'), tx('课程')], sim: [tx('增长沙盘'), tx('沙盘')], tools: [tx('工具箱'), tx('工具')], glossary: [tx('词汇 · 表达'), tx('词汇')]};
   document.querySelectorAll('#side [data-v]').forEach(a => { a.firstChild.textContent = NAV[a.dataset.v][0]; });
   document.querySelectorAll('#tabs [data-v]').forEach(a => { a.textContent = NAV[a.dataset.v][1]; });
   document.title = tx('出海获客训练营');
@@ -434,7 +523,16 @@ async function boot() {
   window.addEventListener('hashchange', route);
   document.addEventListener('click', e => { const t = e.target.closest('.term'); if (t) { popTerm(t); e.stopPropagation(); } else if (!e.target.closest('.pop')) closePop(); });
   document.addEventListener('mouseover', e => { const t = e.target.closest('.term'); if (t && matchMedia('(hover:hover)').matches) popTerm(t); });
-  document.addEventListener('mouseout', e => { if (e.target.closest('.term')) closePop(); });
+  document.addEventListener('mouseout', e => { if (e.target.closest('.term') && !(e.relatedTarget && e.relatedTarget.closest && e.relatedTarget.closest('.pop'))) closePop(); });
+  document.addEventListener('mouseleave', e => { if (e.target.id === 'pop') closePop(); }, true);
+  // 🔊：捕获阶段处理，免得点到选择题选项本身
+  const say = el => {
+    if (el.dataset.scene) { const [id, n, lg] = el.dataset.scene.split('|'), sc = (D.scenes[id] || [])[+n]; if (sc) Speak.play(el, sc.lines.filter(x => x[lg]).map(x => ({t: plain(x[lg]), lg}))); }
+    else Speak.play(el, [{t: el.dataset.st, lg: el.dataset.sl}]);
+  };
+  document.addEventListener('click', e => { const el = e.target.closest('.spk'); if (!el) return; e.preventDefault(); e.stopPropagation(); say(el); }, true);
+  document.addEventListener('keydown', e => { const el = e.target.closest && e.target.closest('.spk'); if (el && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); e.stopPropagation(); say(el); } }, true);
+  addEventListener('hashchange', () => { Speak.stop(); closePop(); });
   document.addEventListener('focusin', e => { const t = e.target.closest('.term'); if (t) popTerm(t); });
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape') closePop();

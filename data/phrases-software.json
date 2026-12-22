@@ -1,0 +1,3211 @@
+{
+ "track": "software",
+ "topics": [
+  {
+   "id": "community",
+   "zh": "社区发帖",
+   "en": "Community & forums",
+   "ja": "コミュニティ"
+  },
+  {
+   "id": "launch",
+   "zh": "发布上线",
+   "en": "Launch",
+   "ja": "ローンチ"
+  },
+  {
+   "id": "seo",
+   "zh": "SEO / ASO",
+   "en": "SEO & ASO",
+   "ja": "SEO・ASO"
+  },
+  {
+   "id": "pricing",
+   "zh": "定价收款",
+   "en": "Pricing & payments",
+   "ja": "価格・決済"
+  },
+  {
+   "id": "metrics",
+   "zh": "数据指标",
+   "en": "Metrics",
+   "ja": "指標"
+  },
+  {
+   "id": "support",
+   "zh": "用户反馈与合规",
+   "en": "Support & compliance",
+   "ja": "サポート・規約"
+  }
+ ],
+ "items": [
+  {
+   "id": "sw-community-subreddit",
+   "topic": "community",
+   "zh": "子版块",
+   "en": "subreddit",
+   "ja": "サブレディット",
+   "kana": "さぶれでぃっと",
+   "also": {
+    "en": [
+     "sub",
+     "r/"
+    ],
+    "ja": [
+     "サブレ"
+    ]
+   },
+   "gloss": "subreddit",
+   "where": "Reddit，每个主题一个 r/xxx 版块，各有自己的规则",
+   "when": "发帖前先找对版块并读 sidebar 规则；选错版块会被删",
+   "lines": [
+    {
+     "who": "你 → Reddit 版友（评论）",
+     "zh": "这个该发在 r/SideProject 还是 r/macapps？",
+     "en": "Should this go in r/SideProject or r/macapps?",
+     "ja": "これは r/SideProject と r/macapps のどちらに投稿すべきですか。"
+    },
+    {
+     "who": "版友 → 你",
+     "zh": "r/macapps 更合适，先看一下置顶规则。",
+     "en": "r/macapps fits better. Read the pinned rules first.",
+     "ja": "r/macapps のほうが合っています。まず固定されたルールを読んでください。"
+    }
+   ]
+  },
+  {
+   "id": "sw-community-karma",
+   "topic": "community",
+   "zh": "karma 值",
+   "en": "karma",
+   "ja": "カルマ",
+   "kana": "かるま",
+   "gloss": "karma",
+   "where": "Reddit 个人主页；很多版块对低 karma 账号自动拦截",
+   "when": "新号想发推广帖前，先靠评论攒 karma",
+   "lines": [
+    {
+     "who": "你 → 版主（modmail）",
+     "zh": "我的帖子被拦了，是因为 karma 不够吗？",
+     "en": "Was my post blocked because my karma is too low?",
+     "ja": "投稿がブロックされたのは、カルマが足りないからですか。"
+    },
+    {
+     "who": "版主",
+     "zh": "对，需要至少 50 karma 和 30 天账龄。",
+     "en": "Yes, you need at least 50 karma and a 30-day-old account.",
+     "ja": "はい、カルマ50以上、アカウント作成から30日以上が必要です。"
+    }
+   ]
+  },
+  {
+   "id": "sw-community-flair",
+   "topic": "community",
+   "zh": "帖子标签 (flair)",
+   "en": "flair",
+   "ja": "フレア",
+   "kana": "ふれあ",
+   "gloss": "flair",
+   "where": "Reddit 发帖页的 Flair 下拉框；版块用它分类、过滤",
+   "when": "发帖时必选；没选对 flair 会被 AutoModerator 删",
+   "lines": [
+    {
+     "who": "版友 → 你（评论）",
+     "zh": "记得给帖子加上 flair。",
+     "en": "Remember to add a flair to your post.",
+     "ja": "投稿にフレアを付けるのを忘れずに。"
+    },
+    {
+     "who": "你",
+     "zh": "已经改成 Show-off 了，谢谢提醒。",
+     "en": "Changed it to Show-off. Thanks for the heads-up.",
+     "ja": "Show-off に変更しました。教えてくれてありがとうございます。"
+    }
+   ]
+  },
+  {
+   "id": "sw-community-modmail",
+   "topic": "community",
+   "zh": "版主私信 (modmail)",
+   "en": "modmail",
+   "ja": "モッドメール",
+   "kana": "もっどめーる",
+   "gloss": "modmail",
+   "where": "Reddit 版块右侧 “Message the mods”；不要私信个别版主",
+   "when": "帖子被删或想问能不能发推广时",
+   "lines": [
+    {
+     "who": "你 → 版主（modmail）",
+     "zh": "想确认一下：开发者发自己的开源工具可以吗？",
+     "en": "Quick question: can developers post their own open-source tool here?",
+     "ja": "確認ですが、開発者が自作のオープンソースツールを投稿しても問題ないですか。"
+    },
+    {
+     "who": "版主",
+     "zh": "可以，但要标上 Self-promotion 并披露身份。",
+     "en": "Yes, but flag it as self-promotion and disclose you're the author.",
+     "ja": "はい、ただし自己宣伝のフレアを付け、作者であることを明記してください。"
+    }
+   ]
+  },
+  {
+   "id": "sw-community-self-promo",
+   "topic": "community",
+   "zh": "自我推广",
+   "en": "self-promotion",
+   "ja": "自己宣伝",
+   "kana": "じこせんでん",
+   "also": {
+    "en": [
+     "self-promo",
+     "9:1 rule"
+    ],
+    "ja": [
+     "宣伝"
+    ]
+   },
+   "gloss": "self-promotion",
+   "where": "Reddit/HN 版规里的一条；常见 9:1 规则（9 条普通互动配 1 条推广）",
+   "when": "发帖前查版规里有没有 “no self-promotion”",
+   "lines": [
+    {
+     "who": "版主（删帖通知）",
+     "zh": "本版禁止纯自我推广。",
+     "en": "Pure self-promotion is not allowed in this sub.",
+     "ja": "このサブレでは純粋な自己宣伝は禁止されています。"
+    },
+    {
+     "who": "你",
+     "zh": "明白，我下次先参与讨论再发。",
+     "en": "Understood. I'll engage in discussions before posting next time.",
+     "ja": "了解しました。次はまず議論に参加してから投稿します。"
+    }
+   ]
+  },
+  {
+   "id": "sw-community-shadowban",
+   "topic": "community",
+   "zh": "影子封禁",
+   "en": "shadowban",
+   "ja": "シャドウバン",
+   "kana": "しゃどうばん",
+   "gloss": "shadowban",
+   "where": "Reddit/Twitter 账号；你自己看得到帖子，别人看不到",
+   "when": "发了帖没人回，用无痕窗口查自己的帖子是否可见",
+   "lines": [
+    {
+     "who": "你 → r/ShadowBan",
+     "zh": "我的帖子 0 回复，是不是被 shadowban 了？",
+     "en": "My posts get zero replies. Am I shadowbanned?",
+     "ja": "投稿に返信が1件もありません。シャドウバンされていますか。"
+    },
+    {
+     "who": "版友",
+     "zh": "在无痕窗口打开你的主页，看不到就是了。",
+     "en": "Open your profile in an incognito window. If it's empty, you are.",
+     "ja": "シークレットウィンドウでプロフィールを開いて、何も見えなければそうです。"
+    }
+   ]
+  },
+  {
+   "id": "sw-community-crosspost",
+   "topic": "community",
+   "zh": "转发到其他版块",
+   "en": "crosspost",
+   "ja": "クロスポスト",
+   "kana": "くろすぽすと",
+   "gloss": "crosspost",
+   "where": "Reddit 帖子下方的 Crosspost 按钮；也指同一内容同时发多个平台",
+   "when": "同一内容想发到相近版块时；短时间刷多个版块会被当垃圾",
+   "lines": [
+    {
+     "who": "版主",
+     "zh": "请不要一次 crosspost 到十个版块。",
+     "en": "Please don't crosspost to ten subs at once.",
+     "ja": "一度に10個のサブレへクロスポストしないでください。"
+    },
+    {
+     "who": "你",
+     "zh": "好的，我只留两个最相关的。",
+     "en": "Okay, I'll keep only the two most relevant ones.",
+     "ja": "わかりました。最も関連する2つだけ残します。"
+    }
+   ]
+  },
+  {
+   "id": "sw-community-showhn",
+   "topic": "community",
+   "zh": "Show HN",
+   "en": "Show HN",
+   "ja": "Show HN",
+   "kana": "しょーえいちえぬ",
+   "gloss": "Show HN",
+   "where": "Hacker News 提交标题前缀 “Show HN:”，展示自己做的东西",
+   "when": "上线日发；必须能让人直接试用，不能只是落地页",
+   "lines": [
+    {
+     "who": "你（HN 标题）",
+     "zh": "Show HN: 我做了一个本地优先的笔记同步工具",
+     "en": "Show HN: A local-first note sync tool I built",
+     "ja": "Show HN: ローカルファーストのノート同期ツールを作りました"
+    },
+    {
+     "who": "HN 用户（评论）",
+     "zh": "不用注册就能试吗？",
+     "en": "Can I try it without signing up?",
+     "ja": "サインアップなしで試せますか。"
+    }
+   ]
+  },
+  {
+   "id": "sw-community-frontpage",
+   "topic": "community",
+   "zh": "HN 首页",
+   "en": "HN front page",
+   "ja": "HNのフロントページ",
+   "kana": "えいちえぬのふろんとぺーじ",
+   "gloss": "HN front page",
+   "where": "news.ycombinator.com 首页前 30 条；流量一天能到几万",
+   "when": "帖子上了首页后要盯评论、服务器扛得住",
+   "lines": [
+    {
+     "who": "你 → 朋友（聊天）",
+     "zh": "我们的帖子上 HN 首页了！",
+     "en": "We made the HN front page!",
+     "ja": "うちの投稿がHNのフロントページに載った！"
+    },
+    {
+     "who": "朋友",
+     "zh": "快看一下服务器，流量要炸了。",
+     "en": "Check the servers. Traffic's about to spike.",
+     "ja": "サーバーを確認して。アクセスが急増するよ。"
+    }
+   ]
+  },
+  {
+   "id": "sw-community-hn",
+   "topic": "community",
+   "zh": "Hacker News",
+   "en": "Hacker News",
+   "ja": "ハッカーニュース",
+   "kana": "はっかーにゅーす",
+   "also": {
+    "en": [
+     "HN",
+     "YC news"
+    ],
+    "ja": [
+     "HN"
+    ]
+   },
+   "gloss": "Hacker News",
+   "where": "news.ycombinator.com，Y Combinator 办的技术社区",
+   "when": "发 Show HN 或参与技术讨论",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "明天早上美西时间八点发 HN。",
+     "en": "We post on HN at 8am Pacific tomorrow.",
+     "ja": "明日の太平洋時間朝8時にHNへ投稿します。"
+    },
+    {
+     "who": "同事",
+     "zh": "标题别用营销腔，HN 的人不吃这套。",
+     "en": "Keep the title free of marketing speak. HN won't have it.",
+     "ja": "タイトルに宣伝口調は避けて。HNの人たちは嫌がるよ。"
+    }
+   ]
+  },
+  {
+   "id": "sw-community-ih",
+   "topic": "community",
+   "zh": "Indie Hackers",
+   "en": "Indie Hackers",
+   "ja": "インディーハッカーズ",
+   "kana": "いんでぃーはっかーず",
+   "gloss": "Indie Hackers",
+   "where": "indiehackers.com 独立开发者社区，有 Milestones、Groups",
+   "when": "晒收入里程碑、写 build log、找早期用户",
+   "lines": [
+    {
+     "who": "你（IH 帖子）",
+     "zh": "我的 SaaS 这个月到了 $500 MRR，复盘如下。",
+     "en": "My SaaS hit $500 MRR this month. Here's the breakdown.",
+     "ja": "私のSaaSが今月MRR500ドルに到達しました。振り返りです。"
+    },
+    {
+     "who": "IH 用户（评论）",
+     "zh": "第一批用户是怎么拿到的？",
+     "en": "How did you get your first users?",
+     "ja": "最初のユーザーはどうやって獲得しましたか。"
+    }
+   ]
+  },
+  {
+   "id": "sw-community-v2ex",
+   "topic": "community",
+   "zh": "V2EX",
+   "en": "V2EX",
+   "ja": "V2EX",
+   "kana": "ぶいつーえっくす",
+   "gloss": "V2EX",
+   "where": "v2ex.com 中文开发者社区，“分享创造”节点可发自己做的东西",
+   "when": "面向中文开发者推广工具",
+   "lines": [
+    {
+     "who": "你 → V2EX（分享创造）",
+     "zh": "自己做了个菜单栏小工具，欢迎试用提意见。",
+     "en": "I built a menu bar tool. Feedback welcome.",
+     "ja": "メニューバー用の小さなツールを作りました。ご意見ください。"
+    },
+    {
+     "who": "V2EX 用户",
+     "zh": "支持 Apple Silicon 吗？",
+     "en": "Does it support Apple Silicon?",
+     "ja": "Apple Siliconに対応していますか。"
+    }
+   ]
+  },
+  {
+   "id": "sw-community-automod",
+   "topic": "community",
+   "zh": "AutoModerator",
+   "en": "AutoModerator",
+   "ja": "オートモデレーター",
+   "kana": "おーともでれーたー",
+   "also": {
+    "en": [
+     "AutoMod"
+    ]
+   },
+   "gloss": "AutoModerator",
+   "where": "Reddit 版块的机器人，按规则自动删帖/留言",
+   "when": "帖子几秒内被删，多半是它",
+   "lines": [
+    {
+     "who": "AutoModerator（自动留言）",
+     "zh": "你的帖子因账号太新被自动移除。",
+     "en": "Your post was removed automatically because your account is too new.",
+     "ja": "アカウントが新しすぎるため、投稿は自動的に削除されました。"
+    },
+    {
+     "who": "你 → 版主",
+     "zh": "能手动审核放行吗？",
+     "en": "Could you approve it manually?",
+     "ja": "手動で確認して承認していただけますか。"
+    }
+   ]
+  },
+  {
+   "id": "sw-community-mod",
+   "topic": "community",
+   "zh": "版主",
+   "en": "moderator",
+   "ja": "モデレーター",
+   "kana": "もでれーたー",
+   "also": {
+    "en": [
+     "mod"
+    ]
+   },
+   "gloss": "moderator",
+   "where": "Reddit/Discord/论坛的管理员",
+   "when": "被删帖、被封号时联系；发帖前读他们的规则",
+   "lines": [
+    {
+     "who": "你 → 版主",
+     "zh": "感谢你们维护这个版块，我想问下规则。",
+     "en": "Thanks for running this sub. I have a question about the rules.",
+     "ja": "サブレの運営ありがとうございます。ルールについて質問があります。"
+    },
+    {
+     "who": "版主",
+     "zh": "请直接发 modmail，不要私聊。",
+     "en": "Please send modmail, not a DM.",
+     "ja": "個人DMではなくモッドメールでお願いします。"
+    }
+   ]
+  },
+  {
+   "id": "sw-community-removal",
+   "topic": "community",
+   "zh": "删帖理由",
+   "en": "removal reason",
+   "ja": "削除理由",
+   "kana": "さくじょりゆう",
+   "gloss": "removal reason",
+   "where": "Reddit 帖子被删后版主留的说明（Rule 3 等）",
+   "when": "被删后先看理由再申诉，别直接重发",
+   "lines": [
+    {
+     "who": "版主（留言）",
+     "zh": "删除理由：违反规则 4，未披露与产品的关系。",
+     "en": "Removal reason: Rule 4, undisclosed affiliation with the product.",
+     "ja": "削除理由：ルール4違反。製品との関係が明記されていません。"
+    },
+    {
+     "who": "你",
+     "zh": "我补上说明，能恢复吗？",
+     "en": "I'll add a disclosure. Can you restore it?",
+     "ja": "開示を追記しました。復元していただけますか。"
+    }
+   ]
+  },
+  {
+   "id": "sw-community-votemanip",
+   "topic": "community",
+   "zh": "刷票",
+   "en": "vote manipulation",
+   "ja": "投票操作",
+   "kana": "とうひょうそうさ",
+   "also": {
+    "en": [
+     "brigading",
+     "vote brigading"
+    ]
+   },
+   "gloss": "vote manipulation",
+   "where": "Reddit/HN/Product Hunt 都严禁；让朋友互相顶会被检测",
+   "when": "团队上线日想拉票时要避免",
+   "lines": [
+    {
+     "who": "同事",
+     "zh": "要不要让群里的人都去顶一下？",
+     "en": "Should we ask everyone in the group chat to upvote?",
+     "ja": "グループの皆にアップボートしてもらう？"
+    },
+    {
+     "who": "你",
+     "zh": "不行，那算 vote manipulation，会被封。",
+     "en": "No, that's vote manipulation. We'd get banned.",
+     "ja": "だめ。投票操作になってBANされるよ。"
+    }
+   ]
+  },
+  {
+   "id": "sw-community-astro",
+   "topic": "community",
+   "zh": "伪装用户好评",
+   "en": "astroturfing",
+   "ja": "ステマ",
+   "kana": "すてま",
+   "also": {
+    "ja": [
+     "ステルスマーケティング"
+    ]
+   },
+   "gloss": "astroturfing",
+   "where": "Reddit/评论区；用小号假装普通用户夸自己产品",
+   "when": "千万别做；被扒出来品牌直接社死",
+   "lines": [
+    {
+     "who": "版友（评论）",
+     "zh": "这几个夸你的账号都是今天新注册的，像 astroturfing。",
+     "en": "All these accounts praising you were created today. Looks like astroturfing.",
+     "ja": "褒めているアカウントが全部今日作られたものです。ステマっぽいですね。"
+    },
+    {
+     "who": "你",
+     "zh": "我们没有这么做，可以公开日志。",
+     "en": "We didn't do that. We can share the logs.",
+     "ja": "そのようなことはしていません。ログを公開できます。"
+    }
+   ]
+  },
+  {
+   "id": "sw-community-banevade",
+   "topic": "community",
+   "zh": "规避封禁",
+   "en": "ban evasion",
+   "ja": "BAN回避",
+   "kana": "ばんかいひ",
+   "gloss": "ban evasion",
+   "where": "Reddit 规则；被封后换小号再发会被全站封",
+   "when": "被某版块封了别开小号",
+   "lines": [
+    {
+     "who": "版主（modmail）",
+     "zh": "我们发现你用另一个账号绕过封禁。",
+     "en": "We found you used another account to bypass the ban.",
+     "ja": "別アカウントでBANを回避していることを確認しました。"
+    },
+    {
+     "who": "你",
+     "zh": "那是误会，我可以说明。",
+     "en": "That's a misunderstanding. I can explain.",
+     "ja": "誤解です。説明させてください。"
+    }
+   ]
+  },
+  {
+   "id": "sw-community-flagging",
+   "topic": "community",
+   "zh": "举报 / 标记",
+   "en": "flagging",
+   "ja": "フラグ",
+   "kana": "ふらぐ",
+   "gloss": "flagging",
+   "where": "Hacker News 帖子旁的 flag 链接；够多会被降权或消失",
+   "when": "帖子突然掉出榜单，多半被 flag",
+   "lines": [
+    {
+     "who": "你 → HN 版主（邮件）",
+     "zh": "我的 Show HN 好像被 flag 了，能帮看下吗？",
+     "en": "My Show HN seems to have been flagged. Could you take a look?",
+     "ja": "私のShow HNがフラグされたようです。確認していただけますか。"
+    },
+    {
+     "who": "HN 版主",
+     "zh": "我们恢复了，标题改得更平实些。",
+     "en": "We've restored it. Please make the title plainer.",
+     "ja": "復元しました。タイトルをもっと平易にしてください。"
+    }
+   ]
+  },
+  {
+   "id": "sw-community-thread",
+   "topic": "community",
+   "zh": "讨论串",
+   "en": "thread",
+   "ja": "スレッド",
+   "kana": "すれっど",
+   "gloss": "thread",
+   "where": "Reddit/HN/X；一个帖子加下面的回复树",
+   "when": "要在别人的热门 thread 里自然提到自己产品时",
+   "lines": [
+    {
+     "who": "你 → 朋友",
+     "zh": "这个 thread 正好在问替代品，可以回一下。",
+     "en": "This thread is asking for alternatives. We could reply.",
+     "ja": "このスレッドちょうど代替ツールを探しているから、返信できるね。"
+    },
+    {
+     "who": "朋友",
+     "zh": "先披露你是作者，再给链接。",
+     "en": "Disclose you're the author first, then drop the link.",
+     "ja": "まず作者だと明かしてからリンクを貼って。"
+    }
+   ]
+  },
+  {
+   "id": "sw-community-showoff",
+   "topic": "community",
+   "zh": "作品展示帖",
+   "en": "Show-off",
+   "ja": "ショーオフ",
+   "kana": "しょーおふ",
+   "gloss": "Show-off",
+   "where": "r/webdev 等版块的 Show-off 专用 flair/周帖",
+   "when": "版块只允许在这个 flair 下展示自己的作品",
+   "lines": [
+    {
+     "who": "版主",
+     "zh": "项目展示请用 Show-off flair。",
+     "en": "Please use the Show-off flair for project showcases.",
+     "ja": "プロジェクトの紹介にはShow-offフレアを使ってください。"
+    },
+    {
+     "who": "你",
+     "zh": "好的，已经改了。",
+     "en": "Got it, I've changed it.",
+     "ja": "わかりました、変更しました。"
+    }
+   ]
+  },
+  {
+   "id": "sw-community-showoffsat",
+   "topic": "community",
+   "zh": "周六展示日",
+   "en": "Showoff Saturday",
+   "ja": "ショーオフ・サタデー",
+   "kana": "しょーおふさたでー",
+   "also": {
+    "en": [
+     "Showoff Saturday thread"
+    ]
+   },
+   "gloss": "Showoff Saturday",
+   "where": "r/webdev 每周六的置顶帖，只在这天允许发作品",
+   "when": "平时发会被删，攒到周六一起发",
+   "lines": [
+    {
+     "who": "版友",
+     "zh": "平日发项目会被删，等周六吧。",
+     "en": "Posting projects on weekdays gets removed. Wait for Saturday.",
+     "ja": "平日にプロジェクトを投稿すると削除されます。土曜まで待ちましょう。"
+    },
+    {
+     "who": "你",
+     "zh": "懂了，周六发。",
+     "en": "Got it, I'll post on Saturday.",
+     "ja": "了解です、土曜に投稿します。"
+    }
+   ]
+  },
+  {
+   "id": "sw-community-f5bot",
+   "topic": "community",
+   "zh": "F5Bot 关键词提醒",
+   "en": "F5Bot",
+   "ja": "F5Bot",
+   "kana": "えふふぁいぶぼっと",
+   "gloss": "F5Bot",
+   "where": "f5bot.com，免费监控 Reddit/HN 里出现的关键词并发邮件",
+   "when": "想第一时间去回复提到竞品或你品牌的帖子时",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "F5Bot 刚提醒有人在问 PDF 压缩工具。",
+     "en": "F5Bot just pinged me. Someone is asking about a PDF compressor.",
+     "ja": "F5Botから通知。PDF圧縮ツールを探している人がいる。"
+    },
+    {
+     "who": "同事",
+     "zh": "去回一下，别硬推。",
+     "en": "Go reply, but don't push it.",
+     "ja": "返信してきて。でも押し売りはしないで。"
+    }
+   ]
+  },
+  {
+   "id": "sw-community-redads",
+   "topic": "community",
+   "zh": "Reddit 广告",
+   "en": "Reddit Ads",
+   "ja": "Reddit広告",
+   "kana": "れでぃっとこうこく",
+   "gloss": "Reddit Ads",
+   "where": "ads.reddit.com，按 subreddit 或兴趣定向投放",
+   "when": "自然发帖被拒后，小预算测试某个版块",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "在 r/selfhosted 投 Reddit Ads 试试。",
+     "en": "Let's test Reddit Ads on r/selfhosted.",
+     "ja": "r/selfhosted にReddit広告を出して試そう。"
+    },
+    {
+     "who": "同事",
+     "zh": "先拿 $50 预算跑三天。",
+     "en": "Run it for three days on a $50 budget.",
+     "ja": "まず50ドルの予算で3日間回そう。"
+    }
+   ]
+  },
+  {
+   "id": "sw-community-reddiquette",
+   "topic": "community",
+   "zh": "Reddit 礼仪",
+   "en": "reddiquette",
+   "ja": "レディケット",
+   "kana": "れでぃけっと",
+   "gloss": "reddiquette",
+   "where": "Reddit 官方的行为准则页（redditquette）",
+   "when": "新手第一次发帖前读一遍",
+   "lines": [
+    {
+     "who": "版友",
+     "zh": "你先读一下 reddiquette 再发。",
+     "en": "Read the reddiquette before posting.",
+     "ja": "投稿の前にレディケットを読んでください。"
+    },
+    {
+     "who": "你",
+     "zh": "读完了，会披露我是作者。",
+     "en": "Done. I'll disclose that I'm the author.",
+     "ja": "読みました。作者であることを明記します。"
+    }
+   ]
+  },
+  {
+   "id": "sw-community-ihcn",
+   "topic": "community",
+   "zh": "即刻",
+   "en": "Jike",
+   "ja": "ジャイク（即刻）",
+   "kana": "じゃいく",
+   "gloss": "即刻",
+   "where": "中文移动端兴趣社区，圈子里有“独立开发者”",
+   "when": "国内发新品、找早期用户",
+   "lines": [
+    {
+     "who": "你 → 即刻圈子",
+     "zh": "新品上线，欢迎来提意见。",
+     "en": "New product is live. Feedback welcome.",
+     "ja": "新作を公開しました。ご意見ください。"
+    },
+    {
+     "who": "用户",
+     "zh": "有 iOS 版吗？",
+     "en": "Is there an iOS version?",
+     "ja": "iOS版はありますか。"
+    }
+   ]
+  },
+  {
+   "id": "sw-community-xhs",
+   "topic": "community",
+   "zh": "小红书",
+   "en": "Xiaohongshu (RED)",
+   "ja": "小紅書",
+   "kana": "しょうこうしょ",
+   "also": {
+    "en": [
+     "RED",
+     "Little Red Book"
+    ],
+    "ja": [
+     "RED"
+    ]
+   },
+   "gloss": "小红书",
+   "where": "国内图文种草平台；给面向消费者的 App 做测评/教程笔记",
+   "when": "做 C 端应用、想用图文笔记获客",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "在小红书发一组使用教程笔记。",
+     "en": "Let's post a set of how-to notes on Xiaohongshu.",
+     "ja": "小紅書で使い方ノートをいくつか投稿しよう。"
+    },
+    {
+     "who": "同事",
+     "zh": "封面要用截图加大字标题。",
+     "en": "Use a screenshot cover with a big headline.",
+     "ja": "表紙はスクショに大きなタイトルを付けて。"
+    }
+   ]
+  },
+  {
+   "id": "sw-community-sspai",
+   "topic": "community",
+   "zh": "少数派",
+   "en": "Sspai",
+   "ja": "少数派（ショウスウハ）",
+   "kana": "しょうすうは",
+   "gloss": "少数派",
+   "where": "sspai.com 中文效率工具/App 评测社区，支持投稿",
+   "when": "效率类、Mac/iOS 工具想要深度测评曝光",
+   "lines": [
+    {
+     "who": "你 → 少数派编辑（邮件）",
+     "zh": "想给贵站投稿一篇我们 App 的使用体验。",
+     "en": "I'd like to submit a write-up about our app to your site.",
+     "ja": "貴サイトにアプリの使用レビューを投稿したいです。"
+    },
+    {
+     "who": "编辑",
+     "zh": "可以，请先发大纲和截图。",
+     "en": "Sure. Send an outline and screenshots first.",
+     "ja": "いいですよ。まず構成案とスクショをください。"
+    }
+   ]
+  },
+  {
+   "id": "sw-community-juejin",
+   "topic": "community",
+   "zh": "掘金",
+   "en": "Juejin",
+   "ja": "掘金（ジュエジン）",
+   "kana": "じゅえじん",
+   "gloss": "掘金",
+   "where": "juejin.cn 中文技术文章社区",
+   "when": "发技术向的开发过程文章来导流",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "把踩坑经历写成掘金文章，结尾放项目链接。",
+     "en": "Write the pitfalls up as a Juejin article, with the project link at the end.",
+     "ja": "ハマった点をJuejinの記事にして、最後にプロジェクトのリンクを載せよう。"
+    },
+    {
+     "who": "同事",
+     "zh": "标题带上技术栈关键词。",
+     "en": "Put the tech-stack keywords in the title.",
+     "ja": "タイトルに技術スタックのキーワードを入れて。"
+    }
+   ]
+  },
+  {
+   "id": "sw-launch-ph",
+   "topic": "launch",
+   "zh": "Product Hunt",
+   "en": "Product Hunt",
+   "ja": "プロダクトハント",
+   "kana": "ぷろだくとはんと",
+   "also": {
+    "ja": [
+     "PH"
+    ],
+    "en": [
+     "PH"
+    ]
+   },
+   "gloss": "Product Hunt",
+   "where": "producthunt.com，每天 0:01 PT 重置的新品榜",
+   "when": "正式上线日；提前一两周准备素材与支持者",
+   "lines": [
+    {
+     "who": "你 → 朋友",
+     "zh": "我们周二上 Product Hunt，太平洋时间零点发。",
+     "en": "We launch on Product Hunt Tuesday at 12:01am Pacific.",
+     "ja": "火曜日の太平洋時間0時1分にProduct Huntでローンチします。"
+    },
+    {
+     "who": "朋友",
+     "zh": "我早上起来第一个去评论。",
+     "en": "I'll be the first to comment when I wake up.",
+     "ja": "起きたらすぐコメントしに行くよ。"
+    }
+   ]
+  },
+  {
+   "id": "sw-launch-hunter",
+   "topic": "launch",
+   "zh": "推荐人 (hunter)",
+   "en": "hunter",
+   "ja": "ハンター",
+   "kana": "はんたー",
+   "gloss": "hunter",
+   "where": "Product Hunt 上帮你提交产品的人；现在自己提交也行",
+   "when": "想找有粉丝的人帮你发帖时",
+   "lines": [
+    {
+     "who": "你 → 某 hunter（DM）",
+     "zh": "你愿意当我们的 hunter 吗？产品下周上线。",
+     "en": "Would you hunt our product? We launch next week.",
+     "ja": "弊社プロダクトのハンターをお願いできませんか。来週ローンチです。"
+    },
+    {
+     "who": "hunter",
+     "zh": "可以，把素材和上线时间发我。",
+     "en": "Sure. Send me the assets and the launch time.",
+     "ja": "いいですよ。素材とローンチ時間を送ってください。"
+    }
+   ]
+  },
+  {
+   "id": "sw-launch-maker",
+   "topic": "launch",
+   "zh": "制作者 (maker)",
+   "en": "maker",
+   "ja": "メーカー",
+   "kana": "めーかー",
+   "gloss": "maker",
+   "where": "Product Hunt 产品页上的创作者身份标签",
+   "when": "上线日你要以 maker 身份回复所有评论",
+   "lines": [
+    {
+     "who": "PH 用户（评论）",
+     "zh": "maker 在吗？有没有 Windows 版？",
+     "en": "Is the maker here? Is there a Windows version?",
+     "ja": "メーカーの方いますか。Windows版はありますか。"
+    },
+    {
+     "who": "你",
+     "zh": "在的！Windows 版在做，下月出。",
+     "en": "I'm here! Windows is in the works, coming next month.",
+     "ja": "います！Windows版は開発中で、来月出ます。"
+    }
+   ]
+  },
+  {
+   "id": "sw-launch-makercomment",
+   "topic": "launch",
+   "zh": "制作者首评",
+   "en": "Maker comment",
+   "ja": "メーカーコメント",
+   "kana": "めーかーこめんと",
+   "gloss": "Maker comment",
+   "where": "Product Hunt 产品页顶部置顶的第一条评论，讲为什么做",
+   "when": "提交产品后立刻写；讲动机和故事，不是功能清单",
+   "lines": [
+    {
+     "who": "你（首评草稿）",
+     "zh": "嗨 PH！我们是因为每周手动整理报表太痛苦才做了它。",
+     "en": "Hi PH! We built this because manually compiling weekly reports was painful.",
+     "ja": "PHの皆さん、こんにちは！毎週のレポート作成が大変で、このツールを作りました。"
+    },
+    {
+     "who": "同事",
+     "zh": "加一句你们想听什么反馈。",
+     "en": "Add a line about what feedback you want.",
+     "ja": "どんなフィードバックがほしいか一言足して。"
+    }
+   ]
+  },
+  {
+   "id": "sw-launch-tagline",
+   "topic": "launch",
+   "zh": "一句话标语",
+   "en": "tagline",
+   "ja": "キャッチコピー",
+   "kana": "きゃっちこぴー",
+   "also": {
+    "ja": [
+     "タグライン"
+    ]
+   },
+   "gloss": "tagline",
+   "where": "Product Hunt 产品名下的一行字（60 字符内）；官网首屏、商店副标题也用",
+   "when": "写落地页、PH、App Store 副标题时",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "tagline 想不好：“几秒钟生成发票”怎么样？",
+     "en": "Can't settle on a tagline. How about “Invoices in seconds”?",
+     "ja": "キャッチコピーが決まらない。「数秒で請求書作成」はどう？"
+    },
+    {
+     "who": "同事",
+     "zh": "加上目标用户更清楚：给自由职业者。",
+     "en": "Name the audience: for freelancers.",
+     "ja": "対象を入れたほうが明確。フリーランス向け、とか。"
+    }
+   ]
+  },
+  {
+   "id": "sw-launch-waitlist",
+   "topic": "launch",
+   "zh": "候补名单",
+   "en": "waitlist",
+   "ja": "ウェイトリスト",
+   "kana": "うぇいとりすと",
+   "gloss": "waitlist",
+   "where": "上线前落地页上收邮箱的表单（Tally/Loops/Mailchimp）",
+   "when": "产品还没做完时先验证需求、攒种子用户",
+   "lines": [
+    {
+     "who": "你（落地页）",
+     "zh": "加入候补名单，上线时第一个知道。",
+     "en": "Join the waitlist and be first to know when we launch.",
+     "ja": "ウェイトリストに登録して、公開時にいち早く通知を受け取りましょう。"
+    },
+    {
+     "who": "用户（邮件）",
+     "zh": "我已经登记了，什么时候开放？",
+     "en": "I've signed up. When do you open?",
+     "ja": "登録しました。いつ公開されますか。"
+    }
+   ]
+  },
+  {
+   "id": "sw-launch-demo",
+   "topic": "launch",
+   "zh": "演示 / 演示视频",
+   "en": "demo",
+   "ja": "デモ",
+   "kana": "でも",
+   "gloss": "demo",
+   "where": "落地页首屏的 30 秒 GIF/视频；Product Hunt 画廊；Show HN 里的 live demo",
+   "when": "让用户不注册就看到价值",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "首屏放一个 30 秒的 demo，不要放口号。",
+     "en": "Put a 30-second demo above the fold, not a slogan.",
+     "ja": "ファーストビューにはスローガンではなく30秒のデモを置こう。"
+    },
+    {
+     "who": "同事",
+     "zh": "录屏要从空状态开始。",
+     "en": "Start the recording from the empty state.",
+     "ja": "録画は空の状態から始めて。"
+    }
+   ]
+  },
+  {
+   "id": "sw-launch-bip",
+   "topic": "launch",
+   "zh": "公开构建",
+   "en": "build in public",
+   "ja": "ビルド・イン・パブリック",
+   "kana": "びるどいんぱぶりっく",
+   "also": {
+    "en": [
+     "#buildinpublic"
+    ],
+    "ja": [
+     "ビルドインパブリック"
+    ]
+   },
+   "gloss": "build in public",
+   "where": "X/Twitter 上带 #buildinpublic，晒进度、收入、失败",
+   "when": "做产品的同时积累关注者",
+   "lines": [
+    {
+     "who": "你（推文）",
+     "zh": "第 30 天：MRR $120，流失 3 个用户。#buildinpublic",
+     "en": "Day 30: $120 MRR, lost 3 users. #buildinpublic",
+     "ja": "30日目：MRR 120ドル、解約3人。#buildinpublic"
+    },
+    {
+     "who": "关注者（回复）",
+     "zh": "流失原因查了吗？",
+     "en": "Did you look into why they churned?",
+     "ja": "解約の理由は調べましたか。"
+    }
+   ]
+  },
+  {
+   "id": "sw-launch-mvp",
+   "topic": "launch",
+   "zh": "最小可行产品",
+   "en": "MVP",
+   "ja": "MVP",
+   "kana": "えむぶいぴー",
+   "gloss": "MVP",
+   "where": "做第一版时的目标；写在 PH 首评、IH 帖子里",
+   "when": "先发最小版收反馈，再决定做什么",
+   "lines": [
+    {
+     "who": "你 → 朋友",
+     "zh": "我两周就能出 MVP，只做导出功能。",
+     "en": "I can ship the MVP in two weeks, export only.",
+     "ja": "2週間でMVPを出せます。エクスポート機能だけです。"
+    },
+    {
+     "who": "朋友",
+     "zh": "那就别加账号系统了。",
+     "en": "Then skip the account system.",
+     "ja": "じゃあアカウント機能はいらないね。"
+    }
+   ]
+  },
+  {
+   "id": "sw-launch-lp",
+   "topic": "launch",
+   "zh": "落地页",
+   "en": "landing page",
+   "ja": "ランディングページ",
+   "kana": "らんでぃんぐぺーじ",
+   "also": {
+    "en": [
+     "LP"
+    ],
+    "ja": [
+     "LP"
+    ]
+   },
+   "gloss": "landing page",
+   "where": "官网首页或专门的广告着陆页",
+   "when": "广告、社区帖子的链接都指向它",
+   "lines": [
+    {
+     "who": "你 → 设计师",
+     "zh": "落地页首屏要有标题、截图、一个 CTA。",
+     "en": "The landing page needs a headline, screenshot and one CTA above the fold.",
+     "ja": "ランディングページにはヘッドライン、スクショ、CTAを1つ置きます。"
+    },
+    {
+     "who": "设计师",
+     "zh": "好，下载按钮放右上角。",
+     "en": "Okay, I'll put the download button top right.",
+     "ja": "了解です。ダウンロードボタンは右上に置きます。"
+    }
+   ]
+  },
+  {
+   "id": "sw-launch-cta",
+   "topic": "launch",
+   "zh": "行动号召按钮",
+   "en": "CTA",
+   "ja": "CTA",
+   "kana": "しーてぃーえー",
+   "also": {
+    "en": [
+     "call to action"
+    ],
+    "ja": [
+     "コールトゥアクション"
+    ]
+   },
+   "gloss": "CTA",
+   "where": "落地页按钮、邮件、App Store 截图里的行动指令",
+   "when": "每个页面只留一个主 CTA",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "按钮文案别用“提交”，改成“免费开始”。",
+     "en": "Change the button from “Submit” to “Start free”.",
+     "ja": "ボタンの文言を「送信」から「無料で始める」に変えよう。"
+    },
+    {
+     "who": "同事",
+     "zh": "CTA 颜色要和背景反差大。",
+     "en": "The CTA needs strong contrast with the background.",
+     "ja": "CTAは背景とのコントラストを強くして。"
+    }
+   ]
+  },
+  {
+   "id": "sw-launch-hook",
+   "topic": "launch",
+   "zh": "钩子",
+   "en": "hook",
+   "ja": "フック",
+   "kana": "ふっく",
+   "gloss": "hook",
+   "where": "帖子标题、推文第一行、视频前 3 秒",
+   "when": "要在 3 秒内抓住注意力",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "这条推文的 hook 太弱，换成结果开头。",
+     "en": "The hook on this tweet is weak. Lead with the result.",
+     "ja": "このツイートのフックが弱い。結果から始めよう。"
+    },
+    {
+     "who": "同事",
+     "zh": "比如“我用 AI 一晚做了个 App”。",
+     "en": "Like “I built an app overnight with AI.”",
+     "ja": "たとえば「AIで一晩でアプリを作った」とか。"
+    }
+   ]
+  },
+  {
+   "id": "sw-launch-fakedoor",
+   "topic": "launch",
+   "zh": "假门测试",
+   "en": "fake door test",
+   "ja": "フェイクドアテスト",
+   "kana": "ふぇいくどあてすと",
+   "gloss": "fake door test",
+   "where": "落地页放“立即购买/注册”按钮，点了才显示“还没开放”",
+   "when": "功能/产品还没做之前测需求",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "先做个假门测试，看有多少人点“升级”。",
+     "en": "Let's run a fake door test and see how many click “Upgrade”.",
+     "ja": "まずフェイクドアテストで「アップグレード」を何人が押すか見よう。"
+    },
+    {
+     "who": "同事",
+     "zh": "点击率超过 5% 我们就做。",
+     "en": "If CTR passes 5%, we build it.",
+     "ja": "クリック率が5%を超えたら作ろう。"
+    }
+   ]
+  },
+  {
+   "id": "sw-launch-devtool",
+   "topic": "launch",
+   "zh": "开发者工具",
+   "en": "dev tool",
+   "ja": "開発者ツール",
+   "kana": "かいはつしゃつーる",
+   "also": {
+    "en": [
+     "developer tool"
+    ],
+    "ja": [
+     "開発ツール"
+    ]
+   },
+   "gloss": "dev tool",
+   "where": "GitHub README、HN、dev.to 的目标品类；买家和用户通常是同一人",
+   "when": "做面向程序员的产品，推广方式与 C 端不同",
+   "lines": [
+    {
+     "who": "你 → 朋友",
+     "zh": "dev tool 别写营销话，README 里放安装命令。",
+     "en": "For a dev tool, skip the marketing copy and put the install command in the README.",
+     "ja": "開発者ツールは宣伝文句より、READMEにインストールコマンドを載せよう。"
+    },
+    {
+     "who": "朋友",
+     "zh": "再加一个 30 秒的终端 GIF。",
+     "en": "Add a 30-second terminal GIF too.",
+     "ja": "30秒のターミナルGIFも足して。"
+    }
+   ]
+  },
+  {
+   "id": "sw-launch-directory",
+   "topic": "launch",
+   "zh": "产品目录站",
+   "en": "directory",
+   "ja": "ディレクトリ",
+   "kana": "でぃれくとり",
+   "also": {
+    "en": [
+     "product directory"
+    ]
+   },
+   "gloss": "directory",
+   "where": "AlternativeTo、Futurepedia、AI 目录站 等收录站",
+   "when": "上线后批量提交，换外链和长尾流量",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "把我们提交到 AlternativeTo 和 10 个 AI 目录站。",
+     "en": "Submit us to AlternativeTo and ten AI directories.",
+     "ja": "AlternativeToと10個のAIディレクトリに登録しよう。"
+    },
+    {
+     "who": "同事",
+     "zh": "每个站要写不同的简介，别复制粘贴。",
+     "en": "Write a different description for each. Don't copy-paste.",
+     "ja": "サイトごとに違う紹介文を書いて。コピペはだめ。"
+    }
+   ]
+  },
+  {
+   "id": "sw-launch-b2b",
+   "topic": "launch",
+   "zh": "企业对企业",
+   "en": "B2B",
+   "ja": "B2B",
+   "kana": "びーつーびー",
+   "gloss": "B2B",
+   "where": "定价页、销售邮件、LinkedIn 获客",
+   "when": "面向公司卖软件时，渠道和定价都不同",
+   "lines": [
+    {
+     "who": "你 → 朋友",
+     "zh": "我们是 B2B，销售周期大概一个月。",
+     "en": "We're B2B, so the sales cycle is about a month.",
+     "ja": "うちはB2Bなので、営業サイクルは約1か月です。"
+    },
+    {
+     "who": "朋友",
+     "zh": "那 LinkedIn 比 Reddit 更合适。",
+     "en": "Then LinkedIn fits better than Reddit.",
+     "ja": "ならRedditよりLinkedInのほうが向いてるね。"
+    }
+   ]
+  },
+  {
+   "id": "sw-launch-b2c",
+   "topic": "launch",
+   "zh": "面向消费者",
+   "en": "B2C",
+   "ja": "B2C",
+   "kana": "びーつーしー",
+   "gloss": "B2C",
+   "where": "App Store、TikTok、小红书",
+   "when": "面向个人用户，靠大量低价订阅",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "B2C 要靠下载量，所以重点放 ASO。",
+     "en": "B2C depends on download volume, so focus on ASO.",
+     "ja": "B2Cはダウンロード数が命なので、ASOに注力しよう。"
+    },
+    {
+     "who": "同事",
+     "zh": "再加上短视频获客。",
+     "en": "And add short-video acquisition.",
+     "ja": "ショート動画での獲得も追加しよう。"
+    }
+   ]
+  },
+  {
+   "id": "sw-launch-saas",
+   "topic": "launch",
+   "zh": "软件即服务",
+   "en": "SaaS",
+   "ja": "SaaS",
+   "kana": "さーす",
+   "gloss": "SaaS",
+   "where": "定价页、PH 分类、投资人语言",
+   "when": "做订阅制云软件时的统称",
+   "lines": [
+    {
+     "who": "你 → 投资人",
+     "zh": "我们是垂直领域的 SaaS，年订阅制。",
+     "en": "We're a vertical SaaS with annual subscriptions.",
+     "ja": "弊社は特化型SaaSで、年間サブスクリプションです。"
+    },
+    {
+     "who": "投资人",
+     "zh": "净收入留存是多少？",
+     "en": "What's your net revenue retention?",
+     "ja": "売上維持率はどのくらいですか。"
+    }
+   ]
+  },
+  {
+   "id": "sw-launch-icp",
+   "topic": "launch",
+   "zh": "理想客户画像",
+   "en": "ICP",
+   "ja": "ICP",
+   "kana": "あいしーぴー",
+   "also": {
+    "en": [
+     "ideal customer profile"
+    ],
+    "ja": [
+     "理想の顧客像"
+    ]
+   },
+   "gloss": "ICP",
+   "where": "销售/营销文档里的一页；决定去哪个社区、发什么文案",
+   "when": "做获客策略之前先定这一步",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "我们的 ICP 是 5–20 人的设计工作室。",
+     "en": "Our ICP is design studios with 5 to 20 people.",
+     "ja": "うちのICPは5〜20人規模のデザインスタジオです。"
+    },
+    {
+     "who": "同事",
+     "zh": "那就去 Figma 社区和 LinkedIn 找。",
+     "en": "Then look in the Figma community and LinkedIn.",
+     "ja": "ならFigmaコミュニティとLinkedInで探そう。"
+    }
+   ]
+  },
+  {
+   "id": "sw-launch-plg",
+   "topic": "launch",
+   "zh": "产品驱动增长",
+   "en": "PLG",
+   "ja": "PLG",
+   "kana": "ぴーえるじー",
+   "also": {
+    "en": [
+     "product-led growth"
+    ],
+    "ja": [
+     "プロダクト主導の成長"
+    ]
+   },
+   "gloss": "PLG",
+   "where": "增长策略文档；免费版 + 自助注册 + 用着用着升级",
+   "when": "工具类产品不想靠销售团队时",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "我们走 PLG：免费版自助用，团队版再升级。",
+     "en": "We're going PLG: self-serve free tier, upgrade for teams.",
+     "ja": "PLGでいきます。無料版はセルフサーブ、チーム向けは有料にアップグレード。"
+    },
+    {
+     "who": "同事",
+     "zh": "那 onboarding 就是最重要的。",
+     "en": "Then onboarding is what matters most.",
+     "ja": "ならオンボーディングが最重要だね。"
+    }
+   ]
+  },
+  {
+   "id": "sw-seo-seo",
+   "topic": "seo",
+   "zh": "搜索引擎优化",
+   "en": "SEO",
+   "ja": "SEO",
+   "kana": "えすいーおー",
+   "gloss": "SEO",
+   "where": "网站博客、落地页、Google Search Console",
+   "when": "想靠 Google 免费流量获客",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "官网的 SEO 先做 10 个长尾词页面。",
+     "en": "For site SEO, start with ten long-tail pages.",
+     "ja": "サイトのSEOはまずロングテールのページを10本作ろう。"
+    },
+    {
+     "who": "同事",
+     "zh": "每页要对应一个明确搜索意图。",
+     "en": "Each page needs one clear search intent.",
+     "ja": "各ページに明確な検索意図を1つ割り当てて。"
+    }
+   ]
+  },
+  {
+   "id": "sw-seo-serp",
+   "topic": "seo",
+   "zh": "搜索结果页",
+   "en": "SERP",
+   "ja": "SERP",
+   "kana": "さーぷ",
+   "gloss": "SERP",
+   "where": "Google 搜索结果页面；包含蓝色标题、描述、精选摘要",
+   "when": "看自己的页面排在第几、有没有富摘要",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "我们的页面在 SERP 排第 8，要冲首页前三。",
+     "en": "We're #8 on the SERP. We need the top three.",
+     "ja": "検索結果で8位。上位3位に入れたい。"
+    },
+    {
+     "who": "同事",
+     "zh": "先优化 title 和 meta description。",
+     "en": "First optimize the title and meta description.",
+     "ja": "まずタイトルとメタディスクリプションを最適化しよう。"
+    }
+   ]
+  },
+  {
+   "id": "sw-seo-aso",
+   "topic": "seo",
+   "zh": "应用商店优化",
+   "en": "ASO",
+   "ja": "ASO",
+   "kana": "えーえすおー",
+   "gloss": "ASO",
+   "where": "App Store Connect / Google Play Console 的商店页",
+   "when": "想让 App 在商店搜索里排前面",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "ASO 先改标题和关键词字段。",
+     "en": "For ASO, start by changing the title and keyword field.",
+     "ja": "ASOはまずタイトルとキーワードフィールドを変えよう。"
+    },
+    {
+     "who": "同事",
+     "zh": "再测一组新截图。",
+     "en": "Then test a new set of screenshots.",
+     "ja": "それから新しいスクショも試そう。"
+    }
+   ]
+  },
+  {
+   "id": "sw-seo-intent",
+   "topic": "seo",
+   "zh": "搜索意图",
+   "en": "search intent",
+   "ja": "検索意図",
+   "kana": "けんさくいと",
+   "gloss": "search intent",
+   "where": "关键词调研表里一列：信息型/导航型/交易型",
+   "when": "决定一个页面写成博客、对比页还是产品页",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "“best pdf editor” 是比较意图，该写对比页。",
+     "en": "“best pdf editor” is comparison intent. Write a comparison page.",
+     "ja": "「best pdf editor」は比較意図なので、比較ページを書こう。"
+    },
+    {
+     "who": "同事",
+     "zh": "“how to merge pdf” 则是教程。",
+     "en": "“how to merge pdf” is a tutorial.",
+     "ja": "「how to merge pdf」はハウツー記事だね。"
+    }
+   ]
+  },
+  {
+   "id": "sw-seo-longtail",
+   "topic": "seo",
+   "zh": "长尾关键词",
+   "en": "long-tail keyword",
+   "ja": "ロングテールキーワード",
+   "kana": "ろんぐてーるきーわーど",
+   "gloss": "long-tail keyword",
+   "where": "Ahrefs/Semrush/Search Console 里的关键词表",
+   "when": "大词竞争太激烈时找小词",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "“pdf editor” 太难了，我们做长尾词。",
+     "en": "“pdf editor” is too hard. Let's go for long-tail keywords.",
+     "ja": "「pdf editor」は難しいので、ロングテールを狙おう。"
+    },
+    {
+     "who": "同事",
+     "zh": "比如 “pdf editor for mac free”。",
+     "en": "Like “pdf editor for mac free”.",
+     "ja": "たとえば「pdf editor for mac free」。"
+    }
+   ]
+  },
+  {
+   "id": "sw-seo-backlink",
+   "topic": "seo",
+   "zh": "外链",
+   "en": "backlink",
+   "ja": "被リンク",
+   "kana": "ひりんく",
+   "also": {
+    "en": [
+     "inbound link"
+    ],
+    "ja": [
+     "外部リンク"
+    ]
+   },
+   "gloss": "backlink",
+   "where": "别的网站指向你的链接；在 Ahrefs 里查",
+   "when": "提升域名权重；目录站、嘉宾文章、HN 帖子都有",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "我们才 12 个外链，要多拿一些。",
+     "en": "We only have 12 backlinks. We need more.",
+     "ja": "被リンクがまだ12本しかない。もっと増やそう。"
+    },
+    {
+     "who": "同事",
+     "zh": "先去投稿几个开发者博客。",
+     "en": "Let's start by guest posting on a few dev blogs.",
+     "ja": "まず開発者ブログにいくつか寄稿しよう。"
+    }
+   ]
+  },
+  {
+   "id": "sw-seo-nofollow",
+   "topic": "seo",
+   "zh": "不传权重链接",
+   "en": "nofollow",
+   "ja": "nofollow",
+   "kana": "のーふぉろー",
+   "gloss": "nofollow",
+   "where": "HTML 里 rel=\"nofollow\"；Reddit、Wikipedia 等站的外链",
+   "when": "评估一个外链有没有 SEO 价值",
+   "lines": [
+    {
+     "who": "同事",
+     "zh": "Reddit 的链接是 nofollow，不传权重。",
+     "en": "Reddit links are nofollow, so they pass no link equity.",
+     "ja": "Redditのリンクはnofollowなので、評価は渡りません。"
+    },
+    {
+     "who": "你",
+     "zh": "但会带来直接流量，还是值得发。",
+     "en": "But they bring direct traffic, so still worth it.",
+     "ja": "でも直接のアクセスは来るから、やる価値はあるよ。"
+    }
+   ]
+  },
+  {
+   "id": "sw-seo-anchor",
+   "topic": "seo",
+   "zh": "锚文本",
+   "en": "anchor text",
+   "ja": "アンカーテキスト",
+   "kana": "あんかーてきすと",
+   "gloss": "anchor text",
+   "where": "外链的可点击文字",
+   "when": "向别人约外链时说明想用什么文字",
+   "lines": [
+    {
+     "who": "你 → 博主（邮件）",
+     "zh": "链接文字能写成 “离线 PDF 编辑器” 吗？",
+     "en": "Could the anchor text be “offline PDF editor”?",
+     "ja": "アンカーテキストは「オフラインPDFエディタ」にしていただけますか。"
+    },
+    {
+     "who": "博主",
+     "zh": "可以，我自然地放进文章里。",
+     "en": "Sure, I'll work it into the article naturally.",
+     "ja": "はい、記事の中に自然に入れます。"
+    }
+   ]
+  },
+  {
+   "id": "sw-seo-guest",
+   "topic": "seo",
+   "zh": "客座文章",
+   "en": "guest post",
+   "ja": "ゲスト投稿",
+   "kana": "げすととうこう",
+   "gloss": "guest post",
+   "where": "别人的博客；你写文章，署名处带你的链接",
+   "when": "拿高质量外链和新受众",
+   "lines": [
+    {
+     "who": "你 → 博客主编（邮件）",
+     "zh": "我想为贵站写一篇关于离线优先架构的客座文章。",
+     "en": "I'd like to write a guest post on offline-first architecture for your blog.",
+     "ja": "貴ブログにオフラインファースト設計のゲスト記事を寄稿したいです。"
+    },
+    {
+     "who": "主编",
+     "zh": "欢迎，请先发三个选题。",
+     "en": "Welcome. Please send three topic ideas first.",
+     "ja": "歓迎です。まずテーマ案を3つください。"
+    }
+   ]
+  },
+  {
+   "id": "sw-seo-linkbait",
+   "topic": "seo",
+   "zh": "引链内容",
+   "en": "link bait",
+   "ja": "リンクベイト",
+   "kana": "りんくべいと",
+   "gloss": "link bait",
+   "where": "免费工具、数据报告、对比榜单这类内容",
+   "when": "想让别人自发引用你",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "做个免费的发票生成器当 link bait。",
+     "en": "Let's make a free invoice generator as link bait.",
+     "ja": "リンクベイトとして無料の請求書ジェネレーターを作ろう。"
+    },
+    {
+     "who": "同事",
+     "zh": "这类工具最容易拿外链。",
+     "en": "Tools like that earn backlinks easily.",
+     "ja": "この手のツールは被リンクを集めやすいね。"
+    }
+   ]
+  },
+  {
+   "id": "sw-seo-title",
+   "topic": "seo",
+   "zh": "标题标签",
+   "en": "title tag",
+   "ja": "タイトルタグ",
+   "kana": "たいとるたぐ",
+   "gloss": "title tag",
+   "where": "HTML 的 <title>；显示在 Google 蓝色标题和浏览器标签",
+   "when": "每个页面都要写；60 字符内",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "title tag 太长，会被截断。",
+     "en": "The title tag is too long. It'll be truncated.",
+     "ja": "タイトルタグが長すぎて切れてしまう。"
+    },
+    {
+     "who": "同事",
+     "zh": "把主关键词放最前面。",
+     "en": "Put the main keyword first.",
+     "ja": "メインキーワードを先頭に置こう。"
+    }
+   ]
+  },
+  {
+   "id": "sw-seo-sitemap",
+   "topic": "seo",
+   "zh": "站点地图",
+   "en": "sitemap",
+   "ja": "サイトマップ",
+   "kana": "さいとまっぷ",
+   "gloss": "sitemap",
+   "where": "网站根目录的 sitemap.xml，提交到 Search Console",
+   "when": "新站上线或加了大量页面后",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "sitemap.xml 已生成，我去提交。",
+     "en": "sitemap.xml is generated. I'll submit it.",
+     "ja": "sitemap.xmlを生成したので、送信します。"
+    },
+    {
+     "who": "同事",
+     "zh": "记得先确认 robots.txt 没拦它。",
+     "en": "Check first that robots.txt isn't blocking it.",
+     "ja": "先にrobots.txtでブロックされていないか確認してね。"
+    }
+   ]
+  },
+  {
+   "id": "sw-seo-gsc",
+   "topic": "seo",
+   "zh": "谷歌搜索控制台",
+   "en": "Google Search Console",
+   "ja": "Googleサーチコンソール",
+   "kana": "ぐーぐるさーちこんそーる",
+   "also": {
+    "en": [
+     "GSC"
+    ],
+    "ja": [
+     "サチコ"
+    ]
+   },
+   "gloss": "Google Search Console",
+   "where": "search.google.com/search-console；看展示、点击、收录",
+   "when": "看哪些词带来流量、页面有没有被收录",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "Search Console 显示这页被收录了，但展示很少。",
+     "en": "Search Console shows the page is indexed but has few impressions.",
+     "ja": "サーチコンソールではインデックス済みですが、表示回数が少ないです。"
+    },
+    {
+     "who": "同事",
+     "zh": "看看 query 里有没有该优化的词。",
+     "en": "Check the queries for terms to optimize.",
+     "ja": "クエリに最適化すべき語がないか見てみよう。"
+    }
+   ]
+  },
+  {
+   "id": "sw-seo-pseo",
+   "topic": "seo",
+   "zh": "程序化 SEO",
+   "en": "programmatic SEO",
+   "ja": "プログラマティックSEO",
+   "kana": "ぷろぐらまてぃっくえすいーおー",
+   "also": {
+    "en": [
+     "pSEO"
+    ]
+   },
+   "gloss": "programmatic SEO",
+   "where": "用模板 + 数据批量生成成百上千页面（城市页、对比页）",
+   "when": "关键词模式固定、有数据可用时",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "用模板批量生成 “X vs Y” 对比页。",
+     "en": "Let's generate “X vs Y” comparison pages from a template.",
+     "ja": "テンプレートで「X vs Y」の比較ページを量産しよう。"
+    },
+    {
+     "who": "同事",
+     "zh": "每页要有独特内容，否则会被降权。",
+     "en": "Each page needs unique content or it'll be demoted.",
+     "ja": "各ページに独自の内容がないと評価が落ちるよ。"
+    }
+   ]
+  },
+  {
+   "id": "sw-seo-screens",
+   "topic": "seo",
+   "zh": "商店截图",
+   "en": "screenshots",
+   "ja": "スクリーンショット",
+   "kana": "すくりーんしょっと",
+   "gloss": "screenshots",
+   "where": "App Store Connect 的产品页，最多 10 张",
+   "when": "直接影响下载转化；前 3 张最重要",
+   "lines": [
+    {
+     "who": "你 → 设计师",
+     "zh": "前三张截图要讲清最大卖点。",
+     "en": "The first three screenshots must show the main value.",
+     "ja": "最初の3枚のスクショで最大の強みを伝えよう。"
+    },
+    {
+     "who": "设计师",
+     "zh": "每张加一行大字说明。",
+     "en": "I'll add a big one-line caption to each.",
+     "ja": "各スクショに大きな一行キャプションを入れます。"
+    }
+   ]
+  },
+  {
+   "id": "sw-seo-keywordfield",
+   "topic": "seo",
+   "zh": "关键词字段",
+   "en": "metadata keyword field",
+   "ja": "キーワードフィールド",
+   "kana": "きーわーどふぃーるど",
+   "also": {
+    "en": [
+     "keyword field"
+    ]
+   },
+   "gloss": "metadata keyword field",
+   "where": "App Store Connect 里 100 字符的关键词栏，用户看不到",
+   "when": "上架/更新时填；用逗号分隔、不加空格、别和标题重复",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "关键词栏还剩 20 个字符，加什么？",
+     "en": "We have 20 characters left in the keyword field. What do we add?",
+     "ja": "キーワード欄があと20文字余っています。何を入れますか。"
+    },
+    {
+     "who": "同事",
+     "zh": "别重复标题里的词，换同义词。",
+     "en": "Don't repeat title words. Use synonyms.",
+     "ja": "タイトルにある語は重複させず、類義語を入れましょう。"
+    }
+   ]
+  },
+  {
+   "id": "sw-seo-ppo",
+   "topic": "seo",
+   "zh": "产品页优化",
+   "en": "Product Page Optimization",
+   "ja": "プロダクトページ最適化",
+   "kana": "ぷろだくとぺーじさいてきか",
+   "also": {
+    "en": [
+     "PPO"
+    ],
+    "ja": [
+     "PPO"
+    ]
+   },
+   "gloss": "Product Page Optimization",
+   "where": "App Store Connect → 分析 → 产品页优化，最多 3 个变体",
+   "when": "A/B 测试图标、截图、预览视频",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "用 PPO 测两套截图，跑 4 周。",
+     "en": "Use PPO to test two screenshot sets for four weeks.",
+     "ja": "PPOでスクショ2パターンを4週間テストしよう。"
+    },
+    {
+     "who": "同事",
+     "zh": "等转化率差异显著再切换。",
+     "en": "Switch once the conversion difference is significant.",
+     "ja": "コンバージョン率の差が有意になってから切り替えよう。"
+    }
+   ]
+  },
+  {
+   "id": "sw-seo-sle",
+   "topic": "seo",
+   "zh": "商店列表实验",
+   "en": "Store Listing Experiments",
+   "ja": "ストア掲載情報の試験運用",
+   "kana": "すとあけいさいじょうほうのしけんうんよう",
+   "also": {
+    "en": [
+     "listing experiments"
+    ]
+   },
+   "gloss": "Store Listing Experiments",
+   "where": "Google Play Console → 商店列表实验",
+   "when": "测 Google Play 的图标、截图、简介",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "Play 上用商店列表实验测新图标。",
+     "en": "On Play, test the new icon with Store Listing Experiments.",
+     "ja": "Playではストア掲載情報の試験運用で新アイコンをテストしよう。"
+    },
+    {
+     "who": "同事",
+     "zh": "至少跑两周，样本才够。",
+     "en": "Run it at least two weeks to get enough sample.",
+     "ja": "サンプルを集めるため最低2週間は回そう。"
+    }
+   ]
+  },
+  {
+   "id": "sw-seo-asc",
+   "topic": "seo",
+   "zh": "应用商店连接",
+   "en": "App Store Connect",
+   "ja": "App Store Connect",
+   "kana": "あっぷすとあこねくと",
+   "gloss": "App Store Connect",
+   "where": "appstoreconnect.apple.com；上架、查数据、回评论",
+   "when": "提交审核、看下载和转化、配订阅价格",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "我在 App Store Connect 提交新版本审核了。",
+     "en": "I submitted the new build for review in App Store Connect.",
+     "ja": "App Store Connectで新バージョンを審査に提出しました。"
+    },
+    {
+     "who": "同事",
+     "zh": "审核一般一两天，发邮件通知。",
+     "en": "Review usually takes a day or two. You'll get an email.",
+     "ja": "審査は通常1〜2日で、メールで通知されます。"
+    }
+   ]
+  },
+  {
+   "id": "sw-seo-utm",
+   "topic": "seo",
+   "zh": "UTM 参数",
+   "en": "UTM parameters",
+   "ja": "UTMパラメータ",
+   "kana": "ゆーてぃーえむぱらめーた",
+   "also": {
+    "en": [
+     "UTM"
+    ]
+   },
+   "gloss": "UTM",
+   "where": "链接末尾 ?utm_source=reddit&utm_campaign=launch",
+   "when": "每个渠道用不同的 UTM，才能分清流量从哪来",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "Reddit 的链接要带 utm_source=reddit。",
+     "en": "The Reddit link needs utm_source=reddit.",
+     "ja": "Redditのリンクにはutm_source=redditを付けて。"
+    },
+    {
+     "who": "同事",
+     "zh": "统一用小写，否则 GA 里会分成两行。",
+     "en": "Keep it lowercase or GA splits it into two rows.",
+     "ja": "小文字で統一しないとGAで2行に分かれるよ。"
+    }
+   ]
+  },
+  {
+   "id": "sw-pricing-freemium",
+   "topic": "pricing",
+   "zh": "免费增值",
+   "en": "freemium",
+   "ja": "フリーミアム",
+   "kana": "ふりーみあむ",
+   "gloss": "freemium",
+   "where": "定价页；基础功能免费、高级功能付费",
+   "when": "想先拉用户规模再转化时",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "我们走 freemium：免费版限 3 个项目。",
+     "en": "We're going freemium: the free tier is limited to three projects.",
+     "ja": "フリーミアムでいきます。無料版はプロジェクト3つまで。"
+    },
+    {
+     "who": "同事",
+     "zh": "付费墙放在第 4 个项目上。",
+     "en": "Put the paywall at the fourth project.",
+     "ja": "4つ目のプロジェクトでペイウォールを出そう。"
+    }
+   ]
+  },
+  {
+   "id": "sw-pricing-trial",
+   "topic": "pricing",
+   "zh": "免费试用",
+   "en": "free trial",
+   "ja": "無料トライアル",
+   "kana": "むりょうとらいある",
+   "also": {
+    "en": [
+     "trial"
+    ],
+    "ja": [
+     "お試し期間"
+    ]
+   },
+   "gloss": "free trial",
+   "where": "App Store 订阅设置、Stripe Checkout、定价页",
+   "when": "让用户先体验再付费；7 天或 14 天最常见",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "free trial 给 7 天还是 14 天？",
+     "en": "7-day or 14-day free trial?",
+     "ja": "無料トライアルは7日間と14日間のどちらにする？"
+    },
+    {
+     "who": "同事",
+     "zh": "7 天，用户 3 天内就能看到价值。",
+     "en": "Seven. Users see value within three days.",
+     "ja": "7日間。3日以内に価値がわかるから。"
+    }
+   ]
+  },
+  {
+   "id": "sw-pricing-paywall",
+   "topic": "pricing",
+   "zh": "付费墙",
+   "en": "paywall",
+   "ja": "ペイウォール",
+   "kana": "ぺいうぉーる",
+   "gloss": "paywall",
+   "where": "App 内弹出的订阅页；RevenueCat Paywalls 等",
+   "when": "用户用到高级功能或试用结束时弹出",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "付费墙出现得太早，用户还没看到价值就关了。",
+     "en": "The paywall appears too early. Users close it before seeing value.",
+     "ja": "ペイウォールが早すぎて、価値を見る前に閉じられています。"
+    },
+    {
+     "who": "同事",
+     "zh": "改成完成第一次导出后再弹。",
+     "en": "Show it after the first export instead.",
+     "ja": "最初のエクスポート完了後に出すように変えよう。"
+    }
+   ]
+  },
+  {
+   "id": "sw-pricing-mrr",
+   "topic": "pricing",
+   "zh": "月度经常性收入",
+   "en": "MRR",
+   "ja": "MRR",
+   "kana": "えむあーるあーる",
+   "also": {
+    "en": [
+     "monthly recurring revenue"
+    ],
+    "ja": [
+     "月次経常収益"
+    ]
+   },
+   "gloss": "MRR",
+   "where": "Stripe Dashboard、Baremetrics、IH 里的收入贴",
+   "when": "衡量订阅业务体量的第一指标",
+   "lines": [
+    {
+     "who": "你 → 朋友",
+     "zh": "这个月 MRR 到了 $2,000。",
+     "en": "MRR hit $2,000 this month.",
+     "ja": "今月のMRRが2,000ドルになりました。"
+    },
+    {
+     "who": "朋友",
+     "zh": "新增和流失分别是多少？",
+     "en": "What are the new and churned amounts?",
+     "ja": "新規と解約はそれぞれいくらですか。"
+    }
+   ]
+  },
+  {
+   "id": "sw-pricing-arpu",
+   "topic": "pricing",
+   "zh": "每用户平均收入",
+   "en": "ARPU",
+   "ja": "ARPU",
+   "kana": "あーぷ",
+   "also": {
+    "en": [
+     "average revenue per user"
+    ]
+   },
+   "gloss": "ARPU",
+   "where": "数据看板、投资人材料",
+   "when": "比较不同套餐或渠道的价值",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "ARPU 从 $8 涨到 $11，是年付带来的。",
+     "en": "ARPU rose from $8 to $11 thanks to annual plans.",
+     "ja": "ARPUが8ドルから11ドルに上がりました。年額プランのおかげです。"
+    },
+    {
+     "who": "同事",
+     "zh": "那就把年付默认选中。",
+     "en": "Then make annual the default.",
+     "ja": "なら年額をデフォルトにしよう。"
+    }
+   ]
+  },
+  {
+   "id": "sw-pricing-stripe",
+   "topic": "pricing",
+   "zh": "Stripe",
+   "en": "Stripe",
+   "ja": "Stripe",
+   "kana": "すとらいぷ",
+   "gloss": "Stripe",
+   "where": "stripe.com 收款后台（Checkout、Billing、Radar）",
+   "when": "网站收信用卡和订阅",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "用 Stripe Checkout 收款，不自己做表单。",
+     "en": "Let's use Stripe Checkout, not our own form.",
+     "ja": "自前のフォームではなくStripe Checkoutで決済しよう。"
+    },
+    {
+     "who": "同事",
+     "zh": "记得开 Radar 防盗刷。",
+     "en": "Turn on Radar against card fraud.",
+     "ja": "不正カード対策にRadarを有効にしてね。"
+    }
+   ]
+  },
+  {
+   "id": "sw-pricing-paylink",
+   "topic": "pricing",
+   "zh": "Stripe 支付链接",
+   "en": "Stripe Payment Link",
+   "ja": "Stripe支払いリンク",
+   "kana": "すとらいぷしはらいりんく",
+   "also": {
+    "en": [
+     "payment link"
+    ]
+   },
+   "gloss": "Stripe Payment Link",
+   "where": "Stripe Dashboard → Payment Links；不写代码生成收款链接",
+   "when": "刚起步先用链接收款、发给客户或放在按钮上",
+   "lines": [
+    {
+     "who": "你 → 客户（邮件）",
+     "zh": "这是付款链接，点开就能用信用卡支付。",
+     "en": "Here's the payment link. You can pay by card right there.",
+     "ja": "こちらがお支払いリンクです。クレジットカードですぐにお支払いいただけます。"
+    },
+    {
+     "who": "客户",
+     "zh": "可以用日元结算吗？",
+     "en": "Can I pay in yen?",
+     "ja": "日本円で支払えますか。"
+    }
+   ]
+  },
+  {
+   "id": "sw-pricing-mor",
+   "topic": "pricing",
+   "zh": "商户记录方",
+   "en": "MoR",
+   "ja": "MoR",
+   "kana": "えむおーあーる",
+   "also": {
+    "en": [
+     "Merchant of Record"
+    ],
+    "ja": [
+     "販売代行"
+    ]
+   },
+   "gloss": "MoR",
+   "where": "Paddle、Lemon Squeezy 这类平台；它们是法律上的卖家，代你处理税务",
+   "when": "不想自己处理各国 VAT/销售税时选",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "用 MoR 的话，各国税都由平台处理。",
+     "en": "With an MoR, the platform handles taxes in every country.",
+     "ja": "MoRなら、各国の税金はプラットフォームが処理してくれます。"
+    },
+    {
+     "who": "同事",
+     "zh": "但手续费比 Stripe 高。",
+     "en": "But the fees are higher than Stripe's.",
+     "ja": "でも手数料はStripeより高いよ。"
+    }
+   ]
+  },
+  {
+   "id": "sw-pricing-paddle",
+   "topic": "pricing",
+   "zh": "Paddle",
+   "en": "Paddle",
+   "ja": "Paddle",
+   "kana": "ぱどる",
+   "gloss": "Paddle",
+   "where": "paddle.com，MoR 型收款平台",
+   "when": "卖软件给全球客户",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "Paddle 后台已通过审核，可以开收款了。",
+     "en": "Our Paddle account is approved. We can start taking payments.",
+     "ja": "Paddleのアカウントが承認されました。決済を開始できます。"
+    },
+    {
+     "who": "同事",
+     "zh": "把价格页接到 Paddle Checkout。",
+     "en": "Connect the pricing page to Paddle Checkout.",
+     "ja": "価格ページをPaddle Checkoutにつなごう。"
+    }
+   ]
+  },
+  {
+   "id": "sw-pricing-ls",
+   "topic": "pricing",
+   "zh": "Lemon Squeezy",
+   "en": "Lemon Squeezy",
+   "ja": "Lemon Squeezy",
+   "kana": "れもんすくいーじー",
+   "gloss": "Lemon Squeezy",
+   "where": "lemonsqueezy.com，面向独立开发者的 MoR 平台",
+   "when": "做数字产品、许可证、订阅",
+   "lines": [
+    {
+     "who": "你 → 朋友",
+     "zh": "我用 Lemon Squeezy 卖许可证密钥。",
+     "en": "I sell license keys through Lemon Squeezy.",
+     "ja": "Lemon Squeezyでライセンスキーを販売しています。"
+    },
+    {
+     "who": "朋友",
+     "zh": "它会自动开发票和算税吗？",
+     "en": "Does it invoice and calculate tax automatically?",
+     "ja": "請求書発行や税金計算は自動ですか。"
+    }
+   ]
+  },
+  {
+   "id": "sw-pricing-vat",
+   "topic": "pricing",
+   "zh": "增值税",
+   "en": "VAT",
+   "ja": "VAT",
+   "kana": "ぶいえーてぃー",
+   "also": {
+    "ja": [
+     "付加価値税"
+    ]
+   },
+   "gloss": "VAT",
+   "where": "欧盟 / 英国卖软件时的税；Stripe Tax、MoR 能处理",
+   "when": "你向欧洲个人用户收费时",
+   "lines": [
+    {
+     "who": "客户（邮件）",
+     "zh": "发票上请写上我们公司的 VAT 号。",
+     "en": "Please put our company's VAT number on the invoice.",
+     "ja": "請求書に弊社のVAT番号を記載してください。"
+    },
+    {
+     "who": "你",
+     "zh": "好的，已重新开具。",
+     "en": "Sure, I've reissued it.",
+     "ja": "承知しました。再発行いたしました。"
+    }
+   ]
+  },
+  {
+   "id": "sw-pricing-chargeback",
+   "topic": "pricing",
+   "zh": "拒付",
+   "en": "chargeback",
+   "ja": "チャージバック",
+   "kana": "ちゃーじばっく",
+   "also": {
+    "en": [
+     "dispute"
+    ],
+    "ja": [
+     "支払い異議"
+    ]
+   },
+   "gloss": "chargeback",
+   "where": "Stripe Dashboard → Disputes；持卡人向银行申请退款",
+   "when": "收到争议通知后要在期限内提交证据",
+   "lines": [
+    {
+     "who": "Stripe（通知）",
+     "zh": "你有一笔新的 chargeback，请在 7 天内回复。",
+     "en": "You have a new chargeback. Please respond within 7 days.",
+     "ja": "新しいチャージバックがあります。7日以内に回答してください。"
+    },
+    {
+     "who": "你 → 同事",
+     "zh": "把使用日志和邮件往来整理成证据。",
+     "en": "Gather usage logs and email history as evidence.",
+     "ja": "利用ログとメールのやり取りを証拠としてまとめて。"
+    }
+   ]
+  },
+  {
+   "id": "sw-pricing-descriptor",
+   "topic": "pricing",
+   "zh": "账单名称",
+   "en": "statement descriptor",
+   "ja": "ご利用明細表記",
+   "kana": "ごりようめいさいひょうき",
+   "gloss": "statement descriptor",
+   "where": "Stripe 设置里；显示在用户信用卡账单上的名字",
+   "when": "名字不清楚会导致用户不认账、发起拒付",
+   "lines": [
+    {
+     "who": "用户（邮件）",
+     "zh": "信用卡上有一笔不认识的扣款。",
+     "en": "There's a charge on my card that I don't recognize.",
+     "ja": "クレジットカードに身に覚えのない請求があります。"
+    },
+    {
+     "who": "你",
+     "zh": "那是我们的订阅，账单显示为 ACME*APP。",
+     "en": "That's our subscription. It appears as ACME*APP.",
+     "ja": "弊社のサブスクリプションです。明細には ACME*APP と表示されます。"
+    }
+   ]
+  },
+  {
+   "id": "sw-pricing-refund",
+   "topic": "pricing",
+   "zh": "退款",
+   "en": "refund",
+   "ja": "返金",
+   "kana": "へんきん",
+   "gloss": null,
+   "where": "Stripe Dashboard → Payments → Refund；App Store 退款需用户向 Apple 申请",
+   "when": "用户 14 天内要求退款时；快速退比被拒付好",
+   "lines": [
+    {
+     "who": "用户（邮件）",
+     "zh": "我不小心订阅了，想申请退款。",
+     "en": "I subscribed by mistake and would like a refund.",
+     "ja": "間違えて登録してしまいました。返金をお願いします。"
+    },
+    {
+     "who": "你",
+     "zh": "已全额退款，3–5 个工作日到账。",
+     "en": "I've issued a full refund. It takes 3 to 5 business days.",
+     "ja": "全額返金しました。反映まで3〜5営業日かかります。"
+    }
+   ]
+  },
+  {
+   "id": "sw-pricing-grandfather",
+   "topic": "pricing",
+   "zh": "老用户保价",
+   "en": "grandfathering",
+   "ja": "グランドファザリング",
+   "kana": "ぐらんどふぁざりんぐ",
+   "gloss": "grandfathering",
+   "where": "涨价公告、定价页；老用户保留旧价格",
+   "when": "涨价时不想激怒老用户",
+   "lines": [
+    {
+     "who": "你（公告）",
+     "zh": "价格将上调，现有用户继续享受原价。",
+     "en": "Prices are going up. Existing users keep their current price.",
+     "ja": "価格を改定しますが、既存ユーザーは現在の価格のままご利用いただけます。"
+    },
+    {
+     "who": "用户（评论）",
+     "zh": "感谢保价，我马上升级年付。",
+     "en": "Thanks for grandfathering. I'll switch to annual now.",
+     "ja": "旧価格を維持していただきありがとうございます。すぐ年額に切り替えます。"
+    }
+   ]
+  },
+  {
+   "id": "sw-pricing-ppp",
+   "topic": "pricing",
+   "zh": "购买力平价定价",
+   "en": "PPP",
+   "ja": "購買力平価",
+   "kana": "こうばいりょくへいか",
+   "also": {
+    "en": [
+     "purchasing power parity",
+     "regional pricing"
+    ],
+    "ja": [
+     "地域別価格"
+    ]
+   },
+   "gloss": "PPP",
+   "where": "Lemon Squeezy / Gumroad 的 PPP 折扣；按国家显示不同价",
+   "when": "对印度、巴西等低收入地区放低价格",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "给印度用户开 PPP 折扣，价格降 60%。",
+     "en": "Enable a PPP discount for India: 60% off.",
+     "ja": "インドのユーザーにPPP割引を設定して、60%オフにしよう。"
+    },
+    {
+     "who": "同事",
+     "zh": "要防止有人用 VPN 薅折扣。",
+     "en": "Watch out for people using VPNs to get it.",
+     "ja": "VPNで割引を悪用する人にも注意して。"
+    }
+   ]
+  },
+  {
+   "id": "sw-pricing-anchoring",
+   "topic": "pricing",
+   "zh": "锚定效应",
+   "en": "anchoring",
+   "ja": "アンカリング",
+   "kana": "あんかりんぐ",
+   "gloss": "anchoring",
+   "where": "定价页；先放一个高价档，让中间档显得便宜",
+   "when": "设计三档套餐时",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "先放 $99 的专业版，$29 的标准版就显得便宜。",
+     "en": "Show the $99 Pro first and the $29 Standard looks cheap.",
+     "ja": "99ドルのプロ版を先に見せれば、29ドルのスタンダードが安く見える。"
+    },
+    {
+     "who": "同事",
+     "zh": "这是锚定，把中间档标成推荐。",
+     "en": "That's anchoring. Mark the middle plan as recommended.",
+     "ja": "アンカリングですね。真ん中のプランをおすすめにしましょう。"
+    }
+   ]
+  },
+  {
+   "id": "sw-pricing-smallbiz",
+   "topic": "pricing",
+   "zh": "小型企业计划",
+   "en": "Small Business Program",
+   "ja": "App Store Small Business Program",
+   "kana": "すもーるびじねすぷろぐらむ",
+   "gloss": "Small Business Program",
+   "where": "App Store Connect → 协议、税务和银行业务；年收入 100 万美元以下",
+   "when": "申请后 Apple 抽成从 30% 降到 15%",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "我们去申请 Small Business Program，抽成降到 15%。",
+     "en": "Let's enroll in the Small Business Program to cut the fee to 15%.",
+     "ja": "Small Business Programに登録して、手数料を15%に下げよう。"
+    },
+    {
+     "who": "同事",
+     "zh": "要在年底前提交，次年生效。",
+     "en": "Apply before year-end for it to apply next year.",
+     "ja": "来年度から適用されるよう年内に申請して。"
+    }
+   ]
+  },
+  {
+   "id": "sw-pricing-annual",
+   "topic": "pricing",
+   "zh": "年付",
+   "en": "annual plan",
+   "ja": "年額プラン",
+   "kana": "ねんがくぷらん",
+   "also": {
+    "en": [
+     "yearly plan"
+    ]
+   },
+   "gloss": null,
+   "where": "定价页的月付/年付切换；App Store 订阅组",
+   "when": "想提高现金流和留存时，年付常给 2 个月折扣",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "年付算成 10 个月的价格，等于送两个月。",
+     "en": "Make the annual plan ten months' price, so two months free.",
+     "ja": "年額プランは10か月分の価格にして、2か月分お得にしよう。"
+    },
+    {
+     "who": "同事",
+     "zh": "默认高亮年付。",
+     "en": "Highlight annual by default.",
+     "ja": "デフォルトで年額を強調しよう。"
+    }
+   ]
+  },
+  {
+   "id": "sw-metrics-activation",
+   "topic": "metrics",
+   "zh": "激活",
+   "en": "activation",
+   "ja": "アクティベーション",
+   "kana": "あくてぃべーしょん",
+   "also": {
+    "ja": [
+     "アクティベーション率"
+    ]
+   },
+   "gloss": "activation",
+   "where": "Mixpanel/PostHog 里的一个事件，比如“完成首次导出”",
+   "when": "衡量注册用户中真正用起来的比例",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "注册用户里只有 18% 完成激活。",
+     "en": "Only 18% of sign-ups reach activation.",
+     "ja": "登録ユーザーのうち、アクティベーションに到達するのは18%だけです。"
+    },
+    {
+     "who": "同事",
+     "zh": "那就把首次导出前的步骤砍掉一半。",
+     "en": "Then cut the steps before the first export by half.",
+     "ja": "じゃあ最初のエクスポートまでの手順を半分に減らそう。"
+    }
+   ]
+  },
+  {
+   "id": "sw-metrics-aha",
+   "topic": "metrics",
+   "zh": "顿悟时刻",
+   "en": "aha moment",
+   "ja": "アハ体験",
+   "kana": "あはたいけん",
+   "also": {
+    "ja": [
+     "アハモーメント"
+    ]
+   },
+   "gloss": "aha moment",
+   "where": "产品分析文档；用户第一次感受到价值的那一刻",
+   "when": "设计 onboarding 前先找出这一刻",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "我们的 aha moment 是第一次自动生成报告。",
+     "en": "Our aha moment is the first auto-generated report.",
+     "ja": "うちのアハ体験は、最初のレポートが自動生成された瞬間です。"
+    },
+    {
+     "who": "同事",
+     "zh": "那就让新用户 1 分钟内到达这一步。",
+     "en": "Then get new users there within a minute.",
+     "ja": "なら新規ユーザーが1分以内にそこへ到達できるようにしよう。"
+    }
+   ]
+  },
+  {
+   "id": "sw-metrics-onboarding",
+   "topic": "metrics",
+   "zh": "新手引导",
+   "en": "onboarding",
+   "ja": "オンボーディング",
+   "kana": "おんぼーでぃんぐ",
+   "gloss": "onboarding",
+   "where": "首次打开 App 的流程；Appcues、Userflow、自己写",
+   "when": "用户注册后前几分钟，决定留不留",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "onboarding 有 7 步，太多了，砍到 3 步。",
+     "en": "Onboarding has seven steps. Too many. Cut to three.",
+     "ja": "オンボーディングが7ステップもあって多すぎる。3ステップに減らそう。"
+    },
+    {
+     "who": "同事",
+     "zh": "每步都要有进度条。",
+     "en": "Add a progress bar to each step.",
+     "ja": "各ステップに進捗バーを付けて。"
+    }
+   ]
+  },
+  {
+   "id": "sw-metrics-emptystate",
+   "topic": "metrics",
+   "zh": "空状态",
+   "en": "empty state",
+   "ja": "エンプティステート",
+   "kana": "えんぷてぃすてーと",
+   "gloss": "empty state",
+   "where": "新用户第一次进入、还没有数据的页面",
+   "when": "用来引导首次操作，而不是一片空白",
+   "lines": [
+    {
+     "who": "你 → 设计师",
+     "zh": "空状态别只写“暂无数据”，加一个创建按钮。",
+     "en": "The empty state shouldn't just say “No data”. Add a create button.",
+     "ja": "エンプティステートは「データなし」だけでなく、作成ボタンも置こう。"
+    },
+    {
+     "who": "设计师",
+     "zh": "再放一个示例数据按钮。",
+     "en": "I'll add a sample data button too.",
+     "ja": "サンプルデータのボタンも置きます。"
+    }
+   ]
+  },
+  {
+   "id": "sw-metrics-retention",
+   "topic": "metrics",
+   "zh": "留存率",
+   "en": "retention",
+   "ja": "リテンション",
+   "kana": "りてんしょん",
+   "also": {
+    "ja": [
+     "継続率"
+    ]
+   },
+   "gloss": "retention",
+   "where": "Mixpanel/Amplitude 的留存报表；D1、D7、D30",
+   "when": "判断产品有没有真的被持续使用",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "D7 留存只有 12%，太低了。",
+     "en": "D7 retention is only 12%. Too low.",
+     "ja": "7日後リテンションが12%しかなく低すぎます。"
+    },
+    {
+     "who": "同事",
+     "zh": "先看流失发生在哪一步。",
+     "en": "First see where users drop off.",
+     "ja": "まずどのステップで離脱しているか見よう。"
+    }
+   ]
+  },
+  {
+   "id": "sw-metrics-retcurve",
+   "topic": "metrics",
+   "zh": "留存曲线",
+   "en": "retention curve",
+   "ja": "リテンションカーブ",
+   "kana": "りてんしょんかーぶ",
+   "gloss": "retention curve",
+   "where": "留存报表里的折线；曲线走平说明有核心用户",
+   "when": "看曲线在哪个点变平",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "留存曲线在第 30 天趋平，大概 20%。",
+     "en": "The retention curve flattens at around 20% by day 30.",
+     "ja": "リテンションカーブは30日目に約20%で横ばいになります。"
+    },
+    {
+     "who": "同事",
+     "zh": "平了就说明产品有核心用户，可以放心投广告。",
+     "en": "A flat curve means a core user base. It's safe to run ads.",
+     "ja": "横ばいならコアユーザーがいる証拠なので、広告を出してもよさそう。"
+    }
+   ]
+  },
+  {
+   "id": "sw-metrics-churn",
+   "topic": "metrics",
+   "zh": "流失率",
+   "en": "churn",
+   "ja": "チャーン",
+   "kana": "ちゃーん",
+   "also": {
+    "ja": [
+     "解約率"
+    ]
+   },
+   "gloss": "churn",
+   "where": "订阅看板；月流失 = 当月取消的用户比例",
+   "when": "算 LTV、看订阅健康度",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "月 churn 5%，意味着平均活 20 个月。",
+     "en": "5% monthly churn means an average lifetime of 20 months.",
+     "ja": "月次チャーンが5%なので、平均継続期間は20か月です。"
+    },
+    {
+     "who": "同事",
+     "zh": "要给取消的人发个问卷。",
+     "en": "Send a survey to people who cancel.",
+     "ja": "解約した人にアンケートを送ろう。"
+    }
+   ]
+  },
+  {
+   "id": "sw-metrics-cohort",
+   "topic": "metrics",
+   "zh": "同期群",
+   "en": "cohort",
+   "ja": "コホート",
+   "kana": "こほーと",
+   "gloss": "cohort",
+   "where": "留存表；按注册月份分组的用户",
+   "when": "比较不同批次用户的行为",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "三月的 cohort 比二月好很多。",
+     "en": "The March cohort is much better than February's.",
+     "ja": "3月のコホートは2月よりずっと良いです。"
+    },
+    {
+     "who": "同事",
+     "zh": "三月改了新 onboarding，对得上。",
+     "en": "We changed onboarding in March. That fits.",
+     "ja": "3月にオンボーディングを変えたから、辻褄が合うね。"
+    }
+   ]
+  },
+  {
+   "id": "sw-metrics-cr",
+   "topic": "metrics",
+   "zh": "转化率",
+   "en": "conversion rate",
+   "ja": "コンバージョン率",
+   "kana": "こんばーじょんりつ",
+   "also": {
+    "en": [
+     "CVR"
+    ],
+    "ja": [
+     "CVR"
+    ]
+   },
+   "gloss": "conversion rate",
+   "where": "落地页、商店页、定价页、试用到付费",
+   "when": "任何“看到的人 → 做了的人”的环节",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "商店页转化率 28%，高于同类 20%。",
+     "en": "Store page conversion is 28%, above the 20% category average.",
+     "ja": "ストアページのコンバージョン率は28%で、同カテゴリ平均の20%を上回っています。"
+    },
+    {
+     "who": "同事",
+     "zh": "那下载量少是因为展示不够。",
+     "en": "Then low downloads come from low impressions.",
+     "ja": "なら、ダウンロードが少ないのは表示回数が少ないからだね。"
+    }
+   ]
+  },
+  {
+   "id": "sw-metrics-funnel",
+   "topic": "metrics",
+   "zh": "漏斗",
+   "en": "funnel",
+   "ja": "ファネル",
+   "kana": "ふぁねる",
+   "gloss": "funnel",
+   "where": "Mixpanel/GA4 漏斗图：访问 → 注册 → 激活 → 付费",
+   "when": "找转化流失最多的一步",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "漏斗里“注册→激活”掉得最多。",
+     "en": "The biggest drop in the funnel is sign-up to activation.",
+     "ja": "ファネルでは「登録→アクティベーション」の離脱が最大です。"
+    },
+    {
+     "who": "同事",
+     "zh": "先优化那一步，别去买更多流量。",
+     "en": "Fix that step first. Don't buy more traffic.",
+     "ja": "まずそこを改善しよう。トラフィックを買い足すのは後。"
+    }
+   ]
+  },
+  {
+   "id": "sw-metrics-cac",
+   "topic": "metrics",
+   "zh": "获客成本",
+   "en": "CAC",
+   "ja": "CAC",
+   "kana": "きゃっく",
+   "also": {
+    "en": [
+     "customer acquisition cost"
+    ],
+    "ja": [
+     "顧客獲得単価"
+    ]
+   },
+   "gloss": "CAC",
+   "where": "广告投放报表；总营销花费 ÷ 新客数",
+   "when": "判断广告值不值得继续投",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "Reddit 广告 CAC 是 $40，太贵了。",
+     "en": "Reddit Ads CAC is $40. Too expensive.",
+     "ja": "Reddit広告のCACは40ドルで高すぎます。"
+    },
+    {
+     "who": "同事",
+     "zh": "要低于 LTV 的三分之一才行。",
+     "en": "It has to be under a third of LTV.",
+     "ja": "LTVの3分の1未満に抑える必要があるね。"
+    }
+   ]
+  },
+  {
+   "id": "sw-metrics-ltv",
+   "topic": "metrics",
+   "zh": "客户终身价值",
+   "en": "LTV",
+   "ja": "LTV",
+   "kana": "えるてぃーぶい",
+   "also": {
+    "en": [
+     "lifetime value",
+     "CLV"
+    ],
+    "ja": [
+     "顧客生涯価値"
+    ]
+   },
+   "gloss": "LTV",
+   "where": "投资人材料、广告 ROI 表；ARPU ÷ 月流失率",
+   "when": "决定能花多少钱去获客",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "LTV 大约 $180，CAC 要压在 $60 以内。",
+     "en": "LTV is about $180, so CAC must stay under $60.",
+     "ja": "LTVは約180ドルなので、CACは60ドル以内に抑えます。"
+    },
+    {
+     "who": "同事",
+     "zh": "那 Reddit 广告暂时不能放量。",
+     "en": "Then we can't scale Reddit Ads yet.",
+     "ja": "ならReddit広告はまだスケールできないね。"
+    }
+   ]
+  },
+  {
+   "id": "sw-metrics-kfactor",
+   "topic": "metrics",
+   "zh": "病毒系数",
+   "en": "K-factor",
+   "ja": "Kファクター",
+   "kana": "けーふぁくたー",
+   "also": {
+    "en": [
+     "viral coefficient"
+    ],
+    "ja": [
+     "バイラル係数"
+    ]
+   },
+   "gloss": "K-factor",
+   "where": "增长分析；每个用户平均带来多少新用户",
+   "when": "做邀请奖励、推荐计划时",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "邀请功能上线后，K-factor 是 0.3。",
+     "en": "After the referral launch, our K-factor is 0.3.",
+     "ja": "招待機能のリリース後、Kファクターは0.3です。"
+    },
+    {
+     "who": "同事",
+     "zh": "超过 1 才会自己滚雪球，这个只能当补充。",
+     "en": "Only above 1 does it snowball. This is just a supplement.",
+     "ja": "1を超えないと雪だるま式にはならないので、補助的な位置づけだね。"
+    }
+   ]
+  },
+  {
+   "id": "sw-metrics-engagement",
+   "topic": "metrics",
+   "zh": "互动率",
+   "en": "engagement rate",
+   "ja": "エンゲージメント率",
+   "kana": "えんげーじめんとりつ",
+   "gloss": "engagement rate",
+   "where": "X、小红书、LinkedIn 的帖子数据",
+   "when": "衡量内容好不好，比看浏览量更准",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "这条推文互动率 6%，是平均的三倍。",
+     "en": "This tweet has a 6% engagement rate, three times the average.",
+     "ja": "このツイートのエンゲージメント率は6%で、平均の3倍です。"
+    },
+    {
+     "who": "同事",
+     "zh": "就按这个格式再发几条。",
+     "en": "Post a few more in the same format.",
+     "ja": "同じ形式でもう何本か投稿しよう。"
+    }
+   ]
+  },
+  {
+   "id": "sw-support-review",
+   "topic": "support",
+   "zh": "评分弹窗",
+   "en": "SKStoreReviewController",
+   "ja": "SKStoreReviewController",
+   "kana": "えすけーすとあれびゅーこんとろーら",
+   "also": {
+    "en": [
+     "requestReview"
+    ]
+   },
+   "gloss": "SKStoreReviewController",
+   "where": "iOS 代码里调用 requestReview 的系统评分弹窗；每年最多弹 3 次",
+   "when": "用户完成一次成功操作后，请他评分",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "用户第三次成功导出后，调用 SKStoreReviewController。",
+     "en": "Call SKStoreReviewController after the user's third successful export.",
+     "ja": "3回目のエクスポート成功後にSKStoreReviewControllerを呼び出そう。"
+    },
+    {
+     "who": "同事",
+     "zh": "别在报错或付费墙之后弹。",
+     "en": "Don't show it after an error or a paywall.",
+     "ja": "エラーやペイウォールの直後には出さないでね。"
+    }
+   ]
+  },
+  {
+   "id": "sw-support-privacy",
+   "topic": "support",
+   "zh": "隐私政策",
+   "en": "privacy policy",
+   "ja": "プライバシーポリシー",
+   "kana": "ぷらいばしーぽりしー",
+   "gloss": "privacy policy",
+   "where": "App Store Connect 必填链接、官网页脚、Stripe 审核",
+   "when": "上架或开通收款前必须有",
+   "lines": [
+    {
+     "who": "Apple 审核（消息）",
+     "zh": "请提供有效的隐私政策链接。",
+     "en": "Please provide a valid privacy policy URL.",
+     "ja": "有効なプライバシーポリシーのURLを提供してください。"
+    },
+    {
+     "who": "你",
+     "zh": "已更新，链接在应用信息里。",
+     "en": "Updated. The link is in the app information.",
+     "ja": "更新しました。リンクはApp情報に記載しています。"
+    }
+   ]
+  },
+  {
+   "id": "sw-support-tos",
+   "topic": "support",
+   "zh": "服务条款",
+   "en": "ToS",
+   "ja": "利用規約",
+   "kana": "りようきやく",
+   "also": {
+    "en": [
+     "Terms of Service",
+     "terms and conditions"
+    ]
+   },
+   "gloss": "ToS",
+   "where": "官网页脚、注册页勾选框、Stripe 审核",
+   "when": "规定退款、封号、免责；注册时要让用户同意",
+   "lines": [
+    {
+     "who": "用户（邮件）",
+     "zh": "条款里写的退款期限是多少天？",
+     "en": "How many days is the refund window in your terms?",
+     "ja": "利用規約には返金期限が何日と書かれていますか。"
+    },
+    {
+     "who": "你",
+     "zh": "见服务条款第 5 条：购买后 14 天内。",
+     "en": "See Section 5 of the Terms: within 14 days of purchase.",
+     "ja": "利用規約第5条をご覧ください。購入後14日以内です。"
+    }
+   ]
+  },
+  {
+   "id": "sw-support-gdpr",
+   "topic": "support",
+   "zh": "欧盟数据保护条例",
+   "en": "GDPR",
+   "ja": "GDPR",
+   "kana": "じーでぃーぴーあーる",
+   "also": {
+    "ja": [
+     "一般データ保護規則"
+    ]
+   },
+   "gloss": "GDPR",
+   "where": "隐私政策、Cookie 横幅、数据导出/删除请求",
+   "when": "有欧盟用户时；用户可以要求导出或删除数据",
+   "lines": [
+    {
+     "who": "用户（邮件）",
+     "zh": "根据 GDPR，请删除我的全部数据。",
+     "en": "Under GDPR, please delete all my data.",
+     "ja": "GDPRに基づき、私のデータをすべて削除してください。"
+    },
+    {
+     "who": "你",
+     "zh": "已删除账号和所有相关数据，请确认。",
+     "en": "Your account and all related data have been deleted. Please confirm.",
+     "ja": "アカウントと関連データをすべて削除しました。ご確認ください。"
+    }
+   ]
+  },
+  {
+   "id": "sw-support-feedback",
+   "topic": "support",
+   "zh": "用户反馈",
+   "en": "feedback",
+   "ja": "フィードバック",
+   "kana": "ふぃーどばっく",
+   "gloss": null,
+   "where": "应用内反馈按钮、邮件、Discord、Canny 反馈板",
+   "when": "上线早期主动问用户，比等差评强",
+   "lines": [
+    {
+     "who": "你 → 用户（邮件）",
+     "zh": "用了一周了，有什么想吐槽的地方吗？",
+     "en": "You've used it for a week now. Anything frustrating?",
+     "ja": "1週間使ってみて、不便な点はありましたか。"
+    },
+    {
+     "who": "用户",
+     "zh": "导出速度太慢了。",
+     "en": "The export is too slow.",
+     "ja": "エクスポートが遅すぎます。"
+    }
+   ]
+  },
+  {
+   "id": "sw-support-bug",
+   "topic": "support",
+   "zh": "缺陷报告",
+   "en": "bug report",
+   "ja": "バグ報告",
+   "kana": "ばぐほうこく",
+   "gloss": null,
+   "where": "GitHub Issues、客服邮箱、应用内反馈",
+   "when": "用户报错时；模板里要求系统版本、复现步骤",
+   "lines": [
+    {
+     "who": "你 → 用户（邮件）",
+     "zh": "方便说一下 macOS 版本和复现步骤吗？",
+     "en": "Could you tell me your macOS version and the steps to reproduce?",
+     "ja": "macOSのバージョンと再現手順を教えていただけますか。"
+    },
+    {
+     "who": "用户",
+     "zh": "macOS 15，点导出就闪退。",
+     "en": "macOS 15. It crashes when I click Export.",
+     "ja": "macOS 15で、エクスポートを押すとクラッシュします。"
+    }
+   ]
+  },
+  {
+   "id": "sw-support-featreq",
+   "topic": "support",
+   "zh": "功能请求",
+   "en": "feature request",
+   "ja": "機能リクエスト",
+   "kana": "きのうりくえすと",
+   "also": {
+    "en": [
+     "feature ask"
+    ],
+    "ja": [
+     "要望"
+    ]
+   },
+   "gloss": null,
+   "where": "Canny/GitHub Discussions/邮件；用投票排序",
+   "when": "用户想要新功能时，记录并告知排期",
+   "lines": [
+    {
+     "who": "用户（邮件）",
+     "zh": "能加个深色模式吗？",
+     "en": "Could you add dark mode?",
+     "ja": "ダークモードを追加していただけませんか。"
+    },
+    {
+     "who": "你",
+     "zh": "已加入路线图，下个版本会做。",
+     "en": "It's on the roadmap for the next release.",
+     "ja": "ロードマップに追加しました。次のバージョンで対応予定です。"
+    }
+   ]
+  },
+  {
+   "id": "sw-support-changelog",
+   "topic": "support",
+   "zh": "更新日志",
+   "en": "changelog",
+   "ja": "変更履歴",
+   "kana": "へんこうりれき",
+   "also": {
+    "en": [
+     "release notes"
+    ],
+    "ja": [
+     "リリースノート"
+    ]
+   },
+   "gloss": null,
+   "where": "官网 /changelog、App Store “新功能”、GitHub Releases",
+   "when": "每次发版后写，用户知道你在持续维护",
+   "lines": [
+    {
+     "who": "你 → 同事",
+     "zh": "新版本的 changelog 写好了吗？",
+     "en": "Is the changelog for the new version written?",
+     "ja": "新バージョンの変更履歴はもう書いた？"
+    },
+    {
+     "who": "同事",
+     "zh": "写好了，还加了致谢提需求的用户。",
+     "en": "Done, and I credited the users who requested features.",
+     "ja": "書いたよ。要望をくれたユーザーへの謝辞も入れた。"
+    }
+   ]
+  },
+  {
+   "id": "sw-support-reply",
+   "topic": "support",
+   "zh": "回复评论",
+   "en": "review reply",
+   "ja": "レビュー返信",
+   "kana": "れびゅーへんしん",
+   "gloss": null,
+   "where": "App Store Connect → 评分与评论 → 回复；Google Play 同理",
+   "when": "对差评尽快回复，解决后请对方改评分",
+   "lines": [
+    {
+     "who": "你（回复差评）",
+     "zh": "抱歉给您带来不便，已在 2.1 版修复，欢迎再试。",
+     "en": "Sorry for the trouble. It's fixed in 2.1. Please give it another try.",
+     "ja": "ご不便をおかけし申し訳ありません。バージョン2.1で修正しました。ぜひ再度お試しください。"
+    },
+    {
+     "who": "用户",
+     "zh": "更新后好了，已改成五星。",
+     "en": "It works after the update. I changed it to five stars.",
+     "ja": "アップデートで直りました。星5に変更しました。"
+    }
+   ]
+  },
+  {
+   "id": "sw-support-cancel",
+   "topic": "support",
+   "zh": "取消订阅",
+   "en": "cancel subscription",
+   "ja": "サブスクリプションの解約",
+   "kana": "さぶすくりぷしょんのかいやく",
+   "gloss": null,
+   "where": "设置里的订阅管理；iOS 用户要去 Apple ID 设置取消",
+   "when": "用户说“怎么取消”，先告诉在哪里",
+   "lines": [
+    {
+     "who": "用户（邮件）",
+     "zh": "请问怎么取消订阅？",
+     "en": "How do I cancel my subscription?",
+     "ja": "サブスクリプションの解約方法を教えてください。"
+    },
+    {
+     "who": "你",
+     "zh": "iPhone 设置 → Apple ID → 订阅，选择本应用点取消。",
+     "en": "On iPhone: Settings, Apple ID, Subscriptions, select our app and tap Cancel.",
+     "ja": "iPhoneの設定 → Apple ID → サブスクリプションから当アプリを選び、解約してください。"
+    }
+   ]
+  },
+  {
+   "id": "sw-support-jpuser",
+   "topic": "support",
+   "zh": "日本用户来信",
+   "en": "user inquiry (Japan)",
+   "ja": "お問い合わせ",
+   "kana": "おといあわせ",
+   "gloss": null,
+   "where": "日本用户的邮件和 App Store 评论，开头必有敬语",
+   "when": "回复日本用户：先道歉或致谢，再说结论",
+   "lines": [
+    {
+     "who": "日本用户（邮件）",
+     "zh": "我买了，但专业版功能用不了。",
+     "en": "I bought it but can't use the Pro features.",
+     "ja": "購入したのにプロ機能が使えません。"
+    },
+    {
+     "who": "你",
+     "zh": "给您添麻烦了，很抱歉。请试试恢复购买。",
+     "en": "Sorry for the inconvenience. Please restore purchases.",
+     "ja": "ご不便をおかけして申し訳ございません。購入の復元をお試しください。"
+    }
+   ]
+  },
+  {
+   "id": "sw-support-support",
+   "topic": "support",
+   "zh": "客服邮箱",
+   "en": "support email",
+   "ja": "サポート窓口",
+   "kana": "さぽーとまどぐち",
+   "gloss": null,
+   "where": "App Store 的支持 URL、官网页脚；一般用 support@",
+   "when": "每个商店页都必须有；回复时间要写明",
+   "lines": [
+    {
+     "who": "用户（邮件）",
+     "zh": "一周了还没有人回复我。",
+     "en": "No one has replied to me in a week.",
+     "ja": "1週間経っても返信がありません。"
+    },
+    {
+     "who": "你",
+     "zh": "非常抱歉，我们会在 24 小时内处理。",
+     "en": "Very sorry. We'll handle it within 24 hours.",
+     "ja": "大変申し訳ありません。24時間以内に対応いたします。"
+    }
+   ]
+  }
+ ]
+}

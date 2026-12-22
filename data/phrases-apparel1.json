@@ -1,0 +1,2965 @@
+{
+ "track": "apparel",
+ "topics": [
+  {
+   "id": "inquiry",
+   "zh": "询盘与客户沟通",
+   "en": "Inquiries & client communication",
+   "ja": "お問い合わせ・やり取り"
+  },
+  {
+   "id": "quote",
+   "zh": "报价与价格条款",
+   "en": "Quotation & price terms",
+   "ja": "見積・価格条件"
+  },
+  {
+   "id": "fabric",
+   "zh": "面料",
+   "en": "Fabrics",
+   "ja": "生地"
+  },
+  {
+   "id": "trims",
+   "zh": "辅料",
+   "en": "Trims & accessories",
+   "ja": "付属品"
+  },
+  {
+   "id": "sampling",
+   "zh": "打样",
+   "en": "Sampling & specs",
+   "ja": "サンプル・仕様"
+  }
+ ],
+ "items": [
+  {
+   "id": "ap-inquiry-rfq",
+   "topic": "inquiry",
+   "zh": "询盘",
+   "en": "inquiry / RFQ",
+   "ja": "お問い合わせ（見積依頼）",
+   "kana": "おといあわせ（みつもりいらい）",
+   "also": {
+    "en": [
+     "RFQ",
+     "enquiry"
+    ],
+    "ja": [
+     "見積依頼",
+     "引き合い"
+    ]
+   },
+   "gloss": "询盘",
+   "where": "客户通过邮件、LINE、官网表单或阿里国际站发来；英文正式叫 RFQ (request for quotation)",
+   "when": "客户第一次发款式、问能不能做、多少钱的时候",
+   "lines": [
+    {
+     "who": "客户（邮件）",
+     "zh": "想咨询贵司能否承接小批量生产，附上款式图。",
+     "en": "We would like to inquire whether you can produce a small batch. Style photos attached.",
+     "ja": "小ロットでの生産が可能かお伺いしたく、デザイン画を添付いたします。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "谢谢询盘。请问大概数量和目标价是多少？",
+     "en": "Thank you for your inquiry. Could you share the approximate quantity and target price?",
+     "ja": "お問い合わせありがとうございます。おおよその数量とご希望単価を教えていただけますか。"
+    }
+   ]
+  },
+  {
+   "id": "ap-inquiry-form",
+   "topic": "inquiry",
+   "zh": "询盘表单",
+   "en": "inquiry form",
+   "ja": "お問い合わせフォーム",
+   "kana": "おといあわせふぉーむ",
+   "gloss": "询盘表单",
+   "where": "官网「Contact」页、阿里国际站、Google 表单；一份好表单要收款式、数量、交期、目标价",
+   "when": "你要把客户引到固定表单里一次问全信息，而不是来回补问",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "为了准确报价，麻烦在这个表单里填一下款式和数量。",
+     "en": "To quote accurately, please fill in the style and quantity in this form.",
+     "ja": "正確なお見積りのため、こちらのフォームにデザインと数量をご入力ください。"
+    },
+    {
+     "who": "客户",
+     "zh": "好的，填好了，请确认。",
+     "en": "Done, please check it.",
+     "ja": "入力しました。ご確認ください。"
+    }
+   ]
+  },
+  {
+   "id": "ap-inquiry-oem",
+   "topic": "inquiry",
+   "zh": "OEM（贴牌代工）",
+   "en": "OEM (original equipment manufacturing)",
+   "ja": "OEM（相手先ブランド生産）",
+   "kana": "おーいーえむ（あいてさきぶらんどせいさん）",
+   "also": {
+    "ja": [
+     "OEM生産"
+    ]
+   },
+   "gloss": "OEM",
+   "where": "报价单、公司介绍、合同里都会写生产模式；日本品牌常按自己的设计图/tech pack 让你生产",
+   "when": "客户问「你们做 OEM 还是 ODM」时，说明你按对方设计生产",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "我们有自己的设计，贵司可以做 OEM 吗？",
+     "en": "We have our own designs. Do you do OEM?",
+     "ja": "自社デザインがあるのですが、OEMは可能ですか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "可以，按贵司的仕様書和样衣生产。",
+     "en": "Yes, we produce according to your spec sheet and sample.",
+     "ja": "はい、御社の仕様書とサンプルに基づいて生産いたします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-inquiry-odm",
+   "topic": "inquiry",
+   "zh": "ODM（自主设计代工）",
+   "en": "ODM (original design manufacturing)",
+   "ja": "ODM（設計・生産一括受託）",
+   "kana": "おーでぃーえむ",
+   "gloss": "ODM",
+   "where": "公司介绍、目录、展会（FaW TOKYO）上说明「我们出款」；客户从你的现成款里选改",
+   "when": "客户没有设计，要你出款或改你的现成款时",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "我们没有设计图，能请贵司提案吗？",
+     "en": "We don't have designs yet. Can you propose some?",
+     "ja": "デザインがまだないのですが、ご提案いただけますか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "可以，ODM 的话我们先发几款现有款式，您选了再改细节。",
+     "en": "Yes, as ODM we'll send our existing styles first, then adjust details of your pick.",
+     "ja": "ODMですので、まず既存デザインをお送りし、お選びいただいたものを調整します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-inquiry-obm",
+   "topic": "inquiry",
+   "zh": "OBM（自有品牌）",
+   "en": "OBM (own brand manufacturing)",
+   "ja": "自社ブランド（OBM）",
+   "kana": "じしゃぶらんど",
+   "gloss": "OBM",
+   "where": "聊工厂转型时用；工厂自己做品牌、卖到日本",
+   "when": "跟客户或同行说你们也有自有品牌时",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "贵司自己也有品牌吗？",
+     "en": "Do you have your own brand too?",
+     "ja": "御社でも自社ブランドをお持ちですか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "有，主要做 OEM，同时在做 OBM。",
+     "en": "Yes, mainly OEM, but we're also developing our own brand.",
+     "ja": "はい、OEMが中心ですが、自社ブランド（OBM）も展開しております。"
+    }
+   ]
+  },
+  {
+   "id": "ap-inquiry-private-label",
+   "topic": "inquiry",
+   "zh": "自有品牌贴牌",
+   "en": "private label",
+   "ja": "プライベートブランド（PB）",
+   "kana": "ぷらいべーとぶらんど",
+   "also": {
+    "ja": [
+     "PB",
+     "自社ブランド商品"
+    ]
+   },
+   "gloss": "private label",
+   "where": "英文邮件和日本买手店、百货、EC 的采购沟通里常用；你的货贴对方的牌",
+   "when": "对方是零售商/店铺，想用自己店名卖你的款",
+   "lines": [
+    {
+     "who": "买手",
+     "zh": "我们想做店铺自有品牌的衬衫。",
+     "en": "We'd like to make private label shirts for our shop.",
+     "ja": "店舗のプライベートブランドとしてシャツを作りたいです。"
+    },
+    {
+     "who": "你 → 海外买手（邮件）",
+     "zh": "没问题，我们可以贴您的主唛和洗标。",
+     "en": "No problem, we can attach your main label and care label.",
+     "ja": "問題ございません。御社のブランドネームと洗濯ネームを付けられます。"
+    }
+   ]
+  },
+  {
+   "id": "ap-inquiry-moq-lot",
+   "topic": "inquiry",
+   "zh": "小批量",
+   "en": "small lot",
+   "ja": "小ロット",
+   "kana": "しょうろっと",
+   "also": {
+    "en": [
+     "small batch",
+     "low MOQ"
+    ],
+    "ja": [
+     "少量生産"
+    ]
+   },
+   "gloss": "小ロット",
+   "where": "LINE、邮件、展会名片交换时必谈；日本小品牌常 50–100 件起",
+   "when": "客户问「少量能不能做」",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "一款 50 件也可以吗？",
+     "en": "Is 50 pieces per style OK?",
+     "ja": "1型50枚でも可能ですか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "小批量可以，但单价会高一些。",
+     "en": "Small lots are possible, but the unit price will be a bit higher.",
+     "ja": "小ロットも可能ですが、単価は少し高くなります。"
+    }
+   ]
+  },
+  {
+   "id": "ap-inquiry-fast",
+   "topic": "inquiry",
+   "zh": "小单快反",
+   "en": "small-batch quick response",
+   "ja": "小ロット・短納期対応（クイックレスポンス）",
+   "kana": "しょうろっと・たんのうきたいおう",
+   "also": {
+    "ja": [
+     "QR生産"
+    ]
+   },
+   "gloss": "小单快反",
+   "where": "介绍工厂强项时的话术；日本业内常说 QR 生産（クイックレスポンス）",
+   "when": "客户追加补货、季中加单、要很短交期时",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "卖得比预想好，能追加 30 件、快一点吗？",
+     "en": "It's selling better than expected. Can you add 30 pieces quickly?",
+     "ja": "予想より売れていて、30枚追加で急ぎ対応できますか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "可以，我们做小批量快速返单，大约 3 周。",
+     "en": "Yes, we do quick-response reorders, about 3 weeks.",
+     "ja": "はい、クイックレスポンス対応で、約3週間です。"
+    }
+   ]
+  },
+  {
+   "id": "ap-inquiry-reorder",
+   "topic": "inquiry",
+   "zh": "翻单（返单）",
+   "en": "repeat order / reorder",
+   "ja": "リピート発注（追加生産）",
+   "kana": "りぴーとはっちゅう",
+   "also": {
+    "en": [
+     "reorder"
+    ]
+   },
+   "gloss": "翻单",
+   "where": "LINE 上说「同款再下」；沿用上一单的确认样、版型、辅料表",
+   "when": "老客户要追加同款，或改颜色再做",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "上次那款想再下一单，颜色换成黑色。",
+     "en": "I'd like to reorder last time's style in black.",
+     "ja": "前回のデザインをリピートで、色を黒に変更して発注したいです。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "好的，版型和辅料按上次，不用重新打样。",
+     "en": "OK, pattern and trims same as last time, no new sample needed.",
+     "ja": "承知しました。型紙と付属は前回どおりで、再サンプルは不要です。"
+    }
+   ]
+  },
+  {
+   "id": "ap-inquiry-nda",
+   "topic": "inquiry",
+   "zh": "保密协议",
+   "en": "NDA (non-disclosure agreement)",
+   "ja": "秘密保持契約（NDA）",
+   "kana": "ひみつほじけいやく",
+   "gloss": "NDA",
+   "where": "邮件附件 PDF；发款式图、tech pack 之前签",
+   "when": "客户的设计还没发售，要你先签保密才给图",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "发设计图之前，想先签一份 NDA。",
+     "en": "Before sending the designs, I'd like to sign an NDA.",
+     "ja": "デザイン画をお送りする前に、NDAを締結させてください。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "没问题，请把 NDA 发过来，我们盖章后回传。",
+     "en": "Sure, please send the NDA and we'll return it signed and stamped.",
+     "ja": "承知しました。NDAをお送りください。押印のうえ返送いたします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-inquiry-greet",
+   "topic": "inquiry",
+   "zh": "承蒙关照（商务开头语）",
+   "en": "Thank you for your continued support",
+   "ja": "お世話になっております",
+   "kana": "おせわになっております",
+   "gloss": "敬語",
+   "where": "日文 LINE 和邮件的第一句，几乎每条都用",
+   "when": "任何日文商务消息的开头",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "承蒙关照。我是○○工厂的小王。",
+     "en": "Thank you for your continued support. This is Wang from XX Factory.",
+     "ja": "お世話になっております。○○工場の王です。"
+    },
+    {
+     "who": "客户",
+     "zh": "承蒙关照，样衣已经收到。",
+     "en": "Thank you as always. We received the sample.",
+     "ja": "お世話になっております。サンプルを受け取りました。"
+    }
+   ]
+  },
+  {
+   "id": "ap-inquiry-confirm",
+   "topic": "inquiry",
+   "zh": "请确认",
+   "en": "Please confirm / Could you check?",
+   "ja": "ご確認をお願いいたします",
+   "kana": "ごかくにんをおねがいいたします",
+   "also": {
+    "ja": [
+     "ご確認ください",
+     "ご確認のほどよろしくお願いいたします"
+    ]
+   },
+   "gloss": null,
+   "where": "邮件、LINE 结尾；发完报价、尺寸表、确认样都这么收尾",
+   "when": "你希望客户看一下并回复时",
+   "lines": [
+    {
+     "who": "你 → 日本客户（邮件）",
+     "zh": "报价单已附上，请确认。",
+     "en": "The quotation is attached. Please confirm.",
+     "ja": "お見積書を添付いたしますので、ご確認をお願いいたします。"
+    },
+    {
+     "who": "客户",
+     "zh": "确认后明天回复。",
+     "en": "I'll check and reply tomorrow.",
+     "ja": "確認して、明日ご返信します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-inquiry-apology",
+   "topic": "inquiry",
+   "zh": "抱歉晚回复",
+   "en": "Sorry for the late reply",
+   "ja": "返信が遅くなり申し訳ございません",
+   "kana": "へんしんがおそくなりもうしわけございません",
+   "gloss": null,
+   "where": "邮件、LINE 补一句；中国工厂时差/节假日常用",
+   "when": "隔了一天以上才回，或春节、国庆放假之后",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "抱歉晚回复，我们刚过完春节假期。",
+     "en": "Sorry for the late reply; we just came back from the Spring Festival holiday.",
+     "ja": "返信が遅くなり申し訳ございません。春節休暇が明けたところです。"
+    },
+    {
+     "who": "客户",
+     "zh": "没关系，请按顺序处理。",
+     "en": "No problem, please go ahead.",
+     "ja": "大丈夫です。進めてください。"
+    }
+   ]
+  },
+  {
+   "id": "ap-inquiry-urgent",
+   "topic": "inquiry",
+   "zh": "加急 / 尽快",
+   "en": "ASAP / urgent",
+   "ja": "至急・お急ぎ",
+   "kana": "しきゅう・おいそぎ",
+   "also": {
+    "en": [
+     "urgent",
+     "as soon as possible"
+    ]
+   },
+   "gloss": null,
+   "where": "LINE 上客户催进度，或你催客户回复",
+   "when": "催确认样、催付款、催补资料",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "面料明天要订，请今天内回复。",
+     "en": "We need to order the fabric tomorrow, so please reply today.",
+     "ja": "生地を明日発注するため、本日中にご返信をお願いします。"
+    },
+    {
+     "who": "客户",
+     "zh": "抱歉，马上确认。",
+     "en": "Sorry, I'll check right away.",
+     "ja": "失礼しました、すぐ確認します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-inquiry-deadline",
+   "topic": "inquiry",
+   "zh": "回复期限",
+   "en": "reply by / deadline",
+   "ja": "ご回答期限",
+   "kana": "ごかいとうきげん",
+   "gloss": null,
+   "where": "邮件正文末尾，配合日期",
+   "when": "需要客户在某个日期前回复，否则影响交期",
+   "lines": [
+    {
+     "who": "你 → 日本客户（邮件）",
+     "zh": "请在周五前回复，否则交期会顺延。",
+     "en": "Please reply by Friday, otherwise delivery will be delayed.",
+     "ja": "金曜日までにご回答いただけない場合、納期が延びます。"
+    },
+    {
+     "who": "客户",
+     "zh": "明白，周四回复。",
+     "en": "Understood, I'll reply on Thursday.",
+     "ja": "承知しました。木曜日にお返事します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-inquiry-video",
+   "topic": "inquiry",
+   "zh": "视频会议",
+   "en": "video call / online meeting",
+   "ja": "オンライン打ち合わせ",
+   "kana": "おんらいんうちあわせ",
+   "also": {
+    "ja": [
+     "オンラインMTG",
+     "Web会議"
+    ],
+    "en": [
+     "online meeting",
+     "Zoom call"
+    ]
+   },
+   "gloss": null,
+   "where": "Zoom、Google Meet、LINE 视频；约时间用",
+   "when": "打样前对尺寸、做法，或首次见客户",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "周三下午可以开个视频会议吗？",
+     "en": "Could we have a video call on Wednesday afternoon?",
+     "ja": "水曜日の午後にオンライン打ち合わせは可能でしょうか。"
+    },
+    {
+     "who": "客户",
+     "zh": "可以，下午三点（日本时间）怎么样？",
+     "en": "Yes, how about 3 pm Japan time?",
+     "ja": "はい、日本時間の15時はいかがですか。"
+    }
+   ]
+  },
+  {
+   "id": "ap-inquiry-attached",
+   "topic": "inquiry",
+   "zh": "附件",
+   "en": "attached",
+   "ja": "添付",
+   "kana": "てんぷ",
+   "also": {
+    "en": [
+     "enclosed",
+     "attachment"
+    ]
+   },
+   "gloss": null,
+   "where": "邮件、LINE 文件；报价单、尺寸表、照片都用",
+   "when": "你发文件给客户时",
+   "lines": [
+    {
+     "who": "你 → 日本客户（邮件）",
+     "zh": "尺寸表和照片见附件。",
+     "en": "Please see the attached size chart and photos.",
+     "ja": "寸法表と写真を添付いたします。"
+    },
+    {
+     "who": "客户",
+     "zh": "收到了，谢谢。",
+     "en": "Received, thank you.",
+     "ja": "受け取りました。ありがとうございます。"
+    }
+   ]
+  },
+  {
+   "id": "ap-quote-quotation",
+   "topic": "quote",
+   "zh": "报价单",
+   "en": "quotation / quote",
+   "ja": "お見積書",
+   "kana": "おみつもりしょ",
+   "also": {
+    "en": [
+     "quote",
+     "price quotation",
+     "proforma invoice (PI)"
+    ],
+    "ja": [
+     "見積",
+     "御見積"
+    ]
+   },
+   "gloss": "报价单",
+   "where": "邮件附件 PDF/Excel，写款号、数量、单价、币种、交期、有效期",
+   "when": "客户确认数量和面料后，正式报价",
+   "lines": [
+    {
+     "who": "你 → 日本客户（邮件）",
+     "zh": "报价单已附上，有效期 30 天。",
+     "en": "Quotation attached, valid for 30 days.",
+     "ja": "お見積書を添付いたします。有効期限は30日間です。"
+    },
+    {
+     "who": "客户",
+     "zh": "单价有点高，能再调整吗？",
+     "en": "The unit price is a bit high. Can you adjust it?",
+     "ja": "単価が少し高いので、調整いただけますか。"
+    }
+   ]
+  },
+  {
+   "id": "ap-quote-unit-price",
+   "topic": "quote",
+   "zh": "单价",
+   "en": "unit price",
+   "ja": "単価",
+   "kana": "たんか",
+   "gloss": null,
+   "where": "报价单、PI、LINE 里问价",
+   "when": "客户问「一件多少钱」",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "这款单价是多少？",
+     "en": "What is the unit price for this style?",
+     "ja": "このデザインの単価はいくらですか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "1000 件的话，单价 1,800 日元，FOB。",
+     "en": "For 1,000 pcs, the unit price is JPY 1,800, FOB.",
+     "ja": "1,000枚の場合、単価は1,800円、FOB条件です。"
+    }
+   ]
+  },
+  {
+   "id": "ap-quote-target",
+   "topic": "quote",
+   "zh": "目标价",
+   "en": "target price",
+   "ja": "希望単価（目標価格）",
+   "kana": "きぼうたんか（もくひょうかかく）",
+   "gloss": null,
+   "where": "询盘邮件、LINE；日本小品牌常直接给上代、下代",
+   "when": "你要知道对方预算才好选面料",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "请问目标价大概多少？我们按这个调整面料。",
+     "en": "What's your target price? We'll adjust the fabric accordingly.",
+     "ja": "ご希望単価はおいくらですか。それに合わせて生地を調整します。"
+    },
+    {
+     "who": "客户",
+     "zh": "一件 1,500 日元以内。",
+     "en": "Within JPY 1,500 per piece.",
+     "ja": "1枚1,500円以内でお願いします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-quote-moq",
+   "topic": "quote",
+   "zh": "最小起订量",
+   "en": "MOQ (minimum order quantity)",
+   "ja": "最低ロット（MOQ）",
+   "kana": "さいていろっと",
+   "also": {
+    "en": [
+     "minimum order"
+    ],
+    "ja": [
+     "最小ロット",
+     "最低発注数"
+    ]
+   },
+   "gloss": "MOQ",
+   "where": "报价单备注栏、官网、展会名片；通常「每款 / 每色」",
+   "when": "客户问最少几件，或你说明起订门槛",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "MOQ 是多少？",
+     "en": "What is your MOQ?",
+     "ja": "最低ロットはいくつですか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "每款每色 100 件起订。",
+     "en": "100 pieces per style per color.",
+     "ja": "1デザイン1色につき100枚からです。"
+    }
+   ]
+  },
+  {
+   "id": "ap-quote-tier",
+   "topic": "quote",
+   "zh": "阶梯价",
+   "en": "tiered pricing / price breaks",
+   "ja": "数量別単価（ロット別単価）",
+   "kana": "すうりょうべつたんか",
+   "gloss": "阶梯价",
+   "where": "报价单里多列：100 / 300 / 500 / 1000 件各一个价",
+   "when": "客户在犹豫下多少，你用价格引导加量",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "阶梯价：300 件 2,200 日元，500 件 1,950 日元。",
+     "en": "Tiered pricing: JPY 2,200 at 300 pcs, JPY 1,950 at 500 pcs.",
+     "ja": "数量別単価は、300枚で2,200円、500枚で1,950円です。"
+    },
+    {
+     "who": "客户",
+     "zh": "那我下 500 件。",
+     "en": "Then I'll order 500.",
+     "ja": "では、500枚で発注します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-quote-fob",
+   "topic": "quote",
+   "zh": "离岸价",
+   "en": "FOB (Free On Board)",
+   "ja": "FOB（本船渡し）",
+   "kana": "えふおーびー（ほんせんわたし）",
+   "gloss": "FOB",
+   "where": "报价单、PI、合同的价格条款，后面写港口，如 FOB Shanghai",
+   "when": "工厂负责把货送上船，海运费由客户付",
+   "lines": [
+    {
+     "who": "买手",
+     "zh": "请报 FOB 上海价。",
+     "en": "Please quote FOB Shanghai.",
+     "ja": "FOB上海でお見積りください。"
+    },
+    {
+     "who": "你 → 海外买手（邮件）",
+     "zh": "FOB 上海，不含海运和保险。",
+     "en": "FOB Shanghai, excluding freight and insurance.",
+     "ja": "FOB上海で、運賃・保険は含みません。"
+    }
+   ]
+  },
+  {
+   "id": "ap-quote-exw",
+   "topic": "quote",
+   "zh": "工厂交货价",
+   "en": "EXW (Ex Works)",
+   "ja": "EXW（工場渡し）",
+   "kana": "いーえっくすだぶりゅー（こうじょうわたし）",
+   "gloss": "EXW",
+   "where": "报价单价格条款；在厂门口交货",
+   "when": "客户自己找货代来工厂提货",
+   "lines": [
+    {
+     "who": "买手",
+     "zh": "我们自己的货代到厂提货，报 EXW。",
+     "en": "Our forwarder will pick up at your factory, so quote EXW.",
+     "ja": "当社の貨物業者が工場で引き取るので、EXWでお願いします。"
+    },
+    {
+     "who": "你 → 海外买手（邮件）",
+     "zh": "好的，EXW 价格不含出口报关。",
+     "en": "OK, the EXW price excludes export clearance.",
+     "ja": "承知しました。EXW価格には輸出通関は含まれません。"
+    }
+   ]
+  },
+  {
+   "id": "ap-quote-cif",
+   "topic": "quote",
+   "zh": "到岸价",
+   "en": "CIF (Cost, Insurance and Freight)",
+   "ja": "CIF（運賃保険料込み）",
+   "kana": "しーあいえふ（うんちんほけんりょうこみ）",
+   "gloss": "CIF",
+   "where": "报价单、PI；写到目的港，如 CIF Tokyo",
+   "when": "客户想要含海运和保险的价格",
+   "lines": [
+    {
+     "who": "买手",
+     "zh": "可以报 CIF 东京吗？",
+     "en": "Can you quote CIF Tokyo?",
+     "ja": "CIF東京でお見積りいただけますか。"
+    },
+    {
+     "who": "你 → 海外买手（邮件）",
+     "zh": "可以，海运费按当天报价，会另附。",
+     "en": "Yes, freight follows the day's rate and will be attached separately.",
+     "ja": "可能です。運賃は当日の相場に基づき、別途添付します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-quote-ddp",
+   "topic": "quote",
+   "zh": "完税到门价",
+   "en": "DDP (Delivered Duty Paid)",
+   "ja": "DDP（関税込み持込渡し）",
+   "kana": "でぃーでぃーぴー",
+   "gloss": "DDP",
+   "where": "日本小客户嫌麻烦时要求；价格含关税、消费税、送到指定地址",
+   "when": "客户要你包送货到门、含关税",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "能不能 DDP 直接送到我们仓库？",
+     "en": "Can you ship DDP directly to our warehouse?",
+     "ja": "DDPで当社倉庫まで直送いただけますか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "可以，但要含关税，价格会调整。",
+     "en": "Yes, but duties are included so the price changes.",
+     "ja": "可能ですが、関税込みになるため価格が変わります。"
+    }
+   ]
+  },
+  {
+   "id": "ap-quote-incoterms",
+   "topic": "quote",
+   "zh": "国际贸易术语",
+   "en": "Incoterms",
+   "ja": "インコタームズ（貿易条件）",
+   "kana": "いんこたーむず（ぼうえきじょうけん）",
+   "also": {
+    "ja": [
+     "インコタームズ"
+    ]
+   },
+   "gloss": "Incoterms",
+   "where": "PI、合同、报价单里一行；常见 EXW/FOB/CIF/DDP",
+   "when": "谈价格先确认谁付运费、谁办清关",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "贸易条件是 FOB 还是 CIF？",
+     "en": "Which Incoterms: FOB or CIF?",
+     "ja": "貿易条件はFOBとCIF、どちらでしょうか。"
+    },
+    {
+     "who": "客户",
+     "zh": "FOB 就好。",
+     "en": "FOB is fine.",
+     "ja": "FOBで大丈夫です。"
+    }
+   ]
+  },
+  {
+   "id": "ap-quote-consumption",
+   "topic": "quote",
+   "zh": "单耗",
+   "en": "fabric consumption (per piece)",
+   "ja": "用尺（要尺）",
+   "kana": "ようじゃく",
+   "also": {
+    "en": [
+     "yield",
+     "fabric usage"
+    ],
+    "ja": [
+     "所要尺",
+     "要尺"
+    ]
+   },
+   "gloss": "单耗",
+   "where": "成本核算表 / 裁剪单；每件用几米面料，按幅宽算",
+   "when": "你核成本、客户问为什么价格这样时",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "这款一件用尺是多少？",
+     "en": "What's the fabric consumption per piece?",
+     "ja": "このデザインの1枚あたりの用尺はどれくらいですか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "幅宽 150cm，用尺 1.6 米。",
+     "en": "Width 150cm, consumption 1.6 m.",
+     "ja": "生地幅150cmで、用尺は1.6mです。"
+    }
+   ]
+  },
+  {
+   "id": "ap-quote-loss",
+   "topic": "quote",
+   "zh": "损耗率",
+   "en": "wastage rate / loss rate",
+   "ja": "ロス率（歩留まり）",
+   "kana": "ろすりつ（ぶどまり）",
+   "also": {
+    "en": [
+     "wastage"
+    ],
+    "ja": [
+     "ロス",
+     "生地ロス"
+    ]
+   },
+   "gloss": "损耗率",
+   "where": "成本表里面料 +3~5%；大货采购面料时多订",
+   "when": "你解释为什么多订面料，或客户问价格构成",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "报价里的损耗是多少？",
+     "en": "How much wastage is in the quote?",
+     "ja": "見積に含まれるロスはどれくらいですか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "面料损耗按 5% 计算。",
+     "en": "We calculate fabric wastage at 5%.",
+     "ja": "生地のロスは5%で計算しています。"
+    }
+   ]
+  },
+  {
+   "id": "ap-quote-marker",
+   "topic": "quote",
+   "zh": "排料（排版）",
+   "en": "marker making / marker layout",
+   "ja": "マーキング（レイアウト）",
+   "kana": "まーきんぐ",
+   "also": {
+    "ja": [
+     "マーキング",
+     "パターンレイアウト"
+    ]
+   },
+   "gloss": "排料",
+   "where": "CAD 排料图；决定用尺、报价前常先排一次",
+   "when": "面料贵、花型要对条时，要排料才能给准确用尺",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "这款要对条，排料后用尺会增加。",
+     "en": "This one needs stripe matching, so consumption goes up after marking.",
+     "ja": "ストライプの柄合わせがあるため、マーキング後の用尺が増えます。"
+    },
+    {
+     "who": "客户",
+     "zh": "明白，请按排料后的价格报。",
+     "en": "Understood, please quote after marking.",
+     "ja": "承知しました。マーキング後の価格でお願いします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-quote-fx",
+   "topic": "quote",
+   "zh": "汇率",
+   "en": "exchange rate",
+   "ja": "為替レート",
+   "kana": "かわせれーと",
+   "gloss": null,
+   "where": "报价单备注「按 1 JPY = 0.048 CNY」；大货付款前确认",
+   "when": "日元贬值，要锁定汇率或加缓冲",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "报价按 1 日元兑 0.048 人民币计算。",
+     "en": "The quote is based on 1 JPY = 0.048 CNY.",
+     "ja": "お見積りは1円=0.048元で計算しています。"
+    },
+    {
+     "who": "客户",
+     "zh": "汇率变动怎么处理？",
+     "en": "How do you handle exchange rate changes?",
+     "ja": "為替変動はどうなりますか。"
+    }
+   ]
+  },
+  {
+   "id": "ap-quote-fx-buffer",
+   "topic": "quote",
+   "zh": "汇率缓冲",
+   "en": "exchange rate buffer",
+   "ja": "為替リスク調整",
+   "kana": "かわせりすくちょうせい",
+   "gloss": "汇率缓冲",
+   "where": "报价条款：若汇率变动超过 3%，价格重新协商",
+   "when": "大货周期长，担心日元波动",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "如果汇率变动超过 3%，我们要重新协商价格。",
+     "en": "If the rate moves over 3%, we need to renegotiate.",
+     "ja": "為替が3%以上変動した場合は、価格を再協議させてください。"
+    },
+    {
+     "who": "客户",
+     "zh": "可以，那样合理。",
+     "en": "OK, that's fair.",
+     "ja": "はい、それなら妥当です。"
+    }
+   ]
+  },
+  {
+   "id": "ap-quote-tt",
+   "topic": "quote",
+   "zh": "电汇",
+   "en": "T/T (telegraphic transfer)",
+   "ja": "電信送金（T/T）",
+   "kana": "でんしんそうきん",
+   "also": {
+    "en": [
+     "wire transfer",
+     "30% deposit"
+    ],
+    "ja": [
+     "前払い",
+     "銀行振込"
+    ]
+   },
+   "gloss": "T/T",
+   "where": "合同和 PI 的付款条款，常见「30% 预付，70% 出货前」",
+   "when": "确认付款方式、发 PI 让客户付定金",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "付款方式是 T/T，30% 定金，余款发货前付清。",
+     "en": "Payment by T/T: 30% deposit, balance before shipment.",
+     "ja": "お支払いはT/Tで、手付金30%、残金は出荷前にお願いします。"
+    },
+    {
+     "who": "客户",
+     "zh": "明白，发 PI 吧。",
+     "en": "Understood, please send the PI.",
+     "ja": "承知しました。PIをお送りください。"
+    }
+   ]
+  },
+  {
+   "id": "ap-quote-lc",
+   "topic": "quote",
+   "zh": "信用证",
+   "en": "L/C (letter of credit)",
+   "ja": "信用状（L/C）",
+   "kana": "しんようじょう",
+   "gloss": "L/C",
+   "where": "大额订单、新客户；银行出具，凭单据付款",
+   "when": "客户要求更安全的付款方式",
+   "lines": [
+    {
+     "who": "买手",
+     "zh": "我们想用信用证付款。",
+     "en": "We'd like to pay by L/C.",
+     "ja": "L/Cでのお支払いを希望します。"
+    },
+    {
+     "who": "你 → 海外买手（邮件）",
+     "zh": "可以，请提供开证行信息，开证费由您承担。",
+     "en": "OK, please share the issuing bank; the L/C fees are on your side.",
+     "ja": "可能です。開設銀行情報をお知らせください。信用状の手数料はご負担ください。"
+    }
+   ]
+  },
+  {
+   "id": "ap-quote-lead-time",
+   "topic": "quote",
+   "zh": "交期",
+   "en": "lead time",
+   "ja": "納期（リードタイム）",
+   "kana": "のうき（りーどたいむ）",
+   "also": {
+    "en": [
+     "delivery time"
+    ],
+    "ja": [
+     "納期",
+     "リードタイム"
+    ]
+   },
+   "gloss": "Lead time",
+   "where": "报价单和订单确认书；从下单/确认样算到出货",
+   "when": "客户问多久能交",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "下单后交期是多久？",
+     "en": "What's the lead time after the order?",
+     "ja": "発注後の納期はどれくらいですか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "确认样通过后 45 天出货。",
+     "en": "45 days after the sample is approved.",
+     "ja": "確認サンプルの承認後、45日で出荷します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-quote-backward",
+   "topic": "quote",
+   "zh": "交期倒排",
+   "en": "backward scheduling",
+   "ja": "逆算スケジュール",
+   "kana": "ぎゃくさんすけじゅーる",
+   "gloss": "交期倒排",
+   "where": "你给客户发排期表：上架日倒推面料、裁剪、车缝、检验",
+   "when": "客户有发售日，你要告诉他最晚什么时候下单",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "4 月 15 日要上架，最晚什么时候下单？",
+     "en": "We launch on April 15. When's the latest to order?",
+     "ja": "4月15日発売ですが、いつまでに発注すればいいですか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "倒推的话，2 月 20 日前必须确认。",
+     "en": "Counting backward, we need confirmation by February 20.",
+     "ja": "逆算すると、2月20日までにご確定が必要です。"
+    }
+   ]
+  },
+  {
+   "id": "ap-quote-deposit",
+   "topic": "quote",
+   "zh": "定金",
+   "en": "deposit",
+   "ja": "手付金（前受金）",
+   "kana": "てつけきん（まえうけきん）",
+   "gloss": null,
+   "where": "PI 上的付款条款",
+   "when": "确认订单、下面料前收",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "定金到账后我们才下面料。",
+     "en": "We'll order fabric once the deposit arrives.",
+     "ja": "手付金のご入金確認後に生地を発注します。"
+    },
+    {
+     "who": "客户",
+     "zh": "已汇款，请查收。",
+     "en": "I've transferred it, please check.",
+     "ja": "送金しましたので、ご確認ください。"
+    }
+   ]
+  },
+  {
+   "id": "ap-fabric-greige",
+   "topic": "fabric",
+   "zh": "生地（坯布）",
+   "en": "greige / grey fabric",
+   "ja": "生地（きじ）",
+   "kana": "きじ",
+   "also": {
+    "en": [
+     "fabric",
+     "grey fabric (unfinished)"
+    ]
+   },
+   "gloss": "生地",
+   "where": "面料供应商、染厂；日语「生地」既指面料也指未染坯布，场合要分清",
+   "when": "日本客户说「生地」多半就是面料；染厂说才是坯布",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "这款生地想用棉麻。",
+     "en": "We want a cotton-linen fabric for this one.",
+     "ja": "この商品の生地は綿麻でお願いします。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "好的，我们发几个生地样本给您选。",
+     "en": "OK, we'll send some fabric swatches to choose from.",
+     "ja": "承知しました。生地サンプルをいくつかお送りします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-fabric-gsm",
+   "topic": "fabric",
+   "zh": "克重",
+   "en": "GSM (grams per square meter)",
+   "ja": "目付（めつけ）",
+   "kana": "めつけ",
+   "also": {
+    "en": [
+     "fabric weight",
+     "g/m2"
+    ],
+    "ja": [
+     "g/㎡",
+     "生地の厚さ"
+    ]
+   },
+   "gloss": "GSM",
+   "where": "面料规格、报价单、tech pack；日本也用 g/㎡ 或 oz",
+   "when": "你介绍面料厚薄",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "这个面料克重多少？",
+     "en": "What's the GSM of this fabric?",
+     "ja": "この生地の目付はどれくらいですか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "220 克，偏厚，适合秋冬。",
+     "en": "220 GSM, fairly heavy, good for fall and winter.",
+     "ja": "目付は220g/㎡で、やや厚手、秋冬向きです。"
+    }
+   ]
+  },
+  {
+   "id": "ap-fabric-width",
+   "topic": "fabric",
+   "zh": "幅宽",
+   "en": "fabric width",
+   "ja": "生地幅（巾）",
+   "kana": "きじはば",
+   "also": {
+    "en": [
+     "cuttable width",
+     "usable width"
+    ],
+    "ja": [
+     "巾",
+     "有効幅"
+    ]
+   },
+   "gloss": null,
+   "where": "面料报价、用尺计算、裁剪；常见 150cm、110cm",
+   "when": "算单耗前先问幅宽",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "这块面料幅宽是 148cm，有效幅宽 145cm。",
+     "en": "This fabric is 148cm wide, 145cm usable.",
+     "ja": "この生地の幅は148cm、有効幅は145cmです。"
+    },
+    {
+     "who": "客户",
+     "zh": "那用尺要重新算吗？",
+     "en": "Then we need to recalculate consumption?",
+     "ja": "では、用尺を再計算しますか。"
+    }
+   ]
+  },
+  {
+   "id": "ap-fabric-composition",
+   "topic": "fabric",
+   "zh": "成分",
+   "en": "fabric composition",
+   "ja": "混率（組成）",
+   "kana": "こんりつ（そせい）",
+   "also": {
+    "ja": [
+     "組成",
+     "素材"
+    ],
+    "en": [
+     "fiber content",
+     "material"
+    ]
+   },
+   "gloss": null,
+   "where": "洗标、品质表示、面料样卡上都写；如 綿100%、ポリエステル65%",
+   "when": "确认面料成分，填洗标、查表示法",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "成分是什么？",
+     "en": "What's the composition?",
+     "ja": "混率を教えてください。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "棉 60%，涤纶 40%。",
+     "en": "60% cotton, 40% polyester.",
+     "ja": "綿60%、ポリエステル40%です。"
+    }
+   ]
+  },
+  {
+   "id": "ap-fabric-cotton",
+   "topic": "fabric",
+   "zh": "纯棉",
+   "en": "100% cotton",
+   "ja": "綿100%",
+   "kana": "めんひゃくぱーせんと",
+   "gloss": null,
+   "where": "洗标成分栏；日本习惯写「綿」不写「コットン」",
+   "when": "确认客户要纯棉还是混纺",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "要纯棉的，不要混纺。",
+     "en": "We want 100% cotton, no blends.",
+     "ja": "綿100%でお願いします。混紡は避けたいです。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "好的，纯棉的有三个克重可选。",
+     "en": "OK, 100% cotton comes in three weights.",
+     "ja": "承知しました。綿100%で、目付は3種類ございます。"
+    }
+   ]
+  },
+  {
+   "id": "ap-fabric-poly",
+   "topic": "fabric",
+   "zh": "涤纶",
+   "en": "polyester",
+   "ja": "ポリエステル",
+   "kana": "ぽりえすてる",
+   "also": {
+    "ja": [
+     "ポリ",
+     "ポリエステル"
+    ]
+   },
+   "gloss": null,
+   "where": "成分、面料报价、洗标",
+   "when": "面料含涤纶，或客户要防皱、耐洗",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "涤纶比例高，不容易皱。",
+     "en": "With high polyester content it wrinkles less.",
+     "ja": "ポリエステルの割合が高いと、シワになりにくいです。"
+    },
+    {
+     "who": "客户",
+     "zh": "但是手感会怎样？",
+     "en": "How will it feel?",
+     "ja": "風合いはどうなりますか。"
+    }
+   ]
+  },
+  {
+   "id": "ap-fabric-linen",
+   "topic": "fabric",
+   "zh": "亚麻",
+   "en": "linen",
+   "ja": "麻（リネン）",
+   "kana": "あさ（りねん）",
+   "gloss": null,
+   "where": "日本女装、夏装偏爱；面料表、洗标",
+   "when": "接日本夏季订单，客户指定麻",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "夏款想用麻。",
+     "en": "We'd like linen for the summer line.",
+     "ja": "夏物は麻素材にしたいです。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "麻有缩水和皱纹，需要先做缩率测试。",
+     "en": "Linen shrinks and wrinkles, so we should test shrinkage first.",
+     "ja": "麻は縮みやシワが出るので、先に縮率テストをします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-fabric-knit",
+   "topic": "fabric",
+   "zh": "针织面料",
+   "en": "knit fabric",
+   "ja": "ニット生地（カットソー）",
+   "kana": "にっときじ（かっとそー）",
+   "also": {
+    "en": [
+     "jersey",
+     "knitwear"
+    ],
+    "ja": [
+     "編み物",
+     "天竺"
+    ]
+   },
+   "gloss": null,
+   "where": "面料大类；日本说ニット偏毛衣，T恤类叫カットソー",
+   "when": "区分针织（knit）和梭织（woven）",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "这款是针织，要先做样确认弹性。",
+     "en": "This one is knit, so we'll make a sample to check stretch.",
+     "ja": "こちらは編み生地のため、サンプルで伸びを確認します。"
+    },
+    {
+     "who": "客户",
+     "zh": "请用天竺棉。",
+     "en": "Please use single jersey.",
+     "ja": "天竺でお願いします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-fabric-woven",
+   "topic": "fabric",
+   "zh": "梭织面料",
+   "en": "woven fabric",
+   "ja": "織物",
+   "kana": "おりもの",
+   "gloss": null,
+   "where": "衬衫、西装、裤子用；面料、tech pack 里区分",
+   "when": "说明工艺大类",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "这款是梭织还是针织？",
+     "en": "Is it woven or knit?",
+     "ja": "これは織物ですか、編み物ですか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "梭织，平纹，纱支 40 支。",
+     "en": "Woven, plain weave, 40s yarn count.",
+     "ja": "織物で、平織り、40番手です。"
+    }
+   ]
+  },
+  {
+   "id": "ap-fabric-swatch",
+   "topic": "fabric",
+   "zh": "面料小样",
+   "en": "swatch",
+   "ja": "生地サンプル（スウォッチ）",
+   "kana": "きじさんぷる（すうぉっち）",
+   "also": {
+    "en": [
+     "fabric sample",
+     "swatch card"
+    ],
+    "ja": [
+     "生地見本",
+     "スワッチ"
+    ]
+   },
+   "gloss": "swatch",
+   "where": "DHL/顺丰寄给客户，贴在色卡上；注明品号、成分、克重",
+   "when": "客户选面料、确认手感和颜色时",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "我们明天寄面料小样给您。",
+     "en": "We'll send you fabric swatches tomorrow.",
+     "ja": "明日、生地サンプルをお送りします。"
+    },
+    {
+     "who": "客户",
+     "zh": "请附上品号和价格。",
+     "en": "Please include item numbers and prices.",
+     "ja": "品番と価格も添えてください。"
+    }
+   ]
+  },
+  {
+   "id": "ap-fabric-pantone",
+   "topic": "fabric",
+   "zh": "潘通色号",
+   "en": "Pantone (TCX/TPG)",
+   "ja": "パントン（パントーン）色番号",
+   "kana": "ぱんとん・しきばんごう",
+   "gloss": "Pantone",
+   "where": "tech pack 的色卡页，写 PANTONE 19-4052 TCX 之类；染厂按此打色",
+   "when": "客户给你颜色要求，或你对色",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "颜色是 Pantone 19-4052。",
+     "en": "The color is Pantone 19-4052.",
+     "ja": "色はパントーンの19-4052です。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "收到，染厂打个色，先发色样给您。",
+     "en": "Got it, the dye house will make a lab dip for you first.",
+     "ja": "承知しました。染工場で色を作り、先に色見本をお送りします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-fabric-labdip",
+   "topic": "fabric",
+   "zh": "打色样",
+   "en": "lab dip",
+   "ja": "ラボディップ（色出し）",
+   "kana": "らぼでぃっぷ（いろだし）",
+   "also": {
+    "ja": [
+     "色出し",
+     "色見本"
+    ]
+   },
+   "gloss": null,
+   "where": "染厂小样；贴 A/B/C 三色让客户选",
+   "when": "颜色不是现成面料，要重新染",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "这是三个 lab dip，A 最接近。",
+     "en": "Here are three lab dips; A is the closest.",
+     "ja": "ラボディップを3色お送りします。Aが一番近いです。"
+    },
+    {
+     "who": "客户",
+     "zh": "A 的话，稍微再暗一点。",
+     "en": "A is good, just a bit darker.",
+     "ja": "Aで、もう少しだけ濃くお願いします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-fabric-shrinkage",
+   "topic": "fabric",
+   "zh": "缩率",
+   "en": "shrinkage rate",
+   "ja": "縮率（しゅくりつ）",
+   "kana": "しゅくりつ",
+   "also": {
+    "en": [
+     "shrinkage"
+    ],
+    "ja": [
+     "収縮率",
+     "洗い縮み"
+    ]
+   },
+   "gloss": null,
+   "where": "面料测试报告；水洗后经向/纬向缩多少 %；日本客户很在意",
+   "when": "打样后水洗测试，或客户问洗后会不会变小",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "洗水后的缩率是多少？",
+     "en": "What's the shrinkage after washing?",
+     "ja": "洗濯後の縮率はどのくらいですか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "经向 -2%，纬向 -1.5%，在标准内。",
+     "en": "Warp -2%, weft -1.5%, within standard.",
+     "ja": "縦-2%、横-1.5%で、規格内です。"
+    }
+   ]
+  },
+  {
+   "id": "ap-fabric-colorfast",
+   "topic": "fabric",
+   "zh": "色牢度",
+   "en": "color fastness",
+   "ja": "色堅牢度",
+   "kana": "いろけんろうど",
+   "also": {
+    "ja": [
+     "色落ち",
+     "色移り"
+    ]
+   },
+   "gloss": null,
+   "where": "检测报告；耐洗、耐摩擦、耐汗渍，分 1–5 级",
+   "when": "深色、白色拼接款，客户担心掉色沾色",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "深色会不会沾到白色上？",
+     "en": "Will the dark color bleed onto the white?",
+     "ja": "濃色が白に色移りしませんか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "耐摩擦色牢度 4 级，我们发检测报告。",
+     "en": "Rubbing fastness is grade 4; we'll send the test report.",
+     "ja": "摩擦堅牢度は4級です。試験報告書をお送りします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-fabric-pilling",
+   "topic": "fabric",
+   "zh": "起球",
+   "en": "pilling",
+   "ja": "ピリング（毛玉）",
+   "kana": "ぴりんぐ（けだま）",
+   "gloss": null,
+   "where": "面料检测，针织、抓毛面料常见",
+   "when": "客户投诉起球，或要先测",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "这个面料容易起球吗？",
+     "en": "Does this fabric pill easily?",
+     "ja": "この生地は毛玉ができやすいですか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "起球测试 4 级，比较稳定。",
+     "en": "Pilling test grade 4, quite stable.",
+     "ja": "ピリング試験は4級で、安定しています。"
+    }
+   ]
+  },
+  {
+   "id": "ap-fabric-hand",
+   "topic": "fabric",
+   "zh": "手感",
+   "en": "hand feel",
+   "ja": "風合い（ふうあい）",
+   "kana": "ふうあい",
+   "also": {
+    "en": [
+     "hand",
+     "touch"
+    ]
+   },
+   "gloss": null,
+   "where": "面料沟通；日本客户非常重视，用来形容柔软、挺括",
+   "when": "客户收到面料小样，说想要的感觉",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "风合再柔软一点。",
+     "en": "I'd like a softer hand feel.",
+     "ja": "風合いをもう少し柔らかくしたいです。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "我们做柔软整理，手感会更好。",
+     "en": "We can do a softening finish for a better hand feel.",
+     "ja": "柔軟加工をすれば、風合いが良くなります。"
+    }
+   ]
+  },
+  {
+   "id": "ap-fabric-finish",
+   "topic": "fabric",
+   "zh": "后整理",
+   "en": "fabric finishing",
+   "ja": "加工（後加工）",
+   "kana": "かこう（あとかこう）",
+   "also": {
+    "ja": [
+     "撥水加工",
+     "防シワ加工"
+    ]
+   },
+   "gloss": null,
+   "where": "面料加工：防水、柔软、防皱、抗菌",
+   "when": "客户要特殊功能或手感",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "这个面料可以做防水加工吗？",
+     "en": "Can this fabric get a water-repellent finish?",
+     "ja": "この生地に撥水加工は可能ですか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "可以，加工费每米 8 元，交期加 5 天。",
+     "en": "Yes, 8 yuan per meter, plus 5 days.",
+     "ja": "可能です。加工費はメートルあたり8元、納期は5日延びます。"
+    }
+   ]
+  },
+  {
+   "id": "ap-fabric-stock",
+   "topic": "fabric",
+   "zh": "现货面料",
+   "en": "stock fabric / ready stock",
+   "ja": "在庫生地（ストック）",
+   "kana": "ざいこきじ",
+   "gloss": null,
+   "where": "面料供应商、客户小单；不用等织造，直接裁剪",
+   "when": "小单、急单，省去备料时间",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "能用现货面料吗？交期很急。",
+     "en": "Can you use ready-stock fabric? It's urgent.",
+     "ja": "在庫生地で対応できますか。急ぎです。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "现货有三种颜色，5 天就能开裁。",
+     "en": "Three colors are in stock; we can start cutting in 5 days.",
+     "ja": "在庫は3色あり、5日で裁断を始められます。"
+    }
+   ]
+  },
+  {
+   "id": "ap-fabric-oeko",
+   "topic": "fabric",
+   "zh": "OEKO-TEX 认证",
+   "en": "OEKO-TEX",
+   "ja": "エコテックス",
+   "kana": "えこてっくす",
+   "gloss": "OEKO-TEX",
+   "where": "检测证书、面料样卡；Standard 100 常用于婴童",
+   "when": "客户要环保安全证书",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "面料有 OEKO-TEX 证书吗？",
+     "en": "Does the fabric have OEKO-TEX certification?",
+     "ja": "生地はエコテックスの認証がありますか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "有，Standard 100，证书发您。",
+     "en": "Yes, Standard 100; I'll send the certificate.",
+     "ja": "はい、スタンダード100で、証明書をお送りします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-fabric-gots",
+   "topic": "fabric",
+   "zh": "GOTS 有机认证",
+   "en": "GOTS (Global Organic Textile Standard)",
+   "ja": "GOTS（オーガニックテキスタイル基準）",
+   "kana": "ごっつ",
+   "gloss": "GOTS",
+   "where": "认证证书、交易证书 TC；有机棉品牌常要求",
+   "when": "客户是有机品牌，要证书",
+   "lines": [
+    {
+     "who": "买手",
+     "zh": "我们需要 GOTS 认证的有机棉。",
+     "en": "We need GOTS-certified organic cotton.",
+     "ja": "GOTS認証のオーガニックコットンが必要です。"
+    },
+    {
+     "who": "你 → 海外买手（邮件）",
+     "zh": "可以，每笔订单都附 TC。",
+     "en": "Yes, we provide a TC with every order.",
+     "ja": "可能です。注文ごとにTCを添付します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-fabric-grs",
+   "topic": "fabric",
+   "zh": "GRS 再生认证",
+   "en": "GRS (Global Recycled Standard)",
+   "ja": "GRS（グローバルリサイクルスタンダード）",
+   "kana": "じーあーるえす",
+   "gloss": "GRS",
+   "where": "认证证书、环保品牌采购条件",
+   "when": "客户做再生涤纶系列",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "再生涤纶有 GRS 证书吗？",
+     "en": "Does the recycled polyester have a GRS certificate?",
+     "ja": "再生ポリエステルのGRS証明書はありますか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "有，面料厂提供，我们再发您。",
+     "en": "Yes, the mill provides it and we'll forward it.",
+     "ja": "あります。生地メーカーから入手し、お送りします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-fabric-mill",
+   "topic": "fabric",
+   "zh": "面料厂",
+   "en": "fabric mill",
+   "ja": "テキスタイルメーカー（生地メーカー）",
+   "kana": "てきすたいるめーかー",
+   "gloss": null,
+   "where": "展会（Texworld、PV）、日本商社；你和供应商沟通",
+   "when": "你找面料厂下单，或客户问面料来源",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "面料是哪家厂做的？",
+     "en": "Which mill makes this fabric?",
+     "ja": "生地はどこのメーカーですか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "浙江的合作厂，合作五年了。",
+     "en": "A partner mill in Zhejiang; we've worked together five years.",
+     "ja": "浙江の提携工場で、5年の取引があります。"
+    }
+   ]
+  },
+  {
+   "id": "ap-fabric-lot",
+   "topic": "fabric",
+   "zh": "色号批次",
+   "en": "dye lot",
+   "ja": "染めロット（ロットNo.）",
+   "kana": "そめろっと",
+   "gloss": null,
+   "where": "面料到货、同一款多次下单；不同批次可能色差",
+   "when": "大货分批发货时，要求同一缸",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "请保证全部同一染色批次。",
+     "en": "Please make sure everything is from the same dye lot.",
+     "ja": "すべて同じ染めロットでお願いします。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "同一缸面料，色差控制在 4 级。",
+     "en": "Same dye lot, color difference within grade 4.",
+     "ja": "同一ロットで、色差は4級以内です。"
+    }
+   ]
+  },
+  {
+   "id": "ap-trims-trims",
+   "topic": "trims",
+   "zh": "辅料",
+   "en": "trims & accessories",
+   "ja": "副資材（付属品）",
+   "kana": "ふくしざい（ふぞくひん）",
+   "also": {
+    "en": [
+     "accessories",
+     "notions"
+    ],
+    "ja": [
+     "資材"
+    ]
+   },
+   "gloss": "辅料",
+   "where": "报价、BOM、订单；面料以外的所有材料总称",
+   "when": "谈价格或问款式需要哪些配件",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "辅料可以由贵司采购吗？",
+     "en": "Can you source the trims?",
+     "ja": "副資材は御社で手配いただけますか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "可以，辅料表确认后我们统一采购。",
+     "en": "Yes, we'll source everything once the trims list is confirmed.",
+     "ja": "可能です。付属表のご確認後、まとめて手配します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-trims-list",
+   "topic": "trims",
+   "zh": "辅料表",
+   "en": "trims list / BOM (trims part)",
+   "ja": "付属表",
+   "kana": "ふぞくひょう",
+   "also": {
+    "en": [
+     "accessories list"
+    ],
+    "ja": [
+     "副資材リスト"
+    ]
+   },
+   "gloss": "付属表",
+   "where": "tech pack 里的一页；下大货订单时跟 PO 一起发；打样前跟辅料供应商确认",
+   "when": "客户发款式过来，你要报价或打样之前",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "麻烦发一下付属表，拉链和纽扣想用指定品牌吗？",
+     "en": "Could you send the trims list? Do you want a specific brand for the zipper and buttons?",
+     "ja": "付属表をお送りいただけますか。ファスナーとボタンはブランドのご指定がありますか。"
+    },
+    {
+     "who": "客户",
+     "zh": "拉链用 YKK，其他交给你们。",
+     "en": "YKK for the zipper, the rest is up to you.",
+     "ja": "ファスナーはYKKで、ほかはお任せします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-trims-bom",
+   "topic": "trims",
+   "zh": "物料清单",
+   "en": "BOM (bill of materials)",
+   "ja": "部材表（BOM）",
+   "kana": "ぶざいひょう",
+   "gloss": "BOM",
+   "where": "成本核算、采购、生产管理；比辅料表更全，含面料+辅料用量",
+   "when": "工厂内部核成本、对外也可发客户确认",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "请发一份 BOM，写明用量。",
+     "en": "Please send a BOM with quantities.",
+     "ja": "BOMを数量付きでお送りください。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "BOM 已更新，面料和辅料用量都写了。",
+     "en": "BOM updated with fabric and trim quantities.",
+     "ja": "BOMを更新し、生地・付属の数量を記載しました。"
+    }
+   ]
+  },
+  {
+   "id": "ap-trims-zipper",
+   "topic": "trims",
+   "zh": "拉链",
+   "en": "zipper",
+   "ja": "ファスナー",
+   "kana": "ふぁすなー",
+   "also": {
+    "en": [
+     "zip",
+     "YKK zipper"
+    ],
+    "ja": [
+     "チャック",
+     "YKK"
+    ]
+   },
+   "gloss": null,
+   "where": "辅料表、拉链厂报价；规格写号数 #3、#5、金属/尼龙/树脂",
+   "when": "选拉链品牌、长度、齿型",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "拉链要金属还是尼龙？尺寸 #5。",
+     "en": "Metal or nylon zipper? Size #5.",
+     "ja": "ファスナーは金属ですか、ナイロンですか。サイズは5号です。"
+    },
+    {
+     "who": "客户",
+     "zh": "金属，YKK，古铜色。",
+     "en": "Metal, YKK, antique brass.",
+     "ja": "金属でYKK、古美色でお願いします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-trims-button",
+   "topic": "trims",
+   "zh": "纽扣",
+   "en": "button",
+   "ja": "ボタン",
+   "kana": "ぼたん",
+   "gloss": null,
+   "where": "辅料表、纽扣厂；材质（树脂、贝壳、金属）、直径用 L（ライン）",
+   "when": "确认纽扣种类、颜色、大小",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "纽扣想用贝壳的，直径 12mm。",
+     "en": "Shell buttons, 12mm diameter.",
+     "ja": "ボタンは貝ボタンで、直径12mmでお願いします。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "好的，贝壳扣会增加成本，约 0.3 元/个。",
+     "en": "OK, shell buttons add cost, about 0.3 yuan each.",
+     "ja": "承知しました。貝ボタンはコストが上がり、1個約0.3元です。"
+    }
+   ]
+  },
+  {
+   "id": "ap-trims-snap",
+   "topic": "trims",
+   "zh": "四合扣",
+   "en": "snap button",
+   "ja": "スナップボタン（プラスナップ）",
+   "kana": "すなっぷぼたん",
+   "gloss": null,
+   "where": "辅料表，儿童服、外套；常说 プラスナップ",
+   "when": "要用按扣而非普通纽扣",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "前襟用四合扣。",
+     "en": "Use snap buttons on the front.",
+     "ja": "前立てはスナップボタンでお願いします。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "收到，直径 15mm，银色。",
+     "en": "Got it, 15mm, silver.",
+     "ja": "承知しました。直径15mm、シルバーです。"
+    }
+   ]
+  },
+  {
+   "id": "ap-trims-hangtag",
+   "topic": "trims",
+   "zh": "吊牌",
+   "en": "hangtag",
+   "ja": "下げ札（さげふだ）",
+   "kana": "さげふだ",
+   "also": {
+    "en": [
+     "hang tag",
+     "swing tag"
+    ],
+    "ja": [
+     "タグ",
+     "値札"
+    ]
+   },
+   "gloss": null,
+   "where": "辅料表、品牌方给的 AI 文件；吊牌上有品牌、价格、尺码",
+   "when": "客户要贴自己的吊牌",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "吊牌我们自己设计，发 AI 数据给你们。",
+     "en": "We'll design the hangtags and send AI files.",
+     "ja": "下げ札は当社でデザインし、AIデータをお送りします。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "收到数据后，3 天内出打样吊牌。",
+     "en": "We'll make a sample hangtag within 3 days of receiving data.",
+     "ja": "データ受領後、3日以内にサンプルの下げ札を作ります。"
+    }
+   ]
+  },
+  {
+   "id": "ap-trims-care",
+   "topic": "trims",
+   "zh": "洗标",
+   "en": "care label",
+   "ja": "洗濯ネーム（品質表示ラベル）",
+   "kana": "せんたくねーむ（ひんしつひょうじらべる）",
+   "also": {
+    "en": [
+     "care tag",
+     "wash label"
+    ],
+    "ja": [
+     "洗濯表示",
+     "組成表示タグ"
+    ]
+   },
+   "gloss": "洗标",
+   "where": "缝在侧缝或领后；写成分、洗涤方法、原产国；日本法律要求",
+   "when": "确认洗标内容、位置",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "洗标请按日本规格，洗涤符号用新 JIS。",
+     "en": "Care labels per Japanese spec, with new JIS wash symbols.",
+     "ja": "洗濯ネームは日本規格で、洗濯表示は新JISでお願いします。"
+    },
+    {
+     "who": "客户",
+     "zh": "洗涤方法和原产国都要写。",
+     "en": "Include washing instructions and country of origin.",
+     "ja": "洗濯方法と原産国を記載してください。"
+    }
+   ]
+  },
+  {
+   "id": "ap-trims-main-label",
+   "topic": "trims",
+   "zh": "主唛",
+   "en": "main label / brand label",
+   "ja": "ブランドネーム（織りネーム）",
+   "kana": "ぶらんどねーむ（おりねーむ）",
+   "also": {
+    "en": [
+     "woven label",
+     "neck label"
+    ],
+    "ja": [
+     "ネーム",
+     "織ネーム"
+    ]
+   },
+   "gloss": null,
+   "where": "领后中；织唛，辅料表上要写尺寸和颜色",
+   "when": "客户有自己品牌，要缝品牌标",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "主唛放领后中，宽 4cm。",
+     "en": "Put the main label at center back neck, 4cm wide.",
+     "ja": "ブランドネームは後ろ襟中央に、幅4cmで付けてください。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "好的，织唛先做样确认。",
+     "en": "OK, we'll make a sample woven label to confirm.",
+     "ja": "承知しました。織りネームのサンプルをまず作ります。"
+    }
+   ]
+  },
+  {
+   "id": "ap-trims-size-label",
+   "topic": "trims",
+   "zh": "尺码标",
+   "en": "size label",
+   "ja": "サイズタグ（サイズネーム）",
+   "kana": "さいずたぐ",
+   "gloss": null,
+   "where": "领后、侧缝；S/M/L 或日本号数 7号/9号",
+   "when": "确认尺码标位置、样式",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "尺码标是缝在主唛里，还是单独的？",
+     "en": "Is the size on the main label or separate?",
+     "ja": "サイズ表記はブランドネームに入れますか、別タグですか。"
+    },
+    {
+     "who": "客户",
+     "zh": "单独的，缝在侧缝。",
+     "en": "Separate, on the side seam.",
+     "ja": "別タグで、脇に付けてください。"
+    }
+   ]
+  },
+  {
+   "id": "ap-trims-interlining",
+   "topic": "trims",
+   "zh": "衬",
+   "en": "interlining / fusible",
+   "ja": "芯地（しんじ）",
+   "kana": "しんじ",
+   "gloss": null,
+   "where": "领口、门襟、袖口；分粘合衬、无纺衬；辅料表、工艺单",
+   "when": "衬衫、西装、领口要挺括",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "领子衬料请用厚一点的。",
+     "en": "Please use a thicker interlining for the collar.",
+     "ja": "襟の芯地は厚めのものをお願いします。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "好的，用粘合衬，克重 80。",
+     "en": "OK, fusible interlining, 80 GSM.",
+     "ja": "承知しました。接着芯、目付80で対応します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-trims-thread",
+   "topic": "trims",
+   "zh": "缝线",
+   "en": "sewing thread",
+   "ja": "ミシン糸（縫い糸）",
+   "kana": "みしんいと（ぬいいと）",
+   "also": {
+    "ja": [
+     "ステッチ糸",
+     "糸"
+    ]
+   },
+   "gloss": null,
+   "where": "辅料表；写支数、颜色（配色或撞色）",
+   "when": "颜色配色、做明线",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "明线用撞色，黄色。",
+     "en": "Use contrast topstitching, yellow.",
+     "ja": "ステッチは色糸で、黄色でお願いします。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "好的，线是 #20 粗线，会更明显。",
+     "en": "OK, #20 heavy thread, will stand out more.",
+     "ja": "承知しました。20番の太糸で、より目立ちます。"
+    }
+   ]
+  },
+  {
+   "id": "ap-trims-elastic",
+   "topic": "trims",
+   "zh": "松紧带",
+   "en": "elastic",
+   "ja": "ゴム（ゴムテープ）",
+   "kana": "ごむ",
+   "gloss": null,
+   "where": "裤腰、袖口；辅料表写宽度",
+   "when": "休闲裤、睡衣腰头",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "腰头松紧带宽 3cm，可以吗？",
+     "en": "Waist elastic 3cm wide, OK?",
+     "ja": "ウエストのゴムは幅3cmでよろしいですか。"
+    },
+    {
+     "who": "客户",
+     "zh": "可以，要柔软一点的。",
+     "en": "OK, softer one please.",
+     "ja": "はい、柔らかめのものをお願いします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-trims-drawcord",
+   "topic": "trims",
+   "zh": "绳带",
+   "en": "drawstring",
+   "ja": "ひも（ドローコード）",
+   "kana": "ひも（どろーこーど）",
+   "gloss": null,
+   "where": "连帽衫帽口、裤腰；辅料表",
+   "when": "卫衣、运动裤",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "帽绳要扁绳，长 130cm。",
+     "en": "Flat drawstring, 130cm long.",
+     "ja": "フードの紐は平紐で、長さ130cmでお願いします。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "好，绳头加金属扣。",
+     "en": "OK, with metal tips.",
+     "ja": "承知しました。先端に金属のエンドを付けます。"
+    }
+   ]
+  },
+  {
+   "id": "ap-trims-lining",
+   "topic": "trims",
+   "zh": "里布",
+   "en": "lining",
+   "ja": "裏地（うらじ）",
+   "kana": "うらじ",
+   "gloss": null,
+   "where": "外套、裙子；辅料表单列",
+   "when": "外套要加里布、防静电",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "里布用铜氨丝，颜色配面料。",
+     "en": "Use cupro lining, color matched to the fabric.",
+     "ja": "裏地はキュプラで、表地に合わせた色でお願いします。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "收到，里布样发您确认。",
+     "en": "Got it, we'll send the lining sample.",
+     "ja": "承知しました。裏地サンプルをお送りします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-trims-padding",
+   "topic": "trims",
+   "zh": "填充物",
+   "en": "padding / filling",
+   "ja": "中綿（なかわた）",
+   "kana": "なかわた",
+   "gloss": null,
+   "where": "羽绒服、棉服；写克重、羽绒含绒量",
+   "when": "秋冬外套",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "中绵 100g，不要太厚。",
+     "en": "100g padding, not too thick.",
+     "ja": "中綿は100gで、厚くなりすぎないようにお願いします。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "好的，会先试做看轮廓。",
+     "en": "OK, we'll test it to check the silhouette.",
+     "ja": "承知しました。まず試作でシルエットを確認します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-trims-packaging",
+   "topic": "trims",
+   "zh": "包装",
+   "en": "packaging (polybag / carton)",
+   "ja": "包装（ポリ袋・段ボール）",
+   "kana": "ほうそう",
+   "gloss": null,
+   "where": "辅料表、包装要求；单件胶袋、纸箱、贴纸",
+   "when": "客户要日本规格包装",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "单件装入透明袋，贴条码。",
+     "en": "Each piece in a clear bag with a barcode sticker.",
+     "ja": "1枚ずつ透明の袋に入れ、バーコードシールを貼ってください。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "好的，纸箱外面会贴 SKU 标签。",
+     "en": "OK, SKU labels on the outside of each carton.",
+     "ja": "承知しました。段ボール外側にSKUラベルを貼ります。"
+    }
+   ]
+  },
+  {
+   "id": "ap-trims-origin",
+   "topic": "trims",
+   "zh": "原产国标识",
+   "en": "country of origin label",
+   "ja": "原産国表示（Made in China）",
+   "kana": "げんさんこくひょうじ",
+   "gloss": "原产国",
+   "where": "洗标上写；日本、美国都要求",
+   "when": "贴标签前确认法规",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "原产国表示请写 Made in China。",
+     "en": "Please state Made in China as the origin.",
+     "ja": "原産国表示は「Made in China」でお願いします。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "好的，印在洗标上。",
+     "en": "OK, printed on the care label.",
+     "ja": "承知しました。洗濯ネームに印字します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-trims-kazoku",
+   "topic": "trims",
+   "zh": "家庭用品品质表示法",
+   "en": "Household Goods Quality Labeling Act",
+   "ja": "家庭用品品質表示法",
+   "kana": "かていようひんひんしつひょうじほう",
+   "gloss": "家庭用品品質表示法",
+   "where": "日本销售的服装必须按此法标成分、洗涤；洗标、吊牌上体现",
+   "when": "你做日本订单的洗标/吊牌文案前",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "洗标请遵守家庭用品品质表示法。",
+     "en": "Please follow the Household Goods Quality Labeling Act for the care label.",
+     "ja": "洗濯ネームは家庭用品品質表示法に従ってください。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "好，成分、洗涤符号、原产国都会写。",
+     "en": "OK, we'll include composition, wash symbols and origin.",
+     "ja": "承知しました。組成・洗濯表示・原産国を記載します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-trims-rn",
+   "topic": "trims",
+   "zh": "RN 号",
+   "en": "RN number",
+   "ja": "RN番号",
+   "kana": "あーるえぬばんごう",
+   "gloss": "RN 号",
+   "where": "美国联邦贸易委员会登记；洗标上用来代替品牌名",
+   "when": "发美国时用；日本一般不用",
+   "lines": [
+    {
+     "who": "买手",
+     "zh": "洗标上需要 RN 号。",
+     "en": "We need the RN number on the care label.",
+     "ja": "洗濯ネームにRN番号を入れる必要があります。"
+    },
+    {
+     "who": "你 → 海外买手（邮件）",
+     "zh": "好，请提供 RN 号，我们印上。",
+     "en": "Please send the RN number and we'll print it.",
+     "ja": "RN番号をお知らせください。印字いたします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-trims-rivet",
+   "topic": "trims",
+   "zh": "铆钉",
+   "en": "rivet",
+   "ja": "リベット（ハトメ）",
+   "kana": "りべっと（はとめ）",
+   "gloss": null,
+   "where": "牛仔裤、包带；辅料表",
+   "when": "牛仔、工装、皮包",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "口袋角用铆钉加固。",
+     "en": "Reinforce the pocket corners with rivets.",
+     "ja": "ポケットの角はリベットで補強してください。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "好的，铜色铆钉，直径 9mm。",
+     "en": "OK, copper rivets, 9mm.",
+     "ja": "承知しました。銅色のリベットで、直径9mmです。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sampling-proto",
+   "topic": "sampling",
+   "zh": "头样",
+   "en": "proto sample",
+   "ja": "初回サンプル（プロトタイプ）",
+   "kana": "しょかいさんぷる",
+   "also": {
+    "en": [
+     "first sample"
+    ],
+    "ja": [
+     "プロト",
+     "初回サンプル"
+    ]
+   },
+   "gloss": "Proto sample",
+   "where": "按客户设计图第一次做的样；打版后首版",
+   "when": "确认款式、版型方向",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "先做一件头样看看。",
+     "en": "Let's make a proto sample first.",
+     "ja": "まず初回サンプルを1枚作ってみましょう。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "好，头样 7 天内寄出。",
+     "en": "OK, shipped within 7 days.",
+     "ja": "承知しました。7日以内に発送します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sampling-fit",
+   "topic": "sampling",
+   "zh": "试穿样",
+   "en": "fit sample",
+   "ja": "フィットサンプル（試着サンプル）",
+   "kana": "ふぃっとさんぷる",
+   "gloss": "Fit sample",
+   "where": "寄给客户，模特试穿、改尺寸；邮件附照片",
+   "when": "头样之后，调版型",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "试穿样肩膀偏宽，请修改。",
+     "en": "The shoulders of the fit sample are too wide. Please revise.",
+     "ja": "フィットサンプルは肩幅が広いので、修正してください。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "收到，肩宽减 1.5cm，再出样。",
+     "en": "Got it, reduce shoulder 1.5cm, new sample coming.",
+     "ja": "承知しました。肩幅を1.5cm詰めて再サンプルを出します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sampling-pp",
+   "topic": "sampling",
+   "zh": "封样（产前样）",
+   "en": "PP sample (pre-production)",
+   "ja": "PPサンプル（量産前サンプル）",
+   "kana": "ぴーぴーさんぷる",
+   "also": {
+    "en": [
+     "pre-production sample"
+    ],
+    "ja": [
+     "量産前サンプル",
+     "PP"
+    ]
+   },
+   "gloss": "PP sample",
+   "where": "大货面料、辅料做的最后一件；客户签字确认后才投产",
+   "when": "大货开裁前",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "PP 样已寄出，请确认后回复。",
+     "en": "PP sample sent. Please approve and reply.",
+     "ja": "PPサンプルを発送しました。ご承認のうえ返信ください。"
+    },
+    {
+     "who": "客户",
+     "zh": "PP 样 OK，可以投产。",
+     "en": "PP sample approved, go ahead with production.",
+     "ja": "PPサンプルOKです。量産を進めてください。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sampling-top",
+   "topic": "sampling",
+   "zh": "船样（出货样）",
+   "en": "TOP sample (top of production)",
+   "ja": "TOPサンプル（出荷前サンプル）",
+   "kana": "とっぷさんぷる",
+   "also": {
+    "en": [
+     "shipment sample"
+    ],
+    "ja": [
+     "出荷サンプル"
+    ]
+   },
+   "gloss": "TOP sample",
+   "where": "大货生产中抽出的成品，寄给客户确认后才出货",
+   "when": "大货完成、装船前",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "TOP 样已寄，请在出货前确认。",
+     "en": "TOP sample sent. Please check before shipment.",
+     "ja": "TOPサンプルを発送しました。出荷前にご確認ください。"
+    },
+    {
+     "who": "客户",
+     "zh": "确认了，可以出货。",
+     "en": "Confirmed, you can ship.",
+     "ja": "確認しました。出荷してください。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sampling-sample-fee",
+   "topic": "sampling",
+   "zh": "样衣费",
+   "en": "sample fee",
+   "ja": "サンプル代",
+   "kana": "さんぷるだい",
+   "gloss": "样衣费",
+   "where": "报价单、PI；每件样品收费，大货下单后可退",
+   "when": "客户要打样，你说明费用",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "样衣费是多少？",
+     "en": "How much is the sample fee?",
+     "ja": "サンプル代はいくらですか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "一件 3000 日元，大货下单后退还。",
+     "en": "JPY 3,000 per piece, refunded after bulk order.",
+     "ja": "1枚3,000円で、本発注後に返金いたします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sampling-techpack",
+   "topic": "sampling",
+   "zh": "技术包",
+   "en": "tech pack",
+   "ja": "仕様書（テックパック）",
+   "kana": "しようしょ",
+   "gloss": "tech pack",
+   "where": "设计师发给工厂的 PDF 包：款式图、尺寸表、辅料表、工艺",
+   "when": "客户下单、打样的第一份资料",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "请发一份 tech pack，我们好报价。",
+     "en": "Please send a tech pack so we can quote.",
+     "ja": "見積のため、仕様書（テックパック）をお送りください。"
+    },
+    {
+     "who": "客户",
+     "zh": "好的，仕様書今天发给你。",
+     "en": "OK, I'll send you the spec sheet today.",
+     "ja": "はい、仕様書を本日お送りします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sampling-spec",
+   "topic": "sampling",
+   "zh": "仕様書",
+   "en": "spec sheet",
+   "ja": "仕様書（しようしょ）",
+   "kana": "しようしょ",
+   "also": {
+    "en": [
+     "spec sheet",
+     "specification"
+    ],
+    "ja": [
+     "指示書",
+     "スペック"
+    ]
+   },
+   "gloss": "仕様書",
+   "where": "日本客户给的：款式图、工艺指示、缝制规格、辅料；和 tech pack 基本同义",
+   "when": "打样和大货共同依据",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "仕様書里有缝制方法的指示。",
+     "en": "The spec sheet has sewing instructions.",
+     "ja": "仕様書に縫製の指示が入っています。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "收到，有疑问的地方我会标注发回。",
+     "en": "Received; I'll mark any questions and send it back.",
+     "ja": "承知しました。不明点は印を付けて返送します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sampling-size-chart",
+   "topic": "sampling",
+   "zh": "尺寸表",
+   "en": "size chart / measurement chart",
+   "ja": "寸法表",
+   "kana": "すんぽうひょう",
+   "also": {
+    "ja": [
+     "スペック表",
+     "サイズスペック"
+    ],
+    "en": [
+     "measurement chart",
+     "spec chart"
+    ]
+   },
+   "gloss": "寸法表",
+   "where": "tech pack、打样确认时附上；写各部位尺寸和公差",
+   "when": "打样前确认尺寸，样衣到货后量尺",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "请发寸法表，要成品尺寸。",
+     "en": "Please send the size chart in finished measurements.",
+     "ja": "寸法表を出来上がり寸法でお送りください。"
+    },
+    {
+     "who": "客户",
+     "zh": "好的，M 码胸围 52cm。",
+     "en": "OK, size M chest is 52cm.",
+     "ja": "はい、Mサイズの身幅は52cmです。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sampling-tolerance",
+   "topic": "sampling",
+   "zh": "公差",
+   "en": "tolerance",
+   "ja": "許容範囲（公差）",
+   "kana": "きょようはんい（こうさ）",
+   "gloss": null,
+   "where": "尺寸表后面一栏，如 ±1cm；检品基准",
+   "when": "验货时决定是否合格",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "尺寸公差是 ±1cm 吗？",
+     "en": "Is the tolerance ±1cm?",
+     "ja": "許容範囲は±1cmでよろしいですか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "可以，超出会返工。",
+     "en": "Yes, anything beyond gets reworked.",
+     "ja": "はい、範囲を超えたら直します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sampling-confirm-sheet",
+   "topic": "sampling",
+   "zh": "确认单",
+   "en": "confirmation sheet",
+   "ja": "確認シート",
+   "kana": "かくにんしーと",
+   "also": {
+    "en": [
+     "sample comments",
+     "revision sheet"
+    ]
+   },
+   "gloss": "確認シート",
+   "where": "打样后日本客户发回，写每个部位的 OK/NG 和修改指示",
+   "when": "样衣到客户手上，客户给反馈",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "确认单已发给你，请按此修改。",
+     "en": "I've sent the confirmation sheet; please revise accordingly.",
+     "ja": "確認シートをお送りしましたので、修正をお願いします。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "收到，改好后再寄第二次样。",
+     "en": "Received; we'll send a second sample after revising.",
+     "ja": "承知しました。修正後、2回目のサンプルを送ります。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sampling-grading",
+   "topic": "sampling",
+   "zh": "放码",
+   "en": "grading",
+   "ja": "グレーディング（サイズ展開）",
+   "kana": "ぐれーでぃんぐ（さいずてんかい）",
+   "gloss": null,
+   "where": "打样后确认基础码，按档差放大/缩小",
+   "when": "多尺码订单前",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "基本 M 码，S/L 请按放码表放。",
+     "en": "Base size is M; grade S and L per the table.",
+     "ja": "基準はMで、S・Lはグレーディング表で展開してください。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "好，放码表我们先给您确认。",
+     "en": "OK, we'll send the grading chart for your approval.",
+     "ja": "承知しました。グレーディング表を先に確認いただきます。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sampling-pattern",
+   "topic": "sampling",
+   "zh": "纸样（版型）",
+   "en": "pattern",
+   "ja": "パターン（型紙）",
+   "kana": "ぱたーん（かたがみ）",
+   "also": {
+    "ja": [
+     "型紙",
+     "パターンメーキング"
+    ]
+   },
+   "gloss": null,
+   "where": "工厂打版师做；日本客户可能给你样衣让你扒版",
+   "when": "新款打样前，或客户要改版型",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "版型沿用上次那版。",
+     "en": "Use the same pattern as last time.",
+     "ja": "型紙は前回のものを使ってください。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "好，沿用 A 版，只改袖长。",
+     "en": "OK, using pattern A, only changing sleeve length.",
+     "ja": "承知しました。A型を使い、袖丈だけ変更します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sampling-grain",
+   "topic": "sampling",
+   "zh": "布纹方向",
+   "en": "grain line",
+   "ja": "地の目（じのめ）",
+   "kana": "じのめ",
+   "gloss": null,
+   "where": "纸样、裁剪；日本客户说「地の目を通す」",
+   "when": "条纹/格子面料，要对布纹",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "请把布纹方向（地の目）放直。",
+     "en": "Please keep the grain straight.",
+     "ja": "地の目をまっすぐ通してください。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "好，裁剪时会严格按布纹。",
+     "en": "OK, we'll follow the grain line strictly when cutting.",
+     "ja": "承知しました。裁断時に地の目を厳守します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sampling-stitch",
+   "topic": "sampling",
+   "zh": "缝制",
+   "en": "sewing / construction",
+   "ja": "縫製",
+   "kana": "ほうせい",
+   "gloss": null,
+   "where": "工艺单、验货；日本客户很在意缝线直、无跳线",
+   "when": "工艺要求写在仕様書，客户反馈缝制问题",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "缝制有点粗糙，请注意。",
+     "en": "The sewing is a bit rough. Please be careful.",
+     "ja": "縫製が少し粗いので、ご注意ください。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "抱歉，生产线会重点检查。",
+     "en": "Sorry, we'll check it closely on the line.",
+     "ja": "申し訳ございません。ラインで重点的にチェックします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sampling-adjust",
+   "topic": "sampling",
+   "zh": "修改意见",
+   "en": "revision / feedback",
+   "ja": "修正指示",
+   "kana": "しゅうせいしじ",
+   "gloss": null,
+   "where": "确认单、邮件；打样往返沟通",
+   "when": "客户对样衣提出具体改动",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "领口再收 1cm，袖口加宽 0.5cm。",
+     "en": "Take in the neckline 1cm, widen the cuff 0.5cm.",
+     "ja": "襟ぐりを1cm詰めて、袖口を0.5cm広げてください。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "明白，周五前寄第二版。",
+     "en": "Understood, second version by Friday.",
+     "ja": "承知しました。金曜日までに2回目をお送りします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sampling-approval",
+   "topic": "sampling",
+   "zh": "承认",
+   "en": "approval",
+   "ja": "承認（OK）",
+   "kana": "しょうにん",
+   "gloss": null,
+   "where": "PP 样、确认样上签字；也可写 Approved",
+   "when": "每道样衣，最终要客户一句 OK",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "请在确认单上签字承认。",
+     "en": "Please sign the confirmation sheet for approval.",
+     "ja": "確認シートにご承認のサインをお願いします。"
+    },
+    {
+     "who": "客户",
+     "zh": "已签字，请开始量产。",
+     "en": "Signed. Please start mass production.",
+     "ja": "サインしました。量産を始めてください。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sampling-aql",
+   "topic": "sampling",
+   "zh": "AQL 抽检标准",
+   "en": "AQL (acceptable quality limit)",
+   "ja": "AQL（合格品質水準）",
+   "kana": "えーきゅーえる",
+   "gloss": "AQL",
+   "where": "验货合同、品质协议；常用 2.5 / 4.0",
+   "when": "约定验货标准",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "检品按 AQL 2.5，可以吗？",
+     "en": "Inspection at AQL 2.5, OK?",
+     "ja": "検品はAQL 2.5でよろしいですか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "可以，我们按此标准抽检。",
+     "en": "Yes, we'll sample inspect per this standard.",
+     "ja": "はい、この基準で抜き取り検査します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sampling-inspection",
+   "topic": "sampling",
+   "zh": "检品（验货）",
+   "en": "inspection / QC",
+   "ja": "検品（けんぴん）",
+   "kana": "けんぴん",
+   "also": {
+    "en": [
+     "QC",
+     "final inspection"
+    ],
+    "ja": [
+     "品質検査",
+     "検査"
+    ]
+   },
+   "gloss": "検品",
+   "where": "出货前在工厂做；日本客户常派人或第三方验货",
+   "when": "出货前确认成品质量",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "出货前我们会派人检品。",
+     "en": "We'll send someone for inspection before shipment.",
+     "ja": "出荷前に検品の担当者を派遣します。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "好的，请提前一周告知。",
+     "en": "OK, please let us know a week in advance.",
+     "ja": "承知しました。1週間前にお知らせください。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sampling-defect",
+   "topic": "sampling",
+   "zh": "不良品",
+   "en": "defect",
+   "ja": "不良品",
+   "kana": "ふりょうひん",
+   "also": {
+    "en": [
+     "defective piece"
+    ]
+   },
+   "gloss": null,
+   "where": "检品报告、客诉；写缺陷类型",
+   "when": "验货发现问题",
+   "lines": [
+    {
+     "who": "客户",
+     "zh": "有 3 件不良品，缝线跳针。",
+     "en": "3 defective pieces with skipped stitches.",
+     "ja": "不良品が3枚あり、縫い目が飛んでいます。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "抱歉，马上修理或补发。",
+     "en": "Sorry, we'll repair or replace right away.",
+     "ja": "申し訳ございません。すぐ修理または再送いたします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sampling-counter",
+   "topic": "sampling",
+   "zh": "对样（参考样）",
+   "en": "counter sample",
+   "ja": "カウンターサンプル（基準サンプル）",
+   "kana": "かうんたーさんぷる",
+   "also": {
+    "en": [
+     "approved sample",
+     "reference sample"
+    ],
+    "ja": [
+     "基準サンプル",
+     "承認サンプル"
+    ]
+   },
+   "gloss": null,
+   "where": "确认后双方各留一件，作为大货比对标准",
+   "when": "样衣确认后，防止后期有争议",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "确认样我们留一件，作为大货对照。",
+     "en": "We'll keep one approved sample as the counter sample.",
+     "ja": "承認サンプルを1枚保管し、量産の基準とします。"
+    },
+    {
+     "who": "客户",
+     "zh": "好的，我这边也留一件。",
+     "en": "OK, I'll keep one too.",
+     "ja": "はい、こちらも1枚保管します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sampling-courier",
+   "topic": "sampling",
+   "zh": "样品寄送",
+   "en": "sample shipment",
+   "ja": "サンプル発送（国際便）",
+   "kana": "さんぷるはっそう（こくさいびん）",
+   "gloss": null,
+   "where": "DHL、顺丰国际、EMS；写运单号",
+   "when": "样品发出后，告诉客户单号",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "样衣已用 DHL 寄出，运单号 1234567890。",
+     "en": "Sample shipped via DHL, tracking 1234567890.",
+     "ja": "サンプルをDHLで発送しました。追跡番号は1234567890です。"
+    },
+    {
+     "who": "客户",
+     "zh": "收到了，谢谢。",
+     "en": "Received, thank you.",
+     "ja": "受け取りました。ありがとうございます。"
+    }
+   ]
+  }
+ ]
+}

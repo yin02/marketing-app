@@ -1,0 +1,3218 @@
+{
+ "track": "apparel",
+ "topics": [
+  {
+   "id": "production",
+   "zh": "生产与交期",
+   "en": "Production & lead time",
+   "ja": "生産・納期"
+  },
+  {
+   "id": "qc",
+   "zh": "质检",
+   "en": "Quality control",
+   "ja": "品質検査"
+  },
+  {
+   "id": "shipping",
+   "zh": "包装物流与单证",
+   "en": "Packing, shipping & documents",
+   "ja": "梱包・物流・書類"
+  },
+  {
+   "id": "payment",
+   "zh": "付款",
+   "en": "Payment terms",
+   "ja": "支払い"
+  },
+  {
+   "id": "compliance",
+   "zh": "合规认证",
+   "en": "Compliance & certification",
+   "ja": "法規・認証"
+  },
+  {
+   "id": "sales",
+   "zh": "开发客户",
+   "en": "Customer development",
+   "ja": "顧客開拓"
+  }
+ ],
+ "items": [
+  {
+   "id": "ap-production-bulk",
+   "topic": "production",
+   "zh": "大货",
+   "en": "bulk production",
+   "ja": "本生産",
+   "kana": "ほんせいさん",
+   "also": {
+    "en": [
+     "mass production",
+     "production run"
+    ],
+    "ja": [
+     "量産"
+    ]
+   },
+   "gloss": null,
+   "where": "PO（订单）、生产计划表；邮件/LINE 里用来和「样衣」区分",
+   "when": "产前样确认、客户下单后进入批量生产时",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "产前样确认了，下周开始大货生产。",
+     "en": "The PP sample is approved, so we'll start bulk production next week.",
+     "ja": "量産前サンプルが承認されましたので、来週から本生産に入ります。"
+    },
+    {
+     "who": "日本客户",
+     "zh": "大货交期大概是什么时候？",
+     "en": "When is the bulk delivery date?",
+     "ja": "本生産の納期はいつ頃になりますか。"
+    }
+   ]
+  },
+  {
+   "id": "ap-production-leadtime",
+   "topic": "production",
+   "zh": "交期",
+   "en": "lead time",
+   "ja": "リードタイム",
+   "kana": "りーどたいむ",
+   "also": {
+    "en": [
+     "delivery time",
+     "turnaround time"
+    ],
+    "ja": [
+     "納期"
+    ]
+   },
+   "gloss": "Lead time",
+   "where": "报价单、PI（形式发票）、PO 确认书上的交货时间栏",
+   "when": "报价和下单时，客户问「多久能到货」",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "下单后交期多少天？",
+     "en": "What's the lead time from order confirmation?",
+     "ja": "発注確定から納品までのリードタイムはどのくらいですか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "面料到齐后大约 35 天。",
+     "en": "About 35 days after the fabric arrives.",
+     "ja": "生地が入荷してから約35日です。"
+    }
+   ]
+  },
+  {
+   "id": "ap-production-backward",
+   "topic": "production",
+   "zh": "交期倒排",
+   "en": "backward scheduling from delivery date",
+   "ja": "納期から逆算したスケジュール",
+   "kana": "のうきからぎゃくさんしたすけじゅーる",
+   "also": {
+    "ja": [
+     "逆算スケジュール"
+    ]
+   },
+   "gloss": "交期倒排",
+   "where": "生产计划表（Excel）、给客户的进度表",
+   "when": "客户给了上架日，你要往前推面料、裁剪、车缝、验货、订舱的时间",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "3 月 15 日必须在店里上架。",
+     "en": "We need it in stores by March 15.",
+     "ja": "店頭に並べるのは3月15日です。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "那我们从上架日倒推，2月5日前必须出货。",
+     "en": "Then, working backwards, it must ship by February 5.",
+     "ja": "では逆算しますと、2月5日までに出荷が必要です。"
+    }
+   ]
+  },
+  {
+   "id": "ap-production-cutting",
+   "topic": "production",
+   "zh": "裁剪",
+   "en": "cutting",
+   "ja": "裁断",
+   "kana": "さいだん",
+   "also": {
+    "en": [
+     "cutting room"
+    ],
+    "ja": [
+     "カット"
+    ]
+   },
+   "gloss": null,
+   "where": "生产进度表、裁床单（cutting order）",
+   "when": "进度汇报：「已经裁了多少件」",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "裁剪完成了吗？",
+     "en": "Has cutting been completed?",
+     "ja": "裁断はもう終わっていますか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "昨天裁完了，今天开始车缝。",
+     "en": "Cutting finished yesterday; sewing starts today.",
+     "ja": "昨日裁断が完了し、本日から縫製に入ります。"
+    }
+   ]
+  },
+  {
+   "id": "ap-production-marker",
+   "topic": "production",
+   "zh": "排料",
+   "en": "marker making",
+   "ja": "マーキング",
+   "kana": "まーきんぐ",
+   "also": {
+    "en": [
+     "marker layout",
+     "lay planning"
+    ],
+    "ja": [
+     "パターン配置"
+    ]
+   },
+   "gloss": "排料",
+   "where": "CAD 排料图、裁剪前的用料确认",
+   "when": "算单耗和损耗之前；客户问「布料为什么用这么多」",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "面料用量好像比预想的多。",
+     "en": "The fabric consumption seems higher than expected.",
+     "ja": "生地の使用量が想定より多いようです。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "柄对格要加长排料，我们重新排一版看看。",
+     "en": "Pattern matching needs a longer marker; we'll re-make it and check.",
+     "ja": "柄合わせのためマーキングが長くなります。再度作成して確認します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-production-sewing",
+   "topic": "production",
+   "zh": "车缝",
+   "en": "sewing",
+   "ja": "縫製",
+   "kana": "ほうせい",
+   "also": {
+    "ja": [
+     "縫い"
+    ],
+    "en": [
+     "stitching",
+     "assembly"
+    ]
+   },
+   "gloss": null,
+   "where": "生产进度表、工厂报告（production report）",
+   "when": "查进度；讲外发加工时说「缝制工厂」",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "缝制用几条线在做？",
+     "en": "How many sewing lines are running this order?",
+     "ja": "この案件は縫製ラインを何本使っていますか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "两条线，每天约 600 件。",
+     "en": "Two lines, about 600 pieces a day.",
+     "ja": "2ラインで、1日約600枚です。"
+    }
+   ]
+  },
+  {
+   "id": "ap-production-cmt",
+   "topic": "production",
+   "zh": "加工费（只含裁剪缝制）",
+   "en": "CMT (cut, make, trim)",
+   "ja": "工賃（縫製加工）",
+   "kana": "こうちん（ほうせいかこう）",
+   "also": {
+    "en": [
+     "CM",
+     "labor charge"
+    ],
+    "ja": [
+     "縫製工賃",
+     "CMT"
+    ]
+   },
+   "gloss": "CMT",
+   "where": "报价单的「加工费」栏；客户自带面料时的条款",
+   "when": "客户提供面料辅料，只让你做加工",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "面料我们提供，请只报加工费。",
+     "en": "We'll supply the fabric. Please quote CMT only.",
+     "ja": "生地は支給しますので、工賃のみお見積もりください。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "好的，CMT 单价按每件 1,200 日元报。",
+     "en": "OK, CMT is 1,200 yen per piece.",
+     "ja": "承知しました。工賃は1枚1,200円でお見積もりします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-production-finishing",
+   "topic": "production",
+   "zh": "后整",
+   "en": "finishing (trimming, pressing, packing)",
+   "ja": "仕上げ",
+   "kana": "しあげ",
+   "also": {
+    "en": [
+     "finishing stage"
+    ]
+   },
+   "gloss": null,
+   "where": "生产进度表里的最后工序：剪线头、整烫、检针、包装",
+   "when": "车缝完成后到包装前；客户问「现在在哪道工序」",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "现在是后整工序吗？",
+     "en": "Is it in the finishing stage now?",
+     "ja": "今は仕上げの工程でしょうか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "对，正在整烫和检针，明天包装。",
+     "en": "Yes, pressing and needle detection now; packing tomorrow.",
+     "ja": "はい、アイロンと検針中で、明日から梱包です。"
+    }
+   ]
+  },
+  {
+   "id": "ap-production-rework",
+   "topic": "production",
+   "zh": "翻单",
+   "en": "reorder",
+   "ja": "リピート発注",
+   "kana": "りぴーとはっちゅう",
+   "also": {
+    "en": [
+     "repeat order",
+     "re-order"
+    ],
+    "ja": [
+     "追加発注",
+     "リピート"
+    ]
+   },
+   "gloss": "翻单",
+   "where": "邮件/LINE，PO 上写 repeat order；沿用上次的纸样和辅料",
+   "when": "卖得好的款式追加订单",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "上个月的货卖得好，想翻单。",
+     "en": "The last batch sold well, so we'd like to reorder.",
+     "ja": "先月の商品が好調なので、リピートをお願いしたいです。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "可以，纸样和辅料都留着，翻单交期可以缩短。",
+     "en": "Sure, we kept the patterns and trims, so the reorder lead time is shorter.",
+     "ja": "承知しました。パターンと付属品を保管していますので、リピートは納期を短縮できます。"
+    }
+   ]
+  },
+  {
+   "id": "ap-production-quickresp",
+   "topic": "production",
+   "zh": "小单快反",
+   "en": "small-batch quick response",
+   "ja": "小ロット短納期",
+   "kana": "しょうろっとたんのうき",
+   "also": {
+    "en": [
+     "quick turn",
+     "fast-response small batch"
+    ],
+    "ja": [
+     "小ロット対応",
+     "クイックレスポンス"
+    ]
+   },
+   "gloss": "小单快反",
+   "where": "给小品牌的报价单和生产说明；工厂宣传页",
+   "when": "客户先小批量试款，卖得好再快速追加",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "一开始只做 50 件可以吗？",
+     "en": "Can we start with just 50 pieces?",
+     "ja": "最初は50枚だけでも作れますか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "可以，追加的话 2 周内可以交。",
+     "en": "Yes, and a top-up order can ship within two weeks.",
+     "ja": "可能です。追加の場合は2週間以内に納品できます。"
+    }
+   ]
+  },
+  {
+   "id": "ap-production-smalllot",
+   "topic": "production",
+   "zh": "小批量",
+   "en": "small lot",
+   "ja": "小ロット",
+   "kana": "しょうろっと",
+   "also": {
+    "en": [
+     "small batch",
+     "low MOQ"
+    ]
+   },
+   "gloss": "小ロット",
+   "where": "报价单、聊天里谈 MOQ 时",
+   "when": "日本小品牌觉得起订量太大，要求少做一点",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "小批量也能做吗？",
+     "en": "Could you take a small lot?",
+     "ja": "小ロットでもお願いできますか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "每款每色 50 件起，可以拼色。",
+     "en": "From 50 per style per colour; colours can be combined.",
+     "ja": "1型1色50枚からで、色の組み合わせも可能です。"
+    }
+   ]
+  },
+  {
+   "id": "ap-production-production_sched",
+   "topic": "production",
+   "zh": "生产计划表",
+   "en": "production schedule",
+   "ja": "生産スケジュール",
+   "kana": "せいさんすけじゅーる",
+   "also": {
+    "en": [
+     "production plan",
+     "time & action calendar (TNA)"
+    ]
+   },
+   "gloss": null,
+   "where": "Excel / Google 表格，每周发给客户",
+   "when": "大货生产期间，每周同步进度",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "能共享一下生产计划表吗？",
+     "en": "Could you share the production schedule?",
+     "ja": "生産スケジュールを共有していただけますか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "每周五更新，我发您最新版。",
+     "en": "We update it every Friday; here's the latest version.",
+     "ja": "毎週金曜に更新しています。最新版をお送りします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-production-delay",
+   "topic": "production",
+   "zh": "延期",
+   "en": "delay",
+   "ja": "納期遅延",
+   "kana": "のうきちえん",
+   "also": {
+    "en": [
+     "late delivery"
+    ]
+   },
+   "gloss": null,
+   "where": "邮件、LINE；常伴随道歉和新交期",
+   "when": "面料晚到、产能不足，必须提前告知客户",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "面料晚到 5 天，交期要顺延。",
+     "en": "The fabric arrived five days late, so delivery will be delayed.",
+     "ja": "生地の入荷が5日遅れたため、納期が遅れる見込みです。"
+    },
+    {
+     "who": "日本客户",
+     "zh": "晚了的话，能调船期吗？",
+     "en": "If delayed, can the shipping be adjusted?",
+     "ja": "遅れる場合、船の便は調整できますか。"
+    }
+   ]
+  },
+  {
+   "id": "ap-production-airfreight_rush",
+   "topic": "production",
+   "zh": "加急",
+   "en": "rush order",
+   "ja": "特急対応",
+   "kana": "とっきゅうたいおう",
+   "also": {
+    "en": [
+     "expedite",
+     "urgent order"
+    ]
+   },
+   "gloss": null,
+   "where": "邮件/LINE；报价里加急费、空运费",
+   "when": "客户临时要提前交货",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "能加急处理吗？",
+     "en": "Can you handle it as a rush order?",
+     "ja": "特急で対応いただけませんか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "可以，加急费 8%，改空运出货。",
+     "en": "Yes, with an 8% rush charge and shipping by air.",
+     "ja": "可能です。特急料金は8%で、航空便で出荷いたします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-production-capacity",
+   "topic": "production",
+   "zh": "产能",
+   "en": "production capacity",
+   "ja": "生産キャパシティ",
+   "kana": "せいさんきゃぱしてぃ",
+   "also": {
+    "ja": [
+     "生産能力"
+    ]
+   },
+   "gloss": null,
+   "where": "首次沟通、工厂介绍资料；旺季排期",
+   "when": "客户问你每月能做多少件",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "你们月产能是多少？",
+     "en": "What's your monthly capacity?",
+     "ja": "月産どのくらい対応可能ですか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "每月约 3 万件，旺季提前 2 个月订产能。",
+     "en": "About 30,000 pieces a month; in peak season, book capacity two months ahead.",
+     "ja": "月産約3万枚です。繁忙期は2か月前のご予約をお願いします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-qc-aql",
+   "topic": "qc",
+   "zh": "接收质量限",
+   "en": "AQL (Acceptable Quality Limit)",
+   "ja": "AQL（合格品質水準）",
+   "kana": "えーきゅーえる（ごうかくひんしつすいじゅん）",
+   "also": {
+    "en": [
+     "AQL 2.5"
+    ],
+    "ja": [
+     "AQL基準"
+    ]
+   },
+   "gloss": "AQL",
+   "where": "验货报告（inspection report）、质量协议；第三方验货公司按它抽检",
+   "when": "大货验货前约定「抽多少、允许几个次品」",
+   "lines": [
+    {
+     "who": "英文买家",
+     "zh": "这批订单用哪个 AQL 等级？",
+     "en": "What AQL level should we use for this order?",
+     "ja": "今回の発注にはどのAQLレベルを適用しますか。"
+    },
+    {
+     "who": "你 → 英文买家（邮件）",
+     "zh": "重缺陷 2.5，轻缺陷 4.0，一般检验水平 II 是标准做法。",
+     "en": "Major 2.5, minor 4.0, general inspection level II is standard.",
+     "ja": "重欠点2.5、軽欠点4.0、一般検査水準IIが標準です。"
+    }
+   ]
+  },
+  {
+   "id": "ap-qc-inspect",
+   "topic": "qc",
+   "zh": "验货",
+   "en": "inspection",
+   "ja": "検品",
+   "kana": "けんぴん",
+   "also": {
+    "en": [
+     "quality inspection"
+    ],
+    "ja": [
+     "検査"
+    ]
+   },
+   "gloss": "検品",
+   "where": "验货报告、LINE 里常说「検品お願いします」；日本客户对检品要求很细",
+   "when": "大货完工、出货前，工厂自检或客户/第三方检查",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "出货前有验货吗？",
+     "en": "Is there an inspection before shipment?",
+     "ja": "出荷前に検品はされていますか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "有，100% 全检，然后再按 AQL 抽检。",
+     "en": "Yes, 100% inspection, then an AQL sampling check.",
+     "ja": "はい、全数検品の後、AQLで抜き取り検査を行います。"
+    }
+   ]
+  },
+  {
+   "id": "ap-qc-final",
+   "topic": "qc",
+   "zh": "尾期验货",
+   "en": "final random inspection (FRI)",
+   "ja": "出荷前検査",
+   "kana": "しゅっかまえけんさ",
+   "also": {
+    "en": [
+     "pre-shipment inspection",
+     "PSI"
+    ],
+    "ja": [
+     "出荷前検品"
+    ]
+   },
+   "gloss": null,
+   "where": "验货公司（QIMA、SGS 等）出具的 Final Inspection Report",
+   "when": "货做好 80%–100% 已装箱，在发货前最后一次验货",
+   "lines": [
+    {
+     "who": "英文买家",
+     "zh": "发货前我们能安排尾期验货吗？",
+     "en": "Can we book a final inspection before shipping?",
+     "ja": "出荷前検査を手配できますか。"
+    },
+    {
+     "who": "你 → 英文买家（邮件）",
+     "zh": "可以，20 号前货物会 100% 包装完。",
+     "en": "Yes, goods will be 100% packed by the 20th.",
+     "ja": "はい、20日までに全数梱包が完了します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-qc-inline",
+   "topic": "qc",
+   "zh": "中期验货",
+   "en": "during production inspection (DUPRO)",
+   "ja": "工程内検査",
+   "kana": "こうていないけんさ",
+   "also": {
+    "en": [
+     "in-line inspection",
+     "DUPRO"
+    ]
+   },
+   "gloss": null,
+   "where": "验货报告；大货约 30%–50% 完成时",
+   "when": "担心批量出问题，在中途先查",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "我们想加一次中期验货。",
+     "en": "We'd like to add an in-line inspection.",
+     "ja": "途中で工程内検査を入れたいのですが。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "可以，裁剪后和车缝 50% 时各一次。",
+     "en": "Sure, once after cutting and once at 50% of sewing.",
+     "ja": "可能です。裁断後と縫製50%の時点で各1回実施します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-qc-defect",
+   "topic": "qc",
+   "zh": "次品",
+   "en": "defective piece",
+   "ja": "不良品",
+   "kana": "ふりょうひん",
+   "also": {
+    "en": [
+     "defect",
+     "reject"
+    ],
+    "ja": [
+     "不具合品"
+    ]
+   },
+   "gloss": null,
+   "where": "验货报告里的 Defect 栏；售后索赔邮件",
+   "when": "发现缝歪、污渍、断线等问题",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "发现了 3 件次品。",
+     "en": "There were three defective pieces.",
+     "ja": "不良品が3枚ありました。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "抱歉，我们会补发或在下批抵扣。",
+     "en": "Sorry, we'll replace them or credit them on the next order.",
+     "ja": "申し訳ありません。再送、または次回発注分で相殺いたします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-qc-majorminor",
+   "topic": "qc",
+   "zh": "重缺陷/轻缺陷",
+   "en": "major / minor defect",
+   "ja": "重欠点／軽欠点",
+   "kana": "じゅうけってん／けいけってん",
+   "also": {
+    "en": [
+     "critical defect"
+    ],
+    "ja": [
+     "致命欠点"
+    ]
+   },
+   "gloss": null,
+   "where": "验货报告的缺陷分类",
+   "when": "谈 AQL 时，确认哪些算重缺陷",
+   "lines": [
+    {
+     "who": "英文买家",
+     "zh": "哪些算重缺陷？",
+     "en": "What counts as a major defect?",
+     "ja": "何を重欠点と判断しますか。"
+    },
+    {
+     "who": "你 → 英文买家（邮件）",
+     "zh": "破洞、开线、尺码标错都算重缺陷。",
+     "en": "Holes, broken seams and wrong size labels are major.",
+     "ja": "穴、縫い外れ、サイズ表示の誤りは重欠点です。"
+    }
+   ]
+  },
+  {
+   "id": "ap-qc-colorshade",
+   "topic": "qc",
+   "zh": "色差",
+   "en": "color shading (shade variation)",
+   "ja": "色ブレ",
+   "kana": "いろぶれ",
+   "also": {
+    "en": [
+     "colour variation",
+     "shade difference"
+    ],
+    "ja": [
+     "色差"
+    ]
+   },
+   "gloss": null,
+   "where": "验货报告、色卡对照；也叫「ロット間色差」",
+   "when": "同一批或批次间颜色不一致",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "批次之间有色差。",
+     "en": "There's shade variation between lots.",
+     "ja": "ロット間で色ブレがあります。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "我们对照色卡复查，同一件衣服用同缸布裁剪。",
+     "en": "We'll re-check against the swatch; each garment is cut from one dye lot.",
+     "ja": "色見本と照合して再確認します。1着は同一ロットの生地で裁断しています。"
+    }
+   ]
+  },
+  {
+   "id": "ap-qc-tolerance",
+   "topic": "qc",
+   "zh": "尺寸公差",
+   "en": "measurement tolerance",
+   "ja": "寸法許容差",
+   "kana": "すんぽうきょようさ",
+   "also": {
+    "en": [
+     "size tolerance",
+     "tolerance"
+    ]
+   },
+   "gloss": null,
+   "where": "尺寸表（寸法表）旁边的公差栏；验货时按它量尺寸",
+   "when": "确认成衣尺寸允许的误差范围",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "衣长的公差是多少？",
+     "en": "What's the tolerance for body length?",
+     "ja": "着丈の許容差はどのくらいですか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "身长 ±1.0cm，胸围 ±1.5cm。",
+     "en": "Body length ±1.0 cm, chest ±1.5 cm.",
+     "ja": "着丈は±1.0cm、身幅は±1.5cmです。"
+    }
+   ]
+  },
+  {
+   "id": "ap-qc-sizechart",
+   "topic": "qc",
+   "zh": "尺寸表",
+   "en": "size chart / spec sheet",
+   "ja": "寸法表",
+   "kana": "すんぽうひょう",
+   "also": {
+    "en": [
+     "measurement chart",
+     "graded spec"
+    ]
+   },
+   "gloss": "寸法表",
+   "where": "tech pack 里的一页；验货和改版时对照",
+   "when": "打样、大货、验货全程都要对尺寸",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "尺寸表已更新到最新版。",
+     "en": "I've updated the size chart to the latest version.",
+     "ja": "寸法表を最新版に更新しました。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "收到，大货按这个版本裁剪。",
+     "en": "Got it, bulk will be cut from this version.",
+     "ja": "確認しました。本生産はこちらの版で裁断します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-qc-needle",
+   "topic": "qc",
+   "zh": "检针",
+   "en": "needle detection",
+   "ja": "検針",
+   "kana": "けんしん",
+   "also": {
+    "en": [
+     "metal detection"
+    ]
+   },
+   "gloss": null,
+   "where": "后整工序；验货报告里「Metal detection」",
+   "when": "出货前确保衣服里没有断针，儿童服装尤其严格",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "每件都做检针吗？",
+     "en": "Do you run needle detection on every piece?",
+     "ja": "検針は全数実施していますか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "全数检针，记录留存。",
+     "en": "Yes, every piece, with records kept.",
+     "ja": "全数実施し、記録を保管しています。"
+    }
+   ]
+  },
+  {
+   "id": "ap-qc-measure",
+   "topic": "qc",
+   "zh": "抽测尺寸",
+   "en": "spot-check measurements",
+   "ja": "寸法チェック（抜き取り）",
+   "kana": "すんぽうちぇっく",
+   "gloss": null,
+   "where": "验货报告、工厂 QC 表",
+   "when": "验货员抽几件量尺寸对比尺寸表",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "验货时请也抽查尺寸。",
+     "en": "Please also check measurements during inspection.",
+     "ja": "検品時に寸法チェックも行ってください。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "好的，每个尺码抽 5 件，报告附照片。",
+     "en": "OK, 5 pieces per size, with photos in the report.",
+     "ja": "承知しました。各サイズ5枚抜き取り、写真付きで報告します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-qc-wash",
+   "topic": "qc",
+   "zh": "缩水/洗涤测试",
+   "en": "wash test (shrinkage)",
+   "ja": "洗濯テスト（収縮率）",
+   "kana": "せんたくてすと（しゅうしゅくりつ）",
+   "also": {
+    "en": [
+     "shrinkage test",
+     "dimensional stability"
+    ]
+   },
+   "gloss": null,
+   "where": "测试报告（Test Report）；日本客户常要求寄洗后尺寸",
+   "when": "面料可能缩水，大货前确认",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "请告诉我们水洗后的缩水率。",
+     "en": "Please tell us the shrinkage after washing.",
+     "ja": "洗濯後の収縮率を教えてください。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "经向 -2%，纬向 -1.5%，报告附上。",
+     "en": "Warp -2%, weft -1.5%; report attached.",
+     "ja": "縦-2%、横-1.5%です。報告書を添付します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-qc-colorfast",
+   "topic": "qc",
+   "zh": "色牢度",
+   "en": "colorfastness",
+   "ja": "色堅牢度",
+   "kana": "いろけんろうど",
+   "also": {
+    "en": [
+     "colour fastness"
+    ]
+   },
+   "gloss": null,
+   "where": "检测报告（SGS 等），深色/印花款常被要求",
+   "when": "担心掉色、沾色到别的衣服",
+   "lines": [
+    {
+     "who": "英文买家",
+     "zh": "请发一份色牢度测试报告。",
+     "en": "Please send a colorfastness test report.",
+     "ja": "色堅牢度の試験報告書をお送りください。"
+    },
+    {
+     "who": "你 → 英文买家（邮件）",
+     "zh": "摩擦 4 级、水洗 4 级，按 ISO 标准。",
+     "en": "Rubbing 4, washing 4, per ISO standard.",
+     "ja": "摩擦4級、洗濯4級で、ISO規格に準拠しています。"
+    }
+   ]
+  },
+  {
+   "id": "ap-qc-pilling",
+   "topic": "qc",
+   "zh": "起球",
+   "en": "pilling",
+   "ja": "ピリング",
+   "kana": "ぴりんぐ",
+   "also": {
+    "ja": [
+     "毛玉"
+    ]
+   },
+   "gloss": null,
+   "where": "面料测试报告；顾客投诉原因",
+   "when": "针织/抓绒面料的常见问题",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "这面料会不会容易起球？",
+     "en": "Isn't it a fabric that pills easily?",
+     "ja": "毛玉が出やすい生地ではないですか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "耐磨测试 4 级，不易起球。",
+     "en": "It rates 4 on the pilling test, so it resists pilling.",
+     "ja": "ピリング試験は4級で、毛玉は出にくいです。"
+    }
+   ]
+  },
+  {
+   "id": "ap-qc-thirdparty",
+   "topic": "qc",
+   "zh": "第三方验货",
+   "en": "third-party inspection",
+   "ja": "第三者検査",
+   "kana": "だいさんしゃけんさ",
+   "also": {
+    "en": [
+     "TPI"
+    ]
+   },
+   "gloss": null,
+   "where": "QIMA、SGS、Intertek 等；客户指定并付费",
+   "when": "英文买家或大客户不信任工厂自检",
+   "lines": [
+    {
+     "who": "英文买家",
+     "zh": "我们下周派第三方验货员过去。",
+     "en": "We'll send a third-party inspector next week.",
+     "ja": "来週、第三者検査員を派遣します。"
+    },
+    {
+     "who": "你 → 英文买家（邮件）",
+     "zh": "明白，请告诉我日期和报告格式。",
+     "en": "Understood, please share the date and report format.",
+     "ja": "承知しました。日程と報告書の形式を教えてください。"
+    }
+   ]
+  },
+  {
+   "id": "ap-qc-confirmsheet",
+   "topic": "qc",
+   "zh": "确认表",
+   "en": "confirmation sheet",
+   "ja": "確認シート",
+   "kana": "かくにんしーと",
+   "gloss": "確認シート",
+   "where": "日本客户常用的 Excel 表：缝份、规格、样品确认",
+   "when": "样衣或大货前对规格逐项签认",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "请填写确认表。",
+     "en": "Please fill out the confirmation sheet.",
+     "ja": "確認シートにご記入をお願いします。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "已填好，请确认缝份和标签位置。",
+     "en": "Done; please check the seam allowance and label position.",
+     "ja": "記入しました。縫い代とネームの位置をご確認ください。"
+    }
+   ]
+  },
+  {
+   "id": "ap-shipping-pl",
+   "topic": "shipping",
+   "zh": "装箱单",
+   "en": "packing list",
+   "ja": "パッキングリスト",
+   "kana": "ぱっきんぐりすと",
+   "also": {
+    "en": [
+     "P/L",
+     "PL"
+    ],
+    "ja": [
+     "梱包明細書",
+     "P/L"
+    ]
+   },
+   "gloss": "Packing List",
+   "where": "出货文件之一，随发票报关、订舱；列明每箱件数、毛净重、体积",
+   "when": "出货前，货代和客户都要；日本客户用来对货",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "能提前给我们装箱单吗？",
+     "en": "Could we get the packing list in advance?",
+     "ja": "パッキングリストを事前にいただけますか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "好的，按箱号列明数量、毛重和体积。",
+     "en": "Sure, it lists quantity, gross weight and volume by carton number.",
+     "ja": "はい、カートン番号ごとに数量・総重量・容積を記載します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-shipping-ci",
+   "topic": "shipping",
+   "zh": "商业发票",
+   "en": "commercial invoice",
+   "ja": "商業インボイス",
+   "kana": "しょうぎょうインボイス",
+   "also": {
+    "en": [
+     "CI",
+     "invoice"
+    ],
+    "ja": [
+     "インボイス",
+     "送り状"
+    ]
+   },
+   "gloss": "Commercial Invoice",
+   "where": "报关、清关、付款都要；写品名、HS 编码、单价、总额、贸易条款",
+   "when": "出货时，随货代订舱资料一起发",
+   "lines": [
+    {
+     "who": "英文买家",
+     "zh": "请在开船前发商业发票。",
+     "en": "Please send the commercial invoice before departure.",
+     "ja": "出港前に商業インボイスをお送りください。"
+    },
+    {
+     "who": "你 → 英文买家（邮件）",
+     "zh": "已发，HS 编码和 FOB 金额都在上面。",
+     "en": "Sent. HS code and FOB value are included.",
+     "ja": "送付しました。HSコードとFOB金額を記載しています。"
+    }
+   ]
+  },
+  {
+   "id": "ap-shipping-bl",
+   "topic": "shipping",
+   "zh": "提单",
+   "en": "bill of lading (B/L)",
+   "ja": "船荷証券",
+   "kana": "ふなにしょうけん",
+   "also": {
+    "en": [
+     "B/L",
+     "ocean bill of lading"
+    ],
+    "ja": [
+     "B/L"
+    ]
+   },
+   "gloss": "提单",
+   "where": "海运出货凭证；货代签发，客户凭它提货，银行也认它",
+   "when": "开船后，订舱代理给你 B/L 草稿让你确认",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "提单草稿发您确认，收货人和通知人对吗？",
+     "en": "Here's the B/L draft; are the consignee and notify party correct?",
+     "ja": "B/Lのドラフトをお送りします。荷受人と通知先に誤りはありませんか。"
+    },
+    {
+     "who": "日本客户",
+     "zh": "没问题，请照这个办。",
+     "en": "No problem, please go ahead.",
+     "ja": "問題ありません。そのまま進めてください。"
+    }
+   ]
+  },
+  {
+   "id": "ap-shipping-telex",
+   "topic": "shipping",
+   "zh": "电放",
+   "en": "telex release",
+   "ja": "テレックスリリース",
+   "kana": "てれっくすりりーす",
+   "also": {
+    "en": [
+     "seaway bill",
+     "surrender B/L"
+    ],
+    "ja": [
+     "B/L surrender",
+     "電放"
+    ]
+   },
+   "gloss": "电放",
+   "where": "货代出具的电放提单；不用寄纸质提单",
+   "when": "客户想早点提货，不等快递寄正本",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "等不及正本，请做电放。",
+     "en": "We can't wait for the originals, so please telex release.",
+     "ja": "原本の到着を待てないので、テレックスリリースでお願いします。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "好的，请先付清尾款，我们安排电放。",
+     "en": "OK, once the balance is paid we'll arrange the telex release.",
+     "ja": "承知しました。残金のご入金後、テレックスリリースを手配します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-shipping-awb",
+   "topic": "shipping",
+   "zh": "空运单",
+   "en": "air waybill (AWB)",
+   "ja": "航空運送状",
+   "kana": "こうくううんそうじょう",
+   "also": {
+    "en": [
+     "AWB",
+     "air waybill"
+    ],
+    "ja": [
+     "AWB"
+    ]
+   },
+   "gloss": null,
+   "where": "空运出货的运输单据，不可转让",
+   "when": "急单走空运或小件走 DHL/FedEx",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "请走空运，预计什么时候到？",
+     "en": "Air freight, please. When will it arrive?",
+     "ja": "航空便でお願いします。到着予定はいつですか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "空运单号发您，预计 4 天内到。",
+     "en": "I'll send the AWB number; it should arrive within 4 days.",
+     "ja": "航空運送状番号をお送りします。4日以内に到着の予定です。"
+    }
+   ]
+  },
+  {
+   "id": "ap-shipping-forwarder",
+   "topic": "shipping",
+   "zh": "货代",
+   "en": "freight forwarder",
+   "ja": "フォワーダー",
+   "kana": "ふぉわーだー",
+   "also": {
+    "en": [
+     "forwarder",
+     "freight agent"
+    ],
+    "ja": [
+     "貨物取扱業者"
+    ]
+   },
+   "gloss": "货代",
+   "where": "订舱、拖车、报关、出口；日本客户常指定自己的货代",
+   "when": "出货前确认谁来订舱和报关",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "我们指定的货代会上门提货。",
+     "en": "Our designated forwarder will pick up the cargo.",
+     "ja": "弊社指定のフォワーダーが集荷に伺います。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "好的，请把对方联系人和订舱号发给我。",
+     "en": "Sure, please send me their contact and the booking number.",
+     "ja": "承知しました。先方の担当者とブッキング番号を教えてください。"
+    }
+   ]
+  },
+  {
+   "id": "ap-shipping-port",
+   "topic": "shipping",
+   "zh": "港杂费",
+   "en": "terminal handling charge (THC)",
+   "ja": "ターミナルハンドリングチャージ",
+   "kana": "たーみなるはんどりんぐちゃーじ",
+   "also": {
+    "en": [
+     "port charges",
+     "THC"
+    ],
+    "ja": [
+     "港湾諸費用",
+     "THC"
+    ]
+   },
+   "gloss": "港杂",
+   "where": "货代报价单、费用明细；FOB 条件下出口端的 THC 属卖方",
+   "when": "核对海运费明细，防止客户或你漏付",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "港杂费谁出？",
+     "en": "Who bears the port charges?",
+     "ja": "港湾費用はどちらが負担しますか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "出口港的港杂费我们付，目的港您付。",
+     "en": "We pay origin THC; you pay destination charges.",
+     "ja": "出港側のTHCは弊社、着港側は貴社のご負担です。"
+    }
+   ]
+  },
+  {
+   "id": "ap-shipping-customs",
+   "topic": "shipping",
+   "zh": "报关",
+   "en": "customs declaration",
+   "ja": "輸出通関",
+   "kana": "ゆしゅつつうかん",
+   "also": {
+    "en": [
+     "export clearance",
+     "customs clearance"
+    ],
+    "ja": [
+     "通関"
+    ]
+   },
+   "gloss": null,
+   "where": "报关行；需要报关单、发票、装箱单、合同",
+   "when": "货出厂到港口之前；日本端叫「輸入通関」",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "报关文件准备好了吗？",
+     "en": "Are the customs documents ready?",
+     "ja": "通関書類は準備できていますか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "报关单、发票、装箱单都齐了，明天报关。",
+     "en": "The declaration, invoice and packing list are ready; we'll clear customs tomorrow.",
+     "ja": "申告書、インボイス、パッキングリストが揃いましたので、明日通関します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-shipping-coo",
+   "topic": "shipping",
+   "zh": "原产地",
+   "en": "country of origin",
+   "ja": "原産国",
+   "kana": "げんさんこく",
+   "also": {
+    "en": [
+     "COO",
+     "Made in China"
+    ],
+    "ja": [
+     "原産地"
+    ]
+   },
+   "gloss": "原产国",
+   "where": "商业发票、标签、原产地证 C/O；Made in China 标注",
+   "when": "日本海关或客户要求标明；也影响关税",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "原产国标 Made in China 没问题。",
+     "en": "Made in China is fine for the origin label.",
+     "ja": "原産国表示は「中国製」で問題ありません。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "好，标签和发票都按这个写。",
+     "en": "OK, I'll put it on both the label and invoice.",
+     "ja": "承知しました。ネームとインボイスの両方にそう記載します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-shipping-co",
+   "topic": "shipping",
+   "zh": "原产地证",
+   "en": "certificate of origin",
+   "ja": "原産地証明書",
+   "kana": "げんさんちしょうめいしょ",
+   "also": {
+    "en": [
+     "C/O",
+     "CO form"
+    ]
+   },
+   "gloss": null,
+   "where": "贸促会（CCPIT）签发；RCEP 享关税优惠",
+   "when": "日本进口要用 RCEP 优惠税率时",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "能办 RCEP 原产地证吗？",
+     "en": "Can you get an RCEP certificate of origin?",
+     "ja": "RCEP原産地証明書は取得できますか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "可以，我们让贸促会出，随货寄给您。",
+     "en": "Yes, we'll get it from CCPIT and send it with the shipment.",
+     "ja": "可能です。貿促会で取得し、貨物とともにお送りします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-shipping-incoterms",
+   "topic": "shipping",
+   "zh": "国际贸易术语",
+   "en": "Incoterms",
+   "ja": "インコタームズ",
+   "kana": "いんこたーむず",
+   "also": {
+    "ja": [
+     "貿易条件"
+    ]
+   },
+   "gloss": "Incoterms",
+   "where": "报价单、PI、合同上的条款：FOB/CIF/EXW/DDP",
+   "when": "报价时说清楚谁负责运费、保险、清关",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "贸易条款是什么？",
+     "en": "What are the trade terms?",
+     "ja": "貿易条件はどうなりますか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "默认 FOB 上海，您也可以选 DDP。",
+     "en": "The default is FOB Shanghai; you can also choose DDP.",
+     "ja": "基本はFOB上海ですが、DDPも選択可能です。"
+    }
+   ]
+  },
+  {
+   "id": "ap-shipping-fob",
+   "topic": "shipping",
+   "zh": "离岸价",
+   "en": "FOB (Free On Board)",
+   "ja": "FOB（本船渡し）",
+   "kana": "えふおーびー（ほんせんわたし）",
+   "gloss": "FOB",
+   "where": "报价单价格后面写 FOB Shanghai；卖方负责到装船",
+   "when": "最常见的海运条款，日本小品牌也常用",
+   "lines": [
+    {
+     "who": "英文买家",
+     "zh": "这个价格是 FOB 还是 CIF？",
+     "en": "Is this price FOB or CIF?",
+     "ja": "このお見積もりはFOBですか、CIFですか。"
+    },
+    {
+     "who": "你 → 英文买家（邮件）",
+     "zh": "FOB 上海，运费由你们安排。",
+     "en": "FOB Shanghai. Freight is arranged by you.",
+     "ja": "FOB上海です。運賃はお客様手配となります。"
+    }
+   ]
+  },
+  {
+   "id": "ap-shipping-exw",
+   "topic": "shipping",
+   "zh": "工厂交货",
+   "en": "EXW (Ex Works)",
+   "ja": "EXW（工場渡し）",
+   "kana": "いーえっくすだぶりゅー（こうじょうわたし）",
+   "gloss": "EXW",
+   "where": "小批量时，客户自己的货代上门提货",
+   "when": "买家有自己的货代，不想让你订舱",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "请按 EXW，我们的货代来提货。",
+     "en": "EXW, please. Our forwarder will collect.",
+     "ja": "EXWでお願いします。弊社のフォワーダーが引き取ります。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "好，货做好后通知您的货代。",
+     "en": "OK, we'll notify your forwarder once the goods are ready.",
+     "ja": "承知しました。出来上がり次第、貴社フォワーダーに連絡します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-shipping-cif",
+   "topic": "shipping",
+   "zh": "到岸价",
+   "en": "CIF (Cost, Insurance, Freight)",
+   "ja": "CIF（運賃保険料込み）",
+   "kana": "しーあいえふ（うんちんほけんりょうこみ）",
+   "gloss": "CIF",
+   "where": "报价单；卖方付海运费和保险，到目的港",
+   "when": "客户想让你把运费保险算进总价",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "请报 CIF 神户的价格。",
+     "en": "Please quote CIF Kobe.",
+     "ja": "CIFで神戸港までのお見積もりをお願いします。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "好，报价含海运费和保险。",
+     "en": "Sure, the quote includes ocean freight and insurance.",
+     "ja": "承知しました。海上運賃と保険料を含めてお出しします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-shipping-ddp",
+   "topic": "shipping",
+   "zh": "完税后交货",
+   "en": "DDP (Delivered Duty Paid)",
+   "ja": "DDP（関税込み持込渡し）",
+   "kana": "でぃーでぃーぴー",
+   "gloss": "DDP",
+   "where": "报价和合同；卖方负责日本进口关税和消费税",
+   "when": "小品牌嫌清关麻烦，要求送到门",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "能含清关和关税送到吗？",
+     "en": "Can you deliver with customs and duties included?",
+     "ja": "通関と関税込みでお届けいただけますか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "可以，用 DDP，我们找日本代理清关。",
+     "en": "Yes, DDP, and we'll use a Japanese broker for clearance.",
+     "ja": "可能です。DDPで、日本側の通関業者を手配します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-shipping-fba",
+   "topic": "shipping",
+   "zh": "亚马逊物流",
+   "en": "FBA (Fulfillment by Amazon)",
+   "ja": "FBA（フルフィルメント by Amazon）",
+   "kana": "えふびーえー",
+   "also": {
+    "en": [
+     "Amazon FBA",
+     "FNSKU label"
+    ]
+   },
+   "gloss": "FBA",
+   "where": "Amazon Seller Central；贴 FNSKU 标签，直发亚马逊仓",
+   "when": "客户在亚马逊卖衣服，要求直接送入仓库",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "能直接发到 FBA 仓库吗？",
+     "en": "Can you ship direct to the FBA warehouse?",
+     "ja": "FBA倉庫へ直送できますか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "可以，我们按 FNSKU 贴标并单独装箱。",
+     "en": "Yes, we'll label by FNSKU and pack separately.",
+     "ja": "可能です。FNSKUラベルを貼り、別梱包でお送りします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-shipping-carton",
+   "topic": "shipping",
+   "zh": "外箱唛头",
+   "en": "carton mark (shipping mark)",
+   "ja": "ケースマーク",
+   "kana": "けーすまーく",
+   "also": {
+    "en": [
+     "shipping marks"
+    ]
+   },
+   "gloss": null,
+   "where": "外箱印刷：品名、PO 号、箱号、净毛重",
+   "when": "大货装箱前，客户提供唛头格式",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "外箱唛头请按这个格式。",
+     "en": "Please use this format for the carton marks.",
+     "ja": "ケースマークはこの形式でお願いします。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "收到，外箱按此印刷，附箱号。",
+     "en": "Got it, we'll print the cartons this way with carton numbers.",
+     "ja": "承知しました。外箱はこの形式で印刷し、箱番号を付けます。"
+    }
+   ]
+  },
+  {
+   "id": "ap-shipping-hanger",
+   "topic": "shipping",
+   "zh": "挂装/折叠包装",
+   "en": "hanging pack / flat pack",
+   "ja": "ハンガー納品／折り畳み納品",
+   "kana": "はんがーのうひん／おりたたみのうひん",
+   "also": {
+    "en": [
+     "packing method"
+    ]
+   },
+   "gloss": null,
+   "where": "包装要求（packing instruction）",
+   "when": "客户说明用衣架还是折叠入库",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "请用衣架包装。",
+     "en": "Please pack on hangers.",
+     "ja": "ハンガー納品でお願いします。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "好的，每件独立袋，10 件一箱。",
+     "en": "OK, individual polybags, 10 per carton.",
+     "ja": "承知しました。1枚ずつポリ袋に入れ、10枚入りの箱でお送りします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-payment-tt",
+   "topic": "payment",
+   "zh": "电汇",
+   "en": "T/T (telegraphic transfer)",
+   "ja": "電信送金（T/T）",
+   "kana": "でんしんそうきん",
+   "also": {
+    "en": [
+     "wire transfer",
+     "TT"
+    ],
+    "ja": [
+     "海外送金",
+     "T/T"
+    ]
+   },
+   "gloss": "T/T",
+   "where": "PI（形式发票）的付款条款栏；银行 SWIFT 电汇",
+   "when": "最常用的外贸付款方式，日本小品牌也是",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "付款用 T/T 可以吗？",
+     "en": "Is T/T OK for payment?",
+     "ja": "お支払いはT/Tでよろしいでしょうか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "可以，30% 定金，出货前付 70%。",
+     "en": "Yes, 30% deposit, 70% before shipment.",
+     "ja": "はい、前金30%、出荷前に残り70%をお願いします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-payment-deposit",
+   "topic": "payment",
+   "zh": "定金",
+   "en": "deposit",
+   "ja": "前金",
+   "kana": "まえきん",
+   "also": {
+    "en": [
+     "down payment",
+     "advance payment"
+    ],
+    "ja": [
+     "手付金",
+     "頭金"
+    ]
+   },
+   "gloss": null,
+   "where": "PI 上写 30% deposit；收到后才开始采购面料",
+   "when": "下单确认时，工厂收款后才排产",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "定金要在什么时候之前付？",
+     "en": "By when should we pay the deposit?",
+     "ja": "前金はいつまでにお支払いすればよいですか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "请在 PI 日期起 3 天内付，我们收到后开始备料。",
+     "en": "Within 3 days of the PI; we'll start sourcing materials once received.",
+     "ja": "PI発行から3日以内にお願いします。入金確認後、材料手配を開始します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-payment-balance",
+   "topic": "payment",
+   "zh": "尾款",
+   "en": "balance payment",
+   "ja": "残金",
+   "kana": "ざんきん",
+   "also": {
+    "en": [
+     "remaining payment",
+     "final payment"
+    ]
+   },
+   "gloss": null,
+   "where": "PI 付款条款；验货通过后、提单放出前付",
+   "when": "出货前或见提单复印件后付",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "验货通过了，请安排尾款。",
+     "en": "The inspection passed; please arrange the balance payment.",
+     "ja": "検品に合格しましたので、残金のお支払いをお願いします。"
+    },
+    {
+     "who": "日本客户",
+     "zh": "尾款已汇出，我发水单给您。",
+     "en": "We've transferred the balance. I'll send the remittance slip.",
+     "ja": "残金を振り込みました。送金控えをお送りします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-payment-lc",
+   "topic": "payment",
+   "zh": "信用证",
+   "en": "L/C (letter of credit)",
+   "ja": "信用状",
+   "kana": "しんようじょう",
+   "also": {
+    "en": [
+     "LC",
+     "documentary credit"
+    ],
+    "ja": [
+     "L/C"
+    ]
+   },
+   "gloss": "L/C",
+   "where": "银行开立；单据必须与信用证条款完全相符",
+   "when": "大金额新客户或对方要求银行担保",
+   "lines": [
+    {
+     "who": "英文买家",
+     "zh": "我们会开即期信用证。",
+     "en": "We will open an L/C at sight.",
+     "ja": "弊社が一覧払い信用状を開設します。"
+    },
+    {
+     "who": "你 → 英文买家（邮件）",
+     "zh": "请确认单据与信用证条款完全一致。",
+     "en": "Please check that the documents match the L/C terms exactly.",
+     "ja": "書類が信用状の条件と完全に一致するか確認します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-payment-ucp",
+   "topic": "payment",
+   "zh": "跟单信用证统一惯例",
+   "en": "UCP 600",
+   "ja": "信用状統一規則（UCP600）",
+   "kana": "しんようじょうとういつきそく",
+   "gloss": "UCP 600",
+   "where": "国际商会的信用证规则；银行审单依据",
+   "when": "信用证出现争议时，引用规则",
+   "lines": [
+    {
+     "who": "英文买家",
+     "zh": "这个不符点依据的是 UCP 600。",
+     "en": "The discrepancy is based on UCP 600.",
+     "ja": "この不一致はUCP600に基づくものです。"
+    },
+    {
+     "who": "你 → 英文买家（邮件）",
+     "zh": "我们会修改发票并重新提交。",
+     "en": "We'll correct the invoice and resubmit.",
+     "ja": "インボイスを修正して再提出します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-payment-paypal",
+   "topic": "payment",
+   "zh": "PayPal",
+   "en": "PayPal",
+   "ja": "ペイパル",
+   "kana": "ぺいぱる",
+   "gloss": "PayPal",
+   "where": "小额样品费、打样费；约 4%–5% 手续费",
+   "when": "客户付样衣费或小单，不想电汇",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "样衣费能用 PayPal 付吗？",
+     "en": "Can I pay the sample fee by PayPal?",
+     "ja": "サンプル代はPayPalで支払えますか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "可以，请把手续费 4.4% 一并支付。",
+     "en": "Yes, please include the 4.4% fee.",
+     "ja": "可能です。手数料4.4%を含めてお支払いください。"
+    }
+   ]
+  },
+  {
+   "id": "ap-payment-ta",
+   "topic": "payment",
+   "zh": "信保订单",
+   "en": "Trade Assurance",
+   "ja": "トレードアシュアランス",
+   "kana": "とれーどあしゅらんす",
+   "also": {
+    "en": [
+     "Alibaba Trade Assurance"
+    ]
+   },
+   "gloss": "Trade Assurance",
+   "where": "阿里巴巴国际站平台担保付款；买家通过平台付款",
+   "when": "陌生买家用平台下单，货款由平台暂存",
+   "lines": [
+    {
+     "who": "英文买家",
+     "zh": "我们可以通过信保下单吗？",
+     "en": "Can we place the order via Trade Assurance?",
+     "ja": "トレードアシュアランスで発注できますか。"
+    },
+    {
+     "who": "你 → 英文买家（邮件）",
+     "zh": "可以，我发订单链接给你。",
+     "en": "Sure, I'll send you the order link.",
+     "ja": "はい、注文リンクをお送りします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-payment-pi",
+   "topic": "payment",
+   "zh": "形式发票",
+   "en": "proforma invoice (PI)",
+   "ja": "プロフォーマインボイス",
+   "kana": "ぷろふぉーまいんぼいす",
+   "also": {
+    "en": [
+     "PI"
+    ],
+    "ja": [
+     "PI"
+    ]
+   },
+   "gloss": null,
+   "where": "下单确认文件；写付款方式、金额、交期、银行信息",
+   "when": "客户确认报价后，工厂先发 PI 收定金",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "PI 已发，请核对金额和银行信息。",
+     "en": "PI sent; please check the amount and bank details.",
+     "ja": "PIをお送りしました。金額と銀行情報をご確認ください。"
+    },
+    {
+     "who": "日本客户",
+     "zh": "已确认，今天内汇定金。",
+     "en": "Confirmed. We'll send the deposit today.",
+     "ja": "確認しました。本日中に前金を送金します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-payment-fx",
+   "topic": "payment",
+   "zh": "汇率缓冲",
+   "en": "exchange-rate buffer",
+   "ja": "為替バッファ",
+   "kana": "かわせばっふぁ",
+   "also": {
+    "en": [
+     "FX buffer"
+    ]
+   },
+   "gloss": "汇率缓冲",
+   "where": "报价单；日元/美元对人民币波动时",
+   "when": "日元走弱，报价写明有效期和汇率",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "汇率变动了怎么办？",
+     "en": "What happens if the exchange rate moves?",
+     "ja": "為替が動いた場合はどうなりますか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "报价已含 3% 汇率缓冲，有效期 14 天。",
+     "en": "The quote includes a 3% FX buffer, valid for 14 days.",
+     "ja": "お見積もりには為替バッファ3%を含み、有効期限は14日です。"
+    }
+   ]
+  },
+  {
+   "id": "ap-payment-swift",
+   "topic": "payment",
+   "zh": "银行手续费",
+   "en": "bank charges",
+   "ja": "銀行手数料",
+   "kana": "ぎんこうてすうりょう",
+   "also": {
+    "en": [
+     "wire fee",
+     "OUR/SHA/BEN"
+    ],
+    "ja": [
+     "送金手数料"
+    ]
+   },
+   "gloss": null,
+   "where": "PI 里写「手续费各付各的」",
+   "when": "电汇金额不足，常是中间行扣了费",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "收到的金额少了 25 美元，应该是银行手续费。",
+     "en": "We received 25 dollars less; it's probably bank charges.",
+     "ja": "受取額が25ドル不足しています。銀行手数料かと思われます。"
+    },
+    {
+     "who": "日本客户",
+     "zh": "抱歉，差额我们补汇。",
+     "en": "Sorry. We'll send the difference.",
+     "ja": "失礼しました。差額を追加で送金します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-payment-remit",
+   "topic": "payment",
+   "zh": "水单",
+   "en": "remittance slip",
+   "ja": "送金控え",
+   "kana": "そうきんひかえ",
+   "also": {
+    "en": [
+     "TT copy",
+     "bank slip"
+    ]
+   },
+   "gloss": null,
+   "where": "邮件/LINE 发银行回执截图",
+   "when": "汇款后，客户发凭证让你查收",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "水单已附上。",
+     "en": "I've attached the remittance slip.",
+     "ja": "送金控えを添付します。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "收到，等银行到账后确认。",
+     "en": "Thanks, I'll confirm once the bank credits it.",
+     "ja": "ありがとうございます。着金を確認次第ご連絡します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-compliance-oeko",
+   "topic": "compliance",
+   "zh": "国际纺织品生态认证",
+   "en": "OEKO-TEX Standard 100",
+   "ja": "エコテックス スタンダード100",
+   "kana": "えこてっくす",
+   "also": {
+    "en": [
+     "Standard 100",
+     "OEKO-TEX"
+    ]
+   },
+   "gloss": "OEKO-TEX",
+   "where": "证书由面料厂提供，编号可在官网查；婴儿服/内衣常被要求",
+   "when": "客户要求面料无有害物质证明",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "面料有 OEKO-TEX 证书吗？",
+     "en": "Do you have an OEKO-TEX certificate for the fabric?",
+     "ja": "生地のエコテックス認証書はありますか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "有，Class I 婴儿级，证书号我发您。",
+     "en": "Yes, Class I for babies; I'll send the certificate number.",
+     "ja": "はい、クラスI（乳幼児用）です。証明書番号をお送りします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-compliance-gots",
+   "topic": "compliance",
+   "zh": "全球有机纺织品标准",
+   "en": "GOTS (Global Organic Textile Standard)",
+   "ja": "GOTS（オーガニックテキスタイル世界基準）",
+   "kana": "ごっつ",
+   "gloss": "GOTS",
+   "where": "认证文件 + 交易证书 TC；标签上可用 GOTS 标志",
+   "when": "有机棉产品，客户做有机卖点",
+   "lines": [
+    {
+     "who": "英文买家",
+     "zh": "这棉是 GOTS 认证的吗？",
+     "en": "Is the cotton GOTS certified?",
+     "ja": "この綿はGOTS認証品ですか。"
+    },
+    {
+     "who": "你 → 英文买家（邮件）",
+     "zh": "是的，我们提供范围证书和交易证书。",
+     "en": "Yes, we'll provide the scope certificate and TC.",
+     "ja": "はい、スコープ証明書と取引証明書をご提供します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-compliance-tc",
+   "topic": "compliance",
+   "zh": "交易证书",
+   "en": "Transaction Certificate (TC)",
+   "ja": "取引証明書",
+   "kana": "とりひきしょうめいしょ",
+   "also": {
+    "en": [
+     "TC"
+    ]
+   },
+   "gloss": "Transaction Certificate",
+   "where": "GOTS/GRS 认证每批货的证明",
+   "when": "出货时，客户要证明该批货是认证面料",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "请提供这批货的交易证书。",
+     "en": "Please provide the TC for this lot.",
+     "ja": "今回のロット分の取引証明書をお願いします。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "面料厂已申请，出货时附上。",
+     "en": "The mill has applied for it; we'll attach it at shipment.",
+     "ja": "生地メーカーが申請済みで、出荷時に添付します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-compliance-grs",
+   "topic": "compliance",
+   "zh": "全球回收标准",
+   "en": "GRS (Global Recycled Standard)",
+   "ja": "GRS（グローバルリサイクルスタンダード）",
+   "kana": "じーあーるえす",
+   "gloss": "GRS",
+   "where": "认证证书 + TC；再生涤纶/再生棉产品",
+   "when": "做环保系列，客户要证明再生含量",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "再生涤纶有 GRS 认证吗？",
+     "en": "Is there GRS certification for the recycled polyester?",
+     "ja": "再生ポリエステルのGRS認証はありますか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "有，再生含量 100%，证书已备。",
+     "en": "Yes, 100% recycled content; the certificate is ready.",
+     "ja": "はい、再生素材100%で、認証書も用意しています。"
+    }
+   ]
+  },
+  {
+   "id": "ap-compliance-bsci",
+   "topic": "compliance",
+   "zh": "商业社会责任倡议",
+   "en": "BSCI audit",
+   "ja": "BSCI監査",
+   "kana": "びーえすしーあいかんさ",
+   "also": {
+    "en": [
+     "social audit",
+     "factory audit"
+    ]
+   },
+   "gloss": "BSCI",
+   "where": "验厂报告；大批发商或超市品牌要求",
+   "when": "客户要审核工厂的劳工条件",
+   "lines": [
+    {
+     "who": "英文买家",
+     "zh": "你们工厂有 BSCI 验厂吗？",
+     "en": "Does your factory have a BSCI audit?",
+     "ja": "御社の工場はBSCI監査を受けていますか。"
+    },
+    {
+     "who": "你 → 英文买家（邮件）",
+     "zh": "有，评级是 B，可以分享报告。",
+     "en": "Yes, we're rated B and can share the report.",
+     "ja": "はい、評価Bで、報告書を共有できます。"
+    }
+   ]
+  },
+  {
+   "id": "ap-compliance-care",
+   "topic": "compliance",
+   "zh": "日本家用品质量标示法",
+   "en": "Household Goods Quality Labeling Act (Japan)",
+   "ja": "家庭用品品質表示法",
+   "kana": "かていようひんひんしつひょうじほう",
+   "also": {
+    "en": [
+     "Japan labeling law"
+    ],
+    "ja": [
+     "品質表示"
+    ]
+   },
+   "gloss": "家庭用品品質表示法",
+   "where": "衣服内的成分和洗涤标签；日本销售必须有",
+   "when": "日本客户让你按日本规定做洗标",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "成分标和洗涤符号请按日本家庭用品品质表示法做。",
+     "en": "Please comply with Japan's labeling law for composition and care symbols.",
+     "ja": "組成表示と取扱絵表示は家庭用品品質表示法に準拠してください。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "明白，用 JIS 洗涤符号，成分按百分比标。",
+     "en": "Understood; we'll use JIS care symbols and list composition by percentage.",
+     "ja": "承知しました。JISの洗濯表示記号を使い、組成は割合で表示します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-compliance-carelabel",
+   "topic": "compliance",
+   "zh": "洗标",
+   "en": "care label",
+   "ja": "洗濯ネーム",
+   "kana": "せんたくねーむ",
+   "also": {
+    "en": [
+     "wash label",
+     "content label"
+    ],
+    "ja": [
+     "ネーム",
+     "品質表示ラベル"
+    ]
+   },
+   "gloss": "洗标",
+   "where": "缝在侧缝或领后；写成分、洗涤方式、原产国",
+   "when": "生产前确认洗标内容和位置",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "请确认洗标内容。",
+     "en": "Please check the care label content.",
+     "ja": "洗濯ネームの内容を確認してください。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "成分、洗涤符号、中国制，都已核对。",
+     "en": "Composition, care symbols and Made in China are checked.",
+     "ja": "組成・洗濯表示・中国製を確認しました。"
+    }
+   ]
+  },
+  {
+   "id": "ap-compliance-rn",
+   "topic": "compliance",
+   "zh": "美国纺织品注册号",
+   "en": "RN number (FTC)",
+   "ja": "RN番号",
+   "kana": "あーるえぬばんごう",
+   "also": {
+    "en": [
+     "FTC RN"
+    ]
+   },
+   "gloss": "RN 号",
+   "where": "在 FTC 官网免费申请；标注在洗标上，美国销售用",
+   "when": "客户要在美国卖，需标注 RN",
+   "lines": [
+    {
+     "who": "英文买家",
+     "zh": "标签上有你们的 RN 号吗？",
+     "en": "Is your RN number on the label?",
+     "ja": "ネームにRN番号は記載されていますか。"
+    },
+    {
+     "who": "你 → 英文买家（邮件）",
+     "zh": "有，洗标上印着 RN 123456。",
+     "en": "Yes, RN 123456 is printed on the care label.",
+     "ja": "はい、洗濯ネームにRN 123456を印刷しています。"
+    }
+   ]
+  },
+  {
+   "id": "ap-compliance-uflpa",
+   "topic": "compliance",
+   "zh": "维吾尔强迫劳动预防法",
+   "en": "UFLPA (Uyghur Forced Labor Prevention Act)",
+   "ja": "ウイグル強制労働防止法",
+   "kana": "うぃぐるきょうせいろうどうぼうしほう",
+   "gloss": "UFLPA",
+   "where": "美国海关要求棉花溯源材料",
+   "when": "出口美国，棉花来源被查",
+   "lines": [
+    {
+     "who": "英文买家",
+     "zh": "我们需要符合 UFLPA 的棉花溯源文件。",
+     "en": "We need cotton traceability documents for UFLPA.",
+     "ja": "UFLPA対応の綿のトレーサビリティ書類が必要です。"
+    },
+    {
+     "who": "你 → 英文买家（邮件）",
+     "zh": "明白，我们向面料厂收集。",
+     "en": "Understood, we'll collect them from the mill.",
+     "ja": "承知しました。生地メーカーから取り寄せます。"
+    }
+   ]
+  },
+  {
+   "id": "ap-compliance-cbp",
+   "topic": "compliance",
+   "zh": "美国海关",
+   "en": "U.S. Customs and Border Protection (CBP)",
+   "ja": "米国税関・国境警備局（CBP）",
+   "kana": "べいこくぜいかん",
+   "also": {
+    "en": [
+     "US Customs",
+     "CBP"
+    ]
+   },
+   "gloss": "CBP",
+   "where": "进口美国时扣货或查验文件",
+   "when": "货被扣时回复其问询",
+   "lines": [
+    {
+     "who": "英文买家",
+     "zh": "美国海关扣货，要求补文件。",
+     "en": "CBP detained the shipment pending documents.",
+     "ja": "CBPが書類確認のため貨物を留置しました。"
+    },
+    {
+     "who": "你 → 英文买家（邮件）",
+     "zh": "明天发面料厂的证明。",
+     "en": "We'll send the mill certificates by tomorrow.",
+     "ja": "明日までに生地メーカーの証明書を送ります。"
+    }
+   ]
+  },
+  {
+   "id": "ap-compliance-azo",
+   "topic": "compliance",
+   "zh": "偶氮染料",
+   "en": "azo dyes",
+   "ja": "アゾ染料",
+   "kana": "あぞせんりょう",
+   "also": {
+    "en": [
+     "formaldehyde",
+     "REACH"
+    ]
+   },
+   "gloss": null,
+   "where": "检测报告：禁用偶氮、甲醛、pH",
+   "when": "出口欧盟/日本前，客户要检测",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "请提供偶氮染料和游离甲醛的测试报告。",
+     "en": "Please provide test reports for azo dyes and free formaldehyde.",
+     "ja": "アゾ染料と遊離ホルムアルデヒドの試験報告書をお願いします。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "SGS 报告可以提供，均符合 REACH。",
+     "en": "We can provide SGS reports; all comply with REACH.",
+     "ja": "SGSの報告書を提供できます。すべてREACHに適合しています。"
+    }
+   ]
+  },
+  {
+   "id": "ap-compliance-reach",
+   "topic": "compliance",
+   "zh": "欧盟化学品法规",
+   "en": "REACH",
+   "ja": "REACH規則",
+   "kana": "りーちきそく",
+   "also": {
+    "en": [
+     "SVHC"
+    ]
+   },
+   "gloss": null,
+   "where": "测试报告，发往欧盟时",
+   "when": "客户要求符合 SVHC 清单",
+   "lines": [
+    {
+     "who": "英文买家",
+     "zh": "请确认符合 REACH。",
+     "en": "Please confirm REACH compliance.",
+     "ja": "REACH適合を確認してください。"
+    },
+    {
+     "who": "你 → 英文买家（邮件）",
+     "zh": "已确认，附测试报告。",
+     "en": "Confirmed; test report attached.",
+     "ja": "適合を確認しました。試験報告書を添付します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-compliance-cpsia",
+   "topic": "compliance",
+   "zh": "美国儿童产品安全",
+   "en": "CPSIA",
+   "ja": "CPSIA（米国消費者製品安全改善法）",
+   "kana": "しーぴーえすあいえー",
+   "also": {
+    "en": [
+     "CPC",
+     "children's product certificate"
+    ]
+   },
+   "gloss": null,
+   "where": "童装出口美国：绳带、铅含量测试；CPC 证书",
+   "when": "做童装卖美国",
+   "lines": [
+    {
+     "who": "英文买家",
+     "zh": "童装需要 CPC 证书和 CPSIA 测试。",
+     "en": "Kids' items need a CPC and CPSIA tests.",
+     "ja": "子供服にはCPCとCPSIA試験が必要です。"
+    },
+    {
+     "who": "你 → 英文买家（邮件）",
+     "zh": "我们会安排送检并出具 CPC。",
+     "en": "We'll arrange the lab test and issue the CPC.",
+     "ja": "試験所での検査を手配し、CPCを発行します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sales-expo",
+   "topic": "sales",
+   "zh": "展会",
+   "en": "trade show / exhibition",
+   "ja": "展示会",
+   "kana": "てんじかい",
+   "also": {
+    "en": [
+     "exhibition",
+     "expo"
+    ],
+    "ja": [
+     "商談会"
+    ]
+   },
+   "gloss": "展示会",
+   "where": "Fashion World Tokyo、广交会、MAGIC 等；现场交换名片、收样品需求",
+   "when": "新客户开发最直接的方式",
+   "lines": [
+    {
+     "who": "你 → 日本买手（展会现场）",
+     "zh": "欢迎来看我们的展位，有新款样品。",
+     "en": "Welcome to our booth; we have new samples.",
+     "ja": "ブースへようこそ。新作のサンプルがございます。"
+    },
+    {
+     "who": "日本买手",
+     "zh": "我先看看。",
+     "en": "Let me take a look.",
+     "ja": "ちょっと見せてください。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sales-fwt",
+   "topic": "sales",
+   "zh": "东京时装周展贸会",
+   "en": "Fashion World Tokyo (FASHION WORLD TOKYO)",
+   "ja": "ファッション ワールド 東京",
+   "kana": "ふぁっしょんわーるどとうきょう",
+   "also": {
+    "en": [
+     "FWT"
+    ],
+    "ja": [
+     "FaW TOKYO"
+    ]
+   },
+   "gloss": "Fashion World Tokyo",
+   "where": "东京有明/幕张，每年春秋；日本买手集中",
+   "when": "想直接面对日本批发商和品牌时",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "我们打算参加 Fashion World Tokyo。",
+     "en": "We plan to exhibit at Fashion World Tokyo.",
+     "ja": "ファッションワールド東京への出展を予定しています。"
+    },
+    {
+     "who": "日本客户",
+     "zh": "我们一定去您的展位看看。",
+     "en": "We'll definitely visit your booth.",
+     "ja": "ぜひブースに伺います。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sales-canton",
+   "topic": "sales",
+   "zh": "广交会",
+   "en": "Canton Fair",
+   "ja": "広州交易会（カントンフェア）",
+   "kana": "こうしゅうこうえきかい",
+   "also": {
+    "en": [
+     "China Import and Export Fair"
+    ],
+    "ja": [
+     "カントンフェア"
+    ]
+   },
+   "gloss": "广交会",
+   "where": "广州，每年春秋两届；服装展区",
+   "when": "接待英文买家、拿订单的老牌展会",
+   "lines": [
+    {
+     "who": "英文买家",
+     "zh": "我们在广交会上见过你们。",
+     "en": "We saw you at the Canton Fair.",
+     "ja": "広州交易会でお会いしました。"
+    },
+    {
+     "who": "你 → 英文买家（邮件）",
+     "zh": "太好了，我发最新目录给你。",
+     "en": "Great, I'll send our latest catalog.",
+     "ja": "ありがとうございます。最新のカタログをお送りします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sales-magic",
+   "topic": "sales",
+   "zh": "拉斯维加斯 MAGIC 展",
+   "en": "MAGIC (Las Vegas)",
+   "ja": "MAGIC ラスベガス",
+   "kana": "まじっくらすべがす",
+   "also": {
+    "en": [
+     "MAGIC Las Vegas"
+    ]
+   },
+   "gloss": "MAGIC",
+   "where": "美国拉斯维加斯服装展，含 Sourcing at MAGIC",
+   "when": "开拓北美买家",
+   "lines": [
+    {
+     "who": "英文买家",
+     "zh": "我们明年二月参加 MAGIC。",
+     "en": "We're exhibiting at MAGIC next February.",
+     "ja": "来年2月のMAGICに出展します。"
+    },
+    {
+     "who": "你 → 英文买家（邮件）",
+     "zh": "我们带着新样衣去你们展位。",
+     "en": "We'll visit your booth with new samples.",
+     "ja": "新作のサンプルを持ってブースに伺います。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sales-sourcing",
+   "topic": "sales",
+   "zh": "采购展区",
+   "en": "Sourcing at MAGIC",
+   "ja": "ソーシング アット マジック",
+   "kana": "そーしんぐあっとまじっく",
+   "gloss": "Sourcing at MAGIC",
+   "where": "MAGIC 里面向工厂的展区",
+   "when": "找美国品牌买家",
+   "lines": [
+    {
+     "who": "英文买家",
+     "zh": "采购展区在哪个馆？",
+     "en": "Which hall is Sourcing at MAGIC in?",
+     "ja": "Sourcing at MAGICはどのホールですか。"
+    },
+    {
+     "who": "你 → 英文买家（邮件）",
+     "zh": "我们在南馆 1234 号展位。",
+     "en": "We're in the South Hall, booth 1234.",
+     "ja": "サウスホールの1234ブースです。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sales-pv",
+   "topic": "sales",
+   "zh": "巴黎面料展",
+   "en": "Première Vision",
+   "ja": "プルミエール・ヴィジョン",
+   "kana": "ぷるみえーるびじょん",
+   "gloss": "Première Vision",
+   "where": "巴黎面料展",
+   "when": "找面料趋势和品牌合作",
+   "lines": [
+    {
+     "who": "英文买家",
+     "zh": "我们会去巴黎的面料展。",
+     "en": "We'll be at Première Vision in Paris.",
+     "ja": "パリのプルミエール・ヴィジョンに参加します。"
+    },
+    {
+     "who": "你 → 英文买家（邮件）",
+     "zh": "到时见面聊。",
+     "en": "Let's meet there.",
+     "ja": "現地でお会いしましょう。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sales-texworld",
+   "topic": "sales",
+   "zh": "纺织面料展",
+   "en": "Texworld",
+   "ja": "テックスワールド",
+   "kana": "てっくすわーるど",
+   "gloss": "Texworld",
+   "where": "巴黎/纽约面料展",
+   "when": "展示面料和成衣",
+   "lines": [
+    {
+     "who": "英文买家",
+     "zh": "你们参加 Texworld 吗？",
+     "en": "Are you exhibiting at Texworld?",
+     "ja": "テックスワールドに出展しますか。"
+    },
+    {
+     "who": "你 → 英文买家（邮件）",
+     "zh": "是的，5号馆，我们展示弹力面料。",
+     "en": "Yes, Hall 5, we'll show our stretch fabrics.",
+     "ja": "はい、5ホールでストレッチ生地を展示します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sales-meishi",
+   "topic": "sales",
+   "zh": "名片",
+   "en": "business card",
+   "ja": "名刺",
+   "kana": "めいし",
+   "also": {
+    "en": [
+     "business card",
+     "namecard"
+    ],
+    "ja": [
+     "名刺交換"
+    ]
+   },
+   "gloss": "名刺",
+   "where": "展会、拜访、面谈；日本人要双手递接",
+   "when": "第一次见面",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "这是我的名片，请多关照。",
+     "en": "This is my card. Pleased to meet you.",
+     "ja": "こちら名刺です。よろしくお願いいたします。"
+    },
+    {
+     "who": "日本客户",
+     "zh": "谢谢，我收下了。",
+     "en": "Thank you. I'll keep it.",
+     "ja": "ありがとうございます。頂戴いたします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sales-linkedin",
+   "topic": "sales",
+   "zh": "领英",
+   "en": "LinkedIn",
+   "ja": "リンクトイン",
+   "kana": "りんくとゐん",
+   "gloss": "LinkedIn",
+   "where": "找品牌采购/买手，发连接请求",
+   "when": "主动联系英文买家",
+   "lines": [
+    {
+     "who": "英文买家",
+     "zh": "谢谢你的邀请。",
+     "en": "Thanks for connecting.",
+     "ja": "つながりありがとうございます。"
+    },
+    {
+     "who": "你 → 英文买家（邮件）",
+     "zh": "我们给小品牌做 OEM 上衣，可以发目录吗？",
+     "en": "We make OEM tops for small brands; may I send a catalog?",
+     "ja": "小規模ブランド向けにOEMでトップスを製造しています。カタログをお送りしてよいでしょうか。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sales-salesnav",
+   "topic": "sales",
+   "zh": "销售导航",
+   "en": "Sales Navigator",
+   "ja": "セールスナビゲーター",
+   "kana": "せーるすなびげーたー",
+   "gloss": "Sales Navigator",
+   "where": "LinkedIn 付费工具，按职位和行业筛选",
+   "when": "批量找品牌采购负责人",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "用 Sales Navigator 筛选日本服装品牌采购。",
+     "en": "Use Sales Navigator to filter Japanese apparel brand buyers.",
+     "ja": "セールスナビゲーターで日本のアパレルブランドのバイヤーを絞り込みます。"
+    },
+    {
+     "who": "日本客户",
+     "zh": "您在哪个部门？",
+     "en": "Which department?",
+     "ja": "担当者の部署はどこですか。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sales-rfq",
+   "topic": "sales",
+   "zh": "询价单",
+   "en": "RFQ (Request for Quotation)",
+   "ja": "見積依頼（RFQ）",
+   "kana": "みつもりいらい",
+   "also": {
+    "en": [
+     "RFQ"
+    ]
+   },
+   "gloss": "RFQ",
+   "where": "阿里国际站的买家询价；邮件",
+   "when": "买家发来 RFQ 要你报价",
+   "lines": [
+    {
+     "who": "英文买家",
+     "zh": "我们发了 500 件卫衣的询价。",
+     "en": "We posted an RFQ for 500 hoodies.",
+     "ja": "パーカー500枚のRFQを出しました。"
+    },
+    {
+     "who": "你 → 英文买家（邮件）",
+     "zh": "今天可以报价，请发规格。",
+     "en": "We can quote today; please share the specs.",
+     "ja": "本日中にお見積もり可能です。仕様をお送りください。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sales-p4p",
+   "topic": "sales",
+   "zh": "直通车",
+   "en": "P4P (Pay for Performance)",
+   "ja": "P4P（成果報酬型広告）",
+   "kana": "ぴーふぉーぴー",
+   "gloss": "P4P",
+   "where": "阿里国际站按点击付费推广",
+   "when": "想提高询盘数量",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "这个月我们打算投 P4P。",
+     "en": "We plan to run P4P this month.",
+     "ja": "今月はP4Pを運用する予定です。"
+    },
+    {
+     "who": "日本客户",
+     "zh": "效果怎么样？",
+     "en": "How effective is it?",
+     "ja": "効果はどのくらいありますか。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sales-cold",
+   "topic": "sales",
+   "zh": "开发信",
+   "en": "cold email",
+   "ja": "コールドメール",
+   "kana": "こーるどめーる",
+   "also": {
+    "en": [
+     "outreach email"
+    ]
+   },
+   "gloss": "冷邮件",
+   "where": "邮件主题、正文；发给日本品牌采购",
+   "when": "陌生开发",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "我们是上海一家 OEM 工厂，想请您看看目录。",
+     "en": "We're an OEM factory in Shanghai; may we share our catalog?",
+     "ja": "上海のOEM工場です。カタログをご覧いただけますか。"
+    },
+    {
+     "who": "日本客户",
+     "zh": "谢谢联系，我们内部讨论一下。",
+     "en": "Thank you; we'll review internally.",
+     "ja": "ご連絡ありがとうございます。社内で検討します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sales-referral",
+   "topic": "sales",
+   "zh": "转介绍",
+   "en": "referral",
+   "ja": "紹介",
+   "kana": "しょうかい",
+   "gloss": "转介绍",
+   "where": "老客户介绍新客户",
+   "when": "通过现有客户拿新订单",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "我给您介绍一个认识的品牌好吗？",
+     "en": "Shall I introduce a brand I know?",
+     "ja": "知り合いのブランドを紹介しましょうか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "太好了，非常感谢，我会认真对待。",
+     "en": "That would be great, thank you.",
+     "ja": "ぜひお願いします。ありがとうございます。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sales-decider",
+   "topic": "sales",
+   "zh": "决策人",
+   "en": "decision maker",
+   "ja": "決裁者",
+   "kana": "けっさいしゃ",
+   "also": {
+    "en": [
+     "buyer",
+     "key person"
+    ]
+   },
+   "gloss": "决策人",
+   "where": "找谁能拍板",
+   "when": "确认谁来下单",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "请问谁负责最终决定？",
+     "en": "Who makes the final decision?",
+     "ja": "最終決定はどなたがされますか。"
+    },
+    {
+     "who": "日本客户",
+     "zh": "需要部长批准。",
+     "en": "The department head's approval is needed.",
+     "ja": "部長の決裁が必要です。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sales-ringi",
+   "topic": "sales",
+   "zh": "稟议",
+   "en": "ringi (approval memo)",
+   "ja": "稟議",
+   "kana": "りんぎ",
+   "also": {
+    "en": [
+     "ringi"
+    ]
+   },
+   "gloss": "稟議",
+   "where": "日本公司内部审批文件",
+   "when": "日本客户说需要内部审批",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "内部审批要花些时间。",
+     "en": "The approval process takes time.",
+     "ja": "稟議に時間がかかります。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "明白，我们等您的确认。",
+     "en": "Understood, we'll wait for your confirmation.",
+     "ja": "承知しました。ご確認をお待ちしております。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sales-select",
+   "topic": "sales",
+   "zh": "精选店",
+   "en": "select shop",
+   "ja": "セレクトショップ",
+   "kana": "せれくとしょっぷ",
+   "also": {
+    "en": [
+     "boutique",
+     "select shop"
+    ]
+   },
+   "gloss": "セレクトショップ",
+   "where": "日本的买手店，自己选品并 OEM 自有品牌",
+   "when": "开发日本小客户",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "您店里想做原创商品吗？",
+     "en": "Would you like to make original items for your store?",
+     "ja": "お店でオリジナル商品を作りませんか。"
+    },
+    {
+     "who": "日本客户",
+     "zh": "小批量的话可以考虑。",
+     "en": "If it's small lot, we'd consider it.",
+     "ja": "小ロットなら検討したいです。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sales-buyer",
+   "topic": "sales",
+   "zh": "买手店",
+   "en": "buyer's shop (boutique)",
+   "ja": "バイヤー（買い付け店）",
+   "kana": "ばいやー",
+   "also": {
+    "en": [
+     "buyer"
+    ]
+   },
+   "gloss": "买手店",
+   "where": "批发或零售；买手负责选品",
+   "when": "联系买手",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "请问您是买手吗？",
+     "en": "Are you the buyer?",
+     "ja": "バイヤー様でいらっしゃいますか。"
+    },
+    {
+     "who": "日本客户",
+     "zh": "是的，我负责采购。",
+     "en": "Yes, I handle purchasing.",
+     "ja": "はい、仕入れを担当しています。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sales-wholesaler",
+   "topic": "sales",
+   "zh": "批发商",
+   "en": "wholesaler",
+   "ja": "卸売業者",
+   "kana": "おろしうりぎょうしゃ",
+   "also": {
+    "en": [
+     "distributor"
+    ]
+   },
+   "gloss": "批发商",
+   "where": "日本服装批发商，量大",
+   "when": "大量下单",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "我们是批发，数量会比较大。",
+     "en": "As a wholesaler, quantities are larger.",
+     "ja": "卸売なので数量は多めです。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "数量大可以给阶梯价。",
+     "en": "We can give tiered pricing for large quantities.",
+     "ja": "数量が多い場合は段階価格をご提示できます。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sales-pl",
+   "topic": "sales",
+   "zh": "贴牌自有品牌",
+   "en": "private label",
+   "ja": "プライベートブランド（PB）",
+   "kana": "ぷらいべーとぶらんど",
+   "also": {
+    "en": [
+     "PB"
+    ]
+   },
+   "gloss": "private label",
+   "where": "客户用自己的品牌卖",
+   "when": "品牌/零售商想做自有品牌",
+   "lines": [
+    {
+     "who": "英文买家",
+     "zh": "我们想做自有品牌产品。",
+     "en": "We want private label products.",
+     "ja": "プライベートブランドを作りたいです。"
+    },
+    {
+     "who": "你 → 英文买家（邮件）",
+     "zh": "我们可以做 OEM 并贴你们的标。",
+     "en": "We can do OEM with your label.",
+     "ja": "貴社ブランドでOEM製造が可能です。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sales-oem",
+   "topic": "sales",
+   "zh": "代工",
+   "en": "OEM",
+   "ja": "OEM（相手先ブランド製造）",
+   "kana": "おーいーえむ",
+   "gloss": "OEM",
+   "where": "按客户设计生产",
+   "when": "客户有设计",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "设计由我们提供。",
+     "en": "We'll provide the design.",
+     "ja": "デザインはこちらで用意します。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "好的，我们按您的设计做 OEM。",
+     "en": "OK, we'll produce OEM per your design.",
+     "ja": "承知しました。貴社デザインでOEMいたします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sales-odm",
+   "topic": "sales",
+   "zh": "设计代工",
+   "en": "ODM",
+   "ja": "ODM（設計・製造受託）",
+   "kana": "おーでぃーえむ",
+   "gloss": "ODM",
+   "where": "工厂提供设计",
+   "when": "客户没设计",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "设计也能交给你们吗？",
+     "en": "Can you handle the design too?",
+     "ja": "デザインもお任せできますか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "可以，我们有 ODM 款式可选。",
+     "en": "Yes, we have ODM styles to choose from.",
+     "ja": "可能です。ODMのスタイルから選べます。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sales-obm",
+   "topic": "sales",
+   "zh": "自主品牌制造",
+   "en": "OBM",
+   "ja": "OBM（自社ブランド製造）",
+   "kana": "おーびーえむ",
+   "gloss": "OBM",
+   "where": "工厂自有品牌",
+   "when": "工厂想自己做品牌",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "你们有自己的品牌吗？",
+     "en": "Do you have your own brand?",
+     "ja": "御社自身のブランドはありますか。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "有，我们也有 OBM 品牌。",
+     "en": "Yes, we also have OBM.",
+     "ja": "はい、OBMブランドもあります。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sales-nda",
+   "topic": "sales",
+   "zh": "保密协议",
+   "en": "NDA (non-disclosure agreement)",
+   "ja": "秘密保持契約（NDA）",
+   "kana": "ひみつほじけいやく",
+   "also": {
+    "en": [
+     "confidentiality agreement"
+    ],
+    "ja": [
+     "NDA"
+    ]
+   },
+   "gloss": "NDA",
+   "where": "邮件附件 PDF 签署；客户的设计图和 tech pack 受保护",
+   "when": "客户发原创设计前要求签",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "发设计资料前，我们想先签保密协议。",
+     "en": "We'd like an NDA before sending the design files.",
+     "ja": "設計資料をお送りする前にNDAを締結したいです。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "可以，我发我们的模板，请确认。",
+     "en": "Sure, I'll send our template for your review.",
+     "ja": "承知しました。当社のひな形をお送りしますので、ご確認ください。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sales-importyeti",
+   "topic": "sales",
+   "zh": "美国进口商查询",
+   "en": "ImportYeti",
+   "ja": "インポートイエティ",
+   "kana": "いんぽーといえてぃ",
+   "also": {
+    "en": [
+     "Panjiva"
+    ]
+   },
+   "gloss": "ImportYeti",
+   "where": "免费查美国进口商/供应商提单数据",
+   "when": "找潜在英文买家",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "用 ImportYeti 查这家品牌的供应商。",
+     "en": "Use ImportYeti to check this brand's suppliers.",
+     "ja": "ImportYetiでこのブランドの仕入先を調べます。"
+    },
+    {
+     "who": "日本客户",
+     "zh": "这样能看到竞争对手的供应商了。",
+     "en": "So we can see competitors' partners.",
+     "ja": "競合の取引先がわかりますね。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sales-panjiva",
+   "topic": "sales",
+   "zh": "海关数据平台",
+   "en": "Panjiva",
+   "ja": "パンジヴァ",
+   "kana": "ぱんじゔぁ",
+   "gloss": "Panjiva",
+   "where": "付费查海关进出口数据",
+   "when": "找有进口记录的买家",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "Panjiva 显示他们每月进口 2 个柜。",
+     "en": "Panjiva shows they import 2 containers a month.",
+     "ja": "Panjivaによると月に2コンテナ輸入しています。"
+    },
+    {
+     "who": "日本客户",
+     "zh": "听起来规模不小。",
+     "en": "Sounds like a big company.",
+     "ja": "規模が大きそうですね。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sales-startup",
+   "topic": "sales",
+   "zh": "品牌启动",
+   "en": "brand launch",
+   "ja": "ブランド立ち上げ",
+   "kana": "ぶらんどたちあげ",
+   "also": {
+    "en": [
+     "brand launch",
+     "startup brand"
+    ]
+   },
+   "gloss": "ブランド立ち上げ",
+   "where": "日本新品牌的需求；从小批量开始",
+   "when": "帮新品牌从零开始",
+   "lines": [
+    {
+     "who": "日本客户",
+     "zh": "我们在考虑做一个品牌。",
+     "en": "We're thinking of launching a brand.",
+     "ja": "ブランドの立ち上げを考えています。"
+    },
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "可以从 50 件试做，我们协助打样和包装。",
+     "en": "Start with 50 pieces; we'll help with samples and packing.",
+     "ja": "50枚から試作できます。サンプルや梱包もサポートします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sales-nenga",
+   "topic": "sales",
+   "zh": "贺年卡",
+   "en": "New Year's card",
+   "ja": "年賀状",
+   "kana": "ねんがじょう",
+   "gloss": "年賀状",
+   "where": "日本年底寄给老客户",
+   "when": "维护关系",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "年底给客户寄贺年卡。",
+     "en": "Send New Year cards to clients at year end.",
+     "ja": "年末にお客様へ年賀状を送ります。"
+    },
+    {
+     "who": "日本客户",
+     "zh": "谢谢，明年也请多关照。",
+     "en": "Thanks. Please keep working with us next year.",
+     "ja": "ありがとうございます。来年もよろしくお願いします。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sales-lineoa",
+   "topic": "sales",
+   "zh": "LINE 官方账号",
+   "en": "LINE Official Account",
+   "ja": "LINE公式アカウント",
+   "kana": "らいんこうしきあかうんと",
+   "gloss": "LINE公式アカウント",
+   "where": "日本商务沟通常用；群发消息",
+   "when": "服务日本客户",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "我们开通了 LINE 官方账号，方便沟通。",
+     "en": "We set up a LINE Official Account for easy communication.",
+     "ja": "LINE公式アカウントを開設しました。ご連絡にお使いください。"
+    },
+    {
+     "who": "日本客户",
+     "zh": "太好了，我加一下。",
+     "en": "Great, I'll add it.",
+     "ja": "助かります。登録します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sales-keigo",
+   "topic": "sales",
+   "zh": "敬语",
+   "en": "honorific language (keigo)",
+   "ja": "敬語",
+   "kana": "けいご",
+   "gloss": "敬語",
+   "where": "邮件/LINE 商务用语",
+   "when": "写给日本客户",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "邮件开头请用日语标准问候语（相当于「承蒙关照」）。",
+     "en": "Start emails with the standard greeting.",
+     "ja": "メールは「お世話になっております」で始めてください。"
+    },
+    {
+     "who": "日本客户",
+     "zh": "明白了。",
+     "en": "Understood.",
+     "ja": "承知しました。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sales-abc",
+   "topic": "sales",
+   "zh": "客户 ABC 分级",
+   "en": "ABC customer ranking",
+   "ja": "ABC分析（顧客ランク）",
+   "kana": "えーびーしーぶんせき",
+   "gloss": "ABC 分级",
+   "where": "CRM 里给客户打等级",
+   "when": "分配精力",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "把客户分 A/B/C 三级。",
+     "en": "Rank customers into A/B/C.",
+     "ja": "顧客をA・B・Cの3ランクに分けます。"
+    },
+    {
+     "who": "日本客户",
+     "zh": "优先跟进 A 级客户。",
+     "en": "Prioritize A-rank.",
+     "ja": "Aランクを優先します。"
+    }
+   ]
+  },
+  {
+   "id": "ap-sales-crm",
+   "topic": "sales",
+   "zh": "客户管理系统",
+   "en": "CRM",
+   "ja": "CRM（顧客管理）",
+   "kana": "しーあーるえむ",
+   "gloss": "CRM",
+   "where": "记录询盘和跟进",
+   "when": "管理客户",
+   "lines": [
+    {
+     "who": "你 → 日本客户（LINE）",
+     "zh": "把新客户录进 CRM。",
+     "en": "Enter new customers into CRM.",
+     "ja": "新規顧客をCRMに登録します。"
+    },
+    {
+     "who": "日本客户",
+     "zh": "进度也请同步一下。",
+     "en": "Please share progress too.",
+     "ja": "進捗も共有してください。"
+    }
+   ]
+  }
+ ]
+}

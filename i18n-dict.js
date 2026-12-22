@@ -593,3 +593,20 @@ Object.assign(window.I18N_DICT, {
   '" data-jump="sc">实际场景</a>': {en: '" data-jump="sc">Real-life scenes</a>', ja: '" data-jump="sc">実際の場面</a>'},
   '抄走这一招': {en: 'Steal this move', ja: 'ここをマネしよう'}
 });
+
+Object.assign(window.I18N_DICT, {
+  '朗读': {en: 'Listen', ja: '読み上げ'},
+  '英文整段连读': {en: 'Play all (English)', ja: '英語で通して再生'},
+  '日文整段连读': {en: 'Play all (Japanese)', ja: '日本語で通して再生'},
+  '词汇 · 表达': {en: 'Words & phrases', ja: '用語・表現'},
+  '词汇': {en: 'Words', ja: '用語'},
+  '也叫：': {en: 'Also: ', ja: '別名：'},
+  '用在哪': {en: 'Where', ja: '使う場所'},
+  '什么时候': {en: 'When', ja: '使う場面'},
+  '全部话题': {en: 'All topics', ja: 'すべて'},
+  '还有 {0} 个，搜一下或选个话题缩小范围。': {en: '{0} more — search or pick a topic to narrow down.', ja: 'ほかに {0} 件。検索するかトピックで絞り込んでください。'},
+  '<h1>词汇 · 表达</h1><p class="mute">词汇还在生成。</p>': {en: '<h1>Words & phrases</h1><p class="mute">Still being generated.</p>', ja: '<h1>用語・表現</h1><p class="mute">作成中です。</p>'},
+  '<h1>词汇 · 表达</h1><p class="mute">': {en: '<h1>Words & phrases</h1><p class="mute">', ja: '<h1>用語・表現</h1><p class="mute">'},
+  ' 个词。每个都有中文、English、日本語，写了用在哪、什么时候用，配几句对话；英文、日文点 🔊 就读。</p>': {en: ' terms, each in Chinese, English and Japanese, with where and when it is used and a few lines of conversation. Tap 🔊 to hear English and Japanese.</p>', ja: ' 語。中国語・英語・日本語と、使う場所・場面、短い会話つき。🔊 で英語と日本語を読み上げます。</p>'},
+  '<input id="gq" placeholder="搜中文、英文或日文：辅料表、trims、付属…（按 / 聚焦）" value="': {en: '<input id="gq" placeholder="Search in Chinese, English or Japanese: trims, 付属, 辅料表… (press /)" value="', ja: '<input id="gq" placeholder="中国語・英語・日本語で検索：付属、trims、辅料表…（/ キー）" value="'}
+});
