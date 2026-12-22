@@ -1,0 +1,2141 @@
+{
+ "track": "base",
+ "scenes": {
+  "bs-01": [
+   {
+    "title": {
+     "zh": "跟老板讨论：到底先卖给哪类日本小品牌",
+     "en": "Debating with your boss: which Japanese small brands to target first",
+     "ja": "上司と相談：まずどの日本の小さなブランドに売るか"
+    },
+    "where": "Meeting",
+    "orig": "zh",
+    "setup": {
+     "zh": "你想给所有日本服装品牌发开发信，老板让你先把 ICP（理想客户画像）定下来。",
+     "en": "You want to email every Japanese apparel brand; your boss asks you to define the ICP (ideal customer profile) first.",
+     "ja": "日本のアパレルブランド全部にメールを送りたいが、上司にまずICP（理想の顧客像）を決めるよう言われた。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "老板",
+       "en": "Boss",
+       "ja": "上司"
+      },
+      "zh": "你这个名单有 3000 家，谁是真正会下单的？先说清楚。",
+      "en": "Your list has 3,000 brands. Which ones will actually order? Be specific.",
+      "ja": "このリストは3000社あるけど、実際に発注するのはどこ？具体的に言って。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "我想了想：做 Instagram 的独立品牌，年销 5000 万日元以下，自己设计、没有自有工厂。",
+      "en": "I narrowed it down: indie brands on Instagram, under 50M yen a year, own designs, no factory of their own.",
+      "ja": "絞ってみました。Instagramで展開するインディーブランドで、年商5000万円以下、自社デザインで自社工場なしです。"
+     },
+     {
+      "who": {
+       "zh": "老板",
+       "en": "Boss",
+       "ja": "上司"
+      },
+      "zh": "为什么是他们？大品牌不行吗？",
+      "en": "Why them? What about big brands?",
+      "ja": "なぜその層？大手ではだめ？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "大品牌有固定供应商，MOQ（最小起订量）我们也谈不过。小品牌一次 100–300 件，正好是我们的小单强项。",
+      "en": "Big brands have fixed suppliers and our MOQ can't compete. Small brands order 100–300 pieces, which is our sweet spot.",
+      "ja": "大手は固定の取引先がいて、MOQ（最小発注数量）でも勝てません。小さなブランドは1回100〜300枚で、まさにうちの得意な小ロットです。"
+     },
+     {
+      "who": {
+       "zh": "老板",
+       "en": "Boss",
+       "ja": "上司"
+      },
+      "zh": "好，那文案就只对这类人说，一句话写出来。",
+      "en": "OK. Then write the pitch for only those people, in one sentence.",
+      "ja": "よし。ならコピーはその層だけに向けて、一文で書いて。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "「100 件起做、有日语对应人员的缝制工厂」——写给小品牌主理人。",
+      "en": "\"A sewing factory that starts at 100 pieces, with Japanese-speaking staff\" — written for indie brand owners.",
+      "ja": "「100枚から作れる、日本語対応の縫製工場」——小さなブランドのオーナー向けです。"
+     }
+    ],
+    "tip": {
+     "zh": "先选一小撮人，再决定说什么。越窄越好写，名单也越好找。",
+     "en": "Pick a narrow group first, then decide what to say. The narrower it is, the easier the copy and the list.",
+     "ja": "まず狭い層を選び、それから何を言うかを決める。狭いほどコピーも名簿づくりも楽になる。"
+    }
+   },
+   {
+    "title": {
+     "zh": "Reddit 上有人问：你的工具到底适合谁",
+     "en": "A Reddit user asks: who is your tool actually for?",
+     "ja": "Redditで「このツールは結局誰向け？」と質問された"
+    },
+    "where": "Reddit",
+    "orig": "en",
+    "setup": {
+     "zh": "你做了个邮件整理 SaaS，发帖后有人质疑「又一个万能工具」。你用 ICP 回答。",
+     "en": "You built an inbox-triage SaaS. Someone calls it \"yet another do-everything tool\" and you answer with your ICP.",
+     "ja": "メール整理SaaSを作った。「また万能ツールか」と言われ、ICPで答える場面。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "评论者",
+       "en": "Commenter",
+       "ja": "コメント投稿者"
+      },
+      "zh": "看着跟别的邮箱工具没区别。它到底是给谁用的？",
+      "en": "Looks like every other inbox tool. Who is this for, really?",
+      "ja": "他のメールツールと変わらなく見える。結局誰向けなの？"
+     },
+     {
+      "who": {
+       "zh": "你（作者）",
+       "en": "You (the maker)",
+       "ja": "あなた（作者）"
+      },
+      "zh": "问得好，先声明：我是作者。它只给每天收 50 封以上客户邮件、容易漏掉截稿日的自由译者用。",
+      "en": "Fair question, and full disclosure: I'm the maker. It's for solo freelance translators who get 50+ client emails a day and lose deadlines in the pile.",
+      "ja": "もっともな質問です。先に言うと、私が作者です。1日50通以上の依頼メールを受け、締切を見落としがちなフリーランス翻訳者向けです。"
+     },
+     {
+      "who": {
+       "zh": "评论者",
+       "en": "Commenter",
+       "ja": "コメント投稿者"
+      },
+      "zh": "为什么是译者？感觉很随机。",
+      "en": "Why translators? Seems random.",
+      "ja": "なぜ翻訳者？唐突に思える。"
+     },
+     {
+      "who": {
+       "zh": "你（作者）",
+       "en": "You (the maker)",
+       "ja": "あなた（作者）"
+      },
+      "zh": "我访谈了 12 位，痛点一模一样：截稿日藏在邮件串里。它不适合团队和销售，所以没做 CRM 功能。",
+      "en": "I interviewed 12 of them. Same pain every time: deadlines hidden in threads. It's not built for teams or sales folks, so no CRM stuff.",
+      "ja": "12人にインタビューしたら、毎回同じ悩みでした。締切がスレッドに埋もれる。チームや営業向けではないので、CRM機能は入れていません。"
+     },
+     {
+      "who": {
+       "zh": "评论者",
+       "en": "Commenter",
+       "ja": "コメント投稿者"
+      },
+      "zh": "好，这样一说清楚多了。我转给我姐姐看看。",
+      "en": "Okay, that's a much clearer pitch. Mind if I send it to my sister?",
+      "ja": "なるほど、それならずっと分かりやすい。姉に送ってもいい？"
+     }
+    ],
+    "tip": {
+     "zh": "敢说「不适合谁」，反而让对的人觉得这就是给他做的。",
+     "en": "Saying who it is NOT for makes the right people feel it was made for them.",
+     "ja": "「誰向けではないか」を言い切ると、対象の人は自分のためだと感じる。"
+    }
+   }
+  ],
+  "bs-02": [
+   {
+    "title": {
+     "zh": "访谈日本店主：问过去，不问未来",
+     "en": "Interviewing a Japanese shop owner: ask about the past, not the future",
+     "ja": "日本のオーナーへのヒアリング：未来ではなく過去を聞く"
+    },
+    "where": "Video call",
+    "orig": "ja",
+    "setup": {
+     "zh": "你想知道小品牌为什么换工厂，约了一位店主做 20 分钟访谈。不推销，只问事实。",
+     "en": "You want to know why small brands switch factories and book a 20-minute interview. No pitching, only facts.",
+     "ja": "小さなブランドがなぜ工場を変えるのか知りたくて、20分のヒアリングをお願いした。売り込みはせず、事実だけ聞く。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "谢谢您抽时间。能给我讲讲您最近一次找工厂时的经过吗？",
+      "en": "Thanks for your time today. Could you walk me through the last time you looked for a factory?",
+      "ja": "本日はお時間をありがとうございます。直近で工場を探された時のことを、教えていただけますか。"
+     },
+     {
+      "who": {
+       "zh": "店主（独立品牌）",
+       "en": "Owner (indie brand)",
+       "ja": "オーナー（インディーブランド）"
+      },
+      "zh": "是去年秋天。之前的工厂说 50 件起订他们不做了。",
+      "en": "It was last autumn. My old factory refused a 50-piece lot.",
+      "ja": "去年の秋ですね。前の工場が、ロット50枚だと断ってきたんです。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "那时您第一步做了什么？",
+      "en": "What did you do first?",
+      "ja": "その時、まず何をされましたか。"
+     },
+     {
+      "who": {
+       "zh": "店主（独立品牌）",
+       "en": "Owner (indie brand)",
+       "ja": "オーナー（インディーブランド）"
+      },
+      "zh": "在 Instagram 上找，给 3 家发了邮件。有 2 家回复很慢，最后选了 1 家。",
+      "en": "I searched on Instagram and emailed three. Two replied slowly, so I picked the third.",
+      "ja": "Instagramで探して、3社にメールしました。2社は返事が遅くて、結局1社に決めました。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "回复速度是决定因素啊。还有别的麻烦吗？",
+      "en": "So reply speed decided it. Was there anything else that gave you trouble?",
+      "ja": "返信の速さが決め手だったんですね。他に困ったことはありましたか。"
+     },
+     {
+      "who": {
+       "zh": "店主（独立品牌）",
+       "en": "Owner (indie brand)",
+       "ja": "オーナー（インディーブランド）"
+      },
+      "zh": "样衣修改意见传达不到位，返工了 3 次。",
+      "en": "My sample corrections didn't get through, and we redid it three times.",
+      "ja": "サンプルの修正が伝わらなくて、3回やり直しました。"
+     }
+    ],
+    "tip": {
+     "zh": "问「上一次是怎么做的」，拿到的是真事；问「你会不会买」，拿到的只是客套。",
+     "en": "\"What did you do last time?\" gets you facts; \"Would you buy?\" gets you politeness.",
+     "ja": "「前回どうしたか」を聞けば事実が、「買いますか」を聞けば社交辞令が返ってくる。"
+    }
+   },
+   {
+    "title": {
+     "zh": "访谈翻车后，跟同事复盘",
+     "en": "Debrief with a teammate after a bad interview",
+     "ja": "ヒアリング失敗後、同僚と振り返り"
+    },
+    "where": "Slack",
+    "orig": "zh",
+    "setup": {
+     "zh": "你第一次访谈，问了一堆「你会不会用」，对方全说「会」。同事帮你看录音。",
+     "en": "Your first interview was full of \"would you use this?\" and everyone said yes. A teammate reviews the recording.",
+     "ja": "初めてのヒアリングで「使いますか」ばかり聞き、全員「はい」と答えた。同僚が録音を見てくれる。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "同事小林（有经验）",
+       "en": "Kobayashi, experienced teammate",
+       "ja": "同僚の小林さん（経験者）"
+      },
+      "zh": "这三个人都说「会用」，但你问他们上次是怎么解决的了吗？",
+      "en": "All three said they'd use it, but did you ask how they solved it last time?",
+      "ja": "三人とも「使う」と言ったけど、前回どう解決したかは聞いた？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "没有……我直接问的是「如果有个工具能自动报价，你会买吗」。",
+      "en": "No... I asked \"if a tool could auto-quote, would you buy it?\"",
+      "ja": "聞いてない……「自動見積もりツールがあったら買いますか」って聞いちゃった。"
+     },
+     {
+      "who": {
+       "zh": "同事小林（有经验）",
+       "en": "Kobayashi, experienced teammate",
+       "ja": "同僚の小林さん（経験者）"
+      },
+      "zh": "这是问未来，人都会客气地说好。这叫 Mom Test 里的坏问题。",
+      "en": "That's about the future, and people politely say yes. It's a classic bad question from The Mom Test.",
+      "ja": "それは未来の話で、人は気を遣って「いい」と言う。Mom Testでいう悪い質問だよ。"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "那我该怎么问？",
+      "en": "So what should I ask?",
+      "ja": "じゃあ、どう聞けばいい？"
+     },
+     {
+      "who": {
+       "zh": "同事小林（有经验）",
+       "en": "Kobayashi, experienced teammate",
+       "ja": "同僚の小林さん（経験者）"
+      },
+      "zh": "问「上次报价花了多久？用的什么办法？花了多少钱？」有具体的时间和钱，才算真需求。",
+      "en": "Ask \"How long did your last quote take? What did you use? What did it cost?\" Real time and money details mean real need.",
+      "ja": "「前回の見積もりにどれくらいかかった？何を使った？いくらかかった？」って。具体的な時間とお金が出れば本物のニーズ。"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "明白了，下周我重新约三个人，只问过去发生的事。",
+      "en": "Got it. Next week I'll book three more and only ask about what already happened.",
+      "ja": "わかった。来週また3人にお願いして、過去にあったことだけ聞くね。"
+     }
+    ],
+    "tip": {
+     "zh": "别问「会不会」，问「上次」。有具体细节的故事才可信。",
+     "en": "Skip \"would you\"; ask about \"last time\". Stories with concrete details are what you can trust.",
+     "ja": "「〜しますか」ではなく「前回は？」を聞く。具体的な話こそ信頼できる。"
+    }
+   }
+  ],
+  "bs-03": [
+   {
+    "title": {
+     "zh": "LINE 上：把「品质很好」换成数字",
+     "en": "On LINE: replace \"good quality\" with numbers",
+     "ja": "LINE：「品質が良い」を数字に置き換える"
+    },
+    "where": "LINE",
+    "orig": "ja",
+    "setup": {
+     "zh": "日本品牌主理人问你们工厂和别家有什么不同。你不说形容词，说数字。",
+     "en": "A Japanese brand owner asks how your factory differs from others. You skip adjectives and give numbers.",
+     "ja": "日本のブランドオーナーに他社との違いを聞かれた。形容詞ではなく数字で答える。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "客户（东京小品牌主理人）",
+       "en": "Client (Tokyo indie brand owner)",
+       "ja": "お客様（東京の小さなブランドのオーナー）"
+      },
+      "zh": "别家也都说「高品质」，我分不清区别。",
+      "en": "Other factories also say \"high quality\", so I can't tell the difference.",
+      "ja": "他社さんも「高品質」とおっしゃるので、違いがよくわかりません。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "您说得对。我具体说一下：100 件起订，样衣 7 个工作日交付。",
+      "en": "You're right. Let me be specific: lots start at 100 pieces, and samples arrive in 7 business days.",
+      "ja": "おっしゃる通りです。具体的にお伝えしますね。ロットは100枚から、サンプルは7営業日でお届けします。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "另外出货前全数检验，去年的不良率是 1.2%。",
+      "en": "We also inspect every piece before shipping, and last year's defect rate was 1.2%.",
+      "ja": "また、出荷前に全数検品し、昨年の不良率は1.2%でした。"
+     },
+     {
+      "who": {
+       "zh": "客户（东京小品牌主理人）",
+       "en": "Client (Tokyo indie brand owner)",
+       "ja": "お客様（東京の小さなブランドのオーナー）"
+      },
+      "zh": "原来如此，有数字就好比较了。",
+      "en": "I see, numbers make it easy to compare.",
+      "ja": "なるほど、数字があると比べやすいです。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "谢谢。如果方便，我可以按贵司的设计出报价。",
+      "en": "Thank you. If you like, I can quote on your own design.",
+      "ja": "ありがとうございます。よろしければ、御社のデザインで見積もりをお出しします。"
+     }
+    ],
+    "tip": {
+     "zh": "别人也能说的话（高品质）不算卖点；别人不敢写的数字才是。数字要真实、可核对。",
+     "en": "If competitors can say it, it's not a differentiator. Numbers they won't print are. Keep them true and checkable.",
+     "ja": "他社も言える言葉は差別化にならない。他社が書けない数字こそ武器。ただし本当で検証できるものだけ。"
+    }
+   },
+   {
+    "title": {
+     "zh": "Product Hunt 的一句话介绍怎么改",
+     "en": "Rewriting your one-line Product Hunt tagline",
+     "ja": "Product Huntのキャッチコピーを直す"
+    },
+    "where": "Product Hunt",
+    "orig": "en",
+    "setup": {
+     "zh": "你的 tagline 写着「The best AI note app」。社区朋友建议你换成可验证的差异。",
+     "en": "Your tagline says \"The best AI note app\". A community friend suggests something verifiable instead.",
+     "ja": "タグラインが「最高のAIノートアプリ」。仲間に、検証できる差別化に変えるよう勧められる。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "朋友（早期用户）",
+       "en": "Friend (early user)",
+       "ja": "友人（初期ユーザー）"
+      },
+      "zh": "「最好的 AI 笔记 App」——人人都这么说。你到底哪里不一样？",
+      "en": "\"Best AI note app\" — everybody says that. What's actually different?",
+      "ja": "「最高のAIノートアプリ」なんて誰でも言うよ。実際どこが違うの？"
+     },
+     {
+      "who": {
+       "zh": "你（作者）",
+       "en": "You (maker)",
+       "ja": "あなた（作者）"
+      },
+      "zh": "它完全离线可用，1 小时的会议 30 秒内变成笔记。",
+      "en": "It works fully offline, and a 1-hour meeting turns into notes in under 30 seconds.",
+      "ja": "完全オフラインで動いて、1時間の会議が30秒以内にノートになります。"
+     },
+     {
+      "who": {
+       "zh": "朋友（早期用户）",
+       "en": "Friend (early user)",
+       "ja": "友人（初期ユーザー）"
+      },
+      "zh": "那就写这个。30 秒你能证明吗？",
+      "en": "Then say that. Can you prove the 30 seconds?",
+      "ja": "ならそれを書こう。30秒は証明できる？"
+     },
+     {
+      "who": {
+       "zh": "你（作者）",
+       "en": "You (maker)",
+       "ja": "あなた（作者）"
+      },
+      "zh": "能，我用 20 场真实会议测过：中位数 27 秒。我会附上测试表。",
+      "en": "Yes, I timed it on 20 real meetings: median 27 seconds. I'll link the test sheet.",
+      "ja": "できます。実際の会議20本で測って、中央値は27秒でした。テスト表を付けます。"
+     },
+     {
+      "who": {
+       "zh": "朋友（早期用户）",
+       "en": "Friend (early user)",
+       "ja": "友人（初期ユーザー）"
+      },
+      "zh": "新 tagline：「离线也能 30 秒出会议笔记」。",
+      "en": "New tagline idea: \"Meeting notes in 30 seconds, even offline.\"",
+      "ja": "新しいタグライン案：「オフラインでも30秒で議事録」。"
+     }
+    ],
+    "tip": {
+     "zh": "好的差异化能被验证：有数字、有测试方法，对手没法直接抄一句话。",
+     "en": "A good differentiator is verifiable: numbers plus a test method that rivals can't just copy.",
+     "ja": "良い差別化は検証できる。数字とテスト方法があれば、競合は一言では真似できない。"
+    }
+   }
+  ],
+  "bs-04": [
+   {
+    "title": {
+     "zh": "用 PAS 写给日本店主的第一封邮件",
+     "en": "A first email to a Japanese shop owner, written in PAS",
+     "ja": "PASで書く日本のオーナーへの初メール"
+    },
+    "where": "Email",
+    "orig": "ja",
+    "setup": {
+     "zh": "PAS = Problem（问题）、Agitate（放大）、Solve（解决）。你给卖 T 恤的小品牌写开头。",
+     "en": "PAS = Problem, Agitate, Solve. You draft the opening for a small T-shirt brand.",
+     "ja": "PAS＝問題・煽り・解決。Tシャツを売る小さなブランドへの冒頭文を書く。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "你（草稿）",
+       "en": "You (draft)",
+       "ja": "あなた（下書き）"
+      },
+      "zh": "主题：小批量补单，避免断货？",
+      "en": "Subject: Avoid selling out with a small restock lot",
+      "ja": "件名：小ロット追加で、売り切れを防ぎませんか"
+     },
+     {
+      "who": {
+       "zh": "你（草稿）",
+       "en": "You (draft)",
+       "ja": "あなた（下書き）"
+      },
+      "zh": "爆款 T 恤卖断货了，工厂却说补单 300 件起，只好放弃——您有过这种经历吗？",
+      "en": "Has your popular T-shirt ever sold out, only for the factory to say restocks start at 300 pieces, so you gave up?",
+      "ja": "人気のTシャツが売り切れても、追加生産は300枚からと言われて、諦めた経験はありませんか。"
+     },
+     {
+      "who": {
+       "zh": "你（草稿）",
+       "en": "You (draft)",
+       "ja": "あなた（下書き）"
+      },
+      "zh": "这期间客人已经转去别家，不会等你补货。",
+      "en": "Meanwhile your customers move to other brands and won't wait for a restock.",
+      "ja": "その間にお客様は他のブランドへ流れ、再入荷を待ってくれません。"
+     },
+     {
+      "who": {
+       "zh": "你（草稿）",
+       "en": "You (draft)",
+       "ja": "あなた（下書き）"
+      },
+      "zh": "我们 100 件就能补单，交期最快 3 周。",
+      "en": "We can restock from 100 pieces, with lead time as short as 3 weeks.",
+      "ja": "弊社は100枚から追加生産でき、納期は最短3週間です。"
+     },
+     {
+      "who": {
+       "zh": "同事（审稿）",
+       "en": "Teammate (reviewer)",
+       "ja": "同僚（レビュー）"
+      },
+      "zh": "问题放在最前面很好读。结尾只留一个动作：「有兴趣可以给您报价」。",
+      "en": "Leading with the problem reads well. End with just one ask: \"happy to send a quote if interested.\"",
+      "ja": "問題が最初に来ていて読みやすい。最後に「ご興味があれば見積もりを」と一つだけ誘うといいよ。"
+     }
+    ],
+    "tip": {
+     "zh": "先说对方的痛，再说你的办法。结尾只留一个动作。",
+     "en": "Name their pain first, then your fix. End with exactly one next step.",
+     "ja": "まず相手の悩み、次に解決策。最後は行動を一つだけ。"
+    }
+   },
+   {
+    "title": {
+     "zh": "Hacker News 的标题：从自夸改成具体",
+     "en": "Hacker News title: from bragging to specifics",
+     "ja": "Hacker Newsのタイトル：自慢から具体的に"
+    },
+    "where": "Hacker News",
+    "orig": "en",
+    "setup": {
+     "zh": "你准备发 Show HN。同事看了草稿标题，用 BAB（Before-After-Bridge）和具体数字帮你改。",
+     "en": "You're about to post a Show HN. A teammate uses BAB (Before-After-Bridge) and specifics to fix your title.",
+     "ja": "Show HNを投稿する直前。同僚がBAB（Before-After-Bridge）と具体的な数字でタイトルを直してくれる。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "同事",
+       "en": "Teammate",
+       "ja": "同僚"
+      },
+      "zh": "「Show HN：革命性的云备份平台」——HN 会把这个喷死。",
+      "en": "\"Show HN: Revolutionary cloud backup platform\" — HN will eat this alive.",
+      "ja": "「Show HN: 革命的なクラウドバックアップ基盤」——HNでは袋叩きにされるよ。"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "哪里不对？这是事实啊。",
+      "en": "What's wrong with it? It's accurate.",
+      "ja": "何がいけないの？事実だけど。"
+     },
+     {
+      "who": {
+       "zh": "同事",
+       "en": "Teammate",
+       "ja": "同僚"
+      },
+      "zh": "「革命性」是空形容词。Before：备份悄悄失败；After：一分钟内你就知道；Bridge：每次运行做校验。",
+      "en": "\"Revolutionary\" is an empty adjective. Before: backups break silently. After: you know within a minute. Bridge: a checksum on every run.",
+      "ja": "「革命的」は中身のない形容詞。Before：バックアップが黙って失敗する。After：1分以内に気づける。Bridge：毎回チェックサムを検証。"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "那就是：「Show HN：备份一失败，60 秒内通知你的工具」。",
+      "en": "So: \"Show HN: A backup tool that tells you within 60 seconds when a backup fails\".",
+      "ja": "じゃあ「Show HN: バックアップが失敗したら60秒以内に知らせるツール」だね。"
+     },
+     {
+      "who": {
+       "zh": "同事",
+       "en": "Teammate",
+       "ja": "同僚"
+      },
+      "zh": "对。朴素的词，一个具体的承诺。再在第一条评论里说明「我是作者」。",
+      "en": "Yes. Plain words, one concrete promise. Add \"I'm the author\" in the first comment.",
+      "ja": "そう。素朴な言葉で、具体的な約束を一つ。最初のコメントに「作者です」と書くのも忘れずに。"
+     }
+    ],
+    "tip": {
+     "zh": "标题要朴素、具体、有一个可检验的承诺；公式是骨架，不是装饰。",
+     "en": "Titles should be plain, specific and carry one checkable promise. Formulas are a skeleton, not decoration.",
+     "ja": "タイトルは素朴で具体的に、検証できる約束を一つ。公式は骨組みであって飾りではない。"
+    }
+   }
+  ],
+  "bs-05": [
+   {
+    "title": {
+     "zh": "一篇长文切成二十条",
+     "en": "Slicing one pillar post into twenty pieces",
+     "ja": "1本の柱コンテンツを20本に切り分ける"
+    },
+    "where": "Meeting",
+    "orig": "zh",
+    "setup": {
+     "zh": "你写了一篇「日本小品牌小单生产指南」长文，老板问内容怎么不会断更。",
+     "en": "You wrote a long guide on small-lot production for Japanese brands; your boss asks how you'll keep content flowing.",
+     "ja": "日本の小さなブランド向け小ロット生産ガイドの長文を書いた。上司に「更新が途切れない仕組みは？」と聞かれる。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "老板",
+       "en": "Boss",
+       "ja": "上司"
+      },
+      "zh": "一篇文章写了一周，下周还要再写一篇吗？",
+      "en": "One article took a week. Do we write another next week?",
+      "ja": "1本に1週間かかったよね。来週もまた1本書くの？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "不用。这篇是支柱内容（pillar），我把它切开：每个小标题变成一条 Instagram 图文，数字表变成一张图。",
+      "en": "No. This is the pillar piece; I slice it up. Each subheading becomes an Instagram post and the number table becomes an image.",
+      "ja": "いえ。これは柱（pillar）コンテンツで、切り分けて使います。見出しごとにInstagram投稿、数字の表は画像1枚にします。"
+     },
+     {
+      "who": {
+       "zh": "老板",
+       "en": "Boss",
+       "ja": "上司"
+      },
+      "zh": "那能出多少条？",
+      "en": "How many pieces will that be?",
+      "ja": "全部で何本になる？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "大概 20 条：8 条 Instagram、4 封给客户的邮件、3 条 X、3 个短视频脚本，再加 2 条 LINE 公告。",
+      "en": "About 20: 8 Instagram posts, 4 client emails, 3 X posts, 3 short-video scripts and 2 LINE announcements.",
+      "ja": "約20本です。Instagram8本、顧客向けメール4通、X3本、ショート動画の台本3本、LINE配信2本。"
+     },
+     {
+      "who": {
+       "zh": "老板",
+       "en": "Boss",
+       "ja": "上司"
+      },
+      "zh": "选题从哪来？",
+      "en": "Where do the topics come from?",
+      "ja": "テーマはどこから出すの？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "来自客户真实问过的问题。我在表格里记下来，每问一次就多一个选题。",
+      "en": "From questions real clients asked. I log them in a sheet; each question becomes a topic.",
+      "ja": "お客様が実際にした質問からです。表に記録して、聞かれるたびにテーマが増えます。"
+     }
+    ],
+    "tip": {
+     "zh": "先做一份深的，再切成多份薄的；选题用客户问过的问题，不靠灵感。",
+     "en": "Make one deep piece, then slice it thin. Source topics from real questions, not inspiration.",
+     "ja": "まず深い1本を作り、薄く切って展開する。テーマは霊感ではなく顧客の実際の質問から。"
+    }
+   },
+   {
+    "title": {
+     "zh": "Reddit 上发教程，不发广告",
+     "en": "Posting a tutorial on Reddit, not an ad",
+     "ja": "Redditでは広告ではなくチュートリアルを投稿"
+    },
+    "where": "Reddit",
+    "orig": "en",
+    "setup": {
+     "zh": "你把博客里的一段干货改写成 Reddit 帖子，先给价值，文末披露是自己写的。",
+     "en": "You rework a section of your blog into a Reddit post: value first, and a disclosure that you wrote it.",
+     "ja": "ブログの一部をRedditの投稿に書き直す。まず価値を出し、最後に自分が書いたと明かす。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "你（发帖人）",
+       "en": "You (poster)",
+       "ja": "あなた（投稿者）"
+      },
+      "zh": "标题：我用 6 条预设回复把客服邮件减少了 40%（附模板）",
+      "en": "Title: How I cut customer support emails by 40% with 6 saved replies (template inside)",
+      "ja": "タイトル：定型返信6つでサポートメールを40%減らした方法（テンプレ付き）"
+     },
+     {
+      "who": {
+       "zh": "你（发帖人）",
+       "en": "You (poster)",
+       "ja": "あなた（投稿者）"
+      },
+      "zh": "这是占我收件箱大部分的 6 个问题，以及我用的原话回复，随便拿去用：[全文在帖子里]",
+      "en": "Here are the 6 questions that made up most of my inbox, and the exact replies I use. Copy them freely: [full text in the post]",
+      "ja": "受信箱の大半を占めた6つの質問と、実際に使っている返信文です。自由に使ってください：[全文は投稿内]"
+     },
+     {
+      "who": {
+       "zh": "你（发帖人）",
+       "en": "You (poster)",
+       "ja": "あなた（投稿者）"
+      },
+      "zh": "披露：这是我在自己博客写的，我也在做一个小型客服工具，但这些模板在任何工具里都能用。",
+      "en": "Disclosure: I wrote this on my own blog and run a small helpdesk tool, but the templates work in any tool.",
+      "ja": "開示：自分のブログに書いた内容で、小さなヘルプデスクツールも運営していますが、テンプレはどのツールでも使えます。"
+     },
+     {
+      "who": {
+       "zh": "评论者",
+       "en": "Commenter",
+       "ja": "コメント投稿者"
+      },
+      "zh": "第 3 条每天帮我省一小时。谢谢你没只丢个链接。",
+      "en": "Number 3 saved me an hour a day. Thanks for not just dropping a link.",
+      "ja": "3番目で毎日1時間浮きました。リンクだけ貼らないでくれてありがとう。"
+     },
+     {
+      "who": {
+       "zh": "你（发帖人）",
+       "en": "You (poster)",
+       "ja": "あなた（投稿者）"
+      },
+      "zh": "能帮到你就好！如果有我没讲到的问题，我会加进去。",
+      "en": "Glad it helps! If you have a question I didn't cover, I'll add it to the list.",
+      "ja": "役に立ててよかった！載っていない質問があれば、リストに追加します。"
+     }
+    ],
+    "tip": {
+     "zh": "每一块都要能独立有用；把长文拆开发，而不是把链接硬塞进去。",
+     "en": "Every slice must be useful on its own. Repurpose the content itself instead of just stuffing in a link.",
+     "ja": "どの断片も単独で役立つこと。リンクを貼るのではなく、中身そのものを展開する。"
+    }
+   }
+  ],
+  "bs-06": [
+   {
+    "title": {
+     "zh": "落地页首屏：五个要素一次过",
+     "en": "Landing page hero: checking the five elements",
+     "ja": "ランディングページのファーストビュー：5要素チェック"
+    },
+    "where": "Meeting",
+    "orig": "zh",
+    "setup": {
+     "zh": "你给日本小品牌做了一个「小单生产」落地页，设计师和你一起检查首屏。",
+     "en": "You built a small-lot production landing page for Japanese brands; the designer reviews the hero with you.",
+     "ja": "日本の小さなブランド向けの「小ロット生産」LPを作り、デザイナーとファーストビューを確認する。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "设计师",
+       "en": "Designer",
+       "ja": "デザイナー"
+      },
+      "zh": "首屏现在是一张工厂全景图加「品质第一」，访客 5 秒内知道你卖什么吗？",
+      "en": "The hero is a factory photo plus \"Quality First\". Would a visitor know what you sell within 5 seconds?",
+      "ja": "今のファーストビューは工場の全景写真と「品質第一」。訪問者は5秒で何を売っているか分かる？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "不一定。我改成标题：「100 件起做的服装代工，样衣 7 天」。",
+      "en": "Probably not. I'll change the headline to \"Apparel manufacturing from 100 pieces, samples in 7 days\".",
+      "ja": "分からないと思う。見出しを「100枚から作れるアパレルOEM、サンプル7日」に変える。"
+     },
+     {
+      "who": {
+       "zh": "设计师",
+       "en": "Designer",
+       "ja": "デザイナー"
+      },
+      "zh": "副标题和图呢？",
+      "en": "And the subheadline and image?",
+      "ja": "サブコピーと画像は？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "副标题写给谁用：「专为年销 5000 万日元以下的独立品牌」。图换成真实的样衣和缝纫台照片。",
+      "en": "The subheadline says who it's for: \"Made for indie brands under 50M yen a year\". The image becomes real samples on the sewing table.",
+      "ja": "サブコピーは対象を明示：「年商5000万円以下のインディーブランド向け」。画像は実際のサンプルと縫製台の写真に替える。"
+     },
+     {
+      "who": {
+       "zh": "设计师",
+       "en": "Designer",
+       "ja": "デザイナー"
+      },
+      "zh": "按钮写什么？",
+      "en": "What does the button say?",
+      "ja": "ボタンには何て書く？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "「免费获取 3 款样衣报价」，旁边放两家日本客户的 logo 和一句评价作为社会证明。",
+      "en": "\"Get a free quote on 3 samples\", with two Japanese client logos and one review next to it as social proof.",
+      "ja": "「サンプル3点の見積もりを無料で受け取る」。横に日本のお客様のロゴ2社と一言レビューを置いて社会的証明にする。"
+     }
+    ],
+    "tip": {
+     "zh": "首屏要回答三件事：卖什么、给谁、下一步点哪里。一页只放一个主 CTA。",
+     "en": "The hero must answer: what is it, who is it for, what do I click. One main CTA per page.",
+     "ja": "ファーストビューは「何を・誰に・次にどこを押すか」に答える。主CTAは1ページ1つ。"
+    }
+   },
+   {
+    "title": {
+     "zh": "Product Hunt 用户吐槽你的落地页",
+     "en": "A Product Hunt user roasts your landing page",
+     "ja": "Product Huntユーザーにランディングページを指摘された"
+    },
+    "where": "Product Hunt",
+    "orig": "en",
+    "setup": {
+     "zh": "发布当天有人留言说看不懂你的页面。你记下反馈，当天改首屏。",
+     "en": "On launch day someone says your page is confusing. You take the feedback and fix the hero the same day.",
+     "ja": "公開当日、ページが分かりにくいとコメントされた。フィードバックを受けて、その日のうちにファーストビューを直す。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "评论者",
+       "en": "Commenter",
+       "ja": "コメント投稿者"
+      },
+      "zh": "我点进去还是没懂它做什么。标题写的是「更聪明地工作」。",
+      "en": "I clicked through and still don't get what it does. The headline says \"Work smarter\".",
+      "ja": "クリックしてもまだ何をするものか分からない。見出しは「Work smarter」だし。"
+     },
+     {
+      "who": {
+       "zh": "你（作者）",
+       "en": "You (maker)",
+       "ja": "あなた（作者）"
+      },
+      "zh": "谢谢，这很有用，抱歉让你困惑！我是作者。它能把 Slack 对话变成待办任务。",
+      "en": "Thanks, that's useful, and sorry for the confusion! I'm the maker. It's a tool that turns Slack threads into tasks.",
+      "ja": "ありがとう、とても助かります。分かりにくくてすみません！作者です。Slackのスレッドをタスクに変えるツールです。"
+     },
+     {
+      "who": {
+       "zh": "评论者",
+       "en": "Commenter",
+       "ja": "コメント投稿者"
+      },
+      "zh": "那就把这句放最上面。另外我没找到价格和演示。",
+      "en": "Then put that on top. Also I couldn't find a price or a demo.",
+      "ja": "ならそれを一番上に。それと、価格もデモも見つからなかった。"
+     },
+     {
+      "who": {
+       "zh": "你（作者）",
+       "en": "You (maker)",
+       "ja": "あなた（作者）"
+      },
+      "zh": "有道理。我刚把标题改成「一键把 Slack 对话变成任务」，并在首屏加了 40 秒演示。",
+      "en": "Fair. I just changed the headline to \"Turn Slack threads into tasks in one click\" and added a 40-second demo above the fold.",
+      "ja": "その通りですね。見出しを「Slackのスレッドをワンクリックでタスクに」に変えて、ファーストビューに40秒のデモを追加しました。"
+     },
+     {
+      "who": {
+       "zh": "评论者",
+       "en": "Commenter",
+       "ja": "コメント投稿者"
+      },
+      "zh": "好多了。现在「免费开始」这个按钮就说得通了。",
+      "en": "Much better. Now the button \"Start free\" makes sense.",
+      "ja": "ずっと良くなった。これなら「無料で始める」ボタンも自然だね。"
+     }
+    ],
+    "tip": {
+     "zh": "别人看不懂时别辩解，改首屏。标题说清功能，再配演示和明确的按钮。",
+     "en": "When someone doesn't get it, don't defend; fix the hero. Say what it does, show a demo, make the button clear.",
+     "ja": "分かりにくいと言われたら弁解せず直す。何をするかを見出しで言い切り、デモと明確なボタンを添える。"
+    }
+   }
+  ],
+  "bs-07": [
+   {
+    "title": {
+     "zh": "Bullseye：19 个渠道里只押一个",
+     "en": "Bullseye: betting on one of 19 channels",
+     "ja": "ブルズアイ：19チャネルから1つに絞る"
+    },
+    "where": "Meeting",
+    "orig": "zh",
+    "setup": {
+     "zh": "你和老板用 Bullseye 框架给「服装代工获客」选渠道。外圈列所有可能，中圈挑 3 个测试，内圈只留 1 个。",
+     "en": "You and your boss use the Bullseye framework to pick channels for apparel-manufacturing leads: outer ring lists all, middle ring tests 3, inner ring keeps 1.",
+     "ja": "上司とブルズアイ・フレームワークで、アパレルOEMの集客チャネルを選ぶ。外側に全候補、中央で3つをテスト、中心に1つだけ残す。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "老板",
+       "en": "Boss",
+       "ja": "上司"
+      },
+      "zh": "我听说 Instagram、LinkedIn、展会、冷邮件、LINE 都能用，到底先做哪个？",
+      "en": "I hear Instagram, LinkedIn, trade shows, cold email and LINE all work. Which first?",
+      "ja": "Instagram、LinkedIn、展示会、コールドメール、LINEのどれも使えると聞くけど、どれが先？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "先别全做。我挑了 3 个测试：冷邮件、Instagram 私信、日本的线上展会。每个跑 2 周，预算一样。",
+      "en": "Not all at once. I picked three to test: cold email, Instagram DMs and a Japanese online expo. Two weeks each, same budget.",
+      "ja": "全部は一度にやりません。コールドメール、InstagramのDM、日本のオンライン展示会の3つをテストします。各2週間、予算は同じです。"
+     },
+     {
+      "who": {
+       "zh": "老板",
+       "en": "Boss",
+       "ja": "上司"
+      },
+      "zh": "怎么判断谁赢？",
+      "en": "How do you judge the winner?",
+      "ja": "どう勝ち負けを判断する？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "看「每个有效回复的成本」。冷邮件 20 封 1 个回复、Instagram 私信 15 个 1 个，那就先押 Instagram。",
+      "en": "Cost per qualified reply. Cold email gets 1 reply per 20, Instagram DMs 1 per 15, so I'd bet on Instagram first.",
+      "ja": "「有効な返信1件あたりのコスト」です。コールドメールは20通で1件、Instagram DMは15通で1件なら、まずInstagramに賭けます。"
+     },
+     {
+      "who": {
+       "zh": "老板",
+       "en": "Boss",
+       "ja": "上司"
+      },
+      "zh": "赢的那个才有资格加预算，其他的先暂停？",
+      "en": "Only the winner gets more budget and the rest pause?",
+      "ja": "勝ったものだけ予算を増やして、他は一旦止める？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "对，内圈只留 1 个，跑到见顶再开下一个。",
+      "en": "Yes, the inner ring holds just one; I open the next only when it saturates.",
+      "ja": "はい。中心は1つだけで、頭打ちになったら次を開けます。"
+     }
+    ],
+    "tip": {
+     "zh": "用小测试比较渠道，数据说话；资源集中在赢家身上。",
+     "en": "Compare channels with small tests and let data decide. Put your resources on the winner.",
+     "ja": "小さなテストでチャネルを比べ、データで決める。リソースは勝者に集中させる。"
+    }
+   },
+   {
+    "title": {
+     "zh": "在 LinkedIn 上用小测试验证渠道",
+     "en": "Validating a channel with a small test on LinkedIn",
+     "ja": "LinkedInで小さなテストをしてチャネルを検証"
+    },
+    "where": "LinkedIn",
+    "orig": "ja",
+    "setup": {
+     "zh": "为了测 LinkedIn 对日本品牌是否有效，你发了 10 条私信，看回复率再决定要不要继续。",
+     "en": "To test whether LinkedIn works for Japanese brands, you send 10 messages and decide from the reply rate.",
+     "ja": "LinkedInが日本のブランドに有効か試すため、10通のメッセージを送り、返信率で続けるか決める。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "您好，初次联系。我是做服装代工的小陈，可以 100 件起做小批量。看到贵品牌的 T 恤，所以来联系。",
+      "en": "Nice to meet you. I'm Chen from an apparel OEM. We make small lots from 100 pieces, and I reached out after seeing your T-shirts.",
+      "ja": "はじめまして。アパレルOEMの陳と申します。100枚からの小ロット生産をしており、貴ブランドのTシャツを拝見してご連絡しました。"
+     },
+     {
+      "who": {
+       "zh": "同事",
+       "en": "Teammate",
+       "ja": "同僚"
+      },
+      "zh": "10 条发完 3 天了，有几个回？",
+      "en": "It's been 3 days since the 10 messages. How many replies?",
+      "ja": "10通送って3日、返信は何件？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "2 个回复，其中 1 个问了价格。回复率 20%，比冷邮件的 5% 高。",
+      "en": "Two replies, one asking about price. 20% reply rate, higher than cold email's 5%.",
+      "ja": "2件返信があって、1件は価格の質問でした。返信率20%で、コールドメールの5%より高いです。"
+     },
+     {
+      "who": {
+       "zh": "同事",
+       "en": "Teammate",
+       "ja": "同僚"
+      },
+      "zh": "样本才 10，别急着下结论。",
+      "en": "Only 10 samples, don't conclude yet.",
+      "ja": "サンプルがまだ10だから、結論を急がないで。"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "是的，下周再发 30 条，同样的话术，再看数字。",
+      "en": "True. Next week I'll send 30 more with the same script and check again.",
+      "ja": "そうですね。来週同じ文面でさらに30通送って、もう一度数字を見ます。"
+     }
+    ],
+    "tip": {
+     "zh": "先小规模试，再决定加不加码；样本太小的结论要留余地。",
+     "en": "Test small first, then decide whether to scale. Leave room for doubt when the sample is tiny.",
+     "ja": "まず小さく試してから拡大を決める。サンプルが少ない結論は余地を残して扱う。"
+    }
+   }
+  ],
+  "bs-08": [
+   {
+    "title": {
+     "zh": "跟同事商量：先写哪个关键词",
+     "en": "Choosing which keyword to write for first",
+     "ja": "同僚と相談：どのキーワードから書くか"
+    },
+    "where": "Slack",
+    "orig": "zh",
+    "setup": {
+     "zh": "你们在选博客的第一批关键词，要先看搜索意图，再看量和难度。",
+     "en": "You're choosing the blog's first keywords, looking at search intent before volume and difficulty.",
+     "ja": "ブログの最初のキーワードを選ぶ場面。検索意図を見てから、検索数と難易度を見る。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "同事",
+       "en": "Teammate",
+       "ja": "同僚"
+      },
+      "zh": "「服装 OEM」月搜索量 5000，要不要先写？",
+      "en": "\"Apparel OEM\" gets 5,000 searches a month. Should we write that first?",
+      "ja": "「アパレルOEM」は月5000検索。先に書く？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "我搜了一下，前十名全是大工厂的首页。我们新站打不过，而且搜的人意图太宽。",
+      "en": "I checked: the top ten are big factories' homepages. A new site can't beat them, and the intent is too broad.",
+      "ja": "調べたら、上位10件は大手工場のトップページばかり。新しいサイトでは勝てないし、意図も広すぎる。"
+     },
+     {
+      "who": {
+       "zh": "同事",
+       "en": "Teammate",
+       "ja": "同僚"
+      },
+      "zh": "那写什么？",
+      "en": "Then what?",
+      "ja": "じゃあ何を書く？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "长尾词，比如「小批量 服装 制作方法 100 件」（日文搜索词）。月搜 300 但是意图很明确，就是想下小单的品牌主。",
+      "en": "A long-tail one like \"small lot apparel how to make 100 pieces\". 300 searches a month, but the intent is clear: a brand owner wanting a small order.",
+      "ja": "ロングテールの「小ロット アパレル 作り方 100枚」です。月300検索でも、小さな発注をしたいオーナーという意図がはっきりしている。"
+     },
+     {
+      "who": {
+       "zh": "同事",
+       "en": "Teammate",
+       "ja": "同僚"
+      },
+      "zh": "发出去怎么知道有没有用？",
+      "en": "How do we know it works after publishing?",
+      "ja": "公開したら、効果はどう分かる？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "两周后看 Google Search Console 的展示次数、点击和平均排名，再微调标题。",
+      "en": "After two weeks I check impressions, clicks and average position in Google Search Console, then tweak the title.",
+      "ja": "2週間後にGoogle Search Consoleで表示回数、クリック数、平均掲載順位を見て、タイトルを調整します。"
+     }
+    ],
+    "tip": {
+     "zh": "先看搜索意图和谁在排前面，别只看搜索量；用 Search Console 复盘。",
+     "en": "Check search intent and who ranks before volume alone; review with Search Console.",
+     "ja": "検索数だけでなく、検索意図と上位の顔ぶれを見る。振り返りはSearch Consoleで。"
+    }
+   },
+   {
+    "title": {
+     "zh": "用日语关键词给日本客户写文章",
+     "en": "Writing for Japanese searchers with Japanese keywords",
+     "ja": "日本語キーワードで日本のお客様向けに書く"
+    },
+    "where": "Email",
+    "orig": "ja",
+    "setup": {
+     "zh": "日本编辑把你的文章标题改成日本人真的会搜的说法，并提醒你别直接翻译中文。",
+     "en": "A Japanese editor changes your title to what Japanese people really search, and warns you not to translate Chinese directly.",
+     "ja": "日本人の編集者が、記事タイトルを日本人が実際に検索する言い方に直し、中国語の直訳は避けるよう助言してくれる。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "日本编辑",
+       "en": "Japanese editor",
+       "ja": "日本人の編集者"
+      },
+      "zh": "标题「少量生产服装的方法」，但在日本，大家更常搜「小ロット」和「OEM」。",
+      "en": "Your title \"how to make clothes in small quantities\" is fine, but in Japan people search \"小ロット\" and \"OEM\" more.",
+      "ja": "タイトル案「少量生産の服を作る方法」ですが、日本では「小ロット」「OEM」の方が検索されています。"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "谢谢指点。改成「什么是小ロット OEM？从 100 件开始的流程」可以吗？",
+      "en": "Thank you. May I change it to \"What is small-lot OEM? How to start from 100 pieces\"?",
+      "ja": "ご指摘ありがとうございます。「小ロットOEMとは？100枚から始める流れ」に変更してもよろしいでしょうか。"
+     },
+     {
+      "who": {
+       "zh": "日本编辑",
+       "en": "Japanese editor",
+       "ja": "日本人の編集者"
+      },
+      "zh": "可以。搜索意图是「想了解」，所以开头先写定义。",
+      "en": "Yes, good. The intent is informational, so please put the definition first.",
+      "ja": "はい、いいと思います。検索意図が「知りたい」なので、最初に定義を書いてください。"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "明白。开头两句下定义，然后放费用和交期的大致范围。",
+      "en": "Understood. I'll define it in the first two sentences, then add rough cost and lead time.",
+      "ja": "承知しました。冒頭の2文で定義し、その後に費用と納期の目安を入れます。"
+     },
+     {
+      "who": {
+       "zh": "日本编辑",
+       "en": "Japanese editor",
+       "ja": "日本人の編集者"
+      },
+      "zh": "发布后看 Search Console 的搜索查询，就能看出哪里要改。",
+      "en": "After publishing, check the queries in Search Console and you'll see what to improve.",
+      "ja": "公開後は、Search Consoleでクエリを確認すると改善点が見えますよ。"
+     }
+    ],
+    "tip": {
+     "zh": "用目标市场真实的搜索词，别直译；标题和开头要对上搜索意图。",
+     "en": "Use the words the target market really searches, not translations. Match title and opening to the intent.",
+     "ja": "直訳ではなく、現地の人が実際に検索する言葉を使う。タイトルと冒頭は検索意図に合わせる。"
+    }
+   }
+  ],
+  "bs-09": [
+   {
+    "title": {
+     "zh": "10 万日元小预算：先测哪个广告",
+     "en": "A 100,000 yen budget: which ad to test first",
+     "ja": "10万円の小予算：どの広告から試すか"
+    },
+    "where": "Meeting",
+    "orig": "zh",
+    "setup": {
+     "zh": "你和老板商量，用很小的预算测 Google Ads 还是 Meta Ads（Instagram 广告）。",
+     "en": "You and your boss decide whether to test Google Ads or Meta Ads (Instagram ads) with a tiny budget.",
+     "ja": "上司と、少額でGoogle広告とMeta広告（Instagram広告）のどちらをテストするか相談する。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "老板",
+       "en": "Boss",
+       "ja": "上司"
+      },
+      "zh": "预算只有 10 万日元，Google 和 Instagram 哪个更适合？",
+      "en": "We only have 100,000 yen. Google or Instagram?",
+      "ja": "予算は10万円だけ。GoogleとInstagramのどっちが向いている？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "Google 是「已经想买的人」在搜，Meta 是「还没想到要买的人」在刷。我们的客户在主动找小单工厂，先测 Google。",
+      "en": "Google reaches people who already want to buy; Meta reaches people who haven't thought of it yet. Our clients are actively searching for small-lot factories, so Google first.",
+      "ja": "Googleは「すでに買いたい人」、Metaは「まだ考えていない人」に届きます。うちの顧客は小ロット工場を探しているので、まずGoogleです。"
+     },
+     {
+      "who": {
+       "zh": "老板",
+       "en": "Boss",
+       "ja": "上司"
+      },
+      "zh": "10 万怎么花？",
+      "en": "How do we spend the 100,000?",
+      "ja": "10万円はどう使う？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "分成 3 组广告，每组 1 个关键词，每天 1000 日元，跑 2 周后看点击率和询价成本。",
+      "en": "Split into 3 ad groups with one keyword each, 1,000 yen a day each, then check CTR and cost per inquiry after two weeks.",
+      "ja": "3つの広告グループに分け、各1キーワード、1日1000円ずつで2週間回し、クリック率と問い合わせ単価を見ます。"
+     },
+     {
+      "who": {
+       "zh": "老板",
+       "en": "Boss",
+       "ja": "上司"
+      },
+      "zh": "什么时候止损？",
+      "en": "When do we cut losses?",
+      "ja": "いつ損切りする？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "点击超过 100 次还没有任何询价，这一组就关掉，把钱挪给有询价的组。",
+      "en": "If a group gets over 100 clicks with zero inquiries, I turn it off and move the money to groups with inquiries.",
+      "ja": "クリックが100回を超えても問い合わせがゼロなら、その広告グループは止めて、問い合わせのあるグループに回します。"
+     }
+    ],
+    "tip": {
+     "zh": "小预算要先定好止损线；先在意图最强的渠道测，再放大。",
+     "en": "With a small budget, set a stop-loss rule first and test on the highest-intent channel before scaling.",
+     "ja": "少額テストでは先に損切りラインを決める。購買意図が最も強いチャネルで試してから広げる。"
+    }
+   },
+   {
+    "title": {
+     "zh": "广告被拒登：补救",
+     "en": "An ad gets rejected: fixing it",
+     "ja": "広告が不承認に：対応する"
+    },
+    "where": "Email",
+    "orig": "en",
+    "setup": {
+     "zh": "你的 Meta 广告审核没通过，你写信给客户（一个英国小品牌）说明延期，并同时修改文案。",
+     "en": "Your Meta ad was rejected. You email a UK small-brand client about the delay while fixing the copy.",
+     "ja": "Meta広告が不承認になった。英国の小さなブランドの顧客に遅れを連絡しつつ、コピーを修正する。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "你（代运营）",
+       "en": "You (ad manager)",
+       "ja": "あなた（広告運用担当）"
+      },
+      "zh": "嗨 Emma，简单更新：Meta 拒绝了第一条广告，因为文案写了「保证效果」。这是政策问题，你的账户没有问题。",
+      "en": "Hi Emma, quick update: Meta rejected our first ad because the text claimed \"guaranteed results\". It's a policy issue, nothing wrong with your account.",
+      "ja": "Emmaさん、簡単なご報告です。最初の広告は「確実な効果を保証」という表現がMetaのポリシーに触れて不承認になりました。アカウントに問題はありません。"
+     },
+     {
+      "who": {
+       "zh": "你（代运营）",
+       "en": "You (ad manager)",
+       "ja": "あなた（広告運用担当）"
+      },
+      "zh": "我已改成「顾客反馈退货减少」并附上真实评价链接，今天重新提交了。",
+      "en": "I've rewritten it to \"Customers report fewer returns\" with a link to real reviews, and resubmitted today.",
+      "ja": "「お客様から返品が減ったとの声」に書き換え、実際のレビューへのリンクを付けて、本日再申請しました。"
+     },
+     {
+      "who": {
+       "zh": "客户",
+       "en": "Client",
+       "ja": "クライアント"
+      },
+      "zh": "会推迟上线吗？我们周五有促销。",
+      "en": "Will this delay the launch? We have a sale on Friday.",
+      "ja": "公開は遅れますか？金曜にセールがあります。"
+     },
+     {
+      "who": {
+       "zh": "你（代运营）",
+       "en": "You (ad manager)",
+       "ja": "あなた（広告運用担当）"
+      },
+      "zh": "审核通常最多 24 小时。如果周四中午还没过，我会上备用广告，用普通产品图。",
+      "en": "Reviews usually take up to 24 hours. If it isn't approved by Thursday noon, I'll run the backup ad with a plain product photo.",
+      "ja": "審査は通常24時間以内です。木曜の正午までに承認されない場合は、通常の商品写真を使った予備の広告を出します。"
+     },
+     {
+      "who": {
+       "zh": "客户",
+       "en": "Client",
+       "ja": "クライアント"
+      },
+      "zh": "太好了，谢谢你这么坦诚。",
+      "en": "Perfect, thanks for being upfront.",
+      "ja": "承知しました。率直に教えてくれてありがとう。"
+     }
+    ],
+    "tip": {
+     "zh": "广告文案不要写「保证」「第一」；被拒时说清原因、已采取的措施和备用方案。",
+     "en": "Avoid \"guaranteed\" or \"#1\" claims in ads. When rejected, state the cause, the fix and the backup plan.",
+     "ja": "広告に「保証」「No.1」は書かない。不承認になったら、原因・対処・代替案を伝える。"
+    }
+   }
+  ],
+  "bs-10": [
+   {
+    "title": {
+     "zh": "冷邮件第一封：短、具体、能退订",
+     "en": "First cold email: short, specific, with an opt-out",
+     "ja": "コールドメール第1通：短く、具体的に、配信停止つき"
+    },
+    "where": "Email",
+    "orig": "ja",
+    "setup": {
+     "zh": "你向一家日本小品牌发第一封开发信，注意送达率和合规：真实发件人、地址、退订方式。",
+     "en": "You send a first cold email to a Japanese small brand, with deliverability and compliance in mind: real sender, address, unsubscribe.",
+     "ja": "日本の小さなブランドに最初の営業メールを送る。到達率とコンプライアンスを意識し、差出人・住所・配信停止方法を明記する。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "你（发件人）",
+       "en": "You (sender)",
+       "ja": "あなた（送信者）"
+      },
+      "zh": "主题：T 恤补单，100 件起可以商量",
+      "en": "Subject: Restocking T-shirts from 100 pieces",
+      "ja": "件名：Tシャツの追加生産、100枚からご相談ください"
+     },
+     {
+      "who": {
+       "zh": "你（发件人）",
+       "en": "You (sender)",
+       "ja": "あなた（送信者）"
+      },
+      "zh": "冒昧来信打扰。我是缝制工厂的小陈。看到贵品牌的 T 恤，觉得在小批量补单上也许能帮到您，所以来信。",
+      "en": "Sorry for the sudden message. I'm Chen from a sewing factory. After seeing your T-shirts, I thought we could help with small restock lots.",
+      "ja": "突然のご連絡失礼いたします。縫製工場の陳と申します。貴ブランドのTシャツを拝見し、小ロットの追加生産でお役に立てるかと思い、ご連絡しました。"
+     },
+     {
+      "who": {
+       "zh": "你（发件人）",
+       "en": "You (sender)",
+       "ja": "あなた（送信者）"
+      },
+      "zh": "我们 100 件起做，最快 3 周交货。如果有兴趣，我可以发报价给您。",
+      "en": "We produce from 100 pieces in as little as 3 weeks. If interested, I'd be glad to send a quote.",
+      "ja": "弊社は100枚から、最短3週間で生産できます。ご興味がございましたら、お見積もりをお送りします。"
+     },
+     {
+      "who": {
+       "zh": "你（发件人）",
+       "en": "You (sender)",
+       "ja": "あなた（送信者）"
+      },
+      "zh": "如果不需要以后的邮件，请直接回复本邮件，或点击下方链接退订。",
+      "en": "If you'd rather not hear from us again, just reply or use the unsubscribe link below.",
+      "ja": "今後のご案内が不要な場合は、このメールにご返信いただくか、下記のリンクから配信停止をお願いします。"
+     },
+     {
+      "who": {
+       "zh": "同事（审稿）",
+       "en": "Teammate (reviewer)",
+       "ja": "同僚（レビュー）"
+      },
+      "zh": "签名里也加上公司地址和联系方式。这样不容易进垃圾箱，法律上也更稳妥。",
+      "en": "Put your address and contact info in the signature too. It helps avoid spam filters and keeps you legally safe.",
+      "ja": "住所と連絡先も署名に入れておいて。それがあると迷惑メール扱いされにくいし、法律面でも安心だよ。"
+     }
+    ],
+    "tip": {
+     "zh": "正文短、只问一件事，并给出退订和真实身份。合规做足，送达率才稳。",
+     "en": "Keep it short, ask one thing, and include a real identity and opt-out. Compliance protects deliverability.",
+     "ja": "本文は短く、お願いは一つ、実在の身元と配信停止を明記。コンプライアンスが到達率を守る。"
+    }
+   },
+   {
+    "title": {
+     "zh": "邮件被标成垃圾邮件后，跟同事排查",
+     "en": "Debugging after emails land in spam",
+     "ja": "迷惑メール入りの原因を同僚と調べる"
+    },
+    "where": "Slack",
+    "orig": "zh",
+    "setup": {
+     "zh": "你给英文客户发的冷邮件，打开率突然从 40% 掉到 8%。同事帮你看原因。",
+     "en": "Your cold emails to English-speaking prospects dropped from a 40% open rate to 8%. A teammate helps find out why.",
+     "ja": "英語圏の見込み客へのコールドメールの開封率が40%から8%に急落。同僚が原因を調べてくれる。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "同事",
+       "en": "Teammate",
+       "ja": "同僚"
+      },
+      "zh": "你昨天一次发了多少封？",
+      "en": "How many did you send yesterday in one go?",
+      "ja": "昨日は一度に何通送った？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "500 封，用的是新买的域名，因为想快点出结果。",
+      "en": "500, from a newly bought domain, because I wanted results fast.",
+      "ja": "500通。新しく買ったドメインで、早く結果が欲しかったから。"
+     },
+     {
+      "who": {
+       "zh": "同事",
+       "en": "Teammate",
+       "ja": "同僚"
+      },
+      "zh": "新域名没预热就群发，Gmail 会直接当垃圾邮件。SPF、DKIM 配了吗？",
+      "en": "Blasting from an unwarmed new domain gets you flagged as spam. Did you set up SPF and DKIM?",
+      "ja": "ウォームアップなしの新ドメインで一斉送信すると迷惑メール扱いになる。SPFとDKIMは設定した？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "没配……我这就补上。那现在怎么办？",
+      "en": "No... I'll add them now. What do I do in the meantime?",
+      "ja": "設定してなかった……今やる。それで、今はどうすればいい？"
+     },
+     {
+      "who": {
+       "zh": "同事",
+       "en": "Teammate",
+       "ja": "同僚"
+      },
+      "zh": "先停发，每天从 20 封开始慢慢加，文案里别放太多链接，并且一定要有退订。",
+      "en": "Pause, restart at 20 a day and ramp up slowly, avoid too many links, and always include an opt-out.",
+      "ja": "一旦止めて、1日20通から少しずつ増やす。リンクは多くしすぎず、配信停止は必ず入れて。"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "明白，质量比数量重要，先把送达率修好。",
+      "en": "Got it. Quality over quantity; deliverability first.",
+      "ja": "分かった。量より質、まず到達率を直すね。"
+     }
+    ],
+    "tip": {
+     "zh": "送达率是命根子：新域名要预热、配好 SPF/DKIM，发送量慢慢加，文案里始终带退订。",
+     "en": "Deliverability is everything: warm up new domains, set SPF/DKIM, ramp slowly, always include an opt-out.",
+     "ja": "到達率が命。新ドメインはウォームアップし、SPF/DKIMを設定、送信量は少しずつ、配信停止は常に入れる。"
+    }
+   }
+  ],
+  "bs-11": [
+   {
+    "title": {
+     "zh": "算一算：一个客户值多少钱",
+     "en": "How much is one client worth?",
+     "ja": "お客様1社の価値はいくら？"
+    },
+    "where": "Meeting",
+    "orig": "zh",
+    "setup": {
+     "zh": "老板想砸 30 万日元投广告，你用 CAC、LTV 和回本周期来算一笔账。",
+     "en": "Your boss wants to spend 300,000 yen on ads; you do the math with CAC, LTV and payback period.",
+     "ja": "上司が30万円を広告に投じたい。CAC、LTV、回収期間で採算を計算する。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "老板",
+       "en": "Boss",
+       "ja": "上司"
+      },
+      "zh": "30 万日元广告值不值？",
+      "en": "Is 300,000 yen of ads worth it?",
+      "ja": "30万円の広告、割に合う？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "先看 CAC：如果这笔钱带来 6 个新客户，CAC 就是 5 万日元一个。",
+      "en": "First CAC: if this brings 6 new clients, CAC is 50,000 yen each.",
+      "ja": "まずCAC。この予算で新規6社なら、CACは1社5万円です。"
+     },
+     {
+      "who": {
+       "zh": "老板",
+       "en": "Boss",
+       "ja": "上司"
+      },
+      "zh": "一个客户能赚多少？",
+      "en": "How much does one client earn us?",
+      "ja": "1社でいくら稼げる？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "平均每个小品牌一年下 3 次单，每次毛利 4 万日元，LTV（客户终身价值）约 12 万日元。",
+      "en": "On average a small brand orders 3 times a year at 40,000 yen gross profit each, so LTV (lifetime value) is about 120,000 yen.",
+      "ja": "小さなブランドは平均で年3回発注し、毎回の粗利が4万円なので、LTV（顧客生涯価値）は約12万円です。"
+     },
+     {
+      "who": {
+       "zh": "老板",
+       "en": "Boss",
+       "ja": "上司"
+      },
+      "zh": "LTV 12 万，CAC 5 万，比是 2.4。多久回本？",
+      "en": "LTV 120k vs CAC 50k, a ratio of 2.4. How long to pay back?",
+      "ja": "LTV12万、CAC5万で比率は2.4。何ヶ月で回収？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "第一次下单毛利 4 万，第二次后回本，大约 4 个月。LTV/CAC 超过 3 更稳，所以要先把复购率拉上去。",
+      "en": "The first order brings 40k, so we pay back after the second order, about 4 months. LTV/CAC above 3 is safer, so first we need a higher repeat rate.",
+      "ja": "初回の粗利が4万円で、2回目の発注で回収、約4ヶ月です。LTV/CACは3以上が安心なので、まずリピート率を上げます。"
+     }
+    ],
+    "tip": {
+     "zh": "先算 CAC、LTV 和回本周期再花钱。提升复购往往比多拉新客更划算。",
+     "en": "Do the CAC, LTV and payback math before spending. Raising repeat rate often beats buying more new customers.",
+     "ja": "お金を使う前にCAC・LTV・回収期間を計算する。新規獲得より、リピート向上のほうが効くことが多い。"
+    }
+   },
+   {
+    "title": {
+     "zh": "跟日本客户谈：为什么不能再降价",
+     "en": "Telling a Japanese client why you can't cut the price further",
+     "ja": "日本のお客様に、これ以上値下げできない理由を伝える"
+    },
+    "where": "LINE",
+    "orig": "ja",
+    "setup": {
+     "zh": "客户要求再降 15%，你心里清楚单笔毛利有限，用单位经济解释，并提出长期合作方案。",
+     "en": "The client asks for 15% more off. You know the margin per order is thin, so you explain with unit economics and offer a long-term deal.",
+     "ja": "お客様に15%の追加値引きを求められた。1回の粗利は限られるため、ユニットエコノミクスで説明し、長期取引を提案する。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "客户（小品牌主理人）",
+       "en": "Client (small brand owner)",
+       "ja": "お客様（小さなブランドのオーナー）"
+      },
+      "zh": "能再便宜 15% 吗？",
+      "en": "Could you lower the price by another 15%?",
+      "ja": "あと15%お安くなりませんか。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "谢谢您来商量。100 件的订单我们每件毛利只有约 8%，再降的话就保证不了品质了。",
+      "en": "Thank you for asking. On a 100-piece order our margin is only about 8% per piece, and going lower would put quality at risk.",
+      "ja": "ご相談ありがとうございます。100枚のご注文は、弊社の粗利が1枚あたり約8%ほどで、これ以上は品質を保てなくなってしまいます。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "作为替代，如果您愿意按每年下 3 次单来合作，第二次起可以优惠 5%。",
+      "en": "Instead, if you commit to three orders a year, we can take 5% off from the second order onward.",
+      "ja": "その代わり、年間3回のご発注を前提にしていただければ、2回目以降は5%お引きします。"
+     },
+     {
+      "who": {
+       "zh": "客户（小品牌主理人）",
+       "en": "Client (small brand owner)",
+       "ja": "お客様（小さなブランドのオーナー）"
+      },
+      "zh": "原来如此。那我在公司内部商量一下。",
+      "en": "I see. In that case I'll discuss it internally.",
+      "ja": "なるほど。それなら社内で検討します。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "谢谢。如果能告诉我全年的大致计划，我们还会优先为您排交期。",
+      "en": "Thank you. If you share a rough yearly plan, we'll also prioritize your lead times.",
+      "ja": "ありがとうございます。年間計画の目安を伺えれば、納期も優先的に確保します。"
+     }
+    ],
+    "tip": {
+     "zh": "别单纯降价；用复购换折扣，既守住利润，又提高客户的 LTV。",
+     "en": "Don't just cut the price; trade a discount for repeat orders. You protect margin and raise LTV.",
+     "ja": "単なる値下げはしない。リピートと引き換えに割引すれば、利益を守りつつLTVも上がる。"
+    }
+   }
+  ],
+  "bs-12": [
+   {
+    "title": {
+     "zh": "给每条链接打 UTM，月底才对得上账",
+     "en": "Tagging every link with UTM so month-end adds up",
+     "ja": "全リンクにUTMを付けて月末に数字を合わせる"
+    },
+    "where": "Slack",
+    "orig": "zh",
+    "setup": {
+     "zh": "你在 Instagram、LINE 和邮件里放同一个落地页链接，同事提醒你加 UTM 参数，不然 GA4 里全是「direct」。",
+     "en": "You put the same landing-page link in Instagram, LINE and email; a teammate says to add UTM parameters, or GA4 will show everything as \"direct\".",
+     "ja": "Instagram・LINE・メールに同じLPのリンクを載せる。同僚が、UTMを付けないとGA4で全部「direct」になると教えてくれる。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "同事",
+       "en": "Teammate",
+       "ja": "同僚"
+      },
+      "zh": "Instagram、LINE、邮件是不是用的同一条链接？",
+      "en": "Are Instagram, LINE and email all using the same link?",
+      "ja": "Instagram、LINE、メールは全部同じリンク？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "是啊，都是官网首页。有问题吗？",
+      "en": "Yes, all the homepage. Is that a problem?",
+      "ja": "うん、全部トップページ。何か問題？"
+     },
+     {
+      "who": {
+       "zh": "同事",
+       "en": "Teammate",
+       "ja": "同僚"
+      },
+      "zh": "月底你分不清询价来自哪个渠道。给每条加 utm_source 和 utm_medium，比如 utm_source=line&utm_medium=broadcast。",
+      "en": "At month-end you can't tell which channel brought each inquiry. Add utm_source and utm_medium, e.g. utm_source=line&utm_medium=broadcast.",
+      "ja": "月末にどの経路の問い合わせか分からなくなる。utm_sourceとutm_mediumを付けて。例：utm_source=line&utm_medium=broadcast。"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "命名要统一吗？我怕有人写 Line，有人写 line。",
+      "en": "Should naming be consistent? I'm afraid someone writes Line and someone writes line.",
+      "ja": "名前は統一したほうがいい？Lineとlineが混ざりそうで。"
+     },
+     {
+      "who": {
+       "zh": "同事",
+       "en": "Teammate",
+       "ja": "同僚"
+      },
+      "zh": "一定要统一，全小写，做一张命名表。再在 GA4 里把「提交询价表单」设成关键事件。",
+      "en": "Definitely, all lowercase, in a naming sheet. And mark \"inquiry form submitted\" as a key event in GA4.",
+      "ja": "必ず統一して、全部小文字、命名表を作ること。GA4では「問い合わせフォーム送信」をキーイベントに設定して。"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "好，这样月底就能看出哪个渠道出询价最多了。",
+      "en": "OK, then at month-end I can see which channel brings the most inquiries.",
+      "ja": "了解。これで月末にどのチャネルが一番問い合わせを取れているか分かるね。"
+     }
+    ],
+    "tip": {
+     "zh": "每条外链都加统一命名的 UTM，再把真正的转化（询价）设成事件，数据才对得上。",
+     "en": "Tag every outbound link with consistently named UTMs and track the real conversion (inquiry) as an event.",
+     "ja": "外部リンクには統一した命名のUTMを付け、本当のコンバージョン（問い合わせ）をイベントにすると数字が合う。"
+    }
+   },
+   {
+    "title": {
+     "zh": "A/B 测试别太早下结论",
+     "en": "Don't call an A/B test too early",
+     "ja": "A/Bテストは早く結論を出しすぎない"
+    },
+    "where": "Slack",
+    "orig": "en",
+    "setup": {
+     "zh": "你在测两个首页标题。第 3 天 B 版领先，同事提醒要等样本够再判断。",
+     "en": "You're testing two homepage headlines. On day 3 version B leads; a teammate says wait for enough sample.",
+     "ja": "トップページの見出しを2案でテスト中。3日目にB案が先行しているが、同僚にサンプルが足りるまで待つよう言われる。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "B 版转化率 6%，A 版 4%。我想直接上线 B。",
+      "en": "Version B converts at 6% and A at 4%. I want to ship B now.",
+      "ja": "B案は転換率6%、A案は4%。もうBを採用したい。"
+     },
+     {
+      "who": {
+       "zh": "同事",
+       "en": "Teammate",
+       "ja": "同僚"
+      },
+      "zh": "每个版本现在多少访客了？",
+      "en": "How many visitors per version so far?",
+      "ja": "今までに各案で何人が訪問した？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "各约 80 人。也就是 5 个对 3 个注册。",
+      "en": "About 80 each. So 5 versus 3 sign-ups.",
+      "ja": "各約80人。つまり登録は5件対3件です。"
+     },
+     {
+      "who": {
+       "zh": "同事",
+       "en": "Teammate",
+       "ja": "同僚"
+      },
+      "zh": "这是噪音，差距这么小明天就可能反过来。先定好样本量，比如每版 400，并且至少跑满两周。",
+      "en": "That's noise. A difference that small could easily flip tomorrow. Let's decide the sample size first, say 400 each, and run at least two full weeks.",
+      "ja": "それは誤差の範囲だよ。それだけの差なら明日にも逆転しうる。先にサンプル数、たとえば各400を決めて、最低2週間は回そう。"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "好。我也只改标题，别的都不动，这样才知道是什么起的作用。",
+      "en": "Okay. I'll also change only the headline, nothing else, so we know what caused it.",
+      "ja": "わかった。見出しだけ変えて他は触らないようにするね。何が効いたか分かるように。"
+     }
+    ],
+    "tip": {
+     "zh": "先定样本量和时长再看结果；一次只改一个变量。",
+     "en": "Fix sample size and duration before looking; change one variable at a time.",
+     "ja": "結果を見る前にサンプル数と期間を決める。一度に変える変数は1つだけ。"
+    }
+   }
+  ],
+  "bs-13": [
+   {
+    "title": {
+     "zh": "每周发三次：把节奏排成表",
+     "en": "Posting three times a week: a schedule",
+     "ja": "週3回投稿：リズムを表にする"
+    },
+    "where": "Meeting",
+    "orig": "zh",
+    "setup": {
+     "zh": "你负责工厂的 Instagram。老板问发多少、发什么、怎么不断更。",
+     "en": "You run the factory's Instagram. Your boss asks how often, what to post and how to avoid dropping off.",
+     "ja": "工場のInstagramを担当している。上司に頻度・内容・更新が途切れない方法を聞かれる。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "老板",
+       "en": "Boss",
+       "ja": "上司"
+      },
+      "zh": "每天发太累，一周发一次又没人看，怎么办？",
+      "en": "Daily is exhausting, weekly gets no views. What do we do?",
+      "ja": "毎日は大変だし、週1回では誰も見ない。どうする？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "每周三次就够：周一发制作过程短视频，周三发样衣对比图，周五发客户的完成品。",
+      "en": "Three a week is enough: a process short on Monday, a sample comparison on Wednesday, a client's finished piece on Friday.",
+      "ja": "週3回で十分です。月曜は製作過程のショート動画、水曜はサンプル比較の画像、金曜はお客様の完成品。"
+     },
+     {
+      "who": {
+       "zh": "老板",
+       "en": "Boss",
+       "ja": "上司"
+      },
+      "zh": "算法到底喜欢什么？",
+      "en": "What does the algorithm actually like?",
+      "ja": "アルゴリズムは結局何が好きなの？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "主要看停留和互动：视频前 3 秒要抓人，让人保存、转发的内容权重更高，所以写「做 100 件要多久」这种实用信息。",
+      "en": "Mostly watch time and engagement: grab them in the first 3 seconds, and content people save or share ranks higher, so practical info like \"how long 100 pieces take\".",
+      "ja": "主に視聴維持と反応です。最初の3秒で引きつけ、保存・シェアされる内容は評価が高いので、「100枚作るのにどれくらいかかる？」のような実用情報を出します。"
+     },
+     {
+      "who": {
+       "zh": "老板",
+       "en": "Boss",
+       "ja": "上司"
+      },
+      "zh": "能不能一次拍完？",
+      "en": "Can we shoot everything at once?",
+      "ja": "まとめて撮れない？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "可以，每月一个上午拍 12 条，排好日期提前设定发布，这样不会断更。",
+      "en": "Yes. One morning a month I shoot 12 clips, schedule them, and we never miss a week.",
+      "ja": "できます。月に午前中1回で12本撮って、日付を決めて予約投稿すれば途切れません。"
+     }
+    ],
+    "tip": {
+     "zh": "节奏比频率重要：固定、可持续，一次拍多条；内容要让人停留、保存、转发。",
+     "en": "Consistency beats frequency: a sustainable rhythm, batch-shot content, and posts worth saving and sharing.",
+     "ja": "頻度より継続性。無理のないリズムでまとめて撮り、保存・シェアしたくなる内容にする。"
+    }
+   },
+   {
+    "title": {
+     "zh": "X 上发一条不像广告的帖子",
+     "en": "A post on X that doesn't read like an ad",
+     "ja": "広告っぽくないXの投稿"
+    },
+    "where": "X",
+    "orig": "en",
+    "setup": {
+     "zh": "你在 X 上给自己的小工具发帖。同事看了草稿，建议改成分享经验，评论区才有人聊。",
+     "en": "You're posting about your small tool on X. A teammate suggests turning it into a lesson so people actually reply.",
+     "ja": "自作の小さなツールについてXに投稿する。同僚が、経験談の形にすれば反応が付くと勧める。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "草稿：「我们的新工具上线了！快来试试 👉 链接」",
+      "en": "Draft: \"Our new tool is live! Try it now 👉 link\"",
+      "ja": "下書き：「新ツール公開！今すぐ試してみて 👉 リンク」"
+     },
+     {
+      "who": {
+       "zh": "同事",
+       "en": "Teammate",
+       "ja": "同僚"
+      },
+      "zh": "这种没人会回。开头先给他们能用上的东西。",
+      "en": "Nobody replies to that. Lead with something they can use.",
+      "ja": "それには誰も返信しないよ。まず相手が使える情報から入ろう。"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "这样如何：「上个月我因为回复太慢丢了 3 个客户。这是我现在用的 4 行检查表。🧵」",
+      "en": "How about: \"I lost 3 customers last month to slow replies. Here's the 4-line checklist I now use. 🧵\"",
+      "ja": "こんなのは？「先月、返信が遅くて顧客を3人失った。今使っている4行のチェックリストを紹介する🧵」"
+     },
+     {
+      "who": {
+       "zh": "同事",
+       "en": "Teammate",
+       "ja": "同僚"
+      },
+      "zh": "好多了。工具放在串的最后一条，并说明是你做的。头一个小时内回复每条评论。",
+      "en": "Better. Put the tool in the last tweet of the thread, and say you built it. Reply to every comment in the first hour.",
+      "ja": "いいね。ツールはスレッドの最後に置いて、自分で作ったと明記して。最初の1時間は全コメントに返信しよう。"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "懂了：先给价值，链接放最后，我守在评论区。",
+      "en": "Got it. Value first, link last, and I stay in the replies.",
+      "ja": "了解。まず価値、リンクは最後、返信欄にいる。"
+     }
+    ],
+    "tip": {
+     "zh": "算法奖励互动：先给价值引发讨论，再轻轻带出产品，并及时回复。",
+     "en": "Algorithms reward engagement: give value to spark conversation, mention the product lightly, and reply fast.",
+     "ja": "アルゴリズムは反応を評価する。まず価値で会話を生み、製品は控えめに触れ、素早く返信する。"
+    }
+   }
+  ],
+  "bs-14": [
+   {
+    "title": {
+     "zh": "把客户的话写成案例研究",
+     "en": "Turning a client's words into a case study",
+     "ja": "お客様の声をケーススタディにする"
+    },
+    "where": "Email",
+    "orig": "ja",
+    "setup": {
+     "zh": "一家日本小品牌合作顺利，你向对方申请把合作写成案例并公开。",
+     "en": "A Japanese small brand worked with you happily; you ask permission to publish the project as a case study.",
+     "ja": "取引が順調だった日本の小さなブランドに、事例として公開させてもらえないかお願いする。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "感谢上次的合作。如果方便，能否允许我们把这次合作作为案例放在官网上？",
+      "en": "Thank you for the recent project. If you don't mind, may we feature it as a case study on our website?",
+      "ja": "先日はお取引ありがとうございました。もしよろしければ、今回の事例を弊社サイトに掲載させていただけないでしょうか。"
+     },
+     {
+      "who": {
+       "zh": "客户（品牌主理人）",
+       "en": "Client (brand owner)",
+       "ja": "お客様（ブランドオーナー）"
+      },
+      "zh": "会写成什么内容？",
+      "en": "What would it include?",
+      "ja": "どんな内容になりますか。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "会以「下单 100 件、样衣 7 天、3 周交货」这些数字和您给的评价为主。公开前一定请您确认稿件。",
+      "en": "We'd focus on numbers like \"100 pieces, 7-day sample, 3-week delivery\" and your feedback. You'll review the draft before anything is published.",
+      "ja": "「発注100枚、サンプル7日、納品3週間」といった数字と、いただいた感想を中心にまとめます。公開前に必ず原稿をご確認いただきます。"
+     },
+     {
+      "who": {
+       "zh": "客户（品牌主理人）",
+       "en": "Client (brand owner)",
+       "ja": "お客様（ブランドオーナー）"
+      },
+      "zh": "品牌名和照片可以公开。销售额的数字请不要写。",
+      "en": "Brand name and photos are fine. Please leave out sales figures.",
+      "ja": "ブランド名と写真は出しても大丈夫です。売上の数字は伏せてください。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "明白，不会写销售额。稿子写好后发给您。",
+      "en": "Understood, we won't include sales figures. I'll send the draft when it's ready.",
+      "ja": "承知しました。売上は記載しません。原稿ができましたらお送りします。"
+     }
+    ],
+    "tip": {
+     "zh": "先征得同意、让对方审稿；用真实数字和原话，别写客户没说过的话。",
+     "en": "Get permission, let them review the draft, and use real numbers and their own words, never things they didn't say.",
+     "ja": "許可を取り、原稿を確認してもらう。実際の数字と本人の言葉を使い、言っていないことは書かない。"
+    }
+   },
+   {
+    "title": {
+     "zh": "Reddit 上被问「你有证据吗」",
+     "en": "Asked on Reddit: \"Do you have proof?\"",
+     "ja": "Redditで「証拠はあるの？」と聞かれる"
+    },
+    "where": "Reddit",
+    "orig": "en",
+    "setup": {
+     "zh": "你在社区分享了自己产品的成果，有人质疑。你用真实数据和披露回应，不吹牛。",
+     "en": "You shared your product's results in a community and someone doubts them. You answer with real data and disclosure, no hype.",
+     "ja": "自分の製品の成果をコミュニティで共有したら疑われた。誇張せず、実データと開示で答える。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "质疑者",
+       "en": "Skeptic",
+       "ja": "疑う人"
+      },
+      "zh": "「注册翻倍」？听着像营销话术。来源呢？",
+      "en": "\"Doubled signups\"? Sounds like marketing fluff. Source?",
+      "ja": "「登録が倍増」？宣伝文句っぽいな。根拠は？"
+     },
+     {
+      "who": {
+       "zh": "你（作者）",
+       "en": "You (maker)",
+       "ja": "あなた（作者）"
+      },
+      "zh": "合理的质疑。我是这个工具的作者，请带着这个立场去看。我们自己的统计里，3 个月内每月注册从 31 涨到 62。",
+      "en": "Fair challenge. I'm the author of the tool, so take it with that bias in mind. Signups went from 31 to 62 a month, from our own analytics, over 3 months.",
+      "ja": "もっともな指摘です。私はこのツールの作者なので、その前提で見てください。自社の分析で、3か月かけて月間登録が31から62になりました。"
+     },
+     {
+      "who": {
+       "zh": "你（作者）",
+       "en": "You (maker)",
+       "ja": "あなた（作者）"
+      },
+      "zh": "样本很小，而且这期间我也改了定价，所以不能说全是工具的功劳。",
+      "en": "It's a tiny sample, and I also changed pricing in that period, so I can't claim the tool alone did it.",
+      "ja": "サンプルは小さく、この期間に価格も変えたので、ツールだけの成果とは言い切れません。"
+     },
+     {
+      "who": {
+       "zh": "质疑者",
+       "en": "Skeptic",
+       "ja": "疑う人"
+      },
+      "zh": "这么诚实，赞。有截图吗？",
+      "en": "Appreciate the honesty. Got a screenshot?",
+      "ja": "正直でいいね。スクリーンショットはある？"
+     },
+     {
+      "who": {
+       "zh": "你（作者）",
+       "en": "You (maker)",
+       "ja": "あなた（作者）"
+      },
+      "zh": "有，我这就传图，日期保留，客户名字打码。",
+      "en": "Yes, uploading the chart now, with the dates visible and the customer names blurred.",
+      "ja": "はい、今グラフをアップします。日付は見えるまま、顧客名はぼかしています。"
+     }
+    ],
+    "tip": {
+     "zh": "真实感比漂亮的数字更能建立信任：披露身份、承认局限、给出可核对的证据。",
+     "en": "Authenticity builds more trust than pretty numbers: disclose, admit limits, and give checkable evidence.",
+     "ja": "きれいな数字より本物らしさが信頼を生む。立場を明かし、限界を認め、確認できる証拠を出す。"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,2503 @@
+{
+ "track": "software",
+ "scenes": {
+  "sw-01": [
+   {
+    "title": {
+     "zh": "跟联合创始人算「要多少客户」",
+     "en": "Doing the customer math with your co-founder",
+     "ja": "共同創業者と「何人のお客が必要か」を計算"
+    },
+    "where": "Slack",
+    "orig": "zh",
+    "setup": {
+     "zh": "你们有个年付 10 美元的小工具，老陈想学 B2B 那套打电话销售。你用一个小算例拦住他。",
+     "en": "You have a $10/year small tool and your co-founder wants to cold-call like a B2B SaaS. You stop him with a quick calculation.",
+     "ja": "年額10ドルの小さなツールがあり、チェンさんはB2B式の電話営業をしたがっています。簡単な計算で止めましょう。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "联合创始人老陈",
+       "en": "Co-founder Lao Chen",
+       "ja": "共同創業者のチェンさん"
+      },
+      "zh": "我想了下，直接给小公司打电话推我们的工具，一天打 30 个。",
+      "en": "I was thinking we just cold-call small companies, 30 calls a day.",
+      "ja": "小さな会社に電話営業して、1日30件かけようと思ってるんだ。"
+     },
+     {
+      "who": {
+       "zh": "你（独立开发者）",
+       "en": "You (indie dev)",
+       "ja": "あなた（個人開発者）"
+      },
+      "zh": "先算个账：年付 10 美元，扣完支付费用实收约 9 美元。年赚 3000 美元要多少人？",
+      "en": "Let's do the math first. It's $10/year, about $9 after payment fees. How many users for $3,000 a year?",
+      "ja": "まず計算しよう。年10ドルで、決済手数料を引くと実収入は約9ドル。年3000ドル稼ぐには何人必要かな？"
+     },
+     {
+      "who": {
+       "zh": "联合创始人老陈",
+       "en": "Co-founder Lao Chen",
+       "ja": "共同創業者のチェンさん"
+      },
+      "zh": "3000 除以 9，大概 333 个。",
+      "en": "3000 divided by 9... about 333.",
+      "ja": "3000÷9で、だいたい333人だね。"
+     },
+     {
+      "who": {
+       "zh": "你（独立开发者）",
+       "en": "You (indie dev)",
+       "ja": "あなた（個人開発者）"
+      },
+      "zh": "转化率按 1% 算，就要 3.3 万个访客。电话一个个打根本打不完，得靠商店搜索、SEO、社区把人送来。",
+      "en": "At 1% conversion that's 33,000 visitors. Calls can't get us there. We need channels that deliver people to us: store search, SEO, communities.",
+      "ja": "転換率1%なら訪問者は3.3万人。電話では無理だから、ストア検索やSEO、コミュニティに人を連れてきてもらう必要がある。"
+     },
+     {
+      "who": {
+       "zh": "联合创始人老陈",
+       "en": "Co-founder Lao Chen",
+       "ja": "共同創業者のチェンさん"
+      },
+      "zh": "那 B2B 那套什么时候才用得上？",
+      "en": "So when does the B2B playbook make sense?",
+      "ja": "じゃあB2B式はいつ使うの？"
+     },
+     {
+      "who": {
+       "zh": "你（独立开发者）",
+       "en": "You (indie dev)",
+       "ja": "あなた（個人開発者）"
+      },
+      "zh": "年付 600 美元、公司买单的产品。赚同样的钱只要 5 个客户，冷邮件加电话就划算。我们这个产品先只挑 1–2 个渠道。",
+      "en": "For a $600/year product that companies pay for. Five customers gets you the same money, so cold email and calls pay off. For ours, let's pick just 1-2 channels.",
+      "ja": "年600ドルで会社が払う製品ならね。5社で同じ額になるから、コールドメールや電話が割に合う。うちはまず1〜2チャネルに絞ろう。"
+     }
+    ],
+    "tip": {
+     "zh": "先判类型再选渠道：目标收入 ÷ 实收单价 = 需要的客户数。数字一摆出来，渠道选择就不再是吵架。",
+     "en": "Classify the product first, then pick channels: target revenue / net price = customers needed. Once the number is on the table, channel choice stops being an argument.",
+     "ja": "先に製品タイプを判断し、それからチャネルを選ぶ。目標収入÷実収単価＝必要な顧客数。数字を出せばチャネル選びは議論になりません。"
+    }
+   },
+   {
+    "title": {
+     "zh": "写一句话定位，Reddit 上有人问你做什么",
+     "en": "Writing a one-line positioning when a Redditor asks what you built",
+     "ja": "一言ポジショニング：Redditで何を作ったか聞かれた"
+    },
+    "where": "Reddit",
+    "orig": "en",
+    "setup": {
+     "zh": "有人在你的评论下问「这和现有工具有啥区别」，你用「给谁、解决什么、比现有方案好在哪」回答。",
+     "en": "Someone under your comment asks how this differs from existing tools. You answer with who it's for, what it solves, and why it's better than the current option.",
+     "ja": "コメント欄で「既存ツールと何が違うの？」と聞かれました。誰向けか、何を解決するか、既存より何が良いかで答えます。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "Reddit 用户",
+       "en": "Redditor",
+       "ja": "Redditユーザー"
+      },
+      "zh": "所以这到底是啥？听起来又是一个笔记 app。",
+      "en": "So what is this, exactly? Sounds like yet another note app.",
+      "ja": "で、これって結局何なの？またノートアプリっぽいけど。"
+     },
+     {
+      "who": {
+       "zh": "你（作者）",
+       "en": "You (the maker)",
+       "ja": "あなた（作者）"
+      },
+      "zh": "问得好。这是给自由职业者用的 Mac 小工具，他们一天要反复粘贴同样的客户回复。一个快捷键，不用注册账号。",
+      "en": "Fair question. It's a tiny Mac tool for freelancers who paste the same client replies all day. One hotkey, no account.",
+      "ja": "いい質問です。同じ顧客返信を一日中貼り付けているフリーランス向けの、小さなMacツールです。ショートカット1つで、アカウント登録も不要です。"
+     },
+     {
+      "who": {
+       "zh": "Reddit 用户",
+       "en": "Redditor",
+       "ja": "Redditユーザー"
+      },
+      "zh": "为啥不直接用 TextExpander？",
+      "en": "Why not just use TextExpander?",
+      "ja": "TextExpanderじゃダメなの？"
+     },
+     {
+      "who": {
+       "zh": "你（作者）",
+       "en": "You (the maker)",
+       "ja": "あなた（作者）"
+      },
+      "zh": "如果你已经在付费用、也用得顺手，那就继续用。我的是每年 10 美元，离线能跑，一分钟内装好。说明一下：我是作者。",
+      "en": "If you already pay for it and love it, stay. Mine is $10/year, runs offline, and sets up in under a minute. Disclosure: I'm the maker.",
+      "ja": "すでに課金して満足しているなら、そのまま使ってください。こちらは年10ドルでオフラインでも動き、1分で設定できます。補足：私が作者です。"
+     },
+     {
+      "who": {
+       "zh": "Reddit 用户",
+       "en": "Redditor",
+       "ja": "Redditユーザー"
+      },
+      "zh": "行，价格不错。有链接吗？",
+      "en": "Okay, the price is nice. Link?",
+      "ja": "なるほど、値段はいいね。リンクある？"
+     },
+     {
+      "who": {
+       "zh": "你（作者）",
+       "en": "You (the maker)",
+       "ja": "あなた（作者）"
+      },
+      "zh": "我私信发你了，免得在帖子里刷屏。你觉得哪里该改，我很想听。",
+      "en": "Sent you a DM so I don't spam the thread. Happy to hear what you'd change.",
+      "ja": "スレッドを荒らさないようDMで送りました。どこを直したいか、ぜひ聞かせてください。"
+     }
+    ],
+    "tip": {
+     "zh": "一句话定位 = 给谁 + 解决什么 + 比现有方案好在哪。回答里承认对手的好、并说明自己是作者，反而更可信。",
+     "en": "One-line positioning = who it's for + what it solves + how it beats the current option. Admitting the competitor is good and saying you're the maker makes you more believable.",
+     "ja": "一言ポジショニング＝誰向け＋何を解決＋既存より何が良いか。競合の良さを認め、作者だと明かす方がかえって信頼されます。"
+    }
+   }
+  ],
+  "sw-02": [
+   {
+    "title": {
+     "zh": "发「我想做 X，你们会用吗」的验证帖",
+     "en": "Posting an 'I'm thinking of building X, would you use it?' validation thread",
+     "ja": "「Xを作ろうと思うけど使う？」検証投稿"
+    },
+    "where": "Reddit",
+    "orig": "en",
+    "setup": {
+     "zh": "还没写代码，你先在目标版发一个诚实的验证帖，并把通过线写在看数据之前。",
+     "en": "Before writing any code, you post an honest validation thread in the target subreddit, with the pass line decided before you look at data.",
+     "ja": "コードを書く前に、対象サブレディットで正直な検証投稿をします。合格ラインはデータを見る前に決めておきます。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "你（楼主）",
+       "en": "You (OP)",
+       "ja": "あなた（投稿者）"
+      },
+      "zh": "标题：我每月花 3 小时手动对账 Stripe 和记账软件。别人怎么处理？我在考虑做个小工具。",
+      "en": "Title: I spend 3 hours a month matching Stripe payouts to my books by hand. How do you handle it? Thinking about building a small tool.",
+      "ja": "タイトル：毎月3時間かけてStripeの入金と帳簿を手作業で突き合わせています。皆さんはどうしてますか？小さなツールを作ろうか考え中です。"
+     },
+     {
+      "who": {
+       "zh": "你（楼主）",
+       "en": "You (OP)",
+       "ja": "あなた（投稿者）"
+      },
+      "zh": "正文：还没写代码，只是想先确认这是不是普遍痛点。如果你也有这个问题，欢迎说说你现在的做法。我在做的话会放个 waitlist，没兴趣也完全没关系。",
+      "en": "Body: No code yet, I just want to know if this is a common pain. If you deal with it too, tell me what you do today. If I build it I'll set up a waitlist, and no pressure if it's not for you.",
+      "ja": "本文：まだコードは書いていません。これが多くの人の悩みか確認したいだけです。同じ悩みがあれば、今のやり方を教えてください。作る場合はwaitlistを用意しますが、興味がなければ全然気にしないでください。"
+     },
+     {
+      "who": {
+       "zh": "评论者 A",
+       "en": "Commenter A",
+       "ja": "コメント者A"
+      },
+      "zh": "每个月都在做这件事，烦死了。现在用 Excel 凑合。",
+      "en": "Ugh, every month. I just use a spreadsheet and suffer.",
+      "ja": "毎月やってる、ほんと面倒。今はスプレッドシートで我慢してる。"
+     },
+     {
+      "who": {
+       "zh": "评论者 B",
+       "en": "Commenter B",
+       "ja": "コメント者B"
+      },
+      "zh": "我付 40 美元/月给一个会计工具，也没完全解决。要是你做出来，算我一个。",
+      "en": "I pay $40/month for an accounting tool that still doesn't fully solve it. Count me in if you build it.",
+      "ja": "月40ドルの会計ツールを使ってるけど、完全には解決してない。作るなら自分も入れて。"
+     },
+     {
+      "who": {
+       "zh": "你（楼主）",
+       "en": "You (OP)",
+       "ja": "あなた（投稿者）"
+      },
+      "zh": "谢谢！我把原话记下来了。第二个问题：如果 10 美元订金能锁定早鸟价，你会愿意付吗？",
+      "en": "Thanks, I'm saving your exact words. Second question: would you put down a $10 deposit to lock an early-bird price?",
+      "ja": "ありがとう、原文をメモしました。2つ目：10ドルの前払いで早割価格を確保できるなら、払いますか？"
+     }
+    ],
+    "tip": {
+     "zh": "验证看「代价」：夸奖免费、邮箱便宜、钱才贵。通过线要在看数据前写好，并把评论者的原话存下来当证据。",
+     "en": "Validate by cost paid: praise is free, an email is cheap, money is expensive. Write the pass line before you see the data, and save commenters' exact words as evidence.",
+     "ja": "検証は「払われた代償」で見ます。褒め言葉はタダ、メールは安く、お金は高い。合格ラインはデータを見る前に決め、コメントの原文を証拠として保存します。"
+    }
+   },
+   {
+    "title": {
+     "zh": "假门测试没过线，跟合伙人决定改定位",
+     "en": "The fake-door test missed the target, so you and your partner change the positioning",
+     "ja": "フェイクドアテストが基準未達、パートナーとポジショニング変更を決める"
+    },
+    "where": "Email",
+    "orig": "zh",
+    "setup": {
+     "zh": "落地页跑了一周：200 个访客只有 4 个留邮箱，没到 5% 的线。你和合伙人复盘。",
+     "en": "After a week on the landing page: 200 visitors, only 4 emails, below the 5% line. You and your partner debrief.",
+     "ja": "ランディングページを1週間運用：訪問者200人、メール登録は4件で、5%のラインに届きませんでした。パートナーと振り返ります。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "合伙人小林",
+       "en": "Partner Kobayashi",
+       "ja": "パートナーの小林さん"
+      },
+      "zh": "200 个访客 4 个邮箱，才 2%。要不再改改按钮颜色？",
+      "en": "200 visitors, 4 emails, that's just 2%. Should we tweak the button color?",
+      "ja": "訪問者200人でメール4件、たった2%だね。ボタンの色を変えてみる？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "先别。我们上周一就写下了线：5% 才算过。2% 是数据，不是运气不好。",
+      "en": "Not yet. We wrote the line last Monday: 5% is a pass. 2% is data, not bad luck.",
+      "ja": "まだやめよう。先週月曜にラインを決めたよね、5%で合格。2%は不運じゃなくてデータだよ。"
+     },
+     {
+      "who": {
+       "zh": "合伙人小林",
+       "en": "Partner Kobayashi",
+       "ja": "パートナーの小林さん"
+      },
+      "zh": "那是标题的问题，还是需求本身不行？",
+      "en": "Is it the headline, or the demand itself?",
+      "ja": "見出しの問題？それとも需要自体がダメ？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "看那 4 个人留的备注，3 个说的是「自动生成发票」，没人提我们主推的报表。定位可能偏了。",
+      "en": "Look at the notes those 4 people left: 3 mention auto-generated invoices, nobody mentions the reports we push. The positioning may be off.",
+      "ja": "その4人のメモを見ると、3人が「請求書の自動作成」に触れていて、うちが推しているレポートには誰も触れていない。ポジショニングがずれているかも。"
+     },
+     {
+      "who": {
+       "zh": "合伙人小林",
+       "en": "Partner Kobayashi",
+       "ja": "パートナーの小林さん"
+      },
+      "zh": "好，那把落地页改成发票，再跑一周？",
+      "en": "Okay, rewrite the page around invoices and run another week?",
+      "ja": "じゃあランディングページを請求書中心に変えて、もう1週間やる？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "对，线还是 5%。再不过，我们就先不写代码。",
+      "en": "Yes, same 5% line. If it still fails, we don't write code yet.",
+      "ja": "うん、ラインは同じ5%。それでもダメならコードはまだ書かない。"
+     }
+    ],
+    "tip": {
+     "zh": "没过线就改定位，别先写代码。通过线提前写下，才不会事后把线往数据那边挪。",
+     "en": "If you miss the line, change the positioning, not the code. A pre-written pass line stops you from moving it toward the data afterwards.",
+     "ja": "基準未達ならコードではなくポジショニングを変える。合格ラインを先に書いておけば、後からデータに合わせてラインを動かさずに済みます。"
+    }
+   }
+  ],
+  "sw-03": [
+   {
+    "title": {
+     "zh": "发帖前先读版规，再问版主",
+     "en": "Read the rules before posting, then ask the mods",
+     "ja": "投稿前にルールを読み、モデレーターに確認"
+    },
+    "where": "Reddit",
+    "orig": "en",
+    "setup": {
+     "zh": "你的账号才一周，想在 r/macapps 发展示帖。先读规则，发现有最低账号年龄要求，于是给版主发了一条站内信。",
+     "en": "Your account is a week old and you want to post in r/macapps. The rules mention a minimum account age, so you message the mods.",
+     "ja": "アカウント作成1週間でr/macappsに投稿したい。ルールに最低アカウント年齢があったので、モデレーターにメッセージを送ります。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "你好，我想在版里分享一个自己做的小工具。规则里说账号要满 30 天，我的才 7 天。",
+      "en": "Hi, I'd like to share a small tool I built. The rules say accounts need to be 30 days old, and mine is only 7.",
+      "ja": "こんにちは、自作の小さなツールを共有したいです。ルールにアカウントは30日以上とありますが、私のは7日です。"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "我不想绕规则。我先在版里认真回答问题，满 30 天再发，可以吗？发的时候我会标明自己是作者。",
+      "en": "I don't want to work around the rule. I'll answer questions here properly first and post after 30 days. Okay? I'll say I'm the maker when I do.",
+      "ja": "ルールを回避するつもりはありません。まず質問に丁寧に答えて、30日たってから投稿します。それで大丈夫ですか？投稿時は作者だと明記します。"
+     },
+     {
+      "who": {
+       "zh": "版主",
+       "en": "Moderator",
+       "ja": "モデレーター"
+      },
+      "zh": "谢谢你先来问。可以，先参与社区，到时候选 Self-Promo 的 flair 就行。",
+      "en": "Thanks for asking first. That's fine. Hang out for a while, and use the Self-Promo flair when you post.",
+      "ja": "先に聞いてくれてありがとう。いいですよ。しばらくコミュニティに参加して、投稿時はSelf-Promoのflairを付けてください。"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "明白，谢谢。我顺便记一下：规则最后检查日期是今天。",
+      "en": "Got it, thanks. I'll note in my sheet that I checked the rules today.",
+      "ja": "了解です、ありがとうございます。今日ルールを確認した日として記録しておきます。"
+     },
+     {
+      "who": {
+       "zh": "版主",
+       "en": "Moderator",
+       "ja": "モデレーター"
+      },
+      "zh": "不错的习惯。规则偶尔会改，发之前再看一眼。",
+      "en": "Good habit. Rules change now and then, so check again before posting.",
+      "ja": "いい習慣ですね。ルールはたまに変わるので、投稿前にもう一度見てください。"
+     }
+    ],
+    "tip": {
+     "zh": "第一步永远是读规则，不是写帖子。先问版主、先养号，比被静默删除再猜原因强得多。",
+     "en": "Step one is always reading the rules, not writing the post. Asking the mods and building history first beats guessing why you got silently removed.",
+     "ja": "最初の一歩は投稿を書くことではなく、ルールを読むこと。先にモデレーターに聞き、アカウントを育てる方が、黙って削除されてから原因を探るよりずっと良いです。"
+    }
+   },
+   {
+    "title": {
+     "zh": "帖子神秘消失，自查是不是被静默删除",
+     "en": "Your post vanished: checking for a silent removal",
+     "ja": "投稿が消えた：サイレント削除を確認"
+    },
+    "where": "Reddit",
+    "orig": "en",
+    "setup": {
+     "zh": "你发的帖子一个赞都没有，你怀疑被 AutoModerator 悄悄删了，于是请朋友帮你确认。",
+     "en": "Your post has zero votes and you suspect AutoModerator quietly removed it, so you ask a friend to check.",
+     "ja": "投稿に反応が全くなく、AutoModeratorに黙って削除されたのではと疑い、友人に確認を頼みます。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "我 20 分钟前在 r/SideProject 发了帖，现在 0 个赞 0 条评论，很奇怪。",
+      "en": "I posted in r/SideProject 20 minutes ago and it has 0 upvotes and 0 comments. Weird.",
+      "ja": "20分前にr/SideProjectに投稿したんだけど、いいねもコメントもゼロ。変なんだよね。"
+     },
+     {
+      "who": {
+       "zh": "朋友（另一个账号）",
+       "en": "Friend (another account)",
+       "ja": "友人（別アカウント）"
+      },
+      "zh": "我退出登录，用无痕窗口打开 New 页看看。",
+      "en": "I'll open the New page in a private window, logged out.",
+      "ja": "ログアウトしてシークレットウィンドウでNewページを見てみるね。"
+     },
+     {
+      "who": {
+       "zh": "朋友（另一个账号）",
+       "en": "Friend (another account)",
+       "ja": "友人（別アカウント）"
+      },
+      "zh": "找不到你的帖子。你直接打开帖子链接，退出登录时显示「removed」。",
+      "en": "I can't find your post. When I open the direct link logged out, it says removed.",
+      "ja": "君の投稿、見つからない。リンクを直接開くと、ログアウト状態では「removed」って出る。"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "所以是被自动过滤了。我的账号才 3 天，还带了外链，可能触发了过滤。",
+      "en": "So it got filtered. My account is 3 days old and the post had an external link, which probably triggered it.",
+      "ja": "じゃあ自動フィルターで消されたんだ。アカウントは作って3日で外部リンクも付けてたから、それが原因かも。"
+     },
+     {
+      "who": {
+       "zh": "朋友（另一个账号）",
+       "en": "Friend (another account)",
+       "ja": "友人（別アカウント）"
+      },
+      "zh": "别重发，先给版主发站内信问一下，重复发更像垃圾。",
+      "en": "Don't repost. Message the mods first, because reposting looks more like spam.",
+      "ja": "再投稿はやめて、まずモデレーターにメッセージで聞こう。連投はスパムっぽく見えるから。"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "好，我先写信问，顺便再多回答几天问题把账号养起来。",
+      "en": "Right. I'll write to them, and keep answering questions for a few more days to build the account.",
+      "ja": "うん。まず連絡して、あと数日は質問に答えてアカウントを育てるよ。"
+     }
+    ],
+    "tip": {
+     "zh": "静默删除不会通知你。退出登录或用无痕窗口看自己的帖子；被删后别重发，先问版主，同时继续真实参与养号。",
+     "en": "Silent removals send no notice. Check your own post logged out or in a private window. If removed, don't repost: ask the mods and keep taking part to build the account.",
+     "ja": "サイレント削除は通知されません。ログアウトかシークレットウィンドウで自分の投稿を確認します。消えたら再投稿せず、モデレーターに聞き、本物の参加を続けてアカウントを育てます。"
+    }
+   }
+  ],
+  "sw-04": [
+   {
+    "title": {
+     "zh": "同一个产品，把「广告」改成「价值帖」",
+     "en": "Same product, turning an ad into a value post",
+     "ja": "同じ製品で「広告」を「価値ある投稿」に書き換える"
+    },
+    "where": "Reddit",
+    "orig": "en",
+    "setup": {
+     "zh": "你的草稿标题是「Check out my app!」。朋友让你做「删掉产品名还有用吗」测试，你改成故事帖。",
+     "en": "Your draft title is 'Check out my app!' A friend makes you run the 'delete the product name, is it still useful?' test and you rewrite it as a story.",
+     "ja": "下書きのタイトルは「Check out my app!」。友人に「製品名を消しても役に立つ？」テストをやらされ、ストーリー形式に書き直します。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "草稿标题：Check out my app! It converts PDFs to Excel.",
+      "en": "Draft title: Check out my app! It converts PDFs to Excel.",
+      "ja": "タイトル案：Check out my app! It converts PDFs to Excel."
+     },
+     {
+      "who": {
+       "zh": "朋友（常逛 Reddit）",
+       "en": "Friend (a regular Redditor)",
+       "ja": "友人（Redditによく来る人）"
+      },
+      "zh": "这条会被删。删掉产品名，读者还能带走什么？",
+      "en": "That'll get removed. Delete the product name: what does a reader take away?",
+      "ja": "それは削除されるよ。製品名を消したら、読者は何を持ち帰れる？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "确实啥都没有。改成：I built a PDF-to-Excel tool after losing a weekend to a 400-page bank statement.",
+      "en": "Nothing, honestly. New title: I built a PDF-to-Excel tool after losing a weekend to a 400-page bank statement.",
+      "ja": "確かに何もない。こう変える：I built a PDF-to-Excel tool after losing a weekend to a 400-page bank statement."
+     },
+     {
+      "who": {
+       "zh": "朋友（常逛 Reddit）",
+       "en": "Friend (a regular Redditor)",
+       "ja": "友人（Redditによく来る人）"
+      },
+      "zh": "好多了。正文里加上你学到的三条坑，比如扫描件为什么识别错。",
+      "en": "Much better. In the body add the three lessons, like why scanned PDFs break.",
+      "ja": "ずっといい。本文には学んだことを3つ入れて、たとえばスキャンPDFがなぜ失敗するか、とか。"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "然后放链接和披露：I'm the dev, link in the comments if anyone wants it. 我再自评：删掉产品名仍有用，有具体数字，披露了身份，6 分。",
+      "en": "Then the link and disclosure: I'm the dev, link in the comments if anyone wants it. Self-score: still useful without the name, has numbers, discloses identity. That's 6/6.",
+      "ja": "そしてリンクと開示：I'm the dev, link in the comments if anyone wants it. 自己採点：製品名なしでも有用、具体的な数字あり、身分開示あり、で6点満点。"
+     },
+     {
+      "who": {
+       "zh": "朋友（常逛 Reddit）",
+       "en": "Friend (a regular Redditor)",
+       "ja": "友人（Redditによく来る人）"
+      },
+      "zh": "够了，发吧。别忘了先看版规。",
+      "en": "Good enough, post it. And read the sub's rules first.",
+      "ja": "十分、投稿しよう。先にそのサブのルールも見てね。"
+     }
+    ],
+    "tip": {
+     "zh": "好帖子的测试：删掉产品名后对读者还有用吗？标题写问题和教训，链接放评论或文末，并披露「我是作者」。",
+     "en": "The test for a good post: if you delete the product name, is it still useful? Lead with the problem and lessons, put the link in a comment or at the end, and disclose you're the maker.",
+     "ja": "良い投稿のテスト：製品名を消しても読者の役に立つか。タイトルは問題と学びを中心にし、リンクはコメントか末尾に置き、作者であることを明かします。"
+    }
+   },
+   {
+    "title": {
+     "zh": "被问「这不就是广告吗」，怎么接批评",
+     "en": "Someone says 'isn't this just an ad?'. Handling the criticism",
+     "ja": "「これ広告じゃない？」と言われたときの批判の受け方"
+    },
+    "where": "Reddit",
+    "orig": "en",
+    "setup": {
+     "zh": "你的复盘帖有人指责是自推广告。你不辩解，用事实和 9:1 的做法回应。",
+     "en": "Your retrospective post gets accused of being an ad. You don't get defensive; you answer with facts and your 9:1 habit.",
+     "ja": "振り返り投稿が宣伝だと指摘されました。言い訳せず、事実と9:1の習慣で答えます。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "评论者",
+       "en": "Commenter",
+       "ja": "コメント者"
+      },
+      "zh": "所以这不就是换了个花样的广告吗？",
+      "en": "So this is just an ad with extra steps?",
+      "ja": "つまり、手順を増やしただけの広告ってこと？"
+     },
+     {
+      "who": {
+       "zh": "你（作者）",
+       "en": "You (the maker)",
+       "ja": "あなた（作者）"
+      },
+      "zh": "我理解你为啥这么想，我确实是作者，帖子开头也写了。我想分享的是 30 天的数据：哪些渠道有用，哪些白费了。",
+      "en": "I get why it reads that way. I am the maker, and I said so at the top. What I wanted to share is the 30-day data: which channels worked and which wasted my time.",
+      "ja": "そう見えるのは分かります。確かに私は作者で、冒頭にも書きました。共有したかったのは30日間のデータで、どのチャネルが効いて、どれが無駄だったかです。"
+     },
+     {
+      "who": {
+       "zh": "评论者",
+       "en": "Commenter",
+       "ja": "コメント者"
+      },
+      "zh": "数据确实有用，这点我承认。但你还是放了自己产品的链接。",
+      "en": "The numbers are useful, I'll give you that. But you still link your product.",
+      "ja": "数字は役に立つのは認めるよ。でも結局、自分の製品へのリンクは貼ってるよね。"
+     },
+     {
+      "who": {
+       "zh": "你（作者）",
+       "en": "You (the maker)",
+       "ja": "あなた（作者）"
+      },
+      "zh": "对，就放了一个链接。我在这个版 90% 以上的发言都是回答别人的问题，自推广不会超过 10%。如果版主觉得不合适，我会删。",
+      "en": "Yes, just one link. Over 90% of what I post in this sub is answering other people's questions, so self-promo stays under 10%. If the mods think it's too much, I'll remove it.",
+      "ja": "はい、リンクは1つだけです。このサブでの発言の9割以上は他の人の質問への回答で、自己宣伝は1割未満です。モデレーターが不適切と判断すれば削除します。"
+     },
+     {
+      "who": {
+       "zh": "评论者",
+       "en": "Commenter",
+       "ja": "コメント者"
+      },
+      "zh": "行，有道理。谢谢你没急着辩解。",
+      "en": "Fair enough. Thanks for not getting defensive.",
+      "ja": "なるほど、了解。むきにならないでくれてありがとう。"
+     }
+    ],
+    "tip": {
+     "zh": "被指责自推时：承认、不辩解、摆事实。9:1 的真正含义是你在社区里的大部分发言是帮别人，而不是机械地算帖子数。",
+     "en": "When accused of self-promo: acknowledge, don't argue, show facts. The real meaning of 9:1 is that most of what you do in a community is help others, not count posts mechanically.",
+     "ja": "自己宣伝だと言われたら、認めて、言い訳せず、事実を示す。9:1の本当の意味は、コミュニティでの発言の大半が他人を助けるものであることで、投稿数を機械的に数えることではありません。"
+    }
+   }
+  ],
+  "sw-05": [
+   {
+    "title": {
+     "zh": "在「求推荐工具」的帖子里回答",
+     "en": "Answering a 'what tool do you use?' thread",
+     "ja": "「おすすめツールは？」スレッドに回答する"
+    },
+    "where": "Reddit",
+    "orig": "en",
+    "setup": {
+     "zh": "你用 F5Bot 收到提醒，有人在问多平台发布工具。你先给完整答案，最后才提自己的产品并披露身份。",
+     "en": "F5Bot alerts you that someone is asking about multi-platform posting tools. You give a complete answer first and only mention your product at the end, disclosing you made it.",
+     "ja": "F5Botの通知で、誰かが複数プラットフォーム投稿ツールを探していると分かりました。まず十分な答えを書き、最後に自分の製品に触れて作者だと明かします。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "发帖人",
+       "en": "Original poster",
+       "ja": "投稿者"
+      },
+      "zh": "有没有能一键同步发到 X、LinkedIn 和 Bluesky 的工具？我一个人干，没时间一个个贴。",
+      "en": "Is there a tool that posts to X, LinkedIn and Bluesky in one go? I'm solo and don't have time to paste into each.",
+      "ja": "X、LinkedIn、Blueskyに一度に投稿できるツールってある？一人でやってるから、1つずつ貼る時間がなくて。"
+     },
+     {
+      "who": {
+       "zh": "你（作者）",
+       "en": "You (the maker)",
+       "ja": "あなた（作者）"
+      },
+      "zh": "先说省事的做法：Buffer 和 Typefully 都能排程多平台，免费档够个人用。如果你只发文字，也可以自己写个小脚本调 API。",
+      "en": "The easy route first: Buffer and Typefully both schedule to multiple platforms, and the free tiers are enough for solo use. If it's text only, you could also script the APIs yourself.",
+      "ja": "まず手軽な方法を。BufferとTypefullyはどちらも複数プラットフォームに予約投稿でき、無料枠で個人利用には十分です。テキストだけなら、APIを自分でスクリプトから呼ぶ手もあります。"
+     },
+     {
+      "who": {
+       "zh": "你（作者）",
+       "en": "You (the maker)",
+       "ja": "あなた（作者）"
+      },
+      "zh": "各平台字数和图片尺寸不一样，建议先写一份主稿，再为每个平台微调开头，别原样复制。",
+      "en": "Character limits and image sizes differ per platform, so write one master draft and tweak the opening for each instead of copy-pasting.",
+      "ja": "プラットフォームごとに文字数や画像サイズが違うので、元原稿を1つ書いて、各プラットフォーム向けに冒頭だけ調整するのがおすすめです。"
+     },
+     {
+      "who": {
+       "zh": "你（作者）",
+       "en": "You (the maker)",
+       "ja": "あなた（作者）"
+      },
+      "zh": "披露一下：我自己做了个小工具叫 postall，也干这个，年费 10 美元。上面那些能满足你就别买，不够再看看我的。",
+      "en": "Disclosure: I built a small tool called postall that does this, $10/year. If the ones above cover you, don't bother. If not, take a look at mine.",
+      "ja": "開示：私もpostallという小さなツールを作っていて、年10ドルで同じことができます。上のもので足りるなら不要ですし、足りなければ見てみてください。"
+     },
+     {
+      "who": {
+       "zh": "发帖人",
+       "en": "Original poster",
+       "ja": "投稿者"
+      },
+      "zh": "谢谢，回答得很全，我先试 Buffer 免费档。",
+      "en": "Thanks, that's a thorough answer. I'll try Buffer's free tier first.",
+      "ja": "ありがとう、すごく丁寧な回答。まずBufferの無料枠を試してみるよ。"
+     }
+    ],
+    "tip": {
+     "zh": "评论要「就算没提产品也有用」：先给完整方案，产品放在最后，并明确说「我是作者」，甚至告诉对方别的方案够用就别买。",
+     "en": "A comment should be useful even without your product: give a full answer first, mention the product last, say you're the maker, and even tell them to skip it if other tools suffice.",
+     "ja": "コメントは製品に触れなくても役立つ内容に。まず完全な答えを書き、製品は最後に、作者だと明言し、他のツールで足りるなら買わなくていいとまで言う。"
+    }
+   },
+   {
+    "title": {
+     "zh": "给自己定每日评论配额并记录",
+     "en": "Setting a daily comment quota and logging it",
+     "ja": "毎日のコメント枠を決めて記録する"
+    },
+    "where": "WeChat",
+    "orig": "zh",
+    "setup": {
+     "zh": "你和同样做独立开发的朋友互相监督：每天几条评论、几条提到产品、结果怎样，都记在表里。",
+     "en": "You and a fellow indie dev hold each other accountable: how many comments a day, how many mention the product, and the results, all logged in a sheet.",
+     "ja": "同じ個人開発者の友人と互いに見守り合い、1日のコメント数、製品に触れた数、結果をスプレッドシートに記録します。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "独立开发朋友阿杰",
+       "en": "Indie dev friend Ajie",
+       "ja": "個人開発者の友人アジェさん"
+      },
+      "zh": "你每天评论多少条？别告诉我是狂刷。",
+      "en": "How many comments do you write a day? Don't tell me you're spamming.",
+      "ja": "毎日コメント何件書いてるの？ばらまきじゃないよね。"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "每天 4 条，其中最多 1 条提到产品。这周 7 条提及，带来约 21 次点击，4 个试用。",
+      "en": "Four a day, at most one mentioning the product. This week: 7 mentions, about 21 clicks, 4 trials.",
+      "ja": "1日4件で、製品に触れるのは多くて1件。今週は言及7件、クリック約21回、試用4人。"
+     },
+     {
+      "who": {
+       "zh": "独立开发朋友阿杰",
+       "en": "Indie dev friend Ajie",
+       "ja": "個人開発者の友人アジェさん"
+      },
+      "zh": "才 4 个试用？",
+      "en": "Only 4 trials?",
+      "ja": "試用4人だけ？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "数字小，但都是自己在找工具的人。而且旧评论还在持续有人看。我只回近 7 天的帖子，更早的没人看。",
+      "en": "Small, but every one of them was actively looking for a tool. Old comments still get views too. I only reply to posts from the last 7 days, since older ones get no eyes.",
+      "ja": "数は小さいけど、全員が自分でツールを探していた人です。古いコメントも見られ続けています。返信は直近7日以内の投稿だけにしています。古いのは誰も見ないので。"
+     },
+     {
+      "who": {
+       "zh": "独立开发朋友阿杰",
+       "en": "Indie dev friend Ajie",
+       "ja": "個人開発者の友人アジェさん"
+      },
+      "zh": "表里记什么？",
+      "en": "What do you log in the sheet?",
+      "ja": "スプレッドシートには何を記録してる？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "日期、帖子链接、有没有披露身份、有没有提产品、点击数。每周日看一遍，哪类帖子带来的试用多，就多找那类。",
+      "en": "Date, post link, whether I disclosed, whether I mentioned the product, and clicks. Every Sunday I review which kinds of posts bring trials and look for more of those.",
+      "ja": "日付、投稿リンク、開示したか、製品に触れたか、クリック数。毎週日曜に見直して、試用が多い種類の投稿を増やします。"
+     }
+    ],
+    "tip": {
+     "zh": "评论获客靠的是配额和记录：每天条数固定、只回近 7 天、记下披露与点击，一周后用数据决定去哪类帖子。",
+     "en": "Comment-led growth runs on a quota and a log: fixed daily count, only the last 7 days, record disclosure and clicks, and let a week of data tell you which threads to hunt.",
+     "ja": "コメント集客は枠と記録で回ります。1日の件数を固定し、直近7日だけに返信し、開示とクリックを記録して、1週間分のデータでどの種類のスレッドを探すか決めます。"
+    }
+   }
+  ],
+  "sw-06": [
+   {
+    "title": {
+     "zh": "建「版表」，一周只发一次推广",
+     "en": "Building a subreddit sheet: one promo post a week",
+     "ja": "サブレディット表を作り、宣伝は週1回だけにする"
+    },
+    "where": "Discord",
+    "orig": "en",
+    "setup": {
+     "zh": "你为上线两周的 app 选了 6 个 subreddit，在表里写下每个版的规则、周帖日和自推频率。",
+     "en": "For a two-week-old app you pick 6 subreddits and log each one's rules, weekly thread day, and self-promo frequency in a sheet.",
+     "ja": "公開2週間のアプリのために6つのサブレディットを選び、各サブの規則、週次スレッドの日、自己宣伝の頻度を表にまとめます。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "朋友（也在做 app）",
+       "en": "Friend (also building an app)",
+       "ja": "友人（同じくアプリ開発中）"
+      },
+      "zh": "你列的 6 个版，r/webdev 能直接发产品吗？",
+      "en": "Of your six subs, can you post your product directly in r/webdev?",
+      "ja": "リストの6つのうち、r/webdevは製品をそのまま投稿できるの？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "不行，只有周六的 Showoff Saturday 能展示。我表里记了：周六才发，不用 flair 以外的东西。",
+      "en": "No. Only the Showoff Saturday thread allows it. My sheet says: Saturdays only, nothing outside the weekly thread.",
+      "ja": "いや、土曜のShowoff Saturdayスレッドだけ。表には「土曜のみ、週次スレッド以外は不可」と書いてある。"
+     },
+     {
+      "who": {
+       "zh": "朋友（也在做 app）",
+       "en": "Friend (also building an app)",
+       "ja": "友人（同じくアプリ開発中）"
+      },
+      "zh": "r/LearnJapanese 呢？你做日语 app 吧。",
+      "en": "What about r/LearnJapanese? You make a Japanese app.",
+      "ja": "r/LearnJapaneseは？日本語アプリ作ってるでしょ。"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "那里严格限制推广，我只在回答问题时顺带提一下，而且先贡献了一个月。",
+      "en": "They're strict about promotion, so I only mention it when answering questions, and I contributed for a month first.",
+      "ja": "あそこは宣伝に厳しいから、質問に答える中で触れるだけ。しかも最初の1か月は貢献だけしてた。"
+     },
+     {
+      "who": {
+       "zh": "朋友（也在做 app）",
+       "en": "Friend (also building an app)",
+       "ja": "友人（同じくアプリ開発中）"
+      },
+      "zh": "整体节奏呢？",
+      "en": "And the overall rhythm?",
+      "ja": "全体のペースは？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "一周最多 1 篇推广帖，其余天数都是评论和回答。日历写在表里，每篇发之前再看一遍当前规则。",
+      "en": "At most one promo post a week, and every other day is comments and answers. The calendar is in the sheet, and I re-read the current rules before each post.",
+      "ja": "宣伝投稿は週1本まで。それ以外の日はコメントと回答です。カレンダーは表にあり、投稿のたびに最新のルールを読み直します。"
+     }
+    ],
+    "tip": {
+     "zh": "「不停发」是持续输出价值，不是狂刷同一个帖。选 5–8 个版，记规则、周帖日、频率，一周一篇推广帖就够。",
+     "en": "'Keep posting' means a steady flow of value, not blasting one post. Pick 5-8 subs, log rules, thread days and limits, and one promo post a week is enough.",
+     "ja": "「発信し続ける」とは価値を出し続けることで、同じ投稿を連投することではありません。5〜8個のサブを選び、規則・週次スレッド・頻度を記録し、宣伝投稿は週1本で十分です。"
+    }
+   },
+   {
+    "title": {
+     "zh": "帖子被删后，礼貌地问版主",
+     "en": "Your post got removed. Politely ask the mods",
+     "ja": "投稿が削除された後、丁寧にモデレーターへ質問"
+    },
+    "where": "Reddit",
+    "orig": "en",
+    "setup": {
+     "zh": "你的展示帖被版主删了，系统消息写着「违反自推规则」。你不重发、不吵架，而是写信问怎么改。",
+     "en": "Your showcase post was removed with a note citing the self-promo rule. You don't repost or argue; you write to ask how to fix it.",
+     "ja": "作品紹介の投稿が「自己宣伝ルール違反」として削除されました。再投稿も口論もせず、どう直せばいいか問い合わせます。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "你好，我的帖子因为自推规则被删了。我读了规则，但没太明白我哪里违反了。",
+      "en": "Hi, my post was removed under the self-promo rule. I read the rules but I'm not sure what I broke.",
+      "ja": "こんにちは、私の投稿が自己宣伝ルールで削除されました。ルールは読んだのですが、どこが違反だったのかよく分かりません。"
+     },
+     {
+      "who": {
+       "zh": "版主",
+       "en": "Moderator",
+       "ja": "モデレーター"
+      },
+      "zh": "你上周在另外三个版也发了同一篇，而且这个版里你只有这一条发言。",
+      "en": "You posted the same thing in three other subs last week, and this is the only thing you've ever posted here.",
+      "ja": "先週ほかの3つのサブにも同じ投稿をしていて、このサブでの発言もこれ1本だけでした。"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "明白了，我之前确实是批量复制的。我先停掉那几篇，在这里多回答几周问题，之后再按周帖规矩来。",
+      "en": "Understood. I did copy-paste it everywhere. I'll take down the others, answer questions here for a few weeks, then use the weekly thread.",
+      "ja": "分かりました。確かにコピペで広げていました。ほかの投稿は取り下げて、ここでしばらく質問に答えてから、週次スレッドで投稿します。"
+     },
+     {
+      "who": {
+       "zh": "版主",
+       "en": "Moderator",
+       "ja": "モデレーター"
+      },
+      "zh": "这样可以。以后每个版单独写，别复制粘贴。",
+      "en": "That works. Write each one for its own sub, not copy-paste.",
+      "ja": "それでいいですよ。今後はサブごとに別々に書いてください。"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "好的，谢谢你耐心解释。我会把这条记在版表里。",
+      "en": "Will do, thanks for explaining. I'll add this to my sheet.",
+      "ja": "はい、丁寧に説明してくれてありがとう。この件は表に記録しておきます。"
+     }
+    ],
+    "tip": {
+     "zh": "被删了别重发、别开小号绕过：问清原因、停掉其他重复帖、先贡献再来。要不要投 Reddit Ads，等到有稳定转化再说。",
+     "en": "If removed, don't repost or use alt accounts: find out why, pull duplicates, contribute first. Think about Reddit Ads only after you have steady conversion.",
+     "ja": "削除されたら再投稿もサブ垢での回避もしない。理由を聞き、重複投稿を取り下げ、まず貢献する。Reddit広告は安定した転換が出てから検討します。"
+    }
+   }
+  ],
+  "sw-07": [
+   {
+    "title": {
+     "zh": "Show HN 标题加第一条评论",
+     "en": "A Show HN title plus your first comment",
+     "ja": "Show HNのタイトルと最初のコメント"
+    },
+    "where": "Hacker News",
+    "orig": "en",
+    "setup": {
+     "zh": "你提交 Show HN，text 栏留空，然后在帖子页面里写第一条评论，讲做它的原因和技术取舍。",
+     "en": "You submit a Show HN with the text field empty, then write the first comment on the post page about why you built it and the technical trade-offs.",
+     "ja": "Show HNを投稿し、textは空欄にして、投稿ページで最初のコメントに作った理由と技術的なトレードオフを書きます。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "你（作者）",
+       "en": "You (the maker)",
+       "ja": "あなた（作者）"
+      },
+      "zh": "标题：Show HN: Tinylog – a self-hosted log viewer in a single 4MB binary",
+      "en": "Title: Show HN: Tinylog – a self-hosted log viewer in a single 4MB binary",
+      "ja": "タイトル：Show HN: Tinylog – a self-hosted log viewer in a single 4MB binary"
+     },
+     {
+      "who": {
+       "zh": "你（作者）",
+       "en": "You (the maker)",
+       "ja": "あなた（作者）"
+      },
+      "zh": "第一条评论：大家好，我是作者。我一直嫌小项目上 ELK 太重，所以用 Go 写了这个。不用注册就能试：demo 地址在标题链接里，没有登录墙。",
+      "en": "First comment: Hi HN, I'm the author. ELK always felt too heavy for small projects, so I wrote this in Go. You can try it without signing up: the demo is at the linked page, no login wall.",
+      "ja": "最初のコメント：こんにちは、作者です。小さなプロジェクトにELKは重すぎると感じていて、Goで書きました。登録なしで試せます。リンク先にデモがあり、ログインの壁はありません。"
+     },
+     {
+      "who": {
+       "zh": "你（作者）",
+       "en": "You (the maker)",
+       "ja": "あなた（作者）"
+      },
+      "zh": "取舍：索引只存在内存里，所以重启后要重建；换来的是单个二进制文件、零配置。欢迎挑毛病。",
+      "en": "Trade-offs: the index lives in memory, so it rebuilds on restart. In return you get one binary and zero config. Pick it apart.",
+      "ja": "トレードオフ：インデックスはメモリ上にあるため、再起動時に再構築されます。代わりに単一バイナリでゼロ設定です。遠慮なく指摘してください。"
+     },
+     {
+      "who": {
+       "zh": "HN 读者",
+       "en": "HN reader",
+       "ja": "HNの読者"
+      },
+      "zh": "内存索引在日志量大的时候怎么办？有基准测试吗？",
+      "en": "What happens with the in-memory index at high log volume? Any benchmarks?",
+      "ja": "ログ量が多いときのメモリ上インデックスはどうなるの？ベンチマークはある？"
+     },
+     {
+      "who": {
+       "zh": "你（作者）",
+       "en": "You (the maker)",
+       "ja": "あなた（作者）"
+      },
+      "zh": "好问题，目前测到每秒 2 万行还稳，再高就会吃内存。基准脚本在仓库的 bench 目录，我下周会把结果写成文档。",
+      "en": "Good question. It's stable up to about 20k lines per second, beyond that memory grows. The bench script is in the repo's bench folder, and I'll write up the results next week.",
+      "ja": "いい質問です。毎秒約2万行までは安定していて、それ以上はメモリを食います。ベンチマークスクリプトはリポジトリのbenchフォルダにあり、結果は来週ドキュメントにします。"
+     }
+    ],
+    "tip": {
+     "zh": "Show HN：别人要能不注册就试用；text 栏留空，故事和技术取舍写进第一条评论；诚实说出局限，HN 读者更买账。",
+     "en": "For Show HN, people must be able to try it without signing up. Leave the text field empty, put the story and technical trade-offs in the first comment, and be upfront about limits, which HN readers respect.",
+     "ja": "Show HNでは、登録なしで試せることが必須。textは空欄にし、経緯と技術的トレードオフは最初のコメントに書き、限界を正直に述べると読者に評価されます。"
+    }
+   },
+   {
+    "title": {
+     "zh": "被批评，以及朋友想帮你拉票",
+     "en": "Taking criticism, and a friend offering to upvote",
+     "ja": "批判への対応と、友人からの「票を入れるよ」"
+    },
+    "where": "Hacker News",
+    "orig": "en",
+    "setup": {
+     "zh": "帖子上了 new 页，有人批评隐私问题；同时朋友在聊天里说要发动大家去点赞。你一个一个处理。",
+     "en": "Your post is on the new page, someone criticizes the privacy design, and a friend offers to rally people to upvote. You handle both.",
+     "ja": "投稿がnewページに載り、プライバシー設計への批判が来ました。同時に友人が「みんなに頼んで票を入れてもらう」と言ってきます。両方に対応します。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "HN 读者",
+       "en": "HN reader",
+       "ja": "HNの読者"
+      },
+      "zh": "为什么第一次运行就要联网上报？对自托管来说这是硬伤。",
+      "en": "Why does it phone home on first run? That's a dealbreaker for self-hosted.",
+      "ja": "なぜ初回起動で外部に通信するの？セルフホストでは致命的だよ。"
+     },
+     {
+      "who": {
+       "zh": "你（作者）",
+       "en": "You (the maker)",
+       "ja": "あなた（作者）"
+      },
+      "zh": "你说得对，这是我考虑不周。那是一个版本检查请求，我今晚就加开关，默认关闭，并在 README 里写清楚。",
+      "en": "You're right, I didn't think that through. It's a version check. I'm adding a flag tonight, off by default, and documenting it in the README.",
+      "ja": "おっしゃる通りで、配慮が足りませんでした。バージョン確認のリクエストです。今夜フラグを追加し、デフォルトでオフにして、READMEにも明記します。"
+     },
+     {
+      "who": {
+       "zh": "朋友",
+       "en": "Friend",
+       "ja": "友人"
+      },
+      "zh": "要不我在群里喊一声，让大家都来给你点赞？",
+      "en": "Want me to shout in the group chat so everyone upvotes you?",
+      "ja": "グループに声をかけて、みんなに票を入れてもらおうか？"
+     },
+     {
+      "who": {
+       "zh": "你（作者）",
+       "en": "You (the maker)",
+       "ja": "あなた（作者）"
+      },
+      "zh": "别，谢谢。HN 禁止拉票，会检测到并压制帖子，反而害了我。想帮忙的话，真用一下，在评论里提真实的问题。",
+      "en": "Please don't. HN bans vote rings, detects them, and buries the post, which would hurt me. If you want to help, actually try it and leave a real comment with real questions.",
+      "ja": "やめておくよ、ありがとう。HNは票集めを禁止していて、検知されると投稿が埋もれてしまうから逆効果なんだ。助けたいなら、実際に使って、本物の質問をコメントしてほしい。"
+     },
+     {
+      "who": {
+       "zh": "朋友",
+       "en": "Friend",
+       "ja": "友人"
+      },
+      "zh": "明白，我自己试试再留言。",
+      "en": "Got it, I'll try it and comment myself.",
+      "ja": "分かった、自分で試してからコメントするよ。"
+     }
+    ],
+    "tip": {
+     "zh": "批评要当场承认并给出修复时间表；拉票会被压制，唯一正路是让真实的人真的试用并留下真实评论。",
+     "en": "Concede criticism on the spot and give a fix timeline. Vote rings get you suppressed; the only honest path is real people really trying it and leaving real comments.",
+     "ja": "批判はその場で認め、修正の予定を示す。票集めは検知されて抑制されるので、正攻法は本物の人に実際に試してもらい、本物のコメントをもらうことです。"
+    }
+   }
+  ],
+  "sw-08": [
+   {
+    "title": {
+     "zh": "发布日的 Maker comment",
+     "en": "Your launch-day maker comment",
+     "ja": "ローンチ当日のMaker comment"
+    },
+    "where": "Product Hunt",
+    "orig": "en",
+    "setup": {
+     "zh": "PH 发布日，你在产品页写第一条 Maker comment，讲故事、给试用链接和 PH 专属优惠，并回复早期评论。",
+     "en": "On launch day you write the first maker comment on your PH page with your story, a try-now link, and a PH-only discount, then reply to early comments.",
+     "ja": "ローンチ当日、プロダクトページに最初のMaker commentを書きます。経緯、すぐ試せるリンク、PH限定割引を入れ、初期コメントに返信します。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "你（Maker）",
+       "en": "You (the maker)",
+       "ja": "あなた（Maker）"
+      },
+      "zh": "大家好，我是 Mika，Cardly 的作者！我自己做生意，每次见客户都要重新做名片，烦透了，所以做了这个。",
+      "en": "Hey PH, I'm Mika, maker of Cardly! I run a small business and was sick of redoing business cards for every client meeting, so I built this.",
+      "ja": "PHのみなさん、Cardlyを作ったMikaです！自分で商売をしていて、顧客と会うたびに名刺を作り直すのが嫌で、これを作りました。"
+     },
+     {
+      "who": {
+       "zh": "你（Maker）",
+       "en": "You (the maker)",
+       "ja": "あなた（Maker）"
+      },
+      "zh": "现在就能试，不用注册。PH 用户用 PRODUCTHUNT 码第一年 5 折。我今天一整天都在线，问题尽管提。",
+      "en": "You can try it right now, no signup. PH folks get 50% off the first year with code PRODUCTHUNT. I'm here all day, so ask me anything.",
+      "ja": "今すぐ試せます、登録は不要です。PHの皆さんはコードPRODUCTHUNTで初年度50%オフ。今日は1日中オンラインなので、何でも聞いてください。"
+     },
+     {
+      "who": {
+       "zh": "PH 用户",
+       "en": "PH user",
+       "ja": "PHのユーザー"
+      },
+      "zh": "看起来不错！和 Canva 的名片模板比有什么不同？",
+      "en": "Looks good! How is this different from Canva's card templates?",
+      "ja": "良さそう！Canvaの名刺テンプレートと何が違うの？"
+     },
+     {
+      "who": {
+       "zh": "你（Maker）",
+       "en": "You (the maker)",
+       "ja": "あなた（Maker）"
+      },
+      "zh": "谢谢！Canva 更通用。Cardly 只做一件事：把你的联系方式变成可分享的二维码页，对方不用装 app。",
+      "en": "Thanks! Canva is broader. Cardly does one thing: turns your details into a shareable QR page, and the other person doesn't need an app.",
+      "ja": "ありがとう！Canvaはもっと汎用的です。Cardlyは1つだけで、連絡先を共有できるQRページにします。相手はアプリ不要です。"
+     },
+     {
+      "who": {
+       "zh": "PH 用户",
+       "en": "PH user",
+       "ja": "PHのユーザー"
+      },
+      "zh": "明白了，我先试试。",
+      "en": "Got it, I'll give it a try.",
+      "ja": "なるほど、試してみるよ。"
+     }
+    ],
+    "tip": {
+     "zh": "发布日要全天在线、第一时间回复每条评论；Maker comment 讲个人故事，附立即可试的链接，别只贴一句口号。",
+     "en": "On launch day stay online all day and answer every comment fast. Your maker comment should tell a personal story with a try-now link, not just a slogan.",
+     "ja": "ローンチ当日は終日オンラインで、すべてのコメントにすぐ返信します。Maker commentは個人的な経緯と、すぐ試せるリンクを添え、スローガンだけにしないこと。"
+    }
+   },
+   {
+    "title": {
+     "zh": "别刷票：跟朋友解释怎么要真实支持",
+     "en": "No vote-farming: explaining how to ask for real support",
+     "ja": "票の水増しはしない：友人に本物の応援のお願い方法を説明"
+    },
+    "where": "Slack",
+    "orig": "zh",
+    "setup": {
+     "zh": "发布前一天，朋友说可以拉 50 个人注册新账号点赞。你婉拒，并给出一份真实的支持清单。",
+     "en": "The day before launch, a friend offers to get 50 people to make fresh accounts and upvote. You decline and share a list of real ways to support you.",
+     "ja": "ローンチ前日、友人が「50人に新規アカウントを作らせて票を入れさせる」と提案。断って、本物の応援の仕方を伝えます。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "朋友小周",
+       "en": "Friend Xiao Zhou",
+       "ja": "友人の周さん"
+      },
+      "zh": "明天发布，我找 50 个人注册新号给你点赞，保证排前三！",
+      "en": "Launch is tomorrow. I'll get 50 people to sign up new accounts and upvote you. Top three guaranteed!",
+      "ja": "明日ローンチでしょ。50人に新アカウントを作らせて票を入れさせるよ、トップ3間違いなし！"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "谢谢，但别这样。新号集中点赞很容易被检测，轻则不计票，重则账号被封，而且那些票不会变成付费用户。",
+      "en": "Thanks, but please don't. A burst of votes from new accounts is easy to detect: at best the votes don't count, at worst the account gets banned. And those votes never become paying users.",
+      "ja": "ありがとう、でもやめて。新規アカウントから一斉に票が入るのは検知されやすくて、軽ければ無効、重ければアカウント停止。それに、そういう票は有料ユーザーにならないんだ。"
+     },
+     {
+      "who": {
+       "zh": "朋友小周",
+       "en": "Friend Xiao Zhou",
+       "ja": "友人の周さん"
+      },
+      "zh": "那我能做什么？",
+      "en": "Then what can I do?",
+      "ja": "じゃあ何ができる？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "发布日真的去试用，在评论里写真实的使用感受和问题；如果你有认识的、确实会用的人，直接告诉他们今天上线。",
+      "en": "On launch day actually try it and write a real comment about your experience and questions. If you know people who'd truly use it, just tell them it's live today.",
+      "ja": "ローンチ日に実際に使って、本当の感想や質問をコメントに書いてほしい。本当に使いそうな知り合いがいたら、今日公開だと教えてあげて。"
+     },
+     {
+      "who": {
+       "zh": "朋友小周",
+       "en": "Friend Xiao Zhou",
+       "ja": "友人の周さん"
+      },
+      "zh": "好，我自己先试，再转给两个做设计的朋友。",
+      "en": "Okay, I'll try it myself first, then pass it to two designer friends.",
+      "ja": "分かった、まず自分で試して、デザイナーの友達2人にも知らせるね。"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "这样最好。我宁愿排第 12 名但有 5 条真评论，也不要假的前三。",
+      "en": "Perfect. I'd rather rank 12th with 5 real comments than fake top three.",
+      "ja": "それが一番。偽のトップ3より、12位でも本物のコメントが5件ある方がいい。"
+     }
+    ],
+    "tip": {
+     "zh": "别刷票：票不会变成付费用户，还可能被取消。真实支持 = 真的试用、真评论、通知本来就需要的人。",
+     "en": "Don't farm votes: they don't become paying users and may be cancelled. Real support means actually trying it, honest comments, and telling people who truly need it.",
+     "ja": "票の水増しはしない。票は有料ユーザーにならず、取り消されることもある。本物の応援とは、実際に使い、正直にコメントし、本当に必要な人に知らせることです。"
+    }
+   }
+  ],
+  "sw-09": [
+   {
+    "title": {
+     "zh": "把「写了 200 行」改成有数字的周更",
+     "en": "Turning '200 lines today' into a weekly update with numbers",
+     "ja": "「200行書いた」を数字入りの週次報告に書き換える"
+    },
+    "where": "X",
+    "orig": "en",
+    "setup": {
+     "zh": "三个月只有 12 个粉丝后，你改了写法：数字、过程、教训、问题、成果，按周发一轮。",
+     "en": "After three months and 12 followers, you rewrite your approach: numbers, process, lessons, questions, wins, one round per week.",
+     "ja": "3か月でフォロワー12人のあと、書き方を変えます。数字、過程、教訓、質問、成果を週1サイクルで投稿。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "你（@devmika）",
+       "en": "You (@devmika)",
+       "ja": "あなた（@devmika）"
+      },
+      "zh": "周一数字：Week 4. 31 注册，3 付费，MRR $29。比上周多 1 个付费，是一个做摄影的用户。",
+      "en": "Monday numbers: Week 4. 31 signups, 3 paid, MRR $29. One more paying user than last week, a photographer.",
+      "ja": "月曜の数字：Week 4。登録31、有料3、MRR $29。先週より有料が1人増えました、写真家の方です。"
+     },
+     {
+      "who": {
+       "zh": "你（@devmika）",
+       "en": "You (@devmika)",
+       "ja": "あなた（@devmika）"
+      },
+      "zh": "周三过程：附 GIF，导入 CSV 慢，我用流式解析，10 万行从 40 秒降到 3 秒。",
+      "en": "Wednesday process (with a GIF): CSV import was slow. Streaming the parse took 100k rows from 40s to 3s.",
+      "ja": "水曜の過程（GIF付き）：CSVインポートが遅かったので、ストリーム処理に変えて10万行が40秒から3秒に。"
+     },
+     {
+      "who": {
+       "zh": "你（@devmika）",
+       "en": "You (@devmika)",
+       "ja": "あなた（@devmika）"
+      },
+      "zh": "周五问题：免费版限制 50 条记录还是 100 条？你会在哪个点觉得「该付费了」？",
+      "en": "Friday question: free plan capped at 50 records or 100? Where would you feel it's time to pay?",
+      "ja": "金曜の質問：無料プランの上限は50件と100件のどちらが良い？どのあたりで「そろそろ課金かな」と感じますか？"
+     },
+     {
+      "who": {
+       "zh": "读者",
+       "en": "Reader",
+       "ja": "読者"
+      },
+      "zh": "我做自由摄影师，50 条一周就满了。我会为 100 条付费。",
+      "en": "I'm a freelance photographer and 50 fills up in a week. I'd pay for 100.",
+      "ja": "フリーのカメラマンですが、50件は1週間でいっぱいになります。100件なら払います。"
+     },
+     {
+      "who": {
+       "zh": "你（@devmika）",
+       "en": "You (@devmika)",
+       "ja": "あなた（@devmika）"
+      },
+      "zh": "这条太有用了，谢谢！我先把上限定在 100，下周更新数字。",
+      "en": "That's super useful, thanks! I'll set the cap at 100 and share the numbers next week.",
+      "ja": "すごく助かります、ありがとう！上限は100にして、来週また数字を報告します。"
+     }
+    ],
+    "tip": {
+     "zh": "build in public 要真实且有「变化」：小数字也行，一周一条数字、两条过程、一条问题，别每天无差别汇报；用户的个人信息要脱敏。",
+     "en": "Build in public works when it's real and shows change: small numbers are fine. One numbers post, two process posts and one question a week beats daily undifferentiated updates. Anonymize user details.",
+     "ja": "build in publicは本物で「変化」があることが大切です。小さな数字でも構いません。毎日同じような報告より、週に数字1本・過程2本・質問1本。ユーザーの個人情報は伏せます。"
+    }
+   },
+   {
+    "title": {
+     "zh": "在大号下面真诚回复，换来曝光",
+     "en": "Replying to a big account with substance",
+     "ja": "大きいアカウントへの有益な返信で露出を得る"
+    },
+    "where": "X",
+    "orig": "en",
+    "setup": {
+     "zh": "你不是去求关注，而是在一位大号的帖子下补充一条真正有用的经验，顺带得到一些曝光。",
+     "en": "Instead of begging for follows, you add a genuinely useful tip under a big account's thread and get some exposure as a side effect.",
+     "ja": "フォローをねだるのではなく、大きなアカウントの投稿に本当に役立つ経験を添えて、その結果として露出を得ます。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "大号（@saasnora，5 万粉）",
+       "en": "Big account (@saasnora, 50k followers)",
+       "ja": "大きなアカウント（@saasnora、フォロワー5万）"
+      },
+      "zh": "我们做了 6 个月，免费用户转付费只有 1.2%。大家一般是多少？",
+      "en": "We've been at it 6 months and free-to-paid is only 1.2%. What's normal for you all?",
+      "ja": "6か月やって、無料から有料への転換が1.2%しかない。みんなはどのくらい？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "我的小工具是 2.8%。有一个改动最有效：在用户导出第三份文件那一刻弹出升级，而不是注册时就问。",
+      "en": "Mine is 2.8% on a small tool. One change helped most: show the upgrade prompt at the moment the user exports their third file, not at signup.",
+      "ja": "私の小さなツールは2.8%です。一番効いたのは、登録時ではなく、3つ目のファイルをエクスポートする瞬間にアップグレードを出すことでした。"
+     },
+     {
+      "who": {
+       "zh": "大号（@saasnora，5 万粉）",
+       "en": "Big account (@saasnora, 50k followers)",
+       "ja": "大きなアカウント（@saasnora、フォロワー5万）"
+      },
+      "zh": "有意思，你是怎么发现这个时机的？",
+      "en": "Interesting. How did you find that timing?",
+      "ja": "面白いね、そのタイミングはどうやって見つけたの？"
+     },
+     {
+      "who": {
+       "zh": "你",
+       "en": "You",
+       "ja": "あなた"
+      },
+      "zh": "看数据：付费的人 80% 都在第 3 次导出前后用到上限。我把过程写在 Indie Hackers 了，一周后还会更新数字。",
+      "en": "From the data: 80% of paying users hit the limit around the third export. I wrote up the process on Indie Hackers and will post updated numbers in a week.",
+      "ja": "データを見ると、有料になった人の8割が3回目のエクスポート前後で上限に当たっていました。経緯はIndie Hackersに書いてあり、1週間後に数字を更新します。"
+     },
+     {
+      "who": {
+       "zh": "路过的读者",
+       "en": "Passing reader",
+       "ja": "通りすがりの読者"
+      },
+      "zh": "关注了，期待你的下一篇。",
+      "en": "Followed, looking forward to your next post.",
+      "ja": "フォローしました、次の投稿を楽しみにしています。"
+     }
+    ],
+    "tip": {
+     "zh": "回复大号要「补充一个具体经验」，不是「求关注」；有数字和做法，路过的人自然点进你的主页。",
+     "en": "Replies to big accounts should add one concrete lesson, not ask for follows. With numbers and a method, passers-by click through to your profile on their own.",
+     "ja": "大きなアカウントへの返信は「具体的な経験の補足」であって「フォローのお願い」ではありません。数字とやり方があれば、通りがかりの人は自然にプロフィールを見に来ます。"
+    }
+   }
+  ],
+  "sw-10": [
+   {
+    "title": {
+     "zh": "在 V2EX 创造者节点发帖，被挑刺后不辩解",
+     "en": "Posting in V2EX's Creator node and taking criticism well",
+     "ja": "V2EXのクリエイターノードに投稿し、指摘を受け止める"
+    },
+    "where": "V2EX",
+    "orig": "zh",
+    "setup": {
+     "zh": "你做了个本地运行的多平台发帖工具，在 V2EX 回复了两周后，第一次在创造者节点发帖。",
+     "en": "You built a local multi-platform posting tool. After two weeks of replying on V2EX, you post in the Creator node for the first time.",
+     "ja": "ローカルで動く複数SNS投稿ツールを作った。V2EXで2週間返信を重ねた後、初めてクリエイターノードに投稿する。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "[分享创造] 做了个本地运行的多平台发帖工具，数据不上云。起因是我每次发帖要复制粘贴 5 遍。技术栈 Electron + SQLite，有免费版，想听听你们对「本地优先」的看法。",
+      "en": "[Show] A local multi-platform posting tool, no cloud upload. I got tired of copy-pasting one post five times. Stack: Electron + SQLite, free tier available. Would love your take on local-first.",
+      "ja": "[作ったもの共有] クラウドに上げないローカル動作の複数SNS投稿ツール。毎回5回コピペするのが嫌で作りました。構成はElectron + SQLite、無料版あり。ローカルファースト、どう思うか聞きたいです。"
+     },
+     {
+      "who": {
+       "zh": "V2EX 用户 A",
+       "en": "V2EX user A",
+       "ja": "V2EXユーザーA"
+      },
+      "zh": "Electron 太吃内存了，为什么不用 Tauri？",
+      "en": "Electron eats RAM. Why not Tauri?",
+      "ja": "Electronはメモリを食いすぎでは？なぜTauriにしなかったの？"
+     },
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "确实，这点你说得对。当时我只熟 Electron 就先上了，已记到待办，下个版本评估迁移，有结论会回帖。",
+      "en": "Fair point. I only knew Electron well enough to ship, so I started there. It's on my list, and I'll report back after evaluating a move.",
+      "ja": "ご指摘の通りです。慣れているElectronで先に出しました。TODOに入れたので、次のバージョンで移行を検討して結果を返信します。"
+     },
+     {
+      "who": {
+       "zh": "V2EX 用户 B",
+       "en": "V2EX user B",
+       "ja": "V2EXユーザーB"
+      },
+      "zh": "免费版限制是什么？别又是试用 3 天。",
+      "en": "What are the free-tier limits? Please not another 3-day trial.",
+      "ja": "無料版の制限は？また3日間トライアルじゃないよね。"
+     },
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "免费版永久可用，每月 10 条、最多 2 个平台，不用注册。功能没有阉割，只是有次数上限。",
+      "en": "Free tier is permanent: 10 posts a month, up to 2 platforms, no signup. Nothing is crippled, just capped.",
+      "ja": "無料版は永続で、月10件・2プラットフォームまで、登録不要です。機能を削ってはおらず、回数だけ制限しています。"
+     }
+    ],
+    "tip": {
+     "zh": "被批评时承认、给计划、不辩解；正文先说清楚做了什么、免费版是什么。V2EX 用户吃这一套。",
+     "en": "When criticized, concede, give a plan, don't argue. State what it does and what the free tier is. V2EX rewards that.",
+     "ja": "批判されたら言い訳せず、認めて対応計画を示す。何を作ったか・無料版は何かを先に書く。V2EXではこれが効く。"
+    }
+   },
+   {
+    "title": {
+     "zh": "同一个故事改写成即刻动态",
+     "en": "Rewriting the same story as a Jike post",
+     "ja": "同じ話を即刻（Jike）の投稿に書き直す"
+    },
+    "where": "Jike",
+    "orig": "zh",
+    "setup": {
+     "zh": "你把 V2EX 那篇长帖拿给做产品的朋友看，他帮你改成适合即刻的短动态。",
+     "en": "You show your long V2EX post to a product friend, and he helps you reshape it into a short Jike post.",
+     "ja": "V2EXの長文を、プロダクト担当の友人に見せて、即刻向けの短い投稿に直してもらう。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "朋友（产品经理）",
+       "en": "Friend (product manager)",
+       "ja": "友人（プロダクトマネージャー）"
+      },
+      "zh": "你这篇直接发即刻不行，太长、太技术。即刻要的是进度和人味儿。",
+      "en": "Posting this as-is on Jike won't work: too long, too technical. Jike wants progress and a human voice.",
+      "ja": "これをそのまま即刻に出すのはダメ。長いし技術的すぎる。即刻に必要なのは進捗と人の温度感だよ。"
+     },
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "那我怎么写？",
+      "en": "So how should I write it?",
+      "ja": "じゃあどう書けばいい？"
+     },
+     {
+      "who": {
+       "zh": "朋友（产品经理）",
+       "en": "Friend (product manager)",
+       "ja": "友人（プロダクトマネージャー）"
+      },
+      "zh": "一条一个点。比如「第 12 天：终于把一键发两个平台跑通了」，配一张截图，最后问一句大家发帖最烦哪一步。",
+      "en": "One point per post. Like \"Day 12: one-click posting to two platforms finally works,\" with a screenshot, ending with a question about what people hate most about posting.",
+      "ja": "1投稿につき1ポイント。「12日目：2つのSNSへワンクリック投稿がやっと動いた」にスクショを付けて、最後に『投稿で一番面倒な所は？』と聞く。"
+     },
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "好，那我发在「独立开发者」圈子里，每周三条，别发成广告。",
+      "en": "OK, I'll post in the indie developer circle, three a week, and keep it from sounding like an ad.",
+      "ja": "わかった。「独立開発者」サークルに週3本、広告っぽくならないように出すよ。"
+     },
+     {
+      "who": {
+       "zh": "朋友（产品经理）",
+       "en": "Friend (product manager)",
+       "ja": "友人（プロダクトマネージャー）"
+      },
+      "zh": "对，链接放评论里就行，先让人记住你这个人。",
+      "en": "Yes, put the link in a comment. First let people remember you as a person.",
+      "ja": "そう、リンクはコメントに入れればいい。まず人として覚えてもらおう。"
+     }
+    ],
+    "tip": {
+     "zh": "同一个产品故事，每个平台要换写法：V2EX 讲技术和动机，即刻讲进度和一个问题。",
+     "en": "Same story, different shape per platform: V2EX gets tech and motive, Jike gets progress and one question.",
+     "ja": "同じ製品ストーリーでも、V2EXは技術と動機、即刻は進捗と一つの問いかけと、場ごとに書き方を変える。"
+    }
+   }
+  ],
+  "sw-11": [
+   {
+    "title": {
+     "zh": "把「题解」页面标题改成人会搜的问题",
+     "en": "Retitling pages to match what people actually search",
+     "ja": "「題解」ページのタイトルを実際の検索語に直す"
+    },
+    "where": "Slack",
+    "orig": "zh",
+    "setup": {
+     "zh": "你的刷题翻翻卡网站有 441 页，Search Console 里只有 3 页被收录，你在群里和做 SEO 的朋友聊。",
+     "en": "Your flashcard site has 441 pages but only 3 are indexed. You chat with an SEO friend in a group.",
+     "ja": "暗記カードサイトは441ページあるのに、インデックスされたのは3ページだけ。SEOに詳しい友人とグループチャットで相談する。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "Search Console 里 441 页只收录 3 个，标题全叫「题解」。",
+      "en": "Search Console shows only 3 of 441 pages indexed, and every title is just \"Solutions\".",
+      "ja": "Search Consoleで441ページ中3つしかインデックスされてなくて、タイトルが全部「題解」なんだ。"
+     },
+     {
+      "who": {
+       "zh": "朋友（SEO）",
+       "en": "Friend (SEO)",
+       "ja": "友人（SEO担当）"
+      },
+      "zh": "没人搜「题解」。人搜的是「两数之和 怎么做」「LeetCode 1 Python」。标题要是一个具体问题。",
+      "en": "Nobody searches \"solutions\". They search \"how to solve Two Sum\" or \"LeetCode 1 Python\". A title should be a concrete question.",
+      "ja": "「題解」なんて誰も検索しない。みんな「Two Sum 解き方」「LeetCode 1 Python」で探す。タイトルは具体的な質問にして。"
+     },
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "那 441 页都改？",
+      "en": "So rewrite all 441?",
+      "ja": "441ページ全部直すの？"
+     },
+     {
+      "who": {
+       "zh": "朋友（SEO）",
+       "en": "Friend (SEO)",
+       "ja": "友人（SEO担当）"
+      },
+      "zh": "先改 10 页：用模板「题号 + 题名 + 怎么做 + 语言」，每页加一段自己的思路，别只放模板字。",
+      "en": "Start with 10: a template of number + name + how to + language, and add your own paragraph of reasoning to each, not just boilerplate.",
+      "ja": "まず10ページ。「番号＋題名＋解き方＋言語」のテンプレで、各ページに自分の考え方の段落を足す。テンプレの文だけにしないで。"
+     },
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "明白，改完两周后回 Search Console 看展示量。",
+      "en": "Got it. I'll check impressions in Search Console two weeks later.",
+      "ja": "了解。直したら2週間後にSearch Consoleで表示回数を見るよ。"
+     }
+    ],
+    "tip": {
+     "zh": "先做少量高质量页面，标题对准真实搜索意图；批量模板必须配每页独有的内容，否则是垃圾页。",
+     "en": "Do a few quality pages first, titled for real search intent. Templates need unique content per page or they're thin spam.",
+     "ja": "まず少数の質の高いページで、タイトルは実際の検索意図に合わせる。テンプレには各ページ固有の中身を足さないと、薄いスパムページになる。"
+    }
+   },
+   {
+    "title": {
+     "zh": "为「X alternative」写一个诚实的对比页",
+     "en": "Writing an honest \"X alternative\" comparison page",
+     "ja": "正直な「Xの代替」比較ページを書く"
+    },
+    "where": "Email",
+    "orig": "en",
+    "setup": {
+     "zh": "一位写独立开发博客的编辑问你，替代页怎么写才不像广告。你在邮件里回复。",
+     "en": "A blogger who covers indie tools asks how to write an alternative page that doesn't read like an ad. You reply by email.",
+     "ja": "インディー系ブログの編集者が、代替ページを広告っぽくなく書くコツを聞いてきた。メールで返信する。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "编辑 Dana",
+       "en": "Editor Dana",
+       "ja": "編集者のDana"
+      },
+      "zh": "你的「Buffer 替代」页排名不错。这不就是一篇销售文案吗？",
+      "en": "Your \"Buffer alternative\" page ranks well. Isn't it just a sales pitch?",
+      "ja": "あなたの「Buffer代替」ページ、順位が良いですね。結局は売り込み文ではないですか？"
+     },
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "我尽量不让它变成那样。页面有一张对比表，我也写了对方更强的地方，比如团队审批功能。",
+      "en": "I try not to make it one. The page has a comparison table, and I list where they're stronger too, like team approval flows.",
+      "ja": "そうならないようにしています。比較表を載せて、チーム承認機能など相手が優れている点も書いています。"
+     },
+     {
+      "who": {
+       "zh": "编辑 Dana",
+       "en": "Editor Dana",
+       "ja": "編集者のDana"
+      },
+      "zh": "为什么要承认这些？会拉低转化吧。",
+      "en": "Why admit that? It hurts conversion.",
+      "ja": "なぜそれを認めるんですか？成約率が下がりますよね。"
+     },
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "搜 alternative 的人本来就在比较，说实话反而更可信。我写清「适合谁、不适合谁」，不适合的人就不会白注册。",
+      "en": "People searching \"alternative\" are comparing anyway, so honesty reads as trustworthy. I say who it's for and who it isn't, so the wrong users don't sign up.",
+      "ja": "「代替」で検索する人はもともと比較中なので、正直なほうが信頼されます。向く人・向かない人を明記しているので、合わない人が無駄に登録することもありません。"
+     },
+     {
+      "who": {
+       "zh": "编辑 Dana",
+       "en": "Editor Dana",
+       "ja": "編集者のDana"
+      },
+      "zh": "有道理。把链接发我，我可能会提一下。",
+      "en": "Fair. Send me the link, I may mention it.",
+      "ja": "なるほど。リンクを送ってください、紹介するかもしれません。"
+     }
+    ],
+    "tip": {
+     "zh": "替代页要写清「适合谁、不适合谁」，并承认对手的强项；诚实的对比页转化更好，也更容易获得外链。",
+     "en": "An alternative page should say who it fits and who it doesn't, and admit rivals' strengths. Honest pages convert better and earn links.",
+     "ja": "代替ページは「向く人・向かない人」を明記し、競合の強みも認める。正直な比較ページほど成約しやすく、被リンクも付きやすい。"
+    }
+   }
+  ],
+  "sw-12": [
+   {
+    "title": {
+     "zh": "拿免费小工具换来一条自然外链",
+     "en": "Earning a natural backlink with a free tiny tool",
+     "ja": "無料の小ツールで自然な被リンクを獲得する"
+    },
+    "where": "Email",
+    "orig": "en",
+    "setup": {
+     "zh": "你做了个免费的「推文字数检查」小工具，一位博主写信问能不能链接它。",
+     "en": "You made a free character-counter tool for posts, and a blogger emails asking to link to it.",
+     "ja": "投稿の文字数チェッカーを無料公開したところ、ブロガーがリンクしてよいかとメールをくれた。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "编辑 Dana",
+       "en": "Editor Dana",
+       "ja": "編集者のDana"
+      },
+      "zh": "我在文章里推荐了你的字数检查工具，链接是这个。顺便问一下，能不能互换链接？",
+      "en": "I recommended your character counter in my post, here's the link. Quick question: would you swap links with me?",
+      "ja": "記事であなたの文字数チェッカーを紹介しました。リンクはこちらです。ところで、相互リンクはできますか？"
+     },
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "谢谢你！这太好了。互换链接我就不做了，我不想让链接看起来像约好的。",
+      "en": "Thank you, that's great. I'll pass on swapping, though. I don't want our links to look arranged.",
+      "ja": "ありがとうございます、うれしいです。ただ相互リンクは遠慮させてください。取り決めたリンクに見えてしまうので。"
+     },
+     {
+      "who": {
+       "zh": "编辑 Dana",
+       "en": "Editor Dana",
+       "ja": "編集者のDana"
+      },
+      "zh": "明白。那有什么我可以帮你的吗？",
+      "en": "Understood. Anything I can help with?",
+      "ja": "わかりました。何かお手伝いできることはありますか？"
+     },
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "如果你读到哪里觉得工具不好用，直接告诉我就行。我下个月会加一个多语言版本，做好了通知你。",
+      "en": "If anything in the tool feels off, just tell me. I'm adding a multilingual version next month and will let you know.",
+      "ja": "使ってみて気になる点があれば教えてください。来月、多言語版を追加するので、完成したらお知らせします。"
+     }
+    ],
+    "tip": {
+     "zh": "真正的外链是别人读了你的东西主动给的（第一层）。别搞互换和买链接，只管把工具做好用。",
+     "en": "The best backlinks are given by people who read your work. Skip swaps and purchases, and just make the tool better.",
+     "ja": "一番良い被リンクは、読んだ人が自発的につけるもの。相互リンクや購入はせず、ツールの質を上げることに集中する。"
+    }
+   },
+   {
+    "title": {
+     "zh": "朋友想帮你买 100 个外链，你劝住了",
+     "en": "Talking a friend out of buying 100 backlinks",
+     "ja": "友人の「被リンク100本買おう」を止める"
+    },
+    "where": "Chat",
+    "orig": "zh",
+    "setup": {
+     "zh": "你的站流量一般，做外贸的朋友说他有渠道，200 美元能买 100 个外链。",
+     "en": "Your traffic is modest, and a friend in export says he can get 100 backlinks for $200.",
+     "ja": "サイトのアクセスは伸び悩み。貿易をやっている友人が、200ドルで被リンク100本を買えるルートがあると言ってきた。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "朋友",
+       "en": "Friend",
+       "ja": "友人"
+      },
+      "zh": "200 美元 100 条外链，便宜得很，我之前买过，排名真涨了。",
+      "en": "$200 for 100 backlinks is cheap. I bought some before and my rankings really went up.",
+      "ja": "200ドルで被リンク100本、安いよ。前に買ったら本当に順位が上がった。"
+     },
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "来源站是什么？有真实读者吗？",
+      "en": "What are the source sites? Do they have real readers?",
+      "ja": "リンク元はどんなサイト？本物の読者はいるの？"
+     },
+     {
+      "who": {
+       "zh": "朋友",
+       "en": "Friend",
+       "ja": "友人"
+      },
+      "zh": "呃……多数是些论坛签名和评论区，反正都是链接。",
+      "en": "Uh... mostly forum signatures and comment sections. Links are links.",
+      "ja": "えっと……ほとんどフォーラムの署名やコメント欄。まあリンクはリンクでしょ。"
+     },
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "这种就是买链接，搜索引擎会降权。我宁愿每周手动提交 3 到 5 个目录站，再做个免费小工具，慢一点但稳。",
+      "en": "That's link buying, and search engines penalize it. I'd rather submit to 3 to 5 directories a week and build a free tool. Slower, but safe.",
+      "ja": "それは被リンク購入で、検索エンジンに評価を下げられるよ。僕は毎週ディレクトリに3〜5件登録して、無料の小ツールを作る。遅いけど安全だから。"
+     },
+     {
+      "who": {
+       "zh": "朋友",
+       "en": "Friend",
+       "ja": "友人"
+      },
+      "zh": "行吧，那钱省下来请我吃饭。",
+      "en": "Fine, then save the money and buy me dinner.",
+      "ja": "わかった。じゃあそのお金で飯でもおごってよ。"
+     }
+    ],
+    "tip": {
+     "zh": "看来源站是否相关、有真实读者、链接在正文里；论坛签名和评论区链接属于买链接的老套路，别碰。",
+     "en": "Check whether the source is relevant, has real readers, and links from the body. Forum-signature and comment links are classic link buying. Skip them.",
+     "ja": "リンク元が関連分野で、本物の読者がいて、本文中にリンクがあるかを見る。フォーラム署名やコメント欄のリンクは購入の典型なので手を出さない。"
+    }
+   }
+  ],
+  "sw-13": [
+   {
+    "title": {
+     "zh": "日本 App Store 的标题和关键词怎么填",
+     "en": "Filling in title and keywords for the Japanese App Store",
+     "ja": "日本のApp Storeでタイトルとキーワードを入力する"
+    },
+    "where": "App Store",
+    "orig": "ja",
+    "setup": {
+     "zh": "你的日语学习 app 评分 4.8，每天只有 5 次下载。你和日本的独立开发者前辈在聊天里改元数据。",
+     "en": "Your Japanese-learning app has a 4.8 rating but only 5 downloads a day. You and a Japanese indie dev mentor rework the metadata in chat.",
+     "ja": "日本語学習アプリは評価4.8なのに、1日のDLは5件だけ。日本の個人開発者の先輩とチャットでメタデータを見直す。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "日本的前辈开发者",
+       "en": "Senior Japanese dev",
+       "ja": "先輩開発者"
+      },
+      "zh": "标题只写「Nihongo Pro」的话，没人会搜到。限 30 字符以内，放进大家会搜的词。",
+      "en": "With just \"Nihongo Pro\" as the title, nobody will find it. Keep it within 30 characters and include words people search.",
+      "ja": "タイトルが「Nihongo Pro」だけだと、誰も検索しないよ。30文字以内で、検索される言葉を入れて。"
+     },
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "副标题该怎么用？",
+      "en": "How should I use the subtitle?",
+      "ja": "サブタイトルはどう使えばいいですか？"
+     },
+     {
+      "who": {
+       "zh": "日本的前辈开发者",
+       "en": "Senior Japanese dev",
+       "ja": "先輩開発者"
+      },
+      "zh": "副标题也是 30 字符。写用了之后能怎样，比如「每天 3 句，开口说日语」。",
+      "en": "The subtitle is also 30 characters. Say what users get, like \"Speak Japanese with 3 sentences a day.\"",
+      "ja": "サブタイトルも30文字。「毎日3文で話せる日本語」みたいに、使うとどうなるかを書くんだ。"
+     },
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "关键词栏是 100 字符，不用重复标题里已有的词，对吧？",
+      "en": "The keyword field is 100 characters, and I shouldn't repeat words from the title, right?",
+      "ja": "キーワード欄は100文字で、タイトルと同じ言葉は入れなくていいんですよね。"
+     },
+     {
+      "who": {
+       "zh": "日本的前辈开发者",
+       "en": "Senior Japanese dev",
+       "ja": "先輩開発者"
+      },
+      "zh": "对。逗号分隔、不加空格。改完先看 2 到 4 周的数据，别马上下结论。",
+      "en": "Right. Comma-separated, no spaces. After changing, watch the numbers for 2 to 4 weeks before judging.",
+      "ja": "そう。カンマ区切りでスペースなし。変えたら2〜4週間は数字を見て、すぐ結論を出さないこと。"
+     }
+    ],
+    "tip": {
+     "zh": "标题、副标题各 30 字符，关键词 100 字符，不要重复；改完观察 2–4 周再判断。",
+     "en": "Title and subtitle get 30 characters each, keywords 100, no repeats. Observe 2 to 4 weeks after a change.",
+     "ja": "タイトルとサブタイトルは各30文字、キーワードは100文字で重複なし。変更後は2〜4週間様子を見てから判断する。"
+    }
+   },
+   {
+    "title": {
+     "zh": "在对的时机请求评分，而不是一打开就弹",
+     "en": "Asking for a rating at the right moment, not on launch",
+     "ja": "起動直後ではなく、適切なタイミングで評価を依頼する"
+    },
+    "where": "Slack",
+    "orig": "en",
+    "setup": {
+     "zh": "你的 app 一打开就弹评分请求，评分掉到 3.9。你和一位做 iOS 的朋友讨论怎么改。",
+     "en": "Your app asks for a rating on launch and the score fell to 3.9. You discuss a fix with an iOS friend.",
+     "ja": "アプリが起動直後に評価ダイアログを出してしまい、評価が3.9に下がった。iOS開発の友人と直し方を相談する。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "朋友 Ken",
+       "en": "Friend Ken",
+       "ja": "友人のKen"
+      },
+      "zh": "你让人还没用就评分，当然会烦。",
+      "en": "You're prompting people before they've done anything. Of course they're annoyed.",
+      "ja": "まだ何も使っていないのに評価を求めているんだから、嫌がられて当然だよ。"
+     },
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "那什么时候问比较好？",
+      "en": "So when's a good time to ask?",
+      "ja": "じゃあ、いつ聞くのがいい？"
+     },
+     {
+      "who": {
+       "zh": "朋友 Ken",
+       "en": "Friend Ken",
+       "ja": "友人のKen"
+      },
+      "zh": "用户刚完成一次成功操作的时候，比如刚做完一组练习、拿到满分。那时心情最好。",
+      "en": "Right after a win, like finishing a lesson set or getting a perfect score. They're happiest then.",
+      "ja": "ユーザーが成功体験をした直後だよ。レッスンを1セット終えた時とか満点を取った時。気分が一番いい。"
+     },
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "那出 bug 的时候不要问。",
+      "en": "And never ask right after an error.",
+      "ja": "エラーが出た後は聞かないようにする、だね。"
+     },
+     {
+      "who": {
+       "zh": "朋友 Ken",
+       "en": "Friend Ken",
+       "ja": "友人のKen"
+      },
+      "zh": "对。再加个「不是现在」按钮，别逼人，苹果也限制每年弹出次数。",
+      "en": "Right. Add a \"not now\" option, don't force it. Apple also limits how often the prompt shows per year.",
+      "ja": "そう。「今はしない」を用意して、無理強いしないこと。Appleも年間の表示回数を制限してるしね。"
+     }
+    ],
+    "tip": {
+     "zh": "评分请求放在用户刚成功完成一件事之后，出错后不要问；给人说「现在不要」的出口。",
+     "en": "Ask right after a user succeeds, never after an error, and give an easy way to say not now.",
+     "ja": "評価の依頼はユーザーが何かをうまく終えた直後に。エラーの後は避け、「今はしない」の逃げ道も用意する。"
+    }
+   }
+  ],
+  "sw-14": [
+   {
+    "title": {
+     "zh": "给 30 秒 demo 写脚本：先钩子，再演示",
+     "en": "Scripting a 30-second demo: hook first, then show",
+     "ja": "30秒デモの台本：まずフック、次に実演"
+    },
+    "where": "Meeting",
+    "orig": "zh",
+    "setup": {
+     "zh": "你的功能文字介绍写了 200 字没人看，和做视频的朋友一起把它压成 30 秒脚本。",
+     "en": "Your 200-word feature description gets ignored, so you and a video friend squeeze it into a 30-second script.",
+     "ja": "200字の機能説明は誰も読まない。動画に詳しい友人と一緒に30秒の台本にまとめる。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "朋友（做视频）",
+       "en": "Friend (video editor)",
+       "ja": "友人（動画制作）"
+      },
+      "zh": "开头 3 秒必须是痛点。你的是什么？",
+      "en": "The first 3 seconds must be the pain. What's yours?",
+      "ja": "最初の3秒は悩みを突くこと。あなたのは何？"
+     },
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "每次发帖都要复制粘贴 5 遍。",
+      "en": "Copy-pasting the same post 5 times.",
+      "ja": "毎回、同じ投稿を5回コピペすること。"
+     },
+     {
+      "who": {
+       "zh": "朋友（做视频）",
+       "en": "Friend (video editor)",
+       "ja": "友人（動画制作）"
+      },
+      "zh": "好，就拿它当钩子。3 到 20 秒直接演示：写一次、选 2 个平台、点发布，别讲设置。",
+      "en": "Good, use that as the hook. From 3 to 20 seconds, just demo: write once, pick 2 platforms, hit publish. Skip the settings.",
+      "ja": "いいね、それをフックに。3〜20秒は実演だけ：1回書いて、2つのSNSを選んで、公開を押す。設定の説明は省く。"
+     },
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "最后 5 秒呢？",
+      "en": "And the last 5 seconds?",
+      "ja": "最後の5秒は？"
+     },
+     {
+      "who": {
+       "zh": "朋友（做视频）",
+       "en": "Friend (video editor)",
+       "ja": "友人（動画制作）"
+      },
+      "zh": "结果加一句行动：「免费试用，链接在简介」。再加字幕，很多人静音看。",
+      "en": "The result plus one call to action: \"free to try, link in bio.\" And add captions, since many people watch muted.",
+      "ja": "結果を見せて、行動を一言。「無料で試せます、リンクはプロフィールに」。字幕も付けて、音を消して見る人が多いから。"
+     }
+    ],
+    "tip": {
+     "zh": "30 秒结构：痛点钩子 → 直接演示 → 结果 + 一句行动，别在视频里讲设置；加字幕。",
+     "en": "30-second shape: pain hook, straight demo, result plus one call to action. No settings tour, and add captions.",
+     "ja": "30秒の構成は、悩みのフック→そのまま実演→結果＋一言の行動喚起。設定の説明はせず、字幕を付ける。"
+    }
+   },
+   {
+    "title": {
+     "zh": "在 Reddit 帖子里放 demo GIF，按规则披露身份",
+     "en": "Adding a demo GIF to a Reddit post and disclosing you're the maker",
+     "ja": "RedditにデモGIFを載せ、作者であることを明示する"
+    },
+    "where": "Reddit",
+    "orig": "en",
+    "setup": {
+     "zh": "某个独立开发者版块允许展示自己的作品。你发了帖，附了一条 20 秒的屏幕录制。",
+     "en": "A subreddit for indie makers allows showing your own work. You post with a 20-second screen recording.",
+     "ja": "インディー開発者向けのサブレディットは自作の紹介を許可している。20秒の画面録画を付けて投稿する。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "标题：我做了个一键发布到多个平台的工具（我是作者）。内容：下面是 20 秒演示。它本地运行，有免费版。规则允许才发的，欢迎提反馈。",
+      "en": "Title: I built a tool that posts to multiple platforms in one click (I'm the maker). Body: 20-second demo below. It runs locally and has a free tier. Posting here because the rules allow it, feedback welcome.",
+      "ja": "タイトル：複数のSNSにワンクリックで投稿できるツールを作りました（作者です）。本文：20秒のデモを下に貼ります。ローカルで動作し、無料版もあります。ルール上OKなので投稿しました。フィードバック歓迎です。"
+     },
+     {
+      "who": {
+       "zh": "Redditor",
+       "en": "Redditor",
+       "ja": "Redditユーザー"
+      },
+      "zh": "Is there audio? I'm at work.",
+      "en": "Is there audio? I'm at work.",
+      "ja": "音声はありますか？今、職場なんです。"
+     },
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "没有声音，我加了字幕，静音也能看懂。",
+      "en": "No audio. I added captions so it makes sense on mute.",
+      "ja": "音声はなしです。字幕を付けたので、ミュートでも分かります。"
+     },
+     {
+      "who": {
+       "zh": "Redditor",
+       "en": "Redditor",
+       "ja": "Redditユーザー"
+      },
+      "zh": "Does it work with Bluesky?",
+      "en": "Does it work with Bluesky?",
+      "ja": "Blueskyには対応していますか？"
+     },
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "暂时不支持，在计划里。你要是用得上，我做好后回复你。",
+      "en": "Not yet, but it's planned. If you'd use it, I'll reply here when it's ready.",
+      "ja": "まだ未対応ですが、計画中です。使いたい場合は、できたらここに返信しますね。"
+     }
+    ],
+    "tip": {
+     "zh": "视频放在能展示的地方，标题里就写明自己是作者、只在规则允许的版块发；加字幕，别只靠声音。",
+     "en": "Put the video where self-showing is allowed, say you're the maker in the title, and add captions rather than relying on sound.",
+     "ja": "動画は自作紹介が許されている場に置き、タイトルで作者だと明示する。音に頼らず字幕を付ける。"
+    }
+   }
+  ],
+  "sw-15": [
+   {
+    "title": {
+     "zh": "定价页：三档价格，让中间档看起来最划算",
+     "en": "Pricing page: three tiers, with the middle one as the obvious pick",
+     "ja": "価格ページ：3プランで真ん中を一番お得に見せる"
+    },
+    "where": "Meeting",
+    "orig": "zh",
+    "setup": {
+     "zh": "你的 postall 只有一个 10 美元/年的方案，三个月后算出每个付费用户的获客成本是 25 美元。你和联合创始人开会改价。",
+     "en": "postall has one $10/year plan, and three months in you find each paying user costs $25 to acquire. You meet your co-founder to fix pricing.",
+     "ja": "postallは年10ドルの1プランだけ。3か月後、有料ユーザー1人の獲得に25ドルかかると分かった。共同創業者と価格を見直す。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "10 美元/年，获客成本 25，亏的。便宜不等于好卖。",
+      "en": "$10 a year with a $25 acquisition cost is a loss. Cheap doesn't mean it sells.",
+      "ja": "年10ドルで獲得コストが25ドルでは赤字だ。安いからって売れるわけじゃない。"
+     },
+     {
+      "who": {
+       "zh": "联合创始人",
+       "en": "Co-founder",
+       "ja": "共同創業者"
+      },
+      "zh": "那就做三档：免费版、专业版 29 美元/年、团队版 79 美元/年。",
+      "en": "Then do three tiers: Free, Pro at $29/year, Team at $79/year.",
+      "ja": "じゃあ3プランにしよう。無料版、プロ版は年29ドル、チーム版は年79ドル。"
+     },
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "为什么要团队版？没人会买吧。",
+      "en": "Why a Team tier? Nobody will buy it.",
+      "ja": "なぜチーム版を？誰も買わないでしょ。"
+     },
+     {
+      "who": {
+       "zh": "联合创始人",
+       "en": "Co-founder",
+       "ja": "共同創業者"
+      },
+      "zh": "它是锚点。看过 79 美元，29 美元就显得合理。再加年付优惠，约等于付 10 个月。",
+      "en": "It's an anchor. After seeing $79, $29 looks reasonable. Add an annual discount, roughly ten months for the price of twelve.",
+      "ja": "アンカーだよ。79ドルを見た後だと29ドルが手頃に感じる。年払いは10か月分くらいに割り引く。"
+     },
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "那就把专业版标成「最受欢迎」。再按地区做本地化定价。",
+      "en": "Then label Pro as \"most popular.\" And I'll add regional pricing.",
+      "ja": "じゃあプロ版を「一番人気」にしよう。地域ごとのローカライズ価格も入れる。"
+     }
+    ],
+    "tip": {
+     "zh": "三档定价用最高档当锚点，把中档推到眼前；便宜不是优势，要算清每个付费用户的获客成本。",
+     "en": "Use the top tier as an anchor to lift the middle one, and compute acquisition cost per paying user. Cheap alone isn't an advantage.",
+     "ja": "最上位プランをアンカーにして中位プランを選ばせる。安さは武器ではなく、有料ユーザー1人あたりの獲得コストを計算する。"
+    }
+   },
+   {
+    "title": {
+     "zh": "日本用户问有没有试用和年付",
+     "en": "A Japanese user asks about trials and annual plans",
+     "ja": "日本のユーザーから無料トライアルと年額プランの質問"
+    },
+    "where": "Email",
+    "orig": "ja",
+    "setup": {
+     "zh": "一位日本用户给你发邮件，问免费版和付费版的差别，也问有没有年付。",
+     "en": "A Japanese user emails to ask the difference between free and paid, and whether there's an annual plan.",
+     "ja": "日本のユーザーからメールで、無料版と有料版の違い、そして年額プランがあるかを聞かれた。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "用户（日本上班族）",
+       "en": "User (Japanese office worker)",
+       "ja": "ユーザー（日本の会社員）"
+      },
+      "zh": "你好，请问免费版和专业版有什么不同？有没有年付优惠？",
+      "en": "Hello, what's the difference between the free and Pro plans? Is there an annual discount?",
+      "ja": "はじめまして。無料版とプロ版の違いを教えてください。年額払いの割引はありますか？"
+     },
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "感谢来信。免费版每月可发布 10 条、连接 2 个平台，没有时间限制。专业版不限次数。",
+      "en": "Thank you for writing. The free plan allows 10 posts a month and 2 platforms, with no time limit. Pro removes the limits.",
+      "ja": "ご連絡ありがとうございます。無料版は月10件・2つのSNSまで使え、期限はありません。プロ版は回数制限がなくなります。"
+     },
+     {
+      "who": {
+       "zh": "用户（日本上班族）",
+       "en": "User (Japanese office worker)",
+       "ja": "ユーザー（日本の会社員）"
+      },
+      "zh": "年付比月付便宜多少？日元的价格是多少？",
+      "en": "How much cheaper is annual? And what's the price in yen?",
+      "ja": "年額だと月額よりいくら安くなりますか？円ではおいくらですか？"
+     },
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "年付相当于付 10 个月的钱。日元价格按日本的消费水平另行设定，会在价格页以日元显示。",
+      "en": "Annual costs about ten months' worth. The yen price is set separately for the Japanese market and shown in yen on the pricing page.",
+      "ja": "年額払いは10か月分の料金です。円の価格は日本向けに別途設定しており、価格ページに円で表示しています。"
+     },
+     {
+      "who": {
+       "zh": "用户（日本上班族）",
+       "en": "User (Japanese office worker)",
+       "ja": "ユーザー（日本の会社員）"
+      },
+      "zh": "明白了，我先用免费版试试。",
+      "en": "Got it. I'll try the free version first.",
+      "ja": "わかりました。まず無料版を試してみます。"
+     }
+    ],
+    "tip": {
+     "zh": "把免费版的限制说具体，年付写成「几个月的钱」，并按本地市场定价；用户先用免费版也没关系。",
+     "en": "Make free-tier limits concrete, express annual as months of price, and price locally. A user starting free is fine.",
+     "ja": "無料版の制限は具体的に、年額は「何か月分」と説明し、現地の相場に合わせて価格を付ける。まず無料版から始めてもらって構わない。"
+    }
+   }
+  ],
+  "sw-16": [
+   {
+    "title": {
+     "zh": "1000 人注册只有 80 人用过核心功能",
+     "en": "1,000 signups, only 80 used the core feature",
+     "ja": "1000人登録しても、中核機能を使ったのは80人"
+    },
+    "where": "Slack",
+    "orig": "zh",
+    "setup": {
+     "zh": "你每周来 1000 个注册，但第一次发帖的只有 80 人。你和做增长的朋友找原因。",
+     "en": "You get 1,000 signups a week but only 80 make a first post. You hunt for the cause with a growth friend.",
+     "ja": "毎週1000人が登録するのに、初投稿まで行くのは80人。グロース担当の友人と原因を探す。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "朋友（做增长）",
+       "en": "Friend (growth)",
+       "ja": "友人（グロース担当）"
+      },
+      "zh": "你的 aha moment 是什么？",
+      "en": "What's your aha moment?",
+      "ja": "あなたのアハ体験はどこ？"
+     },
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "看付费用户的数据，70% 在第 1 天连了 2 个平台并发出 1 条帖子。",
+      "en": "From paying users: 70% connected 2 platforms and sent one post on day 1.",
+      "ja": "有料ユーザーのデータだと、70%が初日に2つのSNSを連携して1本投稿している。"
+     },
+     {
+      "who": {
+       "zh": "朋友（做增长）",
+       "en": "Friend (growth)",
+       "ja": "友人（グロース担当）"
+      },
+      "zh": "那 onboarding 就是带人 10 分钟内发出第一条帖子。现在有几步？",
+      "en": "Then onboarding should get people to a first post within 10 minutes. How many steps now?",
+      "ja": "じゃあオンボーディングは10分以内に最初の投稿まで導くこと。今は何ステップ？"
+     },
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "7 步，还要先填资料。",
+      "en": "Seven, and a profile form first.",
+      "ja": "7ステップで、最初にプロフィール入力もある。"
+     },
+     {
+      "who": {
+       "zh": "朋友（做增长）",
+       "en": "Friend (growth)",
+       "ja": "友人（グロース担当）"
+      },
+      "zh": "砍到 3 步：连一个平台、示例文案预填好、点发布。资料等发完再补。",
+      "en": "Cut to three: connect one platform, prefilled sample text, publish. Collect the profile after.",
+      "ja": "3ステップに削ろう。SNSを1つ連携、サンプル文を入力済みにして、公開を押す。プロフィールは投稿後に聞く。"
+     }
+    ],
+    "tip": {
+     "zh": "先用付费用户数据定义 aha moment，再把 onboarding 压到只剩通往它的最少步骤。",
+     "en": "Define the aha moment from paying-user data, then cut onboarding to the fewest steps that reach it.",
+     "ja": "有料ユーザーのデータでアハ体験を定義し、オンボーディングをそこへ至る最小のステップに絞る。"
+    }
+   },
+   {
+    "title": {
+     "zh": "读留存曲线，设计一个不烦人的推荐",
+     "en": "Reading a retention curve and designing a non-annoying referral",
+     "ja": "リテンション曲線を読み、うざくない紹介機能を作る"
+    },
+    "where": "Discord",
+    "orig": "en",
+    "setup": {
+     "zh": "社区里有人问你的留存怎么样。你发了周留存数据，并聊到推荐机制。",
+     "en": "Someone in an indie community asks about your retention. You share weekly numbers and talk about referrals.",
+     "ja": "インディー開発者のコミュニティで、リテンションはどうかと聞かれた。週次データを共有し、紹介の仕組みの話になる。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "社区成员",
+       "en": "Community member",
+       "ja": "コミュニティの仲間"
+      },
+      "zh": "你们第 4 周留存多少？是在走平还是还在往下掉？",
+      "en": "What's your week-4 retention? Is it flattening or still falling?",
+      "ja": "4週目のリテンションはどう？横ばい？それともまだ下がってる？"
+     },
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "第 1 周 40%，第 4 周 22%，之后基本走平。我当作有用的信号，但样本还小，只有 300 人。",
+      "en": "Week 1 is 40%, week 4 is 22%, then it basically flattens. I treat that as a useful signal, but the sample is small, only 300 people.",
+      "ja": "1週目が40%、4週目が22%で、その後はほぼ横ばいです。参考になる信号だと思っていますが、まだ300人と少ないです。"
+     },
+     {
+      "who": {
+       "zh": "社区成员",
+       "en": "Community member",
+       "ja": "コミュニティの仲間"
+      },
+      "zh": "走平就好，说明有一批人真的留下来了。有做推荐吗？",
+      "en": "Flattening is good. It means a core group stuck around. Do you have referrals?",
+      "ja": "横ばいなら良いね。本当に残る層がいるってこと。紹介機能はある？"
+     },
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "有。用户发布成功后弹一次：邀请朋友，你们各得一个月专业版。只问一次，不强推。",
+      "en": "Yes. After a successful post, one prompt: invite a friend and you both get a month of Pro. Asked once, never pushed.",
+      "ja": "あります。投稿に成功した後に一度だけ表示します。友達を招待すると、お互いにプロ版1か月分がもらえる。1回だけで、押し付けません。"
+     },
+     {
+      "who": {
+       "zh": "社区成员",
+       "en": "Community member",
+       "ja": "コミュニティの仲間"
+      },
+      "zh": "时机选得好，刚成功的人最愿意分享。",
+      "en": "Good timing. People who just succeeded are most willing to share.",
+      "ja": "タイミングがいいね。成功した直後の人が一番シェアしたくなる。"
+     }
+    ],
+    "tip": {
+     "zh": "看留存曲线是否走平；推荐放在用户刚体会到价值之后，奖励双方，只问一次。",
+     "en": "Check whether the retention curve flattens. Ask for referrals right after value lands, reward both sides, ask once.",
+     "ja": "リテンション曲線が横ばいになるかを見る。紹介は価値を実感した直後に、双方に特典を付けて、1回だけ頼む。"
+    }
+   }
+  ],
+  "sw-17": [
+   {
+    "title": {
+     "zh": "被欧盟客户要 VAT 发票，决定改用 MoR",
+     "en": "An EU buyer asks for a VAT invoice, and you switch to a Merchant of Record",
+     "ja": "EUの顧客にVAT請求書を求められ、MoRへ切り替える"
+    },
+    "where": "Email",
+    "orig": "en",
+    "setup": {
+     "zh": "你用 Stripe 收了半年款，一位德国客户来信要带 VAT 的发票。你意识到税务要自己处理。",
+     "en": "You've collected payments through Stripe for six months, and a German customer wants an invoice with VAT. You realize taxes are on you.",
+     "ja": "半年間Stripeで決済してきたが、ドイツの顧客からVAT付き請求書を求められた。税務は自分で対応が必要だと気づく。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "德国客户",
+       "en": "German customer",
+       "ja": "ドイツの顧客"
+      },
+      "zh": "能开一张显示增值税的发票吗？我们公司报销要用。",
+      "en": "Can you send an invoice showing VAT? My company needs it for accounting.",
+      "ja": "VATを表示した請求書をいただけますか？社内の経理処理に必要です。"
+     },
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "抱歉，我现在还开不了。我们正在迁移到 Paddle 这类登记商户，由它们处理税和发票。下周完成，到时我给你补一张，可以吗？",
+      "en": "Sorry, I can't yet. We're moving to a Merchant of Record like Paddle, which handles tax and invoices. It's done next week, and I'll send you one then. Okay?",
+      "ja": "申し訳ありません、現時点では発行できません。現在、Paddleのようなマーチャント・オブ・レコードに移行中で、税と請求書は先方が処理します。来週完了するので、その時にお送りしてもよろしいですか？"
+     },
+     {
+      "who": {
+       "zh": "德国客户",
+       "en": "German customer",
+       "ja": "ドイツの顧客"
+      },
+      "zh": "可以，不过请务必写上我们的税号。",
+      "en": "That works, but please include our VAT number.",
+      "ja": "大丈夫です。ただ、弊社の税番号を必ず記載してください。"
+     },
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "没问题。顺带一提，你的付款没有任何问题，只是发票补开。",
+      "en": "Of course. And nothing is wrong with your payment, it's just the invoice being reissued.",
+      "ja": "もちろんです。お支払いには問題ありません。請求書を改めて発行するだけです。"
+     }
+    ],
+    "tip": {
+     "zh": "Stripe 是支付处理商、税要自己报；MoR 成为法律上的卖家并代办税务。小团队卖全球，手续费贵一点但更省心。",
+     "en": "Stripe processes payments and taxes are yours; a Merchant of Record is the legal seller and handles tax. Higher fee, far less hassle for small teams selling globally.",
+     "ja": "Stripeは決済処理で税務は自分の責任。MoRは法的な販売者として税務を代行する。手数料は高いが、世界に売る小さなチームには手間が少ない。"
+    }
+   },
+   {
+    "title": {
+     "zh": "写隐私政策，并向日本用户解释 App Store 的抽成",
+     "en": "Writing a privacy policy and explaining the App Store cut to a Japanese user",
+     "ja": "プライバシーポリシーの作成と、App Storeの手数料の説明"
+    },
+    "where": "Email",
+    "orig": "ja",
+    "setup": {
+     "zh": "日本用户问：app 会收集什么数据？为什么 app 内购比网站贵？你在邮件里回复。",
+     "en": "A Japanese user asks what data the app collects and why in-app purchase costs more than the website. You reply by email.",
+     "ja": "日本のユーザーから、アプリがどんなデータを集めるのか、なぜアプリ内課金はWebより高いのかと質問された。メールで返信する。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "用户（日本大学生）",
+       "en": "User (Japanese college student)",
+       "ja": "ユーザー（日本の大学生）"
+      },
+      "zh": "你们的 app 会收集什么个人信息？还有，为什么 app 里买比官网贵？",
+      "en": "What personal data does the app collect? Also, why is buying in the app pricier than on your site?",
+      "ja": "アプリはどんな個人情報を集めていますか？それと、アプリ内で買うと公式サイトより高いのはなぜですか？"
+     },
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "感谢提问。我们只保存邮箱和使用记录，用途、保存期限、如何删除都写在隐私政策里，链接在设置页底部。",
+      "en": "Thanks for asking. We only store your email and usage records. Purpose, retention period, and how to delete them are in the privacy policy, linked at the bottom of Settings.",
+      "ja": "ご質問ありがとうございます。保存するのはメールアドレスと利用履歴のみです。利用目的・保存期間・削除方法はプライバシーポリシーに記載しており、設定画面の下部にリンクがあります。"
+     },
+     {
+      "who": {
+       "zh": "用户（日本大学生）",
+       "en": "User (Japanese college student)",
+       "ja": "ユーザー（日本の大学生）"
+      },
+      "zh": "价格那件事呢？",
+      "en": "And the price question?",
+      "ja": "価格の件はいかがですか？"
+     },
+     {
+      "who": {
+       "zh": "我（开发者）",
+       "en": "Me (the maker)",
+       "ja": "私（開発者）"
+      },
+      "zh": "App Store 内购会被平台抽成（常见是 15% 到 30%），所以 app 内价格会略高。官网购买更便宜，两边账号是通用的。",
+      "en": "The App Store takes a cut of in-app purchases (commonly 15% to 30%), so in-app prices run slightly higher. Buying on the website is cheaper, and the account works on both.",
+      "ja": "App Storeのアプリ内課金にはプラットフォーム手数料（一般に15〜30%）がかかるため、アプリ内の価格はやや高めです。公式サイトでの購入のほうが安く、アカウントは共通で使えます。"
+     }
+    ],
+    "tip": {
+     "zh": "隐私政策要写清收集什么、为何收集、保存多久、怎么删除；平台抽成就直接说明，别让用户猜。",
+     "en": "A privacy policy states what is collected, why, how long it's kept, and how to delete it. Explain platform fees openly.",
+     "ja": "プライバシーポリシーには、何を・なぜ集め、どれだけ保存し、どう削除できるかを書く。プラットフォーム手数料は隠さず説明する。"
+    }
+   }
+  ]
+ }
+}

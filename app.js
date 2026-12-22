@@ -5,7 +5,8 @@ const TRACKS = {
   apparel: {name: tx('服装外贸获客'), short: tx('服装外贸'), color: '#ff2e7e'},
   software: {name: tx('软件产品营销'), short: tx('软件'), color: '#7a6cff'}
 };
-const D = {lessons: [], byId: {}, units: {}, gloss: {}, glossList: [], plans: {}, subs: []};
+const D = {lessons: [], byId: {}, units: {}, gloss: {}, glossList: [], plans: {}, subs: [], scenes: {},
+  alt: {en: {byId: {}, units: {}, gloss: {}, plans: {}}, ja: {byId: {}, units: {}, gloss: {}, plans: {}}}};
 const KEY = 'mk1';
 let P = load();
 
@@ -76,7 +77,7 @@ async function getJSON(f) {
   try { const r = await fetch('data/' + f, {cache: 'no-cache'}); if (!r.ok) return null; return await r.json(); } catch (e) { return null; }
 }
 // 先找当前语言的版本（lessons-base.en.json），没有就退回中文
-async function getLang(f) { return (LANG !== 'zh' && await getJSON(f.replace('.json', '.' + LANG + '.json'))) || getJSON(f); }
+async function getLang(f) { return ((LANG === 'en' || LANG === 'ja') && await getJSON(f.replace('.json', '.' + LANG + '.json'))) || getJSON(f); }
 async function loadData() {
   const files = await Promise.all(['lessons-base.json', 'lessons-apparel.json', 'lessons-software.json', 'plan-apparel.json', 'plan-software.json', 'reddit-subs.json'].map(getLang));
   for (const f of files.slice(0, 3)) {
@@ -92,6 +93,57 @@ async function loadData() {
   if (files[3]) D.plans.apparel = files[3];
   if (files[4]) D.plans.software = files[4];
   D.subs = files[5] || [];
+  const sc = await Promise.all(['base', 'apparel', 'software'].map(t => getJSON('scenes-' + t + '.json')));
+  sc.forEach(f => { if (f) Object.assign(D.scenes, f.scenes || {}); });
+  if (MIX) await loadAlt();
+}
+// 三语对照：另外把英文、日文两份也载进来，按课 id 对齐
+async function loadAlt() {
+  for (const lg of ['en', 'ja']) {
+    const A = D.alt[lg];
+    const fs = await Promise.all(['lessons-base', 'lessons-apparel', 'lessons-software', 'plan-apparel', 'plan-software'].map(n => getJSON(n + '.' + lg + '.json')));
+    for (const f of fs.slice(0, 3)) {
+      if (!f) continue;
+      for (const u of f.units || []) A.units[f.track + ':' + u.id] = u;
+      for (const l of f.lessons || []) A.byId[l.id] = l;
+      for (const g of f.glossary || []) { if (g.full) A.gloss['f:' + g.full.toLowerCase()] = g; A.gloss['t:' + String(g.t).toLowerCase()] = g; }
+    }
+    if (fs[3]) A.plans.apparel = fs[3];
+    if (fs[4]) A.plans.software = fs[4];
+  }
+  // 开放题：中 / 英 / 日 三种语言的关键词都算数
+  for (const l of D.lessons) (l.quiz || []).forEach((q, i) => {
+    if (q.type !== 'write') return;
+    q.mustAll = (q.must || []).map((g, k) => [g].concat(['en', 'ja'].map(lg => { const a = D.alt[lg].byId[l.id], m = a && a.quiz && a.quiz[i] && a.quiz[i].must; return (m && m[k]) || ''; })).filter(Boolean).join('|'));
+  });
+}
+function altGloss(lg, g) { const A = D.alt[lg].gloss; return (g.full && A['f:' + g.full.toLowerCase()]) || A['t:' + String(g.t).toLowerCase()] || null; }
+/* 三语对照的渲染：roots = [中文, 英文, 日文] 三份同结构的对象，get 取同一个位置的字符串。
+   非对照模式只出第一份；跟中文一样的（比如原文例句）不重复出。 */
+const LGN = {zh: '中', en: 'EN', ja: '日'};
+function alts(roots, get, render, block) {
+  if (!MIX) return '';
+  const v = roots.map(r => { try { return r ? get(r) : ''; } catch (e) { return ''; } });
+  return [['en', v[1]], ['ja', v[2]]].filter(([, x]) => x && x !== v[0]).map(([lg, x]) =>
+    block ? '<div class="alt" lang="' + lg + '"><i>' + LGN[lg] + '</i>' + render(x, lg) + '</div>' : '<span class="alt-i" lang="' + lg + '"><i>' + LGN[lg] + '</i>' + render(x, lg) + '</span>').join('');
+}
+function tri(roots, get, render, block) { let z = ''; try { z = get(roots[0]) || ''; } catch (e) {} return render(z, 'zh') + alts(roots, get, render, block); }
+const LR = l => [l, MIX && D.alt.en.byId[l.id], MIX && D.alt.ja.byId[l.id]];
+const PR = t => [D.plans[t], MIX && D.alt.en.plans[t], MIX && D.alt.ja.plans[t]];
+function glossAlts(g) { return MIX ? ['en', 'ja'].map(lg => { const a = altGloss(lg, g); return a && a.plain ? '<span class="alt-i" lang="' + lg + '"><i>' + LGN[lg] + '</i>' + esc(a.plain) + '</span>' : ''; }).join('') : ''; }
+/* 场景卡：每句按「实际说的语言 ★ → 其余两种翻译」排；对照模式标题和提示也三语 */
+function scenesHtml(l) {
+  const S = D.scenes[l.id]; if (!S || !S.length) return '';
+  const pri = MIX ? 'zh' : LANG;
+  const one = o => (o && (o[pri] || o.zh)) || '';
+  const allE = o => MIX ? esc(o.zh || '') + ['en', 'ja'].filter(lg => o && o[lg]).map(lg => '<span class="alt-i" lang="' + lg + '"><i>' + LGN[lg] + '</i>' + esc(o[lg]) + '</span>').join('') : esc(one(o));
+  return tx('<h2 id="sc">实际场景</h2><p class="mute small">这一课的东西在真实工作里长这样。每句都有中文、English、日本語，标 ★ 的是这段对话实际用的语言。</p>') + S.map(s => {
+    const order = [s.orig].concat(MIX ? ['zh', 'en', 'ja'] : [pri, 'zh', 'en', 'ja']).filter((x, i, a) => x && a.indexOf(x) === i);
+    return '<div class="scene"><div class="row" style="gap:8px;align-items:baseline;flex-wrap:nowrap"><span class="tag hot">' + esc(s.where || '') + '</span><b class="st">' + allE(s.title || {}) + '</b></div>' +
+      '<p class="small mute" style="margin:8px 0 4px">' + allE(s.setup || {}) + '</p>' +
+      (s.lines || []).map(ln => '<div class="ln"><div class="who">' + esc(one(ln.who)) + '</div>' + order.map(lg => ln[lg] ? '<div class="say' + (lg === s.orig ? ' o' : '') + '" lang="' + lg + '"><i>' + LGN[lg] + (lg === s.orig ? ' ★' : '') + '</i><span>' + esc(ln[lg]) + '</span></div>' : '').join('') + '</div>').join('') +
+      (s.tip ? '<div class="stip"><b>' + tx('抄走这一招') + '</b> ' + allE(s.tip) + '</div>' : '') + '</div>';
+  }).join('');
 }
 const lessonsOf = t => D.lessons.filter(l => l.track === t);
 function lessonState(l) {
@@ -117,7 +169,7 @@ function side() {
   const f = $('#sidefoot');
   if (f) f.innerHTML = '<span class="num">' + P.xp + '</span>' + tx('经验值') + ' · ' + tx('连续 {0} 天').replace('{0}', streak()) +
     '<div class="bar" style="margin-top:10px;background:#0f3a4c"><i style="width:' + (n ? d / n * 100 : 0) + '%"></i></div><div style="margin-top:6px">' + tx('课程') + ' ' + d + ' / ' + n + '</div>';
-  document.querySelectorAll('[data-langbox]').forEach(lg => lg.innerHTML = [['zh', '中文'], ['en', 'English'], ['ja', '日本語']].map(([k, n2]) => '<button data-lang="' + k + '" class="' + (LANG === k ? 'on' : '') + '">' + n2 + '</button>').join(''));
+  document.querySelectorAll('[data-langbox]').forEach(lg => lg.innerHTML = [['zh', '中文'], ['en', 'English'], ['ja', '日本語'], ['mix', '三语对照']].map(([k, n2]) => '<button data-lang="' + k + '" class="' + (LANG === k ? 'on' : '') + '">' + n2 + '</button>').join(''));
 }
 
 /* ---------- 路由 ---------- */
@@ -182,10 +234,10 @@ function planCard(t) {
   const all = day.tasks.every((x, i) => P.tasks[t + ':' + day.d + ':' + i]);
   const mins = day.tasks.reduce((a, x) => a + (+x.min || 0), 0);
   const KN = {learn: tx('学'), do: tx('做'), post: tx('发'), reach: tx('联系'), review: tx('复盘')};
-  return '<div style="margin-top:16px"><div class="row" style="gap:16px;align-items:flex-end"><div class="day">' + day.d + '</div><div><div class="small" style="color:#9cc3d1">' + TRACKS[t].name + tx(' · 30 天计划 · 第 ') + Math.ceil(d / 7) + tx(' 周 · 约 ') + mins + tx(' 分钟</div><div style="font-size:18px">') + esc(wk ? wk.goal : plan.title) + '</div></div></div>' +
+  return '<div style="margin-top:16px"><div class="row" style="gap:16px;align-items:flex-end"><div class="day">' + day.d + '</div><div><div class="small" style="color:#9cc3d1">' + TRACKS[t].name + tx(' · 30 天计划 · 第 ') + Math.ceil(d / 7) + tx(' 周 · 约 ') + mins + tx(' 分钟</div><div style="font-size:18px">') + (wk ? tri(PR(t), p => p.weeks.find(w => w.w === wk.w).goal, esc) : esc(plan.title)) + '</div></div></div>' +
     '<ul class="tasks">' + day.tasks.map((x, i) => {
       const k = t + ':' + day.d + ':' + i, on = !!P.tasks[k], L = x.lesson && D.byId[x.lesson];
-      return '<li class="' + (on ? 'done' : '') + '"><input type="checkbox" class="chk" data-k="' + k + '" ' + (on ? 'checked' : '') + tx(' aria-label="完成"><div><div class="tt"><span class="k">') + (KN[x.kind] || tx('做')) + '</span>' + esc(x.t) + '</div><div class="tiny" style="color:#9cc3d1">' + (x.min || '') + tx(' 分钟') + (L ? ' · <a href="#l-' + L.id + '">' + esc(L.title) + '</a>' : '') + '</div></div></li>';
+      return '<li class="' + (on ? 'done' : '') + '"><input type="checkbox" class="chk" data-k="' + k + '" ' + (on ? 'checked' : '') + tx(' aria-label="完成"><div><div class="tt"><span class="k">') + (KN[x.kind] || tx('做')) + '</span>' + tri(PR(t), p => p.days.find(y => y.d === day.d).tasks[i].t, esc) + '</div><div class="tiny" style="color:#9cc3d1">' + (x.min || '') + tx(' 分钟') + (L ? ' · <a href="#l-' + L.id + '">' + esc(L.title) + '</a>' : '') + '</div></div></li>';
     }).join('') + '</ul>' +
     '<div class="row" style="margin-top:12px"><button class="ghost" style="color:#cfe8f1;border-color:#2b5d71" data-day="' + t + ':' + (d - 1) + '" ' + (d <= 1 ? 'disabled' : '') + tx('>← 前一天</button><button class="') + (all ? 'go' : 'ghost') + '" style="' + (all ? '' : 'color:#cfe8f1;border-color:#2b5d71') + '" data-day="' + t + ':' + (d + 1) + '" ' + (d >= 30 ? 'disabled' : '') + '>' + (all ? tx('做完了，进入第 ') + (d + 1) + tx(' 天 →') : tx('跳到下一天 →')) + '</button></div></div>';
 }
@@ -220,7 +272,7 @@ function drawMap() {
     for (const u of units) {
       const U = D.units[t + ':' + u] || {title: u};
       h += '<div class="unit"><h3>' + esc(U.title) + '<span class="mute small" style="font-weight:400">' + esc(U.desc || '') + '</span></h3>' +
-        ls.filter(l => l.unit === u).map(l => { const st = lessonState(l); return '<a class="lrow" href="#l-' + l.id + '"><span class="dot ' + st + '">' + (st === 'ok' ? '✓' : l.id.slice(-2)) + '</span><span><b>' + esc(l.title) + '</b><div class="tiny mute">' + esc(l.hook || '') + '</div></span><span class="tag">' + (l.mins || 25) + tx(' 分</span></a>'); }).join('') + '</div>';
+        ls.filter(l => l.unit === u).map(l => { const st = lessonState(l); return '<a class="lrow" href="#l-' + l.id + '"><span class="dot ' + st + '">' + (st === 'ok' ? '✓' : l.id.slice(-2)) + '</span>' + '<span><b>' + esc(l.title) + '</b>' + alts(LR(l), x => x.title, esc) + '<div class="tiny mute">' + esc(l.hook || '') + '</div></span><span class="tag">' + (l.mins || 25) + tx(' 分</span></a>'); }).join('') + '</div>';
     }
     h += '</section><div class="lang sec" data-langbox style="padding:0"></div>';
   }
@@ -235,18 +287,20 @@ views.lesson = id => {
   const arr = lessonsOf(l.track), i = arr.indexOf(l), prev = arr[i - 1], next = arr[i + 1];
   const U = D.units[l.track + ':' + l.unit] || {};
   const T = l.terms || [];
+  const R = LR(l);
   const steps = P.steps[id] || [];
   const toc = (l.sections || []).map((s, k) => '<a href="#l-' + id + '" data-jump="s' + k + '">' + esc(s.h) + '</a>').join('') +
-    '<a href="#l-' + id + tx('" data-jump="sx">正反例</a><a href="#l-') + id + tx('" data-jump="sd">今天就做</a><a href="#l-') + id + tx('" data-jump="sq">测验 · ') + (l.quiz || []).length + tx(' 题</a>');
+    '<a href="#l-' + id + tx('" data-jump="sx">正反例</a>') + (D.scenes[id] ? '<a href="#l-' + id + tx('" data-jump="sc">实际场景</a>') : '') + '<a href="#l-' + id + tx('" data-jump="sd">今天就做</a><a href="#l-') + id + tx('" data-jump="sq">测验 · ') + (l.quiz || []).length + tx(' 题</a>');
   return tx('<header class="lhead"><div class="small" style="color:#9cc3d1"><a href="#learn" style="color:#9cc3d1">课程</a> / ') + TRACKS[l.track].name + ' / ' + esc(U.title || '') + ' · ' + (l.mins || 25) + tx(' 分钟') + (P.done[id] ? tx(' · <span class="tag ok">已过</span>') : '') + '</div>' +
-    '<h1 style="margin-top:10px">' + esc(l.title) + '</h1><div class="hook">' + esc(l.hook || '') + '</div>' +
-    (l.goals && l.goals.length ? '<ul>' + l.goals.map(g => '<li>' + esc(g) + '</li>').join('') + '</ul>' : '') + '</header>' +
+    '<h1 style="margin-top:10px">' + tri(R, x => x.title, esc) + '</h1><div class="hook">' + tri(R, x => x.hook, esc) + '</div>' +
+    (l.goals && l.goals.length ? '<ul>' + l.goals.map((g, k) => '<li>' + tri(R, x => x.goals[k], esc) + '</li>').join('') + '</ul>' : '') + '</header>' +
     '<div class="body"><article>' +
-    (l.numbers && l.numbers.length ? '<div class="nums">' + l.numbers.map(n => '<div class="n"><div class="num">' + esc(n.v) + '</div><b>' + esc(n.k) + '</b><div class="tiny mute">' + esc(n.note || '') + (n.src ? ' · ' + esc(n.src) : '') + '</div></div>').join('') + '</div>' : '') +
-    (l.sections || []).map((s, k) => '<h2 id="s' + k + '">' + esc(s.h) + '</h2>' + markTerms(md(s.md), T)).join('') +
-    (l.examples && l.examples.length ? tx('<h2 id="sx">正反例</h2>') + l.examples.map(e => '<h3 style="margin-top:16px">' + esc(e.title || '') + tx('</h3><div class="ex"><div class="b"><b class="l">✗ 反例</b>') + esc(e.bad) + tx('</div><div class="g"><b class="l">✓ 正例</b>') + esc(e.good) + '</div></div><p class="small mute">' + esc(e.why || '') + '</p>').join('') : '') +
-    (l.pitfalls && l.pitfalls.length ? tx('<h2>新手最常踩的坑</h2><ul>') + l.pitfalls.map(p => '<li>' + inline(p) + '</li>').join('') + '</ul>' : '') +
-    tx('<h2 id="sd">今天就做</h2><ul class="steps">') + (l.steps || []).map((s, k) => '<li><input type="checkbox" class="chk" data-step="' + k + '" ' + (steps.includes(k) ? 'checked' : '') + tx(' aria-label="做完"><span>') + inline(s) + '</span></li>').join('') + '</ul>' +
+    (l.numbers && l.numbers.length ? '<div class="nums">' + l.numbers.map((n, k) => '<div class="n"><div class="num">' + esc(n.v) + '</div><b>' + tri(R, x => x.numbers[k].k, esc) + '</b><div class="tiny mute">' + esc(n.note || '') + (n.src ? ' · ' + esc(n.src) : '') + alts(R, x => x.numbers[k].note, esc) + '</div></div>').join('') + '</div>' : '') +
+    (l.sections || []).map((s, k) => '<h2 id="s' + k + '">' + tri(R, x => x.sections[k].h, esc) + '</h2>' + markTerms(md(s.md), T) + alts(R, x => x.sections[k].md, md, true)).join('') +
+    (l.examples && l.examples.length ? tx('<h2 id="sx">正反例</h2>') + l.examples.map((e, k) => '<h3 style="margin-top:16px">' + tri(R, x => x.examples[k].title, esc) + tx('</h3><div class="ex"><div class="b"><b class="l">✗ 反例</b>') + tri(R, x => x.examples[k].bad, esc) + tx('</div><div class="g"><b class="l">✓ 正例</b>') + tri(R, x => x.examples[k].good, esc) + '</div></div><p class="small mute">' + tri(R, x => x.examples[k].why, esc) + '</p>').join('') : '') +
+    scenesHtml(l) +
+    (l.pitfalls && l.pitfalls.length ? tx('<h2>新手最常踩的坑</h2><ul>') + l.pitfalls.map((p, k) => '<li>' + tri(R, x => x.pitfalls[k], inline) + '</li>').join('') + '</ul>' : '') +
+    tx('<h2 id="sd">今天就做</h2><ul class="steps">') + (l.steps || []).map((s, k) => '<li><input type="checkbox" class="chk" data-step="' + k + '" ' + (steps.includes(k) ? 'checked' : '') + tx(' aria-label="做完">') + '<span>' + tri(R, x => x.steps[k], inline) + '</span></li>').join('') + '</ul>' +
     (l.links && l.links.length ? tx('<p class="small">延伸：') + l.links.map(x => '<a href="' + esc(x.u) + '" target="_blank" rel="noopener">' + esc(x.t) + '</a>').join(' · ') + '</p>' : '') +
     tx('<h2 id="sq">测验</h2><p class="mute small">选择题点一下就判；开放题写完点「交卷」，按关键点判分，写出一半以上关键点就过。答错的会进首页错题复习。</p>') +
     (l.quiz || []).map((q, k) => quizHtml(l, q, k)).join('') +
@@ -268,18 +322,18 @@ views.lesson.after = id => {
 function quizHtml(l, q, k) {
   const qid = l.id + '#' + k, st = P.quiz[qid];
   const kind = {pick: tx('选择'), scene: tx('场景'), write: tx('开放题')}[q.type] || tx('题');
-  let h = '<div class="q" id="q' + k + '"><div class="row" style="justify-content:space-between"><span class="tag ' + (q.type === 'write' ? 'hot' : '') + '">' + kind + ' ' + (k + 1) + '</span>' + (st ? '<span class="tag ' + (st.ok ? 'ok' : '') + '">' + (st.ok ? tx('答对') : tx('没过')) + '</span>' : '') + '</div><p style="font-weight:600;margin-top:10px">' + inline(q.q) + '</p>';
+  let h = '<div class="q" id="q' + k + '"><div class="row" style="justify-content:space-between"><span class="tag ' + (q.type === 'write' ? 'hot' : '') + '">' + kind + ' ' + (k + 1) + '</span>' + (st ? '<span class="tag ' + (st.ok ? 'ok' : '') + '">' + (st.ok ? tx('答对') : tx('没过')) + '</span>' : '') + '</div><p style="font-weight:600;margin-top:10px">' + tri(LR(l), x => x.quiz[k].q, inline) + '</p>';
   if (q.type === 'write') {
     const v = P.draft[qid] != null ? P.draft[qid] : (st && st.text) || '';
     h += '<textarea id="w-' + l.id + '-' + k + tx('" placeholder="写你的答案和理由。别只写结论。">') + esc(v) + '</textarea><div class="row" style="margin-top:8px"><button class="go" data-sub="' + k + tx('">交卷</button><button class="ghost" data-ref="') + k + tx('">直接看参考答案</button></div><div class="fbw"></div>');
   } else {
-    h += '<div class="opts">' + q.opts.map((o, j) => '<button data-o="' + j + '">' + String.fromCharCode(65 + j) + '. ' + inline(o) + '</button>').join('') + '</div><div class="fbw"></div>';
+    h += '<div class="opts">' + q.opts.map((o, j) => '<button data-o="' + j + '"><span>' + String.fromCharCode(65 + j) + '. ' + tri(LR(l), x => x.quiz[k].opts[j], inline) + '</span></button>').join('') + '</div><div class="fbw"></div>';
   }
   return h + '</div>';
 }
 function grade(q, text) {
   const t = text.toLowerCase();
-  const res = (q.must || []).map(g => ({g, hit: g.split('|').some(w => w.trim() && t.includes(w.trim().toLowerCase()))}));
+  const res = (q.mustAll || q.must || []).map(g => ({g, hit: g.split('|').some(w => w.trim() && t.includes(w.trim().toLowerCase()))}));
   const n = res.filter(r => r.hit).length;
   const need = Math.max(1, Math.ceil(res.length / 2));
   return {res, ok: text.trim().length >= 15 && n >= need, n, need};
@@ -297,7 +351,7 @@ function bindQuiz(l, q, k) {
     const ta = box.querySelector('textarea');
     ta.oninput = () => { P.draft[qid] = ta.value; save(); };
     const show = (g, text) => {
-      fbw.innerHTML = '<div class="fb ' + (g ? (g.ok ? 'ok' : 'no') : '') + '">' + (g ? '<b>' + (g.ok ? tx('过了') : tx('还差一点')) + tx('</b> · 关键点命中 ') + g.n + ' / ' + g.res.length + tx('（要 ') + g.need + tx('）：') + g.res.map(r => '<span class="' + (r.hit ? 'hit' : 'miss') + '">' + (r.hit ? '✓ ' : '✗ ') + esc(r.g.split('|')[0]) + '</span>').join(tx('、')) + '<br><br>' : '') + tx('<b>参考答案</b><br>') + md(q.ref) + (g && !g.ok ? '<div class="row" style="margin-top:8px"><button class="ghost" data-self="' + k + tx('">我的意思其实对，算我过</button></div>') : '') + '</div>';
+      fbw.innerHTML = '<div class="fb ' + (g ? (g.ok ? 'ok' : 'no') : '') + '">' + (g ? '<b>' + (g.ok ? tx('过了') : tx('还差一点')) + tx('</b> · 关键点命中 ') + g.n + ' / ' + g.res.length + tx('（要 ') + g.need + tx('）：') + g.res.map(r => '<span class="' + (r.hit ? 'hit' : 'miss') + '">' + (r.hit ? '✓ ' : '✗ ') + esc(r.g.split('|')[0]) + '</span>').join(tx('、')) + '<br><br>' : '') + tx('<b>参考答案</b><br>') + md(q.ref) + alts(LR(l), x => x.quiz[k].ref, md, true) + (g && !g.ok ? '<div class="row" style="margin-top:8px"><button class="ghost" data-self="' + k + tx('">我的意思其实对，算我过</button></div>') : '') + '</div>';
       const sb = fbw.querySelector('[data-self]'); if (sb) sb.onclick = () => { setQuiz(l, k, true, {text, self: 1}); show(null); toast(tx('已记为通过')); };
     };
     box.querySelector('[data-sub]').onclick = () => { const text = ta.value; const g = grade(q, text); setQuiz(l, k, g.ok, {text}); delete P.draft[qid]; save(); show(g, text); };
@@ -307,7 +361,7 @@ function bindQuiz(l, q, k) {
     const btns = box.querySelectorAll('[data-o]');
     const reveal = pick => {
       btns.forEach((b, j) => { b.classList.toggle('right', j === q.ans); b.classList.toggle('wrong', j === pick && pick !== q.ans); });
-      fbw.innerHTML = '<div class="fb ' + (pick === q.ans ? 'ok' : 'no') + '"><b>' + (pick === q.ans ? tx('对') : tx('正确答案是 ') + String.fromCharCode(65 + q.ans)) + '</b> · ' + inline(q.why || '') + '</div>';
+      fbw.innerHTML = '<div class="fb ' + (pick === q.ans ? 'ok' : 'no') + '"><b>' + (pick === q.ans ? tx('对') : tx('正确答案是 ') + String.fromCharCode(65 + q.ans)) + '</b> · ' + tri(LR(l), x => x.quiz[k].why, inline) + '</div>';
     };
     btns.forEach(b => b.onclick = () => { const j = +b.dataset.o; setQuiz(l, k, j === q.ans, {pick: j}); reveal(j); });
     if (st && st.pick != null) reveal(st.pick);
@@ -329,7 +383,7 @@ views.glossary.after = () => {
   const draw = () => {
     const q = (P.gq || '').toLowerCase(), t = P.gt || 'all';
     const L = D.glossList.filter(g => (t === 'all' || g.track === t) && (!q || JSON.stringify(g).toLowerCase().includes(q)));
-    $('#gl').innerHTML = L.map(g => '<div class="card"><b>' + esc(g.t) + '</b> <span class="tag">' + TRACKS[g.track].short + '</span><div class="small mute">' + esc(g.full || '') + (g.zh ? ' · ' + esc(g.zh) : '') + tx('</div><div class="small" style="margin-top:4px">读法：') + esc(g.say || '') + '</div><p class="small">' + esc(g.plain || '') + '</p></div>').join('') || tx('<p class="mute">没有这个词。</p>');
+    $('#gl').innerHTML = L.map(g => '<div class="card"><b>' + esc(g.t) + '</b> <span class="tag">' + TRACKS[g.track].short + '</span><div class="small mute">' + esc(g.full || '') + (g.zh ? ' · ' + esc(g.zh) : '') + tx('</div><div class="small" style="margin-top:4px">读法：') + esc(g.say || '') + '</div><p class="small">' + esc(g.plain || '') + glossAlts(g) + '</p></div>').join('') || tx('<p class="mute">没有这个词。</p>');
   };
   const i = $('#gq'); i.oninput = () => { P.gq = i.value; save(); draw(); };
   document.querySelectorAll('[data-gt]').forEach(b => b.onclick = () => { P.gt = b.dataset.gt; save(); route(); });
@@ -341,7 +395,7 @@ function popTerm(el) {
   closePop();
   const g = D.gloss[(el.dataset.t || '').toLowerCase()]; if (!g) return;
   const p = document.createElement('div'); p.className = 'pop'; p.id = 'pop';
-  p.innerHTML = '<b>' + esc(g.t) + '</b><div style="color:#9cc3d1">' + esc(g.full || '') + (g.zh ? ' · ' + esc(g.zh) : '') + tx('</div><div style="margin-top:6px">读法：') + esc(g.say || '') + '</div><div style="margin-top:6px">' + esc(g.plain || '') + '</div>';
+  p.innerHTML = '<b>' + esc(g.t) + '</b><div style="color:#9cc3d1">' + esc(g.full || '') + (g.zh ? ' · ' + esc(g.zh) : '') + tx('</div><div style="margin-top:6px">读法：') + esc(g.say || '') + '</div><div style="margin-top:6px">' + esc(g.plain || '') + glossAlts(g) + '</div>';
   document.body.appendChild(p);
   const r = el.getBoundingClientRect(), w = p.offsetWidth, hgt = p.offsetHeight;
   let x = Math.min(window.innerWidth - w - 10, Math.max(10, r.left)), y = r.bottom + 8;

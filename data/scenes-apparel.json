@@ -1,0 +1,2649 @@
+{
+ "track": "apparel",
+ "scenes": {
+  "ap-01": [
+   {
+    "title": {
+     "zh": "日本客户在 LINE 上问「你们是 OEM 还是 ODM？」",
+     "en": "A Japanese client asks on LINE: are you OEM or ODM?",
+     "ja": "LINEで「OEMですか、ODMですか」と聞かれる"
+    },
+    "where": "LINE",
+    "orig": "ja",
+    "setup": {
+     "zh": "东京一个小品牌的主理人第一次联系，想知道你们能做到哪一步。",
+     "en": "The owner of a small Tokyo brand contacts you for the first time and wants to know how far you can go.",
+     "ja": "東京の小さなブランドのオーナーから初めて連絡。どこまで対応できるか知りたい様子。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "客户（日本小品牌主理人）",
+       "en": "Client (Japanese indie brand owner)",
+       "ja": "お客様（日本の小さなブランドのオーナー）"
+      },
+      "zh": "请问贵司是 OEM 还是 ODM？我们想做一款新的卫衣。",
+      "en": "Are you OEM or ODM? We want to make a new hoodie.",
+      "ja": "はじめまして。御社はOEMとODM、どちらの対応でしょうか？新しいパーカーを作りたいと考えております。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "感谢您的咨询！两种都能做，但责任划分不同，我先跟您说明一下。",
+      "en": "Thanks for asking! We do both, but responsibilities differ, so let me explain first.",
+      "ja": "ご連絡ありがとうございます。両方対応可能ですが、責任範囲が異なりますので、先にご説明いたします。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "如果您有设计图和 tech pack（工艺单），我们按图生产，这是 OEM，设计和版型的责任在贵方。",
+      "en": "If you have your own design and tech pack, we produce to it. That is OEM, and design and pattern responsibility stays with you.",
+      "ja": "デザイン画とtech pack（仕様書）をご用意いただければ、その通りに生産するOEMです。デザインとパターンの責任はご依頼側になります。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "如果只有想法，我们从现有版型里选来改，这是 ODM，版型和面料推荐由我们负责。",
+      "en": "If you only have an idea, we adapt one of our existing patterns. That is ODM, and we take responsibility for pattern and fabric suggestions.",
+      "ja": "アイデアだけの場合は、弊社の既存パターンをベースに調整するODMです。パターンと生地のご提案は弊社が責任を持ちます。"
+     },
+     {
+      "who": {
+       "zh": "客户（日本小品牌主理人）",
+       "en": "Client (Japanese indie brand owner)",
+       "ja": "お客様（日本の小さなブランドのオーナー）"
+      },
+      "zh": "原来如此。我们已经有手绘图，只是还没写成规格书。",
+      "en": "I see. We have a hand sketch but no spec sheet yet.",
+      "ja": "なるほど。手描きのデザイン画はあるのですが、仕様書はまだ作っていません。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "那先走 ODM 打样，等版型定下来再转成 OEM 的 tech pack，这样风险最小。",
+      "en": "Then let's start with ODM sampling and convert to an OEM tech pack once the pattern is fixed. That is the lowest risk.",
+      "ja": "それでしたら、まずODMでサンプルを作り、パターン確定後にOEM用のtech packへ移行する流れが最もリスクが少ないかと存じます。"
+     }
+    ],
+    "tip": {
+     "zh": "不要说「都做」就完。把 OEM / ODM 各自「谁负责设计、版型、面料」说清，再按客户手里有什么推荐路线。",
+     "en": "Never stop at 'we do both'. Spell out who owns design, pattern and fabric under OEM vs ODM, then recommend a route based on what the client has.",
+     "ja": "「どちらもできます」で終わらせず、OEMとODMで誰がデザイン・パターン・生地に責任を持つかを明確にし、お客様の手持ち資料に応じた進め方を提案します。"
+    }
+   },
+   {
+    "title": {
+     "zh": "老板问：我们到底算哪一格？",
+     "en": "The boss asks: which box are we actually in?",
+     "ja": "社長「うちはどの区分なのか」"
+    },
+    "where": "Meeting",
+    "orig": "zh",
+    "setup": {
+     "zh": "晚饭后老板想接日本新客户，你用价值链的四个词帮他定位。",
+     "en": "After dinner your boss wants to take on a new Japanese client, and you use the four terms to position the factory.",
+     "ja": "夕食後、社長が日本の新規顧客を受けたいと言い、あなたは4つの用語で工場の立ち位置を整理する。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "老板（你家人）",
+       "en": "Boss (your family)",
+       "ja": "社長（ご家族）"
+      },
+      "zh": "那个日本人问我们是 OEM 还是 ODM，我们到底算哪个？",
+      "en": "That Japanese guy asked if we are OEM or ODM. Which are we?",
+      "ja": "あの日本の方がOEMかODMか聞いてきた。うちはどっちなんだ？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "都算。有图纸就是 OEM，用我们的版型改就是 ODM。我们没有自己的品牌，所以不是 OBM。",
+      "en": "Both. With their drawings it's OEM; modifying our patterns is ODM. We have no brand of our own, so we're not OBM.",
+      "ja": "どちらもです。図面があればOEM、うちのパターンを直すならODM。自社ブランドはないのでOBMではありません。"
+     },
+     {
+      "who": {
+       "zh": "老板（你家人）",
+       "en": "Boss (your family)",
+       "ja": "社長（ご家族）"
+      },
+      "zh": "那只收加工费、面料客户自己带的那种呢？",
+      "en": "What about when they only pay for labor and bring their own fabric?",
+      "ja": "じゃあ加工賃だけで、生地はお客さんが持ってくる場合は？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "那叫 CMT（裁剪、缝制、整理），只赚加工费，利润薄，但风险也小。",
+      "en": "That's CMT (cut, make, trim). Thin margin, but also low risk.",
+      "ja": "それはCMT（裁断・縫製・仕上げ）です。加工賃のみで利益は薄いですが、リスクも小さいです。"
+     },
+     {
+      "who": {
+       "zh": "老板（你家人）",
+       "en": "Boss (your family)",
+       "ja": "社長（ご家族）"
+      },
+      "zh": "我们要赚得多一点，就多做 ODM？",
+      "en": "If we want more profit, do more ODM?",
+      "ja": "もっと儲けるならODMを増やすってことか？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "对，但 ODM 版型出问题要我们担。所以报价里要加版型和打样的费用。",
+      "en": "Yes, but pattern problems fall on us in ODM, so the quote must include pattern and sampling fees.",
+      "ja": "はい。ただODMはパターンの不具合がうちの責任になるので、見積もりにパターン代とサンプル代を入れる必要があります。"
+     }
+    ],
+    "tip": {
+     "zh": "四个词不是名词游戏，而是责任和利润的分界线。先想清楚自己在哪一格，再决定怎么报价、怎么接单。",
+     "en": "The four terms mark where responsibility and margin split. Know your box first, then decide how to quote and take orders.",
+     "ja": "4つの用語は責任と利益の境目です。自分の立ち位置を決めてから、見積もりや受注の方法を考えます。"
+    }
+   }
+  ],
+  "ap-02": [
+   {
+    "title": {
+     "zh": "日本客户问：FOB 还是 CIF？",
+     "en": "A Japanese client asks: FOB or CIF?",
+     "ja": "お客様「FOBですかCIFですか」"
+    },
+    "where": "Email",
+    "orig": "ja",
+    "setup": {
+     "zh": "客户收到报价单，对贸易术语有疑问，你用邮件澄清。",
+     "en": "The client received your quote and has a question about the trade term. You clarify by email.",
+     "ja": "お見積書を受け取ったお客様が貿易条件について質問。メールで明確にご説明する。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "客户（日本小品牌主理人）",
+       "en": "Client (Japanese indie brand owner)",
+       "ja": "お客様（日本の小さなブランドのオーナー）"
+      },
+      "zh": "谢谢报价。这个单价是 FOB 还是 CIF？",
+      "en": "Thank you for the quote. Is this unit price FOB or CIF?",
+      "ja": "お見積りありがとうございます。この単価はFOBでしょうか、CIFでしょうか。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "感谢询问。这是 FOB 上海的价格。",
+      "en": "Thank you for asking. This is an FOB Shanghai price.",
+      "ja": "お問い合わせありがとうございます。こちらはFOB上海の価格でございます。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "我们负责到上海港装上船为止，海运费、保险和日本这边的清关费不含在内。",
+      "en": "We bear costs until the goods are loaded on the vessel in Shanghai. Sea freight, insurance and Japanese customs costs are not included.",
+      "ja": "上海港で本船に積み込むまでが弊社負担となり、海上運賃・保険料・日本側の通関費用は含まれておりません。"
+     },
+     {
+      "who": {
+       "zh": "客户（日本小品牌主理人）",
+       "en": "Client (Japanese indie brand owner)",
+       "ja": "お客様（日本の小さなブランドのオーナー）"
+      },
+      "zh": "我想知道含运费的价格，CIF 东京是多少？",
+      "en": "I'd like the price including freight. What would it be as CIF Tokyo?",
+      "ja": "運賃込みの金額を知りたいのですが、CIF東京ですといくらになりますか。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "我跟货代确认后，今天内把 CIF 东京的价格发给您。",
+      "en": "I'll check with our forwarder and send the CIF Tokyo price today.",
+      "ja": "フォワーダーに確認のうえ、本日中にCIF東京の金額をご連絡いたします。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "另外付款方式是预付 30%，出货前付清尾款 70%，T/T 电汇。",
+      "en": "Payment terms are 30% T/T in advance and 70% before shipment.",
+      "ja": "なお、お支払いは前払い30%、出荷前に残り70%のT/Tでお願いしております。"
+     }
+    ],
+    "tip": {
+     "zh": "先说清「到哪里为止是我们的钱和风险」，再给 CIF 的价格。付款方式（30/70 T/T）也一并写明，避免后面扯皮。",
+     "en": "State where your cost and risk end, then give the CIF figure. Put payment terms (30/70 T/T) in the same message to avoid disputes later.",
+     "ja": "どこまでが自社の費用とリスクかを先に明示し、そのうえでCIF価格を出します。支払条件（30/70のT/T）も同時に記載して後のトラブルを防ぎます。"
+    }
+   },
+   {
+    "title": {
+     "zh": "踩坑：客户以为是 DDP，货到港多收清关费",
+     "en": "A slip: the client assumed DDP and got hit with customs fees",
+     "ja": "失敗：お客様がDDPと思い込み、通関費が発生"
+    },
+    "where": "Video call",
+    "orig": "en",
+    "setup": {
+     "zh": "一位美国买家的货到港后被收了关税，他打视频电话来质问你。",
+     "en": "A US buyer was charged duties when the goods arrived and calls you to complain.",
+     "ja": "米国のバイヤーが、到着後に関税を請求され、ビデオ通話で問い詰めてくる。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "海外买家",
+       "en": "Overseas buyer",
+       "ja": "海外のバイヤー"
+      },
+      "zh": "我刚收到海关 2300 美元的账单。我以为你们的价格包含一切。",
+      "en": "I just got a bill for $2,300 from customs. I thought your price included everything.",
+      "ja": "通関で2,300ドルの請求が来ました。御社の価格に全部含まれていると思っていました。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "给您造成误解很抱歉。我们的报价是 FOB 宁波，只到装货港为止。",
+      "en": "I'm sorry about the confusion. Our quote said FOB Ningbo, which ends at the port of loading.",
+      "ja": "混乱を招き申し訳ありません。見積もりはFOB寧波で、積み込み港までが当社の範囲です。"
+     },
+     {
+      "who": {
+       "zh": "海外买家",
+       "en": "Overseas buyer",
+       "ja": "海外のバイヤー"
+      },
+      "zh": "没人跟我说过这个，我以为是送到门口。",
+      "en": "Nobody told me that. I assumed it was door to door.",
+      "ja": "誰もそう説明してくれませんでした。ドアツードアだと思っていました。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "您说得对，我们本该标得更清楚。FOB 下关税和进口清关是买方承担。",
+      "en": "You're right that we should have underlined it. Duties and import clearance are the buyer's cost under FOB.",
+      "ja": "強調すべきでした。FOBでは関税と輸入通関費用は買い手のご負担です。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "下一单我可以报 DAP，我们安排送到，您只付关税。我会写成书面。",
+      "en": "For your next order I can quote DAP, where we arrange delivery and you only pay duties. I'll put it in writing.",
+      "ja": "次回はDAPでお見積りできます。当社が配送まで手配し、関税のみお客様のご負担です。書面にも明記します。"
+     },
+     {
+      "who": {
+       "zh": "海外买家",
+       "en": "Overseas buyer",
+       "ja": "海外のバイヤー"
+      },
+      "zh": "好，这样更清楚。两个版本都发给我。",
+      "en": "OK, that would be clearer. Send both versions.",
+      "ja": "わかりました、その方が明確です。両方のバージョンを送ってください。"
+     }
+    ],
+    "tip": {
+     "zh": "每份报价单都要把术语和港口写在价格旁边（FOB Ningbo），并加一句「不含进口关税和清关费」。出了问题先认下沟通不足，再给选项。",
+     "en": "Write the term and port right next to the price (FOB Ningbo) and add 'excludes import duties and clearance'. When it goes wrong, own the communication gap first, then offer options.",
+     "ja": "見積書には価格の隣に条件と港（FOB寧波）を書き、「輸入関税・通関費は含まない」と添えます。問題が起きたらまず説明不足を認め、選択肢を示します。"
+    }
+   }
+  ],
+  "ap-03": [
+   {
+    "title": {
+     "zh": "跟老板核对一件卫衣的成本",
+     "en": "Checking a hoodie's cost with the boss",
+     "ja": "パーカー1枚の原価を社長と確認"
+    },
+    "where": "Meeting",
+    "orig": "zh",
+    "setup": {
+     "zh": "日本客户要 300 件卫衣的报价，你和老板一项一项算到 FOB。",
+     "en": "A Japanese client wants a quote for 300 hoodies, and you and your boss add up costs item by item to FOB.",
+     "ja": "日本のお客様がパーカー300枚の見積もりを希望。社長と一項目ずつFOBまで積み上げる。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "面料：单耗 1.1 米，每米 38 块，一件 41.8 元，再加 5% 损耗。",
+      "en": "Fabric: 1.1 m per piece at 38 yuan/m is 41.8 yuan, plus 5% waste.",
+      "ja": "生地：1着あたり1.1メートル、1メートル38元で41.8元、さらにロス5%を足します。"
+     },
+     {
+      "who": {
+       "zh": "老板（你家人）",
+       "en": "Boss (your family)",
+       "ja": "社長（ご家族）"
+      },
+      "zh": "辅料和加工费呢？",
+      "en": "What about trims and labor?",
+      "ja": "副資材と加工賃は？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "辅料 6 块，加工费 22 块，包装 2 块。合计大约 76 块。",
+      "en": "Trims 6, labor 22, packing 2. Roughly 76 yuan in total.",
+      "ja": "副資材6元、加工賃22元、包装2元で、合計約76元です。"
+     },
+     {
+      "who": {
+       "zh": "老板（你家人）",
+       "en": "Boss (your family)",
+       "ja": "社長（ご家族）"
+      },
+      "zh": "利润留多少？",
+      "en": "How much margin do we keep?",
+      "ja": "利益はどれくらい乗せる？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "小单要 15% 以上，所以 FOB 价大概 88 块，折成日元再核对汇率。",
+      "en": "Small orders need 15% or more, so FOB is about 88 yuan. Then convert to yen at the current rate.",
+      "ja": "小ロットなので15%以上は必要です。FOBは約88元、為替レートで円に換算し直します。"
+     },
+     {
+      "who": {
+       "zh": "老板（你家人）",
+       "en": "Boss (your family)",
+       "ja": "社長（ご家族）"
+      },
+      "zh": "他肯定要砍价，留点空间。",
+      "en": "He'll surely push on price, so leave some room.",
+      "ja": "向こうは必ず値切ってくるから、余裕を持たせておけ。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "好，报 92 块，底价 88，让步只用减小起订量或交期来换，不直接降价。",
+      "en": "OK, quote 92 with 88 as the floor. Concessions get traded for MOQ or lead time, not a plain discount.",
+      "ja": "はい、92元で出して下限は88元。譲歩は最小ロットや納期と引き換えにし、単純値引きはしません。"
+     }
+    ],
+    "tip": {
+     "zh": "成本拆成面料、辅料、加工、包装、损耗、利润六块，每块都有数字。报价留一点谈判空间，让步要换东西。",
+     "en": "Break cost into fabric, trims, labor, packing, waste and margin, each with a number. Leave negotiating room and trade every concession for something.",
+     "ja": "原価を生地・副資材・加工・包装・ロス・利益の6つに分け、それぞれ数字で把握します。交渉の余白を残し、譲歩は必ず何かと交換にします。"
+    }
+   },
+   {
+    "title": {
+     "zh": "日本客户觉得贵，要求降价",
+     "en": "A Japanese client says the price is high",
+     "ja": "「少し高い」と値下げを相談される"
+    },
+    "where": "LINE",
+    "orig": "ja",
+    "setup": {
+     "zh": "你把 FOB 报价发给客户，对方在 LINE 上说价格偏高。",
+     "en": "You sent the FOB quote and the client says on LINE that it's a bit high.",
+     "ja": "FOB見積もりを送ったところ、お客様がLINEで「少しお高い」と返信。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "客户（日本小品牌主理人）",
+       "en": "Client (Japanese indie brand owner)",
+       "ja": "お客様（日本の小さなブランドのオーナー）"
+      },
+      "zh": "报价看了，比预想的稍微高一点，能再便宜些吗？",
+      "en": "I looked at the quote. It's a bit higher than expected. Could you go lower?",
+      "ja": "お見積り拝見しました。想定より少し高いのですが、もう少しお安くなりませんでしょうか。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "谢谢考虑。面料占总成本大约一半，单价本身很难再降。",
+      "en": "Thank you for considering. Fabric is about half the cost, so further discounts are difficult.",
+      "ja": "ご検討ありがとうございます。生地代が全体の約半分を占めており、単価そのものの値引きは難しい状況です。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "作为替代，把面料从纯棉 100% 改成混纺，每件能降大约 6 元。",
+      "en": "Instead, switching from 100% cotton to a blend lowers it by about 6 yuan per piece.",
+      "ja": "代案として、生地をコットン100%から混紡に変更すれば、1枚あたり約6元下げられます。"
+     },
+     {
+      "who": {
+       "zh": "客户（日本小品牌主理人）",
+       "en": "Client (Japanese indie brand owner)",
+       "ja": "お客様（日本の小さなブランドのオーナー）"
+      },
+      "zh": "原来如此。手感会变吗？",
+      "en": "I see. Will the feel change?",
+      "ja": "なるほど。肌触りは変わりますか？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "会稍微轻一点。我们免费寄面料样本，您摸过比较后再决定。",
+      "en": "It gets slightly lighter. We'll send swatches free so you can compare by touch.",
+      "ja": "わずかに軽くなります。生地見本を無料でお送りしますので、触り比べてご判断ください。"
+     },
+     {
+      "who": {
+       "zh": "客户（日本小品牌主理人）",
+       "en": "Client (Japanese indie brand owner)",
+       "ja": "お客様（日本の小さなブランドのオーナー）"
+      },
+      "zh": "谢谢，看了样本再决定。",
+      "en": "Thank you. I'll decide after seeing the swatches.",
+      "ja": "ありがとうございます。見本を見てから決めます。"
+     }
+    ],
+    "tip": {
+     "zh": "别直接降价。把成本构成讲出来，再给一个「换配置」的替代方案，让客户自己选。",
+     "en": "Don't just cut the price. Show what drives the cost and offer a spec change as an alternative so the client chooses.",
+     "ja": "単純に値引きせず、原価の内訳を示したうえで仕様変更の代案を出し、お客様に選んでもらいます。"
+    }
+   }
+  ],
+  "ap-04": [
+   {
+    "title": {
+     "zh": "没有 tech pack，打样改了五轮",
+     "en": "No tech pack, and five sample rounds",
+     "ja": "tech packなしでサンプル5回修正"
+    },
+    "where": "LINE",
+    "orig": "ja",
+    "setup": {
+     "zh": "客户的第三版样衣还是口袋位置不对，你借机推动他补 tech pack。",
+     "en": "The third sample still has the wrong pocket position, so you push the client to complete a tech pack.",
+     "ja": "第3回サンプルでもポケット位置が合わない。これを機にtech packの整備をお願いする。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "客户（日本小品牌主理人）",
+       "en": "Client (Japanese indie brand owner)",
+       "ja": "お客様（日本の小さなブランドのオーナー）"
+      },
+      "zh": "第三次的样衣，口袋位置好像还是有点不一样。",
+      "en": "The third sample's pocket also seems slightly off.",
+      "ja": "3回目のサンプルも、ポケットの位置が少し違う気がします。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "非常抱歉。因为是口头说明，数字上的理解有偏差。",
+      "en": "I apologize. Since it was verbal instructions, our understanding of the measurements seems to have drifted.",
+      "ja": "申し訳ございません。口頭でのご指示でしたので、数値の認識にずれがあったようです。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "麻烦您把口袋位置和尺寸整理进 tech pack，模板我们这边准备。",
+      "en": "Could you summarize the pocket position and dimensions in a tech pack? We can provide a template.",
+      "ja": "お手数ですが、ポケット位置や寸法をtech packにまとめていただけますでしょうか。ひな形は弊社でご用意いたします。"
+     },
+     {
+      "who": {
+       "zh": "客户（日本小品牌主理人）",
+       "en": "Client (Japanese indie brand owner)",
+       "ja": "お客様（日本の小さなブランドのオーナー）"
+      },
+      "zh": "那太好了，要写些什么？",
+      "en": "That would help. What should I write?",
+      "ja": "助かります。どんな項目を書けばよいですか？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "衣长、胸宽、袖长，口袋位置（离肩点多少厘米），面料、线、标签位置。照模板填就行。",
+      "en": "Body length, chest width, sleeve length, pocket position (cm from shoulder point), fabric, thread and label position. Just fill in the template.",
+      "ja": "着丈・身幅・袖丈、ポケット位置（肩先から何cm）、生地、糸、ラベル位置です。ひな形に沿ってご入力いただければ結構です。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "下一次样衣按确认的 tech pack，10 个工作日寄出。",
+      "en": "The next sample will ship in 10 business days based on the finalized tech pack.",
+      "ja": "次回のサンプルは、確定したtech packを基に10営業日でお送りいたします。"
+     }
+    ],
+    "tip": {
+     "zh": "样衣改不完，根源通常是没有书面标准。主动给模板，把「口头」换成「数字」，并给出明确的下一版时间。",
+     "en": "Endless sample rounds usually mean no written standard. Hand over a template, replace verbal with numbers, and commit to a date for the next round.",
+     "ja": "サンプルの修正が終わらない原因は、文書化された基準がないことが多いです。ひな形を渡して口頭を数値に置き換え、次回の期日を明確に示します。"
+    }
+   },
+   {
+    "title": {
+     "zh": "大货 AQL 抽检：和质检员对一个口袋偏差",
+     "en": "Bulk AQL inspection: a pocket deviation with the QC",
+     "ja": "大量生産のAQL検品：ポケットのズレを検品員と確認"
+    },
+    "where": "Phone",
+    "orig": "zh",
+    "setup": {
+     "zh": "500 件大货出货前，质检员打来电话，说抽检发现问题。",
+     "en": "Before 500 bulk pieces ship, the QC calls to say the sampling inspection found a problem.",
+     "ja": "500枚の出荷前、検品員から抜き取り検査で問題が出たと電話が入る。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "质检员",
+       "en": "QC inspector",
+       "ja": "検品員"
+      },
+      "zh": "抽了 50 件，有 4 件口袋偏了 1 公分。",
+      "en": "I pulled 50 pieces and 4 have pockets off by 1 cm.",
+      "ja": "50枚抜き取って、4枚のポケットが1センチずれていました。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "按 AQL 2.5 的标准，50 件里最多允许几件主要缺陷？",
+      "en": "Under AQL 2.5, how many major defects are allowed in 50 pieces?",
+      "ja": "AQL 2.5の基準で、50枚中の主要欠点は何枚まで許容でしたっけ？"
+     },
+     {
+      "who": {
+       "zh": "质检员",
+       "en": "QC inspector",
+       "ja": "検品員"
+      },
+      "zh": "最多 3 件。我们是 4 件，不合格。",
+      "en": "Max 3. We have 4, so it fails.",
+      "ja": "最大3枚です。こちらは4枚なので不合格です。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "那这批全检，把口袋偏的挑出来返工，不要让客户在收货时抽到。",
+      "en": "Then do a 100% inspection, pull the off-pocket pieces and rework them, so the client doesn't catch them on receipt.",
+      "ja": "では全数検品して、ポケットがずれたものを選別して直してください。お客様の受け取り検査で見つかってはいけません。"
+     },
+     {
+      "who": {
+       "zh": "质检员",
+       "en": "QC inspector",
+       "ja": "検品員"
+      },
+      "zh": "返工要两天，交期会晚。",
+      "en": "Rework takes two days, so delivery will be late.",
+      "ja": "直しに2日かかるので、納期が遅れます。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "交期我提前告诉客户并附上返工照片，比让他发现好得多。",
+      "en": "I'll tell the client the delay now with rework photos. Far better than him finding it.",
+      "ja": "納期は私から先にお客様へ伝えて、直した写真も添えます。後で気づかれるよりずっといいです。"
+     }
+    ],
+    "tip": {
+     "zh": "AQL 是看「抽多少件、最多容许几件缺陷」的规则。出了问题先内部全检，再主动告知客户，而不是赌客户查不到。",
+     "en": "AQL is a rule for sample size and the maximum allowed defects. When it fails, inspect everything internally first and tell the client proactively instead of gambling he won't notice.",
+     "ja": "AQLは「何枚抜き取り、欠点が何枚まで許されるか」の基準です。不合格なら社内で全数検品し、お客様には自分から先に伝えます。"
+    }
+   }
+  ],
+  "ap-05": [
+   {
+    "title": {
+     "zh": "同一家工厂，给日本设计师和美国批发商的第一封信",
+     "en": "Same factory, two first emails: Japanese designer vs US wholesaler",
+     "ja": "同じ工場から、日本のデザイナーと米国卸へ初回メール"
+    },
+    "where": "Meeting",
+    "orig": "zh",
+    "setup": {
+     "zh": "你在整理开发信模板，老板问为什么一封信不能发给所有人，你拿两种客户对比给他看。",
+     "en": "You are drafting outreach templates and your boss asks why one email can't go to everyone. You compare two buyer types.",
+     "ja": "開発メールのひな形を作っていると、社長が「なぜ全員に同じ文面ではだめか」と聞く。2種類のお客様像で比較して見せる。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "老板（你家人）",
+       "en": "Boss (your family)",
+       "ja": "社長（ご家族）"
+      },
+      "zh": "一封信发给所有人不是更省事吗？",
+      "en": "Isn't one email for everyone simpler?",
+      "ja": "全員に同じメールを送った方が楽じゃないか？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "日本个人设计师，一般一次 50 到 100 件，看重小批量、沟通细致、品质稳定，嫌推销。",
+      "en": "Japanese indie designers usually order 50 to 100 pieces and care about small runs, careful communication and stable quality. They dislike hard selling.",
+      "ja": "日本の個人デザイナーは1回50〜100枚程度で、小ロット・丁寧なやり取り・安定した品質を重視し、押し売りを嫌います。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "美国批发商一次几千件，看价格、交期、认证，信越短越直接越好。",
+      "en": "US wholesalers order thousands, care about price, lead time and certification, and prefer short, direct emails.",
+      "ja": "米国の卸は数千枚単位で、価格・納期・認証を見ます。メールは短く直接的なほど好まれます。"
+     },
+     {
+      "who": {
+       "zh": "老板（你家人）",
+       "en": "Boss (your family)",
+       "ja": "社長（ご家族）"
+      },
+      "zh": "那电商卖家和买手店呢？",
+      "en": "And e-commerce sellers and boutiques?",
+      "ja": "ネット通販の人とセレクトショップは？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "电商卖家要快速上新、款多量少；买手店要独特款式和稳定补货，各写一版。",
+      "en": "E-commerce sellers want fast drops with many styles in low volume. Boutiques want distinctive styles and steady restocking. One version each.",
+      "ja": "通販の人は多品種少量で素早い新作投入、セレクトショップは独自性のあるデザインと安定した追加生産を求めます。それぞれ別の文面にします。"
+     },
+     {
+      "who": {
+       "zh": "老板（你家人）",
+       "en": "Boss (your family)",
+       "ja": "社長（ご家族）"
+      },
+      "zh": "好，先做日本设计师和美国批发商两版。",
+      "en": "OK, start with Japanese designer and US wholesaler versions.",
+      "ja": "わかった、まず日本のデザイナー版と米国卸版の2つを作れ。"
+     }
+    ],
+    "tip": {
+     "zh": "先判断对方是哪类客户（品牌 / 批发 / 电商 / 买手店）和哪个市场，再决定语气、数量和重点，一份模板一类人。",
+     "en": "First decide which buyer type and market they are, then set tone, quantity and focus. One template per type.",
+     "ja": "まず相手のタイプ（ブランド／卸／通販／セレクトショップ）と市場を見極め、トーン・数量・訴求点を決めます。ひな形は1タイプ1つ。"
+    }
+   },
+   {
+    "title": {
+     "zh": "日本品牌主理人在展会上自我介绍",
+     "en": "A Japanese brand owner explains themselves at a trade show booth",
+     "ja": "展示会で日本のブランドオーナーが自己紹介"
+    },
+    "where": "Trade show",
+    "orig": "ja",
+    "setup": {
+     "zh": "展会上一个日本女装品牌的主理人来到展位，你需要判断她是哪类客户。",
+     "en": "At a trade show, the owner of a Japanese women's brand stops by. You need to figure out what kind of buyer she is.",
+     "ja": "展示会のブースに、日本のレディースブランドのオーナーが来場。どんなタイプのお客様か見極める。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "客户（日本小品牌主理人）",
+       "en": "Client (Japanese indie brand owner)",
+       "ja": "お客様（日本の小さなブランドのオーナー）"
+      },
+      "zh": "你好。我自己做女装品牌，一年做两个季度的连衣裙。",
+      "en": "Hello. I run my own brand and make dresses two seasons a year.",
+      "ja": "こんにちは。自分のブランドで、ワンピースを年に2シーズン作っています。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "谢谢您。您一次大概打算下多少件？",
+      "en": "Thank you. About how many pieces per order do you have in mind?",
+      "ja": "ありがとうございます。1回あたり何枚くらいのご注文をお考えでしょうか。"
+     },
+     {
+      "who": {
+       "zh": "客户（日本小品牌主理人）",
+       "en": "Client (Japanese indie brand owner)",
+       "ja": "お客様（日本の小さなブランドのオーナー）"
+      },
+      "zh": "一个款大概 50 件。现在的工厂最低 100 件，很头疼。",
+      "en": "About 50 per style. My current factory requires 100 minimum, which is a problem.",
+      "ja": "1型50枚くらいです。今の工場は最低100枚からなので困っていて。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "我们一个款 50 件起做，不过有些面料需要另外商量。",
+      "en": "We accept 50 per style, though depending on fabric we may need to discuss separately.",
+      "ja": "弊社は1型50枚から承れます。ただし生地によっては、別途ご相談となる場合がございます。"
+     },
+     {
+      "who": {
+       "zh": "客户（日本小品牌主理人）",
+       "en": "Client (Japanese indie brand owner)",
+       "ja": "お客様（日本の小さなブランドのオーナー）"
+      },
+      "zh": "那太好了。能给我一些品质方面的资料吗？",
+      "en": "That helps. Could I also get quality documents?",
+      "ja": "それなら助かります。品質面の資料もいただけますか？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "可以，我今天内用邮件把检验标准和过往交货案例整理发给您。",
+      "en": "Yes, I'll email you our inspection standards and past delivery examples today.",
+      "ja": "はい、検品基準と過去の納品事例をまとめた資料を、本日中にメールでお送りいたします。"
+     }
+    ],
+    "tip": {
+     "zh": "听她说「一型多少枚、现在哪里不满」，就知道她是小品牌、要小批量和品质资料。用提问判断类型，不要一上来就推价格。",
+     "en": "Her answers (pieces per style, current pain) reveal a small brand needing low MOQ and quality proof. Use questions to classify, not a price pitch.",
+     "ja": "「1型何枚か」「今の不満は何か」を聞けば、小ロットと品質資料を求める小規模ブランドだと分かります。価格の売り込みより質問で見極めます。"
+    }
+   }
+  ],
+  "ap-06": [
+   {
+    "title": {
+     "zh": "用海关数据找到潜在客户，再去 Instagram 核实",
+     "en": "Finding prospects from customs data, then verifying on Instagram",
+     "ja": "税関データで見つけた候補をInstagramで確認"
+    },
+    "where": "Meeting",
+    "orig": "zh",
+    "setup": {
+     "zh": "你从海关进口数据里筛出一家进口针织衫的日本公司，和老板一起核实值不值得联系。",
+     "en": "You filtered a Japanese company importing knitwear from customs data, and check with your boss whether it's worth contacting.",
+     "ja": "税関の輸入データから、ニット類を輸入する日本企業を見つけた。社長と一緒に連絡する価値があるか確認する。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "这家公司去年进口了 4 批针织衫，每批大概 800 件，全是从越南来的。",
+      "en": "This company imported 4 batches of knitwear last year, around 800 pieces each, all from Vietnam.",
+      "ja": "この会社は昨年ニットを4回輸入していて、1回あたり約800枚、すべてベトナムからです。"
+     },
+     {
+      "who": {
+       "zh": "老板（你家人）",
+       "en": "Boss (your family)",
+       "ja": "社長（ご家族）"
+      },
+      "zh": "那就是已经有供应商了，还找得到我们吗？",
+      "en": "So they already have a supplier. Would they look at us?",
+      "ja": "じゃあもう仕入先がいるんだな。うちを見てくれるのか？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "有人在换厂，我看他们 Instagram 最近在发秋冬新款，说明在找下一批货。",
+      "en": "Buyers do switch. Their Instagram shows new fall items lately, which means they're sourcing the next batch.",
+      "ja": "乗り換える人はいます。インスタで最近秋冬の新作を出しているので、次の発注先を探している時期です。"
+     },
+     {
+      "who": {
+       "zh": "老板（你家人）",
+       "en": "Boss (your family)",
+       "ja": "社長（ご家族）"
+      },
+      "zh": "联系谁？老板？",
+      "en": "Who do we contact? The owner?",
+      "ja": "誰に連絡する？オーナーか？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "主页写着 founder，我再用谷歌搜「site:linkedin.com 公司名 buyer」，找到买手的话先联系买手。",
+      "en": "The profile says founder. I'll Google site:linkedin.com plus company name plus buyer, and contact the buyer first if I find one.",
+      "ja": "プロフィールに創業者とあります。Googleで「site:linkedin.com 会社名 buyer」と検索し、バイヤーが見つかればまずそちらに連絡します。"
+     },
+     {
+      "who": {
+       "zh": "老板（你家人）",
+       "en": "Boss (your family)",
+       "ja": "社長（ご家族）"
+      },
+      "zh": "好，每天挖几个？",
+      "en": "OK, how many a day?",
+      "ja": "よし、1日何件掘る？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "每天一小时，挖 5 个，记在表格里：数据来源、决策人、联系方式、最近动态。",
+      "en": "One hour a day, 5 prospects, logged in a sheet: data source, decision maker, contact and recent activity.",
+      "ja": "毎日1時間で5件、表に記録します：データの出所・決裁者・連絡先・最近の動き。"
+     }
+    ],
+    "tip": {
+     "zh": "海关数据告诉你「谁在买、买多少」，Instagram 告诉你「现在在不在找货」，两者合起来才是值得联系的名单。",
+     "en": "Customs data tells who buys and how much; Instagram tells whether they are sourcing now. Together they make a list worth contacting.",
+     "ja": "税関データは「誰がどれだけ買うか」、Instagramは「今まさに探しているか」を教えてくれます。両方合わせて初めて連絡すべきリストになります。"
+    }
+   },
+   {
+    "title": {
+     "zh": "Instagram 私信：先看内容再开口",
+     "en": "Instagram DM: read their feed before you speak",
+     "ja": "Instagram DM：まず投稿を見てから声をかける"
+    },
+    "where": "Instagram",
+    "orig": "ja",
+    "setup": {
+     "zh": "你找到一个日本小众牛仔品牌的账号，决定先私信一句，不推销。",
+     "en": "You found a niche Japanese denim brand on Instagram and decide to send a short non-salesy DM.",
+     "ja": "日本のニッチなデニムブランドのアカウントを発見。売り込みをせず、まず一言DMを送る。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "你好，我们是中国的一家缝纫工厂，冒昧联系您。",
+      "en": "Hello, we run a sewing factory in China. Sorry for the sudden message.",
+      "ja": "はじめまして。中国で縫製工場を営んでおります。突然のご連絡、失礼いたします。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "我看到您最近发的水洗夹克特别好看，所以来联系。",
+      "en": "I wrote because the washed jacket you posted recently looked wonderful.",
+      "ja": "先日投稿されていた、ウォッシュ加工のジャケットがとても素敵で、ご連絡いたしました。"
+     },
+     {
+      "who": {
+       "zh": "客户（日本小品牌主理人）",
+       "en": "Client (Japanese indie brand owner)",
+       "ja": "お客様（日本の小さなブランドのオーナー）"
+      },
+      "zh": "谢谢！谢谢您联系。你们是什么样的工厂？",
+      "en": "Thank you! What kind of factory are you?",
+      "ja": "ありがとうございます！どのような工場さんですか？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "我们擅长牛仔夹克和长裤，一个款 50 件起做。可以把水洗加工的案例照片发给您吗？",
+      "en": "We specialize in denim jackets and pants, from 50 per style. May I send photos of our wash work?",
+      "ja": "デニムのジャケットとパンツが得意で、1型50枚から対応しております。ウォッシュ加工の事例写真をお送りしてもよろしいでしょうか。"
+     },
+     {
+      "who": {
+       "zh": "客户（日本小品牌主理人）",
+       "en": "Client (Japanese indie brand owner)",
+       "ja": "お客様（日本の小さなブランドのオーナー）"
+      },
+      "zh": "好的，请发。我正好在找新工厂。",
+      "en": "Please do. I happen to be looking for a new factory.",
+      "ja": "ぜひお願いします。ちょうど新しい工場を探していたところなんです。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "明白了。您告诉我邮箱，我连同详细资料一起发给您。",
+      "en": "Understood. If you share your email, I'll send it with detailed materials.",
+      "ja": "承知いたしました。メールアドレスをお教えいただければ、詳細資料と併せてお送りいたします。"
+     }
+    ],
+    "tip": {
+     "zh": "第一条私信只讲「我看了你的哪条内容」，不放价格表。对方回应后再给样片，最后才要邮箱。",
+     "en": "The first DM should only mention what you actually saw in their feed, no price list. Share photos after they reply, and ask for email last.",
+     "ja": "最初のDMは「どの投稿を見たか」だけ。価格表は入れません。返信があってから事例写真、最後にメールアドレスをお願いします。"
+    }
+   }
+  ],
+  "ap-07": [
+   {
+    "title": {
+     "zh": "第一封开发信：个性化的一句 + 一个小问题",
+     "en": "First cold email: one personal line and one small question",
+     "ja": "最初の開発メール：個別の一文と小さな質問"
+    },
+    "where": "Email",
+    "orig": "ja",
+    "setup": {
+     "zh": "你给一个日本小品牌的买手发开发信，主题行和正文都很短。",
+     "en": "You send a cold email to a buyer at a small Japanese brand. Subject and body are short.",
+     "ja": "日本の小さなブランドのバイヤーへ開発メールを送る。件名も本文も短く。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "主题：【咨询】秋冬针织小批量生产的提案",
+      "en": "Subject: [Inquiry] Small-lot knitwear proposal for fall/winter",
+      "ja": "件名：【ご相談】秋冬ニットの小ロット生産について"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "佐藤先生，冒昧来信。我在中国经营一家缝纫工厂，姓陈。",
+      "en": "Dear Mr. Sato, sorry for the sudden email. I run a sewing factory in China.",
+      "ja": "佐藤様、突然のご連絡失礼いたします。中国で縫製工場を営んでおります、陳と申します。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "您的秋冬系列里，低针的针织衫给我留下了很深的印象。",
+      "en": "In your fall/winter collection, the low-gauge knits stood out to me.",
+      "ja": "貴社の秋冬コレクションの、ローゲージのニットが印象的でした。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "我们一个款 50 件起就能做针织。如果您有兴趣，可以把案例照片发给您吗？",
+      "en": "We can sew knitwear from 50 per style. If you're interested, may I send some example photos?",
+      "ja": "弊社は1型50枚からニットの縫製が可能です。ご興味がございましたら、事例写真をお送りしてもよろしいでしょうか。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "如果以后不需要，请您回复告知，我们会停止发送。",
+      "en": "If you no longer want these, please reply and we'll stop sending.",
+      "ja": "今後ご不要でしたら、お手数ですがその旨ご返信ください。配信を停止いたします。"
+     }
+    ],
+    "tip": {
+     "zh": "一封信只问一件事（可以发照片吗？），只写一句看过对方什么，并留下退订方式，送达率和合规都更好。",
+     "en": "One email asks one thing (may I send photos?), contains one line proving you looked, and includes an opt-out. It helps deliverability and compliance.",
+     "ja": "1通につき質問は1つ（写真を送ってよいか）、相手の何を見たかを1文だけ書き、配信停止の方法を添えます。到達率にも法令遵守にも有利です。"
+    }
+   },
+   {
+    "title": {
+     "zh": "群发 200 封后：进垃圾箱，补救",
+     "en": "After blasting 200 emails: spam folder and recovery",
+     "ja": "200通一斉送信の後：迷惑メール行き、立て直し"
+    },
+    "where": "Meeting",
+    "orig": "zh",
+    "setup": {
+     "zh": "上周同一封模板群发 200 封，只有 2 个回复，还有人退订。你和老板复盘。",
+     "en": "Last week one template went to 200 people. Only 2 replies, and some unsubscribed. You review it with your boss.",
+     "ja": "先週、同じひな形を200通一斉送信したが返信は2件だけで、配信停止も出た。社長と振り返る。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "老板（你家人）",
+       "en": "Boss (your family)",
+       "ja": "社長（ご家族）"
+      },
+      "zh": "为什么 200 封只有 2 个回复？",
+      "en": "Why only 2 replies out of 200?",
+      "ja": "200通送って返信2件だけなのはなぜだ？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "我查了一下，大约 80% 进了垃圾箱。主题行写满「最低价」「工厂直销」，还全是同一个模板。",
+      "en": "I checked, and about 80% landed in spam. The subject lines were full of 'lowest price' and 'factory direct', all from one template.",
+      "ja": "調べたところ、約8割が迷惑メール行きでした。件名が「最安値」「工場直販」だらけで、しかも全部同じひな形です。"
+     },
+     {
+      "who": {
+       "zh": "老板（你家人）",
+       "en": "Boss (your family)",
+       "ja": "社長（ご家族）"
+      },
+      "zh": "那域名会不会废掉？",
+      "en": "Will the domain be ruined?",
+      "ja": "ドメインがだめになったりしないか？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "有风险。我先停发两周，把 SPF、DKIM 设好，用新的小号每天只发 20 封，慢慢养。",
+      "en": "There's a risk. I'll pause two weeks, set up SPF and DKIM, and warm up a separate mailbox at 20 a day.",
+      "ja": "リスクはあります。2週間送信を止めて、SPFとDKIMを設定し、別のアドレスで1日20通から慣らしていきます。"
+     },
+     {
+      "who": {
+       "zh": "老板（你家人）",
+       "en": "Boss (your family)",
+       "ja": "社長（ご家族）"
+      },
+      "zh": "每封都要自己写太慢了吧。",
+      "en": "Writing each one by hand is too slow.",
+      "ja": "一通ずつ書くのは遅すぎないか。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "模板留 70%，只改开头一句和对方最近发的款，再加 3 天、7 天两封跟进。",
+      "en": "Keep 70% as template, change only the opening line and a recent item of theirs, and add follow-ups on day 3 and 7.",
+      "ja": "7割はひな形のままで、冒頭の一文と相手の最近の商品だけ変えます。3日後と7日後にフォローも入れます。"
+     }
+    ],
+    "tip": {
+     "zh": "群发会伤域名。一天少发、一封多一点个性化、设好认证、加跟进序列，比一次发 200 封有效得多。",
+     "en": "Blasting hurts your domain. Fewer per day, more personalization, proper authentication and a follow-up sequence beat 200 at once.",
+     "ja": "一斉送信はドメインを傷めます。1日の送信数を絞り、個別化を強め、認証を設定し、フォロー連鎖を組む方が200通一度に送るより効果的です。"
+    }
+   }
+  ],
+  "ap-08": [
+   {
+    "title": {
+     "zh": "LinkedIn 加人：一句话说清为什么加你",
+     "en": "LinkedIn connection note: one sentence on why",
+     "ja": "LinkedInのつながり申請：理由を一言で"
+    },
+    "where": "LinkedIn",
+    "orig": "en",
+    "setup": {
+     "zh": "你想认识一家欧洲品牌的采购经理，先发加人备注，不推销。",
+     "en": "You want to connect with a sourcing manager at a European brand. You send a short note, no pitch.",
+     "ja": "欧州ブランドの調達マネージャーとつながりたい。売り込みなしの短いメッセージを送る。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "嗨 Anna，我很喜欢你写的小品牌如何处理起订量的那篇帖子。我们在中国做针织，想关注你的动态。",
+      "en": "Hi Anna, I enjoyed your post on how small brands handle MOQs. We make knitwear in China and I'd love to follow your work.",
+      "ja": "アンナさん、小規模ブランドのMOQの扱いに関する投稿が興味深かったです。中国でニットを製造しており、今後の発信を拝見したくご連絡しました。"
+     },
+     {
+      "who": {
+       "zh": "海外买家",
+       "en": "Overseas buyer",
+       "ja": "海外のバイヤー"
+      },
+      "zh": "谢谢加我！你在哪里？",
+      "en": "Thanks for connecting! Where are you based?",
+      "ja": "つながりありがとうございます！拠点はどちらですか？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "宁波。我们一个款 100 件起订，主要做欧洲和日本的小品牌。",
+      "en": "Ningbo. Our MOQ is 100 per style, and we mostly work with small European and Japanese labels.",
+      "ja": "寧波です。MOQは1型100枚で、主に欧州や日本の小規模ブランドと取引しています。"
+     },
+     {
+      "who": {
+       "zh": "海外买家",
+       "en": "Overseas buyer",
+       "ja": "海外のバイヤー"
+      },
+      "zh": "有意思。我们春季正在找针织合作伙伴。",
+      "en": "Interesting. We're looking for a knitwear partner for spring.",
+      "ja": "興味深いですね。春物のニットのパートナーを探しているところです。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "正是时候。下周我们打个短电话，还是我先发一页介绍？",
+      "en": "Great timing. Would a short call next week work, or shall I send a one-page overview first?",
+      "ja": "ちょうど良いタイミングですね。来週短いお電話はいかがでしょうか。まず1ページの資料をお送りしても構いません。"
+     },
+     {
+      "who": {
+       "zh": "海外买家",
+       "en": "Overseas buyer",
+       "ja": "海外のバイヤー"
+      },
+      "zh": "请先发介绍。",
+      "en": "Send the overview first, please.",
+      "ja": "まず資料を送ってください。"
+     }
+    ],
+    "tip": {
+     "zh": "加人备注讲的是对方的内容，不是你的工厂。回复后才逐步提 MOQ，再约电话，节奏像聊天，不像推销。",
+     "en": "The note is about their content, not your factory. Mention MOQ only after they reply, then propose a call. Feels like conversation, not a pitch.",
+     "ja": "つながり申請のメッセージは相手の発信の話で、工場の話ではありません。返信後にMOQを伝え、その後に電話を提案します。売り込みではなく会話の流れにします。"
+    }
+   },
+   {
+    "title": {
+     "zh": "账号被限制后重做主页",
+     "en": "Rebuilding the profile after a restriction",
+     "ja": "アカウント制限後のプロフィール作り直し"
+    },
+    "where": "Meeting",
+    "orig": "zh",
+    "setup": {
+     "zh": "你的 LinkedIn 加了 200 人没人回，还被限制。你和老板把主页改成「帮品牌解决问题」的样子。",
+     "en": "Your LinkedIn got restricted after 200 unanswered invites. You and the boss rewrite the profile as 'helping brands solve problems'.",
+     "ja": "200人に申請して返信がなくアカウントも制限された。社長とプロフィールを「ブランドの課題を解決する」形に書き直す。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "老板（你家人）",
+       "en": "Boss (your family)",
+       "ja": "社長（ご家族）"
+      },
+      "zh": "我们那个简介写的是「专业服装厂，欢迎询价」，哪里不对？",
+      "en": "Our bio says 'professional garment factory, inquiries welcome'. What's wrong?",
+      "ja": "うちの自己紹介は「プロの縫製工場、お見積もり歓迎」だが、何がだめなんだ？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "客户不关心你多专业，关心你能解决什么。比如改成「帮日本小品牌 50 件起做针织，15 天出样」。",
+      "en": "Buyers don't care how professional you are, only what you solve. Try 'Helping small Japanese labels make knitwear from 50 pieces, samples in 15 days'.",
+      "ja": "お客様は「プロかどうか」ではなく「何を解決してくれるか」を見ます。「日本の小規模ブランド向け、50枚からニット縫製、サンプル15日」のように変えます。"
+     },
+     {
+      "who": {
+       "zh": "老板（你家人）",
+       "en": "Boss (your family)",
+       "ja": "社長（ご家族）"
+      },
+      "zh": "头像用车间合影不行吗？",
+      "en": "What about the workshop group photo as the avatar?",
+      "ja": "アイコンは工場の集合写真じゃだめか？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "换成你的清晰正面照，背景放车间。人脸比合影更容易让人点开。",
+      "en": "Use a clear headshot, with the workshop as the background. A face gets more clicks than a group photo.",
+      "ja": "はっきりした顔写真に変え、背景に工場を入れます。集合写真より顔の方が開かれやすいです。"
+     },
+     {
+      "who": {
+       "zh": "老板（你家人）",
+       "en": "Boss (your family)",
+       "ja": "社長（ご家族）"
+      },
+      "zh": "加人要怎么控制？",
+      "en": "How do we control the connecting?",
+      "ja": "申請の数はどう抑える？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "每周最多 50 个，每个都带备注，再加每周 2 条分享生产现场的帖子，慢慢涨。",
+      "en": "At most 50 a week, each with a note, plus 2 posts a week from the production floor. Grow slowly.",
+      "ja": "週に最大50人、全員にメッセージを添えます。加えて週2回、生産現場の投稿を出して、ゆっくり増やします。"
+     }
+    ],
+    "tip": {
+     "zh": "LinkedIn 的主页是「帮对方解决什么」，不是「我们有多好」；加人要少、要带话、要有稳定内容。",
+     "en": "A LinkedIn profile says what you solve for them, not how great you are. Connect fewer people, with notes and steady content.",
+     "ja": "LinkedInのプロフィールは「相手の何を解決するか」を書く場所で、「自社の良さ」ではありません。申請は少なく、メッセージ付きで、継続的な発信と合わせます。"
+    }
+   }
+  ],
+  "ap-09": [
+   {
+    "title": {
+     "zh": "国际站询盘：先回 MOQ，再问用途",
+     "en": "Alibaba inquiry: answer MOQ first, then ask about use",
+     "ja": "アリババの問い合わせ：まずMOQに答え、用途を尋ねる"
+    },
+    "where": "Alibaba chat",
+    "orig": "en",
+    "setup": {
+     "zh": "你在阿里巴巴国际站收到一条询盘，10 分钟内回复，目的是区分真采购商和要免费样品的人。",
+     "en": "You get an Alibaba inquiry and reply within 10 minutes, aiming to tell a real buyer from a free-sample hunter.",
+     "ja": "アリババで問い合わせが届き、10分以内に返信。本物のバイヤーと無料サンプル狙いを見分けたい。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "海外买家",
+       "en": "Overseas buyer",
+       "ja": "海外のバイヤー"
+      },
+      "zh": "你们的 polo 衫 MOQ 多少？",
+      "en": "What's the MOQ for your polo shirts?",
+      "ja": "ポロシャツのMOQはいくつですか？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "您好！MOQ 是每款每色 100 件。请问是自有品牌，还是批发转卖？",
+      "en": "Hello! MOQ is 100 pieces per style per color. Is this for your own brand or for wholesale?",
+      "ja": "こんにちは！MOQは1型1色100枚です。ご自身のブランド用ですか、それとも卸売用ですか？"
+     },
+     {
+      "who": {
+       "zh": "海外买家",
+       "en": "Overseas buyer",
+       "ja": "海外のバイヤー"
+      },
+      "zh": "自有品牌，在澳大利亚做高尔夫服饰。",
+      "en": "Own brand. We make golf apparel in Australia.",
+      "ja": "自社ブランドです。オーストラリアでゴルフウェアを展開しています。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "很好。您大概需要多少件、什么时候要货？我可以把价格和交期一起发您。",
+      "en": "Great. About how many pieces and when do you need them? I'll send price and lead time together.",
+      "ja": "いいですね。おおよその数量と必要な時期を教えていただけますか。価格と納期を併せてお送りします。"
+     },
+     {
+      "who": {
+       "zh": "海外买家",
+       "en": "Overseas buyer",
+       "ja": "海外のバイヤー"
+      },
+      "zh": "第一批 300 件，3 个月内。能先免费寄样吗？",
+      "en": "300 pieces for the first batch, within 3 months. Can you send a free sample?",
+      "ja": "初回300枚、3か月以内です。無料サンプルを送ってもらえますか？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "样衣收样品费，下大货时全额抵扣。这样双方都认真。我先发报价单。",
+      "en": "Samples carry a fee that is fully credited against the bulk order, so both sides are serious. I'll send the quote first.",
+      "ja": "サンプルは有料ですが、本発注時に全額差し引きます。お互い真剣に進められます。まず見積書をお送りします。"
+     }
+    ],
+    "tip": {
+     "zh": "回复要快（10 分钟内），先答对方问的，再反问用途和数量，用「样品费可抵扣」筛掉只要免费样的人。",
+     "en": "Reply fast, answer what they asked, then ask about use and quantity. A credit-back sample fee filters out free-sample hunters.",
+     "ja": "返信は速く（10分以内）、聞かれたことに答えてから用途と数量を聞き返します。「サンプル代は本発注で控除」にすると無料サンプル狙いを除けます。"
+    }
+   },
+   {
+    "title": {
+     "zh": "RFQ 报价：抢在别人前面，写得具体",
+     "en": "Answering an RFQ: be fast and be specific",
+     "ja": "RFQへの見積回答：早く、具体的に"
+    },
+    "where": "Alibaba chat",
+    "orig": "zh",
+    "setup": {
+     "zh": "你在 RFQ（买家发的采购需求）里看到一条日本买家要 200 件卫衣，和老板商量怎么回。",
+     "en": "You see an RFQ (buyer-posted request) from a Japanese buyer for 200 hoodies and discuss with your boss how to answer.",
+     "ja": "RFQ（バイヤー発の調達依頼）に日本のバイヤーがパーカー200枚を募集。社長と回答方法を相談する。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "老板（你家人）",
+       "en": "Boss (your family)",
+       "ja": "社長（ご家族）"
+      },
+      "zh": "这条 RFQ 已经有 15 家报价了，还回吗？",
+      "en": "This RFQ already has 15 quotes. Do we still reply?",
+      "ja": "このRFQはもう15社が見積もりを出している。まだ出すのか？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "回，但要写得和别人不一样。别只写「价格好、质量好」，要写 MOQ、交期、面料克重和我们给日本品牌做过的案例。",
+      "en": "Yes, but differently. Not 'good price, good quality', but MOQ, lead time, fabric weight and our cases for Japanese brands.",
+      "ja": "出します。ただし他社と違う書き方で。「価格も品質も良い」ではなく、MOQ・納期・生地の目付け・日本ブランドの実績を書きます。"
+     },
+     {
+      "who": {
+       "zh": "老板（你家人）",
+       "en": "Boss (your family)",
+       "ja": "社長（ご家族）"
+      },
+      "zh": "要不要附图？",
+      "en": "Should we attach images?",
+      "ja": "画像は付けるか？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "附 3 张：类似卫衣实拍、面料细节、包装。再放一条 30 秒的车间视频链接。",
+      "en": "Attach 3: a similar hoodie photo, fabric detail and packaging, plus a 30-second workshop video link.",
+      "ja": "3枚付けます：似たパーカーの実物写真、生地のアップ、梱包。それに30秒の工場動画のリンクも。"
+     },
+     {
+      "who": {
+       "zh": "老板（你家人）",
+       "en": "Boss (your family)",
+       "ja": "社長（ご家族）"
+      },
+      "zh": "价格怎么报？",
+      "en": "How do we price it?",
+      "ja": "価格はどうする？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "报 FOB，写明含不含印花，并说「数量 200 件，若 500 件可再降 5%」。这样他会顺着问下一单。",
+      "en": "FOB, state whether printing is included, and say '200 pieces, 5% lower at 500'. That invites him to ask about the next order.",
+      "ja": "FOBで出し、プリントの有無を明記し、「200枚ならこの価格、500枚なら5%下げられます」と添えます。次の発注も聞いてもらいやすくなります。"
+     }
+    ],
+    "tip": {
+     "zh": "RFQ 竞争大，赢在「快、具体、有案例」。写清规格和价格梯度，让买家一眼看出你懂这个品类。",
+     "en": "RFQs are crowded. Win with speed, specifics and cases. Clear specs and price tiers show you know the category.",
+     "ja": "RFQは競争が激しいので、速さ・具体性・実績で勝ちます。仕様と価格の段階を明記すれば、このカテゴリーに詳しい会社だと一目で伝わります。"
+    }
+   }
+  ],
+  "ap-10": [
+   {
+    "title": {
+     "zh": "跟做网站的人对需求：官网要能被搜到、能收询盘",
+     "en": "Briefing the web developer: findable and able to take inquiries",
+     "ja": "制作会社との打ち合わせ：検索され、問い合わせが取れるサイト"
+    },
+    "where": "Video call",
+    "orig": "zh",
+    "setup": {
+     "zh": "你们要重做官网，之前那个只是电子名片。你和建站的人对需求。",
+     "en": "The family wants to rebuild the website, since the old one was just an e-business card. You brief the developer.",
+     "ja": "公式サイトを作り直す。以前のものは電子名刺にすぎなかった。制作担当者に要件を伝える。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "首先，每个品类单独一页，比如 polo 衫、卫衣、针织衫，页面标题里要有关键词。",
+      "en": "First, one page per category: polos, hoodies, knitwear. Each title needs the keyword.",
+      "ja": "まず、ポロシャツ・パーカー・ニットなど、カテゴリーごとに1ページ。タイトルにキーワードを入れます。"
+     },
+     {
+      "who": {
+       "zh": "建站的人",
+       "en": "Web developer",
+       "ja": "制作担当者"
+      },
+      "zh": "关键词用哪些？",
+      "en": "Which keywords?",
+      "ja": "キーワードは何を使いますか？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "用英文关键词，比如「small batch hoodie manufacturer」「OEM knitwear China」；日本站版本再配日文关键词，意思是「小批量卫衣 OEM」。",
+      "en": "English ones like 'small batch hoodie manufacturer' and 'OEM knitwear China', and Japanese ones like 'small lot hoodie OEM' for the Japan version.",
+      "ja": "「small batch hoodie manufacturer」「OEM knitwear China」などの英語、日本語版には「小ロット パーカー OEM」を使います。"
+     },
+     {
+      "who": {
+       "zh": "建站的人",
+       "en": "Web developer",
+       "ja": "制作担当者"
+      },
+      "zh": "询盘表单要几项？",
+      "en": "How many fields in the inquiry form?",
+      "ja": "問い合わせフォームの項目はいくつにしますか？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "不超过 6 项：姓名、邮箱、品类、预计数量、交期、留言，放在每页底部。",
+      "en": "No more than 6: name, email, category, quantity, deadline, message, at the bottom of every page.",
+      "ja": "6項目以内：氏名・メール・カテゴリー・予定数量・納期・メッセージ。全ページの下部に置きます。"
+     },
+     {
+      "who": {
+       "zh": "建站的人",
+       "en": "Web developer",
+       "ja": "制作担当者"
+      },
+      "zh": "还有别的吗？",
+      "en": "Anything else?",
+      "ja": "ほかには？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "要装 Google Search Console 和商家资料，还要让手机打开不超过 3 秒。",
+      "en": "Install Google Search Console, set up the business profile, and make it load on mobile in under 3 seconds.",
+      "ja": "Google Search Consoleとビジネスプロフィールを設定し、スマホで3秒以内に表示されるようにしてください。"
+     }
+    ],
+    "tip": {
+     "zh": "官网不是名片：一品类一页、标题带关键词、表单简短、手机要快，再用 Search Console 看谷歌有没有收录。",
+     "en": "A site isn't a business card. One page per category, keyword titles, a short form, fast on mobile, and check indexing in Search Console.",
+     "ja": "公式サイトは名刺ではありません。1カテゴリー1ページ、キーワード入りタイトル、短いフォーム、スマホの速さ、そしてSearch Consoleで掲載状況を確認します。"
+    }
+   },
+   {
+    "title": {
+     "zh": "日本客户在官网表单留言，你当天回信",
+     "en": "A Japanese client leaves a website inquiry and you reply the same day",
+     "ja": "日本のお客様がフォームから問い合わせ、当日返信"
+    },
+    "where": "Email",
+    "orig": "ja",
+    "setup": {
+     "zh": "官网询盘表单收到一条日语留言，你用邮件回复。",
+     "en": "The website form receives a Japanese message and you reply by email.",
+     "ja": "公式サイトのフォームに日本語の問い合わせが届き、メールで返信する。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "客户（日本小品牌主理人）",
+       "en": "Client (Japanese indie brand owner)",
+       "ja": "お客様（日本の小さなブランドのオーナー）"
+      },
+      "zh": "我看了你们的网站。想问针织 OEM 一个款 30 件能做吗？",
+      "en": "I saw your website. Please tell me if knitwear OEM is possible from 30 per style.",
+      "ja": "ウェブサイトを拝見しました。ニットのOEMについて、1型30枚から可能か教えてください。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "非常感谢您的咨询。针织我们一个款 50 件起做。",
+      "en": "Thank you very much for contacting us. For knitwear our minimum is 50 per style.",
+      "ja": "お問い合わせいただき、誠にありがとうございます。ニットは1型50枚から承っております。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "如果您需要 30 件，仅限我们有存纱的颜色，可能可以加收附加费接单。",
+      "en": "If you need 30, we may accept it at a surcharge, limited to colors where we have yarn in stock.",
+      "ja": "30枚をご希望の場合、糸の在庫がある色に限り、割増料金でお受けできる可能性がございます。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "为了报价，能告诉我们预想的设计、材质和交期吗？",
+      "en": "For a quote, could you tell us the intended design, material and deadline?",
+      "ja": "お見積りのため、想定されているデザイン・素材・ご希望納期をお知らせいただけますでしょうか。"
+     },
+     {
+      "who": {
+       "zh": "客户（日本小品牌主理人）",
+       "en": "Client (Japanese indie brand owner)",
+       "ja": "お客様（日本の小さなブランドのオーナー）"
+      },
+      "zh": "设计图见附件，交期是三个月后。",
+      "en": "I'm attaching the design sketch. The deadline is three months from now.",
+      "ja": "デザイン画を添付します。納期は3か月後です。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "已收到。明天内给您发概算报价。",
+      "en": "Received. We will send a rough quote by tomorrow.",
+      "ja": "拝受いたしました。明日中に概算のお見積りをお送りいたします。"
+     }
+    ],
+    "tip": {
+     "zh": "表单询盘要当天回，先回答 MOQ，再问设计、材料、交期三件事，给出下一步的具体时间。",
+     "en": "Reply to form inquiries the same day. Answer MOQ first, ask the three key things (design, material, deadline) and promise a concrete next step.",
+     "ja": "フォーム経由の問い合わせは当日返信。まずMOQに答え、デザイン・素材・納期の3点を尋ね、次の具体的な期日を約束します。"
+    }
+   }
+  ],
+  "ap-11": [
+   {
+    "title": {
+     "zh": "手机拍的「挑次品」视频带来询价",
+     "en": "The phone video of sorting defects brings an inquiry",
+     "ja": "「不良品を選別する」スマホ動画から問い合わせ"
+    },
+    "where": "Instagram",
+    "orig": "ja",
+    "setup": {
+     "zh": "你发了一条 20 秒的视频：工人在检品，把不合格的扔进箱子。一个日本品牌留言私信你。",
+     "en": "You post a 20-second video of a worker inspecting and tossing defects into a bin. A Japanese brand DMs you.",
+     "ja": "検品で不良品を箱に入れる作業員の20秒動画を投稿。日本のブランドからDMが届く。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "客户（日本小品牌主理人）",
+       "en": "Client (Japanese indie brand owner)",
+       "ja": "お客様（日本の小さなブランドのオーナー）"
+      },
+      "zh": "看了您的视频。把不良品认真挑出来的样子很有印象。",
+      "en": "I watched the video. Seeing the defects being properly sorted was impressive.",
+      "ja": "動画拝見しました。不良品をきちんと選別している様子が印象的でした。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "谢谢您观看。我们的基本做法是全数检品。",
+      "en": "Thank you for watching. Full inspection is our standard.",
+      "ja": "ご覧いただきありがとうございます。弊社では全数検品を基本としております。"
+     },
+     {
+      "who": {
+       "zh": "客户（日本小品牌主理人）",
+       "en": "Client (Japanese indie brand owner)",
+       "ja": "お客様（日本の小さなブランドのオーナー）"
+      },
+      "zh": "其实我们现在的工厂次品很多，很头疼。T 恤 200 件能做吗？",
+      "en": "Actually we have many defects at our current factory. Is 200 T-shirts possible?",
+      "ja": "実は今の工場で不良が多くて困っています。Tシャツ200枚は可能でしょうか？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "当然可以。能告诉我您想要的面料和尺码范围吗？",
+      "en": "Of course. Could you tell us the fabric and size range you want?",
+      "ja": "もちろんです。ご希望の生地とサイズ展開を教えていただけますか。"
+     },
+     {
+      "who": {
+       "zh": "客户（日本小品牌主理人）",
+       "en": "Client (Japanese indie brand owner)",
+       "ja": "お客様（日本の小さなブランドのオーナー）"
+      },
+      "zh": "20 支的平纹单面布，S、M、L。",
+      "en": "20-count jersey, sizes S, M and L.",
+      "ja": "20番手の天竺で、S・M・Lでお願いします。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "明白了。如果您用 LINE 联系更方便，我们要不要换到那边？",
+      "en": "Understood. If LINE is easier, shall we move there?",
+      "ja": "承知いたしました。LINEの方がご連絡しやすければ、そちらに移りましょうか。"
+     }
+    ],
+    "tip": {
+     "zh": "精修的宣传片很难让人信，手机拍的「我们认真挑次品」反而让人觉得这厂靠谱。私信里自然带到 LINE。",
+     "en": "Polished promo films rarely convince; a phone clip of honestly sorting defects does. Move the chat to LINE naturally.",
+     "ja": "凝った宣伝動画より、スマホで撮った「不良を真剣に選別する」映像の方が信頼されます。DMの流れでLINEに移行します。"
+    }
+   },
+   {
+    "title": {
+     "zh": "内容日历：一周三条，每条带「证据」",
+     "en": "Content calendar: three posts a week, each with proof",
+     "ja": "コンテンツ計画：週3本、すべて「証拠」付き"
+    },
+    "where": "Meeting",
+    "orig": "zh",
+    "setup": {
+     "zh": "你和老板定下 Instagram 一周发什么，每条都要让买家看到真实的东西。",
+     "en": "You and the boss plan the week's Instagram posts, each showing something real to buyers.",
+     "ja": "Instagramで1週間に何を投稿するか、社長と決める。どれも買い手に「本物」を見せる内容にする。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "周一：一件样衣从裁剪到缝制的 15 秒延时。周三：质检员量尺寸的特写。周五：装箱出货。",
+      "en": "Monday: a 15-second timelapse of a sample from cutting to sewing. Wednesday: close-up of the QC measuring. Friday: packing and shipping.",
+      "ja": "月曜：サンプル1着が裁断から縫製まで進む15秒のタイムラプス。水曜：検品員が寸法を測るアップ。金曜：梱包と出荷。"
+     },
+     {
+      "who": {
+       "zh": "老板（你家人）",
+       "en": "Boss (your family)",
+       "ja": "社長（ご家族）"
+      },
+      "zh": "要不要放我们的客户 logo？",
+      "en": "Should we post client logos?",
+      "ja": "お客さんのロゴも出すか？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "一定先问客户同意，没同意就只发产品，不露品牌，也不能露他们没发布的设计。",
+      "en": "Always ask the client first. Without consent, show only the product, no brand, and never unreleased designs.",
+      "ja": "必ず先にお客様の了承を取ります。了承がなければ商品だけで、ブランド名は出さず、未発表のデザインも出しません。"
+     },
+     {
+      "who": {
+       "zh": "老板（你家人）",
+       "en": "Boss (your family)",
+       "ja": "社長（ご家族）"
+      },
+      "zh": "日本客户看不懂中文怎么办？",
+      "en": "What if Japanese clients can't read Chinese?",
+      "ja": "日本のお客さんは中国語が読めないがどうする？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "字幕用日文短句，比如「全数検品中」「50枚から対応」，评论区用日文回。",
+      "en": "Use short Japanese captions like 'inspecting every piece' and 'from 50 pieces', and reply to comments in Japanese.",
+      "ja": "字幕は「全数検品中」「50枚から対応」のような短い日本語にして、コメントも日本語で返信します。"
+     },
+     {
+      "who": {
+       "zh": "老板（你家人）",
+       "en": "Boss (your family)",
+       "ja": "社長（ご家族）"
+      },
+      "zh": "私信来了呢？",
+      "en": "And when DMs come in?",
+      "ja": "DMが来たらどうする？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "当天回，先感谢，再问用途和数量，然后邀请去 LINE。",
+      "en": "Reply the same day, thank them, ask about use and quantity, then invite them to LINE.",
+      "ja": "当日中に返信し、お礼を言ってから用途と数量を尋ね、LINEに誘導します。"
+     }
+    ],
+    "tip": {
+     "zh": "内容是「证据」：过程、尺寸、出货，而不是口号。尊重客户隐私，并用目标市场的语言做字幕。",
+     "en": "Content is proof: process, measurements, shipping, not slogans. Respect client privacy and caption in the target market's language.",
+     "ja": "コンテンツは「証拠」です。スローガンではなく、工程・寸法・出荷を見せます。お客様の機密を守り、字幕は対象市場の言語にします。"
+    }
+   }
+  ],
+  "ap-12": [
+   {
+    "title": {
+     "zh": "展会上收名片，当场写下一句话",
+     "en": "Collecting cards at the show and noting one line on the spot",
+     "ja": "展示会で名刺を受け取り、その場で一言メモ"
+    },
+    "where": "Trade show",
+    "orig": "ja",
+    "setup": {
+     "zh": "你在东京展会上，一位日本买手来到展位，聊了几分钟，你当场记录并约好下一步。",
+     "en": "At a Tokyo show a Japanese buyer visits your booth, you chat for a few minutes and note the next step on the spot.",
+     "ja": "東京の展示会で日本のバイヤーがブースに来場。数分話し、その場でメモを取り次の約束をする。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "客户（日本小品牌主理人）",
+       "en": "Client (Japanese indie brand owner)",
+       "ja": "お客様（日本の小さなブランドのオーナー）"
+      },
+      "zh": "我看了针织样品。这个颜色很适合秋冬。",
+      "en": "I saw the knit samples. This color is just right for fall/winter.",
+      "ja": "ニットのサンプルを拝見しました。この色は秋冬にちょうど良いですね。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "谢谢。能问一下您的预算和每个款的数量吗？",
+      "en": "Thank you. May I ask about your budget and quantity per style?",
+      "ja": "ありがとうございます。ご予算と、1型あたりの枚数を伺ってもよろしいでしょうか。"
+     },
+     {
+      "who": {
+       "zh": "客户（日本小品牌主理人）",
+       "en": "Client (Japanese indie brand owner)",
+       "ja": "お客様（日本の小さなブランドのオーナー）"
+      },
+      "zh": "一个款大概 80 件，希望 3 月前上架。",
+      "en": "About 80 per style, and I want it in stores by March.",
+      "ja": "1型80枚くらいで、3月までには店頭に並べたいです。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "明白了。可以给我您的名片吗？我当场记一下。",
+      "en": "Understood. May I have your card? Let me take a note right now.",
+      "ja": "承知いたしました。お名刺をいただけますでしょうか。この場でメモを取らせてください。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "三天内我把报价和面料样本清单发给您。联系邮箱用这个可以吗？",
+      "en": "Within 3 days I'll send a quote and a fabric swatch list. Is this email address fine?",
+      "ja": "3日以内に、お見積りと生地見本のリストをお送りします。ご連絡先はこちらのメールアドレスでよろしいでしょうか。"
+     },
+     {
+      "who": {
+       "zh": "客户（日本小品牌主理人）",
+       "en": "Client (Japanese indie brand owner)",
+       "ja": "お客様（日本の小さなブランドのオーナー）"
+      },
+      "zh": "可以，麻烦了，期待。",
+      "en": "Yes, please. I look forward to it.",
+      "ja": "はい、お願いいたします。楽しみにしております。"
+     }
+    ],
+    "tip": {
+     "zh": "名片背面立刻写：对方要什么、数量、时间、你答应的下一步。会后 72 小时内就按这行字去跟进，别等回国。",
+     "en": "Write on the back of each card right away: what they want, quantity, timing and your promised next step. Follow up within 72 hours using that line.",
+     "ja": "名刺の裏に、相手の要望・数量・時期・約束した次の一手をその場で書きます。展示会後72時間以内にそのメモを基に連絡します。"
+    }
+   },
+   {
+    "title": {
+     "zh": "会后 72 小时：80 张名片只跟进有价值的",
+     "en": "72 hours after: follow up only the valuable cards",
+     "ja": "展示会後72時間：80枚の名刺から価値ある先を優先"
+    },
+    "where": "Meeting",
+    "orig": "zh",
+    "setup": {
+     "zh": "回国第二天，老板看着一摞名片发愁，你把名片分 A/B/C 并安排跟进。",
+     "en": "The day after returning, your boss stares at a pile of cards. You sort them into A/B/C and schedule follow-ups.",
+     "ja": "帰国翌日、社長が名刺の山を前に困っている。A/B/Cに分けてフォローの予定を立てる。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "老板（你家人）",
+       "en": "Boss (your family)",
+       "ja": "社長（ご家族）"
+      },
+      "zh": "80 张名片，全都要联系吗？",
+      "en": "80 cards. Do we contact all of them?",
+      "ja": "名刺80枚、全部に連絡するのか？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "先分类。A 是有明确数量和时间的，大概 12 个，今天内发邮件。",
+      "en": "Sort first. A is those with a clear quantity and timing, around 12, emailed today.",
+      "ja": "まず分類します。Aは数量と時期が明確な約12社で、今日中にメールします。"
+     },
+     {
+      "who": {
+       "zh": "老板（你家人）",
+       "en": "Boss (your family)",
+       "ja": "社長（ご家族）"
+      },
+      "zh": "B 呢？",
+      "en": "And B?",
+      "ja": "Bは？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "B 是有兴趣但没说量的，约 25 个，三天内发个性化邮件加一个案例。C 是随便看看的，进月度邮件名单就好。",
+      "en": "B are interested but gave no quantity, about 25. A personalized email with one case within three days. C are browsers, just the monthly list.",
+      "ja": "Bは興味はあるが数量未定の約25社で、3日以内に個別メールと事例を1件添えて送ります。Cは冷やかしなので月次メールのリストに入れるだけです。"
+     },
+     {
+      "who": {
+       "zh": "老板（你家人）",
+       "en": "Boss (your family)",
+       "ja": "社長（ご家族）"
+      },
+      "zh": "上次 80 张名片一个月没人跟进，这次怎么不重蹈？",
+      "en": "Last time 80 cards sat for a month. How do we avoid that?",
+      "ja": "前回は80枚の名刺を1か月放置したが、今回はどう防ぐ？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "我把名单录进表格，写清负责人和跟进日期，72 小时、一周、一个月各检查一次。",
+      "en": "I'll log the list in a sheet with owners and follow-up dates, and check at 72 hours, one week and one month.",
+      "ja": "一覧を表に入力し、担当者とフォロー日を明記します。72時間後・1週間後・1か月後に確認します。"
+     }
+    ],
+    "tip": {
+     "zh": "展会的钱在会后才赚回来。名片分级、写明下一步、设日期检查，比多收 20 张名片更重要。",
+     "en": "A show pays off after it ends. Grading cards, writing the next step and setting check dates matter more than 20 extra cards.",
+     "ja": "展示会の費用は終了後に回収できます。名刺のランク分け・次の一手の明記・確認日の設定が、名刺を20枚多く集めるより重要です。"
+    }
+   }
+  ],
+  "ap-13": [
+   {
+    "title": {
+     "zh": "给日本设计师的第一封邮件：礼貌、具体、有凭证",
+     "en": "First email to a Japanese designer: polite, specific, with proof",
+     "ja": "日本のデザイナーへの初回メール：丁寧・具体的・裏付け付き"
+    },
+    "where": "Email",
+    "orig": "ja",
+    "setup": {
+     "zh": "上次英文式直邮被沉默，这次你按日本习惯重写：敬语、具体数字、仕様書的下一步。",
+     "en": "Your last blunt English-style email got silence. This time you rewrite it Japanese-style: keigo, concrete numbers, spec sheet as next step.",
+     "ja": "前回の英語的な直球メールは無視された。今回は敬語・具体的な数字・仕様書への次のステップで書き直す。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "主题：【可小批量】针织缝制咨询（附本厂实绩资料）",
+      "en": "Subject: [Small-lot OK] Knitwear sewing inquiry (with our track record)",
+      "ja": "件名：【小ロット対応】ニット縫製のご相談（弊社実績資料つき）"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "冒昧来信。我姓陈，在宁波经营一家缝纫工厂。",
+      "en": "Sorry for the sudden email. I'm Chen, running a sewing factory in Ningbo.",
+      "ja": "突然のご連絡失礼いたします。寧波で縫製工場を営んでおります、陳と申します。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "看了贵品牌的系列，希望能帮上忙，所以来信。",
+      "en": "After seeing your collection, I'd be glad to help, so I'm writing.",
+      "ja": "貴ブランドのコレクションを拝見し、ぜひお力になれればと存じ、ご連絡いたしました。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "我们一个款 50 件起做，已给 7 个日本品牌交货。附上了检验标准书和交货案例。",
+      "en": "We deliver from 50 per style to 7 Japanese brands. We attached our inspection standards and delivery examples.",
+      "ja": "弊社は1型50枚から、日本のブランド様7社に納品しております。検品基準書と納品事例を添付いたしました。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "如果还没有规格书，可以用我们的模板。请您考虑，拜托了。",
+      "en": "If you don't have a spec sheet yet, you can use our template. We appreciate your consideration.",
+      "ja": "仕様書がまだでしたら、弊社のひな形をお使いいただけます。ご検討のほど、何卒よろしくお願い申し上げます。"
+     }
+    ],
+    "tip": {
+     "zh": "日本客户看三样：是否足够尊重（敬语）、是否足够具体（数字、仕様書）、是否可信（实绩、检品资料）。不要只发价格表。",
+     "en": "Japanese buyers look for respect (keigo), specificity (numbers, spec sheet) and credibility (track record, QC documents). Never send only a price list.",
+     "ja": "日本のお客様は「敬意（敬語）」「具体性（数字・仕様書）」「信頼（実績・検品資料）」を見ます。価格表だけを送るのは避けます。"
+    }
+   },
+   {
+    "title": {
+     "zh": "LINE 上的决策节奏：别催，用事实推进",
+     "en": "Decision pace on LINE: don't push, move with facts",
+     "ja": "LINEでの意思決定：急かさず、事実で進める"
+    },
+    "where": "LINE",
+    "orig": "ja",
+    "setup": {
+     "zh": "客户收到报价后一周没回，你按日本习惯礼貌跟进，不催。",
+     "en": "The client hasn't replied for a week after the quote. You follow up politely, Japanese-style, without pushing.",
+     "ja": "見積もり後、お客様から1週間返信がない。日本流に丁寧にフォローし、急かさない。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "承蒙关照。上次报价的事，有没有不清楚的地方？",
+      "en": "Hello. Regarding the quote we sent, do you have any questions?",
+      "ja": "お世話になっております。先日のお見積りの件で、ご不明な点などございませんでしょうか。"
+     },
+     {
+      "who": {
+       "zh": "客户（日本小品牌主理人）",
+       "en": "Client (Japanese indie brand owner)",
+       "ja": "お客様（日本の小さなブランドのオーナー）"
+      },
+      "zh": "谢谢联系。公司内部确认花了些时间。",
+      "en": "Thank you for contacting me. Checking internally is taking time.",
+      "ja": "ご連絡ありがとうございます。社内確認に時間がかかっておりまして。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "明白了。供您参考，我把尺码表和面料水洗测试结果发给您。",
+      "en": "Understood. For your review, I'll send the size chart and fabric wash test results.",
+      "ja": "承知いたしました。ご検討の材料として、サイズ表と生地の洗濯試験結果をお送りいたします。"
+     },
+     {
+      "who": {
+       "zh": "客户（日本小品牌主理人）",
+       "en": "Client (Japanese indie brand owner)",
+       "ja": "お客様（日本の小さなブランドのオーナー）"
+      },
+      "zh": "谢谢，我想给上司看，帮大忙了。",
+      "en": "Thank you. I want to show my manager, so this helps.",
+      "ja": "ありがとうございます。上司に見せたいので助かります。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "不着急，您方便时再联系。下次我 25 号再联系您，可以吗？",
+      "en": "There's no rush. Please contact us whenever convenient. May I check back on the 25th?",
+      "ja": "お急ぎではございませんので、ご都合のよい時にご連絡くださいませ。25日にあらためてご連絡してもよろしいでしょうか。"
+     },
+     {
+      "who": {
+       "zh": "客户（日本小品牌主理人）",
+       "en": "Client (Japanese indie brand owner)",
+       "ja": "お客様（日本の小さなブランドのオーナー）"
+      },
+      "zh": "好的，麻烦了。",
+      "en": "Yes, please.",
+      "ja": "はい、お願いします。"
+     }
+    ],
+    "tip": {
+     "zh": "日本公司内部层层确认，慢是常态。用「补充材料」代替催促，并约好下次联系的日期，既尊重又不会石沉大海。",
+     "en": "Japanese firms check internally in layers, so slow is normal. Offer extra material instead of pushing, and agree on the next contact date.",
+     "ja": "日本企業は社内で段階的に確認するため、遅いのが普通です。催促ではなく補足資料を送り、次回連絡日を約束すれば、失礼なく流れが止まりません。"
+    }
+   }
+  ],
+  "ap-14": [
+   {
+    "title": {
+     "zh": "「MOQ 多少？」：24 小时内回 8 个关键信息",
+     "en": "'What's the MOQ?': reply within 24h covering the 8 key points",
+     "ja": "「MOQは？」：24時間以内に8つの要点で返信"
+    },
+    "where": "Email",
+    "orig": "en",
+    "setup": {
+     "zh": "一位欧洲买家只发了一句 MOQ 的问题。你不只回数字，而是把关键信息一次问齐。",
+     "en": "A European buyer sends only one line asking MOQ. You don't just give a number; you ask for the key information at once.",
+     "ja": "欧州のバイヤーがMOQだけ質問。数字だけでなく、必要な情報をまとめて確認する。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "海外买家",
+       "en": "Overseas buyer",
+       "ja": "海外のバイヤー"
+      },
+      "zh": "你好，你们亚麻衬衫的 MOQ 是多少？",
+      "en": "Hi, what's your MOQ for linen shirts?",
+      "ja": "こんにちは、リネンシャツのMOQはいくつですか？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "你好，谢谢来信！我们的起订量是每款每色 100 件，小单也可以谈。",
+      "en": "Hi, thanks for writing! Our MOQ is 100 pieces per style per color, and small orders can be discussed.",
+      "ja": "こんにちは、ご連絡ありがとうございます。MOQは1型1色100枚で、小ロットはご相談可能です。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "为了准确报价，想跟您确认几项：款式或图片、面料克重、尺码范围、颜色数、目标数量、目标价、交期、目的港。",
+      "en": "To quote accurately, could you confirm: style or picture, fabric weight, size range, colors, target quantity, target price, deadline and destination port?",
+      "ja": "正確なお見積りのため、確認させてください：デザインまたは画像、生地の目付け、サイズ展開、色数、希望数量、目標価格、納期、仕向港。"
+     },
+     {
+      "who": {
+       "zh": "海外买家",
+       "en": "Overseas buyer",
+       "ja": "海外のバイヤー"
+      },
+      "zh": "图片在这里。300 件，两个颜色，目标价 14 美元，7 月前到汉堡。",
+      "en": "Here's a picture. 300 pieces, two colors, target $14, to Hamburg by July.",
+      "ja": "画像はこちらです。300枚、2色、目標価格14ドル、7月にハンブルク着。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "收到。FOB 13.8 美元，含包装，交期 45 天。付款 30% 预付，剩余出货前付清，您看可以吗？",
+      "en": "Received. FOB is $13.8 including packaging, lead time 45 days. Payment 30% upfront and the rest before shipment. Does that work?",
+      "ja": "承知しました。FOB価格13.8ドル、梱包込み、納期45日。支払いは前払い30%、残りは出荷前でいかがでしょうか。"
+     },
+     {
+      "who": {
+       "zh": "海外买家",
+       "en": "Overseas buyer",
+       "ja": "海外のバイヤー"
+      },
+      "zh": "可以，请发 PI（形式发票）。",
+      "en": "Sounds good. Please send a PI.",
+      "ja": "問題ありません。PI（プロフォーマインボイス）を送ってください。"
+     }
+    ],
+    "tip": {
+     "zh": "只回 MOQ 就等于把对方推到别家。先答问题，再一次问齐 8 个信息，24 小时内给出完整格式的报价。",
+     "en": "Answering only MOQ pushes them to a competitor. Answer, then ask all 8 key items at once, and deliver a full-format quote within 24 hours.",
+     "ja": "MOQだけ答えると競合に流れます。質問に答えたうえで8項目をまとめて聞き、24時間以内に完全な形式の見積りを出します。"
+    }
+   },
+   {
+    "title": {
+     "zh": "样衣打完客户消失：识别白嫖并止损",
+     "en": "Client vanishes after samples: spot freeloaders and cut losses",
+     "ja": "サンプル後に連絡が途絶える：タダ取りを見抜く"
+    },
+    "where": "Meeting",
+    "orig": "zh",
+    "setup": {
+     "zh": "有人一次要 5 款样衣，又不回答数量和预算。你和老板制定规则。",
+     "en": "Someone asked for 5 samples but won't state quantity or budget. You and the boss set rules.",
+     "ja": "1度に5着のサンプルを求めながら、数量も予算も答えない人がいる。社長とルールを決める。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "老板（你家人）",
+       "en": "Boss (your family)",
+       "ja": "社長（ご家族）"
+      },
+      "zh": "他要 5 款样衣，免费，说以后给大单。",
+      "en": "He wants 5 free samples and says a big order will follow.",
+      "ja": "5着のサンプルを無料で、そのうち大口注文を出すと言っている。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "先问数量、预算、上市时间，这三个都不回答的，基本是白嫖。",
+      "en": "Ask quantity, budget and launch date first. If he answers none, he's likely a freeloader.",
+      "ja": "まず数量・予算・発売時期を聞きます。3つとも答えない人は、ほぼタダ取りです。"
+     },
+     {
+      "who": {
+       "zh": "老板（你家人）",
+       "en": "Boss (your family)",
+       "ja": "社長（ご家族）"
+      },
+      "zh": "如果他只回答一部分呢？",
+      "en": "What if he answers only part?",
+      "ja": "一部しか答えなかったら？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "最多同意 1 款，收样品费，大货下单后抵扣，快递到付。其余几款等他先付钱。",
+      "en": "At most 1 style, with a sample fee credited against the bulk order and freight collect. Others wait until he pays.",
+      "ja": "最大でも1着、サンプル代を受け取り、本発注で控除、送料は着払いです。残りは先に支払いが確認できてからです。"
+     },
+     {
+      "who": {
+       "zh": "老板（你家人）",
+       "en": "Boss (your family)",
+       "ja": "社長（ご家族）"
+      },
+      "zh": "他的设计图被别家拿去怎么办？",
+      "en": "What if his design gets used by another factory?",
+      "ja": "彼のデザイン画が他の工場に使われたらどうする？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "先签保密协议（NDA），样衣上不放他的标签。我们自己也不拿他的版型给别人。",
+      "en": "Sign an NDA first and don't put his label on samples. We also never share his patterns with others.",
+      "ja": "先にNDA（秘密保持契約）を結び、サンプルに彼のタグは付けません。当社も彼の型紙を他に流用しません。"
+     }
+    ],
+    "tip": {
+     "zh": "样衣是成本。用「三个问题 + 样品费可抵扣 + NDA」筛选，既不得罪真客户，也挡住白嫖。",
+     "en": "Samples are a cost. 'Three questions + creditable fee + NDA' keeps real clients happy and blocks freeloaders.",
+     "ja": "サンプルはコストです。「3つの質問＋控除可能なサンプル代＋NDA」で、本物のお客様を失わずにタダ取りを防げます。"
+    }
+   }
+  ],
+  "ap-15": [
+   {
+    "title": {
+     "zh": "跟货代和面料商：UFLPA 要棉花溯源",
+     "en": "Forwarder and fabric supplier: UFLPA needs cotton traceability",
+     "ja": "フォワーダーと生地商：UFLPAで綿の原産地証明が必要"
+    },
+    "where": "Phone",
+    "orig": "zh",
+    "setup": {
+     "zh": "一批发往美国的衬衫被海关扣下，要棉花溯源。你电话先找货代，再找面料商。",
+     "en": "A shirt shipment to the US was detained and customs wants cotton traceability. You call the forwarder, then the fabric supplier.",
+     "ja": "米国向けシャツが税関で止められ、綿の原産地証明を求められた。まずフォワーダー、次に生地商へ電話する。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "货代",
+       "en": "Freight forwarder",
+       "ja": "フォワーダー"
+      },
+      "zh": "海关要的是 UFLPA 合规文件，要证明棉花不来自新疆，还要整条供应链的采购记录。",
+      "en": "Customs wants UFLPA compliance documents proving the cotton isn't from Xinjiang, plus purchase records along the whole chain.",
+      "ja": "税関が求めているのはUFLPA関連書類で、綿が新疆産でないことと、サプライチェーン全体の購入記録です。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "收到，我现在联系面料商拿原料证明。",
+      "en": "Got it. I'll contact the fabric supplier for origin proof now.",
+      "ja": "わかりました。今から生地商に連絡して原料証明を取ります。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "（打给面料商）上批衬衫布的纱线是哪里来的？有棉花产地证明和发票吗？",
+      "en": "(Calling supplier) For the last batch of shirting, where did the yarn come from? Do you have cotton origin certificates and invoices?",
+      "ja": "（生地商へ）前回のシャツ地の糸はどこ産ですか？綿花の産地証明と請求書はありますか？"
+     },
+     {
+      "who": {
+       "zh": "面料供应商",
+       "en": "Fabric supplier",
+       "ja": "生地サプライヤー"
+      },
+      "zh": "我们用的是进口棉，有报关单和纺纱厂的批次记录，我发给你。",
+      "en": "We used imported cotton. I have the customs declaration and the spinning mill's batch records. I'll send them.",
+      "ja": "輸入綿を使っています。通関書類と紡績工場のロット記録があるので送ります。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "麻烦把原产国、批号、数量都标清，我整理成一份溯源包给货代。",
+      "en": "Please mark origin country, batch number and quantity clearly. I'll compile a traceability package for the forwarder.",
+      "ja": "原産国・ロット番号・数量を明記してください。私がトレーサビリティ資料にまとめてフォワーダーへ渡します。"
+     },
+     {
+      "who": {
+       "zh": "面料供应商",
+       "en": "Fabric supplier",
+       "ja": "生地サプライヤー"
+      },
+      "zh": "今天下午发你。以后每批都留一份。",
+      "en": "This afternoon. And from now on keep a copy for every batch.",
+      "ja": "今日の午後に送ります。今後は毎ロット控えを残しましょう。"
+     }
+    ],
+    "tip": {
+     "zh": "合规不是证书挂墙上，而是每批货都能回答「棉从哪来」。从下单起就让面料商留溯源记录，出事才找已经晚了。",
+     "en": "Compliance isn't a certificate on the wall; every shipment should answer 'where did the cotton come from'. Ask suppliers to keep trace records from the order, not after a detention.",
+     "ja": "コンプライアンスは壁の証明書ではなく、どのロットでも「綿はどこから来たか」に答えられることです。発注時から生地商に記録を残してもらい、止められてから探すのでは遅すぎます。"
+    }
+   },
+   {
+    "title": {
+     "zh": "日本品牌问：你们有 OEKO-TEX 吗？",
+     "en": "A Japanese brand asks: do you have OEKO-TEX?",
+     "ja": "日本のブランド「OEKO-TEXはお持ちですか」"
+    },
+    "where": "Email",
+    "orig": "ja",
+    "setup": {
+     "zh": "日本客户在做婴儿用品系列，邮件里问面料有没有安全认证。",
+     "en": "A Japanese client making a baby line asks by email whether your fabric has safety certification.",
+     "ja": "ベビー用品ラインを作る日本のお客様が、生地に安全認証があるかメールで質問。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "客户（日本小品牌主理人）",
+       "en": "Client (Japanese indie brand owner)",
+       "ja": "お客様（日本の小さなブランドのオーナー）"
+      },
+      "zh": "我在考虑做婴儿 T 恤。你们的面料有 OEKO-TEX 认证吗？",
+      "en": "I'm planning baby T-shirts. Is your fabric OEKO-TEX certified?",
+      "ja": "ベビー向けのTシャツを検討しています。生地はOEKO-TEXの認証を取得されていますか？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "谢谢咨询。我们的面料供应商持有 STANDARD 100 by OEKO-TEX 证书。",
+      "en": "Thank you for asking. Our fabric supplier holds a STANDARD 100 by OEKO-TEX certificate.",
+      "ja": "お問い合わせありがとうございます。生地の仕入先が、STANDARD 100 by OEKO-TEXの証明書を保有しております。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "已附上证书复印件和适用面料的品号，有效期到明年 3 月。",
+      "en": "I've attached a copy of the certificate and the covered fabric article number. It's valid until March next year.",
+      "ja": "証明書の写しと、対象となる生地の品番を添付いたしました。有効期限は来年3月でございます。"
+     },
+     {
+      "who": {
+       "zh": "客户（日本小品牌主理人）",
+       "en": "Client (Japanese indie brand owner)",
+       "ja": "お客様（日本の小さなブランドのオーナー）"
+      },
+      "zh": "谢谢。吊牌和洗涤标识也能按日本标准做吗？",
+      "en": "Thank you. Can the labels and care symbols follow Japanese standards?",
+      "ja": "ありがとうございます。タグ表示や洗濯表示も日本の規格に合わせられますか？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "可以，我们会制作符合 JIS 标准的洗涤标识和日文成分标签。",
+      "en": "Yes, we'll prepare JIS-compliant care symbols and composition labels in Japanese.",
+      "ja": "はい、JIS規格に準拠した洗濯表示と、日本語の組成表示を作成いたします。"
+     },
+     {
+      "who": {
+       "zh": "客户（日本小品牌主理人）",
+       "en": "Client (Japanese indie brand owner)",
+       "ja": "お客様（日本の小さなブランドのオーナー）"
+      },
+      "zh": "放心了，那就按这个进行。",
+      "en": "That's reassuring. Please proceed.",
+      "ja": "安心しました。そのまま進めてください。"
+     }
+    ],
+    "tip": {
+     "zh": "别说「我们有认证」就完，要拿出证书编号、对应哪块面料、有效期。标签也按目的市场的规则做。",
+     "en": "Don't just say 'we're certified'. Show the certificate, which fabric it covers and its expiry. Labels must follow the destination market's rules too.",
+     "ja": "「認証があります」だけでは不十分で、証明書・対象生地・有効期限を提示します。ラベルも仕向け国の規則に合わせます。"
+    }
+   }
+  ],
+  "ap-16": [
+   {
+    "title": {
+     "zh": "交货两周后的跟进：问使用情况，顺带推荐新面料",
+     "en": "Two weeks after delivery: ask how it went, suggest new fabric",
+     "ja": "納品2週間後のフォロー：使用感を伺い、新生地を提案"
+    },
+    "where": "LINE",
+    "orig": "ja",
+    "setup": {
+     "zh": "春季款交货后两周，你主动在 LINE 上问客户销售情况，并预告翻单节奏。",
+     "en": "Two weeks after delivering spring styles, you proactively ask on LINE about sales and the reorder timing.",
+     "ja": "春物の納品から2週間後、LINEで販売状況を伺い、追加生産のタイミングも確認する。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "承蒙关照。前阵子交货的衬衫卖得怎么样？",
+      "en": "Hello. How are the shirts we delivered selling?",
+      "ja": "お世話になっております。先日納品したシャツの売れ行きはいかがでしょうか。"
+     },
+     {
+      "who": {
+       "zh": "客户（日本小品牌主理人）",
+       "en": "Client (Japanese indie brand owner)",
+       "ja": "お客様（日本の小さなブランドのオーナー）"
+      },
+      "zh": "谢谢联系。其实 M 码已经快卖完了。",
+      "en": "Thank you. In fact, size M is almost sold out.",
+      "ja": "ご連絡ありがとうございます。実はMサイズがほぼ完売しているんです。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "那太好了。如果考虑加单，提前 45 天下单，7 月前能交货。",
+      "en": "That's wonderful. If you're considering a reorder, order 45 days ahead and we can deliver before July.",
+      "ja": "それは何よりです。追加生産をお考えでしたら、45日前までにご発注いただければ、7月前にお届けできます。"
+     },
+     {
+      "who": {
+       "zh": "客户（日本小品牌主理人）",
+       "en": "Client (Japanese indie brand owner)",
+       "ja": "お客様（日本の小さなブランドのオーナー）"
+      },
+      "zh": "以 M 码为主，追加 100 件。",
+      "en": "M-focused, 100 more pieces.",
+      "ja": "M中心で、100枚追加したいです。"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "明白了。另外秋冬用的新混纺亚麻到货了，可以寄样布给您吗？",
+      "en": "Understood. Also, a new blended linen arrived for fall/winter. May I send swatches?",
+      "ja": "承知いたしました。あわせて、秋冬向けの新しい混紡リネンが入荷しましたので、見本をお送りしてもよろしいでしょうか。"
+     },
+     {
+      "who": {
+       "zh": "客户（日本小品牌主理人）",
+       "en": "Client (Japanese indie brand owner)",
+       "ja": "お客様（日本の小さなブランドのオーナー）"
+      },
+      "zh": "好的，请寄。",
+      "en": "Yes, please.",
+      "ja": "ぜひお願いします。"
+     }
+    ],
+    "tip": {
+     "zh": "复购靠的是主动问：卖得怎么样、什么卖得好、下次什么时候下单。顺势推新面料，让客户觉得你在帮他赚钱。",
+     "en": "Reorders come from proactive asking: how it sold, what sold best, when the next order is. Mention new fabric so the client feels you help him earn.",
+     "ja": "リピートは自分から聞くことで生まれます。売れ行き・売れ筋・次回発注時期を伺い、新生地を提案して「利益に貢献してくれる」と感じてもらいます。"
+    }
+   },
+   {
+    "title": {
+     "zh": "ABC 分级和转介绍：和老板整理客户表",
+     "en": "ABC grading and referrals: cleaning the client sheet with the boss",
+     "ja": "ABC分類と紹介：社長と顧客表を整理"
+    },
+    "where": "Meeting",
+    "orig": "zh",
+    "setup": {
+     "zh": "年底，你们把 30 个客户按贡献分 A/B/C，再决定怎么维护。",
+     "en": "At year end, you grade 30 clients by contribution into A/B/C and plan how to look after each.",
+     "ja": "年末、30社の顧客を貢献度でA/B/Cに分け、それぞれの関係維持の方法を決める。"
+    },
+    "lines": [
+     {
+      "who": {
+       "zh": "老板（你家人）",
+       "en": "Boss (your family)",
+       "ja": "社長（ご家族）"
+      },
+      "zh": "哪些算 A 类？",
+      "en": "Who counts as A?",
+      "ja": "どれがAクラスだ？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "一年下 3 次以上、金额靠前的，大概 5 家。每月主动联系一次，新面料先给他们看。",
+      "en": "Those ordering 3+ times a year at the top by value, about 5. Contact them monthly and show new fabrics to them first.",
+      "ja": "年3回以上、金額上位の約5社です。毎月こちらから連絡し、新しい生地は真っ先にお見せします。"
+     },
+     {
+      "who": {
+       "zh": "老板（你家人）",
+       "en": "Boss (your family)",
+       "ja": "社長（ご家族）"
+      },
+      "zh": "B 和 C 呢？",
+      "en": "B and C?",
+      "ja": "BとCは？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "B 一年下 1 到 2 次，每季度联系一次，提醒翻单时间。C 只下过一次，每年发两次节日问候和新品。",
+      "en": "B orders 1-2 times a year, quarterly contact with a reorder reminder. C ordered once, two seasonal greetings and new-arrival emails a year.",
+      "ja": "Bは年1〜2回の発注で、四半期に1回連絡し、追加生産の時期をお知らせします。Cは1回だけなので、年2回の季節のご挨拶と新作案内を送ります。"
+     },
+     {
+      "who": {
+       "zh": "老板（你家人）",
+       "en": "Boss (your family)",
+       "ja": "社長（ご家族）"
+      },
+      "zh": "怎么让客户帮我们介绍新客户？",
+      "en": "How do we get clients to refer new ones?",
+      "ja": "お客さんに新規を紹介してもらうにはどうする？"
+     },
+     {
+      "who": {
+       "zh": "你（工厂业务）",
+       "en": "You (factory sales)",
+       "ja": "あなた（工場の営業）"
+      },
+      "zh": "只问 A 类，并给理由：介绍成功后，双方下一单都有小优惠。还要用 CRM 记下每个客户的翻单日期，到期自动提醒。",
+      "en": "Ask only A clients, with a reason: a small discount for both sides on the next order if it works out. And log reorder dates in the CRM with automatic reminders.",
+      "ja": "Aクラスだけにお願いし、理由も添えます：紹介が成立したら双方の次回注文に小さな割引。CRMに各社の追加発注日を記録し、時期が来たら自動で通知します。"
+     }
+    ],
+    "tip": {
+     "zh": "维护客户也要看账：分级决定精力分配，CRM 提醒翻单日，转介绍只找最信任你的人。",
+     "en": "Retention needs numbers too: grading allocates effort, CRM reminds reorder dates, and referrals go to those who trust you most.",
+     "ja": "顧客維持も数字で見ます。分類で労力を配分し、CRMで追加発注日を通知し、紹介は最も信頼してくれる相手だけにお願いします。"
+    }
+   }
+  ]
+ }
+}

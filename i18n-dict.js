@@ -585,3 +585,11 @@ Object.assign(window.I18N_DICT, {
  }
 });
 Object.assign(window.I18N_DICT, {"大": {"en": "Large", "ja": "大"}, "中": {"en": "Medium", "ja": "中"}, "小": {"en": "Small", "ja": "小"}, "宽松": {"en": "Relaxed", "ja": "ゆるい"}, "有限": {"en": "Limited", "ja": "制限あり"}, "严格": {"en": "Strict", "ja": "厳しい"}});
+
+Object.assign(window.I18N_DICT, {
+  '<h2 id="sc">实际场景</h2><p class="mute small">这一课的东西在真实工作里长这样。每句都有中文、English、日本語，标 ★ 的是这段对话实际用的语言。</p>': {
+    en: '<h2 id="sc">Real-life scenes</h2><p class="mute small">What this lesson looks like in real work. Every line is in Chinese, English and Japanese; ★ marks the language the conversation actually happens in.</p>',
+    ja: '<h2 id="sc">実際の場面</h2><p class="mute small">このレッスンの内容が、実際の仕事ではこうなります。どのセリフも中国語・英語・日本語つき。★ が実際に話している言語です。</p>'},
+  '" data-jump="sc">实际场景</a>': {en: '" data-jump="sc">Real-life scenes</a>', ja: '" data-jump="sc">実際の場面</a>'},
+  '抄走这一招': {en: 'Steal this move', ja: 'ここをマネしよう'}
+});
