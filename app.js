@@ -93,9 +93,11 @@ async function loadData() {
   if (files[3]) D.plans.apparel = files[3];
   if (files[4]) D.plans.software = files[4];
   D.subs = files[5] || [];
-  let au = await getJSON('audio.json');
-  if (!au) { try { const r = await fetch(PAGES + 'data/audio.json', {cache: 'no-cache'}); if (r.ok) au = await r.json(); } catch (e) {} }
-  D.audio = new Set(au || []);
+  // artifact 不能从别的网站拿音频：那里用打包进 artifact 的 audio-pack（几十个合并的 mp3 + 偏移表），Pages / Railway / 本机直接用 audio/
+  let packed = !/github\.io$|railway\.app$|^localhost$|^127\./.test(location.hostname);
+  try { if (localStorage.getItem('mk-pack') === '1') packed = true; } catch (e) {}
+  if (packed) { D.apk = await getJSON('audio-pack.json'); D.audio = new Set(Object.keys((D.apk || {}).k || {})); }
+  else D.audio = new Set((await getJSON('audio.json')) || []);
   const sc = await Promise.all(['base', 'apparel', 'software'].map(t => getJSON('scenes-' + t + '.json')));
   sc.forEach(f => { if (f) Object.assign(D.scenes, f.scenes || {}); });
   const ph = await Promise.all(['phrases-base.json', 'phrases-apparel1.json', 'phrases-apparel2.json', 'phrases-software.json'].map(getJSON));
@@ -146,7 +148,16 @@ const hasAudio = (lg, t) => D.audio.has(audioKey(lg, plain(t)));
 function spk(text, lg) { const t = plain(text); if (!t) return ''; lg = lg || detectLang(t); if (lg === 'zh' || !D.audio.has(audioKey(lg, t))) return ''; return '<span class="spk" role="button" tabindex="0" aria-label="' + tx('朗读') + '" data-sl="' + lg + '" data-st="' + esc(t) + '">' + SPK + '</span>'; }
 const spkIf = t => (t ? spk(t) : '');
 const PAGES = 'https://yin02.github.io/marketing-app/';
-const AUDIO_BASE = /github\.io$|railway\.app$|^localhost$|^127\./.test(location.hostname) ? 'audio/' : PAGES + 'audio/';
+const AUDIO_BASE = 'audio/';
+const packBuf = {};
+let lastUrl = '';
+async function audioSrc(key) {
+  if (!D.apk) return AUDIO_BASE + key + '.mp3';
+  const [pi, off, len] = D.apk.k[key];
+  const buf = await (packBuf[pi] = packBuf[pi] || fetch(D.apk.p[pi]).then(r => { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); }));
+  if (lastUrl) URL.revokeObjectURL(lastUrl);
+  return (lastUrl = URL.createObjectURL(new Blob([buf.slice(off, off + len)], {type: 'audio/mpeg'})));
+}
 const Speak = (() => {
   let cur = null, token = 0;
   const au = new Audio();
@@ -155,7 +166,7 @@ const Speak = (() => {
       if (my !== token) return res();
       let done = false; const fin = () => { if (!done) { done = true; res(); } };
       au.onended = fin; au.onerror = fin;
-      au.src = AUDIO_BASE + audioKey(lg, text) + '.mp3'; au.play().catch(fin);
+      audioSrc(audioKey(lg, text)).then(u => { if (my !== token) return fin(); au.src = u; au.play().catch(fin); }, () => { delete packBuf[(D.apk.k[audioKey(lg, text)] || [])[0]]; fin(); });
     });
   }
   function stop() { token++; au.pause(); if (cur) cur.classList.remove('on'); cur = null; }
