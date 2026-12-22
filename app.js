@@ -5,7 +5,7 @@ const TRACKS = {
   apparel: {name: tx('服装外贸获客'), short: tx('服装外贸'), color: '#ff2e7e'},
   software: {name: tx('软件产品营销'), short: tx('软件'), color: '#7a6cff'}
 };
-const D = {lessons: [], byId: {}, units: {}, gloss: {}, glossList: [], plans: {}, subs: [], scenes: {}, phr: {items: [], topics: {}, byGloss: {}, byWord: {}},
+const D = {lessons: [], byId: {}, units: {}, gloss: {}, glossList: [], plans: {}, subs: [], scenes: {}, phr: {items: [], topics: {}, byGloss: {}, byWord: {}}, audio: new Set(),
   alt: {en: {byId: {}, units: {}, gloss: {}, plans: {}}, ja: {byId: {}, units: {}, gloss: {}, plans: {}}}};
 const KEY = 'mk1';
 let P = load();
@@ -93,6 +93,9 @@ async function loadData() {
   if (files[3]) D.plans.apparel = files[3];
   if (files[4]) D.plans.software = files[4];
   D.subs = files[5] || [];
+  let au = await getJSON('audio.json');
+  if (!au) { try { const r = await fetch(PAGES + 'data/audio.json', {cache: 'no-cache'}); if (r.ok) au = await r.json(); } catch (e) {} }
+  D.audio = new Set(au || []);
   const sc = await Promise.all(['base', 'apparel', 'software'].map(t => getJSON('scenes-' + t + '.json')));
   sc.forEach(f => { if (f) Object.assign(D.scenes, f.scenes || {}); });
   const ph = await Promise.all(['phrases-base.json', 'phrases-apparel1.json', 'phrases-apparel2.json', 'phrases-software.json'].map(getJSON));
@@ -132,60 +135,36 @@ function altGloss(lg, g) { const A = D.alt[lg].gloss; return (g.full && A['f:' +
 /* 三语对照的渲染：roots = [中文, 英文, 日文] 三份同结构的对象，get 取同一个位置的字符串。
    非对照模式只出第一份；跟中文一样的（比如原文例句）不重复出。 */
 const LGN = {zh: '中', en: 'EN', ja: '日'};
-/* ---------- 朗读：英文 / 日文旁边都有 🔊。先放预生成的本地 TTS 音频（data/audio.json 索引：「语言|原文」→ 文件），
-   没有就用浏览器自带语音。点同一个按钮再点一次 = 停。 ---------- */
+/* ---------- 朗读：只放本地大模型渲染好的真人感配音（tools/tts.py：日文 AivisSpeech 角色声线，英文 IndexTTS-2.5 克隆同一角色）。
+   不用浏览器语音。文件名 = cyrb53("语言|原文") 36 进制，跟 tts.py 一致；data/audio.json 列着已有的文件，没有音频的句子不出 🔊。 ---------- */
 const SPK = '<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M3 10v4h4l5 4V6L7 10H3zm13.5 2a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>';
 function plain(s) { return String(s == null ? '' : s).replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/[*_`#>|]+/g, ' ').replace(/\s+/g, ' ').trim(); }
 function detectLang(s) { if (/[\u3040-\u30ff]/.test(s)) return 'ja'; const h = (s.match(/[\u4e00-\u9fff]/g) || []).length, a = (s.match(/[A-Za-z]/g) || []).length; return h * 2 > a ? 'zh' : 'en'; }
-function spk(text, lg) { const t = plain(text); if (!t) return ''; lg = lg || detectLang(t); return '<span class="spk" role="button" tabindex="0" aria-label="' + tx('朗读') + '" data-sl="' + lg + '" data-st="' + esc(t) + '">' + SPK + '</span>'; }
-const spkIf = t => (t && detectLang(plain(t)) !== 'zh' ? spk(t) : '');
+function cyrb53(str, seed = 0) { let h1 = 0xdeadbeef ^ seed, h2 = 0x41c6ce57 ^ seed; for (let i = 0, ch; i < str.length; i++) { ch = str.charCodeAt(i); h1 = Math.imul(h1 ^ ch, 2654435761); h2 = Math.imul(h2 ^ ch, 1597334677); } h1 = Math.imul(h1 ^ (h1 >>> 16), 2246822507); h1 ^= Math.imul(h2 ^ (h2 >>> 13), 3266489909); h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507); h2 ^= Math.imul(h1 ^ (h1 >>> 13), 3266489909); return 4294967296 * (2097151 & h2) + (h1 >>> 0); }
+const audioKey = (lg, t) => cyrb53(lg + '|' + t).toString(36);
+const hasAudio = (lg, t) => D.audio.has(audioKey(lg, plain(t)));
+function spk(text, lg) { const t = plain(text); if (!t) return ''; lg = lg || detectLang(t); if (lg === 'zh' || !D.audio.has(audioKey(lg, t))) return ''; return '<span class="spk" role="button" tabindex="0" aria-label="' + tx('朗读') + '" data-sl="' + lg + '" data-st="' + esc(t) + '">' + SPK + '</span>'; }
+const spkIf = t => (t ? spk(t) : '');
 const PAGES = 'https://yin02.github.io/marketing-app/';
 const AUDIO_BASE = /github\.io$|railway\.app$|^localhost$|^127\./.test(location.hostname) ? 'audio/' : PAGES + 'audio/';
 const Speak = (() => {
-  let man = null, cur = null, token = 0;
+  let cur = null, token = 0;
   const au = new Audio();
-  async function manifest() {
-    if (man) return man; man = {};
-    try { let r = await fetch('data/audio.json'); if (!r.ok) r = await fetch(PAGES + 'data/audio.json'); if (r.ok) man = await r.json(); } catch (e) {}
-    return man;
-  }
-  function voice(lg) {
-    const vs = ('speechSynthesis' in window ? speechSynthesis.getVoices() : []).filter(v => v.lang.toLowerCase().replace('_', '-').startsWith(lg));
-    const pref = {ja: ['Kyoko', 'O-ren', 'Google 日本語', 'Nanami', 'Haruka'], en: ['Samantha', 'Google US English', 'Ava', 'Jenny', 'Aria'], zh: ['Tingting', 'Google 普通话', 'Xiaoxiao', 'Meijia']}[lg] || [];
-    for (const n of pref) { const v = vs.find(x => x.name.includes(n)); if (v) return v; }
-    return vs[0];
-  }
-  function parts(t) { const a = t.match(/[^。！？!?.\n]+[。！？!?.]*\s*/g) || [t], out = []; for (const x of a) { if (out.length && (out[out.length - 1] + x).length < 160) out[out.length - 1] += x; else out.push(x); } return out; }
-  function tts(text, lg, my) {
+  function one(text, lg, my) {
     return new Promise(res => {
-      if (!('speechSynthesis' in window)) return res();
-      const ps = parts(text); let i = 0;
-      const next = () => {
-        if (my !== token || i >= ps.length) return res();
-        const u = new SpeechSynthesisUtterance(ps[i++]); u.lang = {ja: 'ja-JP', en: 'en-US', zh: 'zh-CN'}[lg] || lg;
-        const v = voice(lg); if (v) u.voice = v; u.rate = lg === 'zh' ? 1 : 0.92; u.onend = next; u.onerror = next; speechSynthesis.speak(u);
-      };
-      next();
-    });
-  }
-  async function one(text, lg, my) {
-    const m = await manifest(), f = m[lg + '|' + text];
-    if (my !== token) return;
-    if (!f) return tts(text, lg, my);
-    return new Promise(res => {
+      if (my !== token) return res();
       let done = false; const fin = () => { if (!done) { done = true; res(); } };
-      au.onended = fin; au.onerror = () => { if (!done) { done = true; tts(text, lg, my).then(res); } };
-      au.src = AUDIO_BASE + f; au.play().catch(() => au.onerror());
+      au.onended = fin; au.onerror = fin;
+      au.src = AUDIO_BASE + audioKey(lg, text) + '.mp3'; au.play().catch(fin);
     });
   }
-  function stop() { token++; au.pause(); if ('speechSynthesis' in window) speechSynthesis.cancel(); if (cur) cur.classList.remove('on'); cur = null; }
+  function stop() { token++; au.pause(); if (cur) cur.classList.remove('on'); cur = null; }
   async function play(el, items) {
     const same = cur === el; stop(); if (same) return;
     cur = el; el.classList.add('on'); const my = token;
-    for (const it of items) { if (my !== token) return; await one(it.t, it.lg, my); }
+    for (const it of items) { if (my !== token) return; if (D.audio.has(audioKey(it.lg, it.t))) await one(it.t, it.lg, my); }
     if (my === token) { el.classList.remove('on'); cur = null; }
   }
-  if ('speechSynthesis' in window) speechSynthesis.getVoices();
   return {play, stop};
 })();
 function alts(roots, get, render, block) {
@@ -209,7 +188,7 @@ function scenesHtml(l) {
     const order = [s.orig].concat(MIX ? ['zh', 'en', 'ja'] : [pri, 'zh', 'en', 'ja']).filter((x, i, a) => x && a.indexOf(x) === i);
     return '<div class="scene"><div class="row" style="gap:8px;align-items:baseline;flex-wrap:nowrap"><span class="tag hot">' + esc(s.where || '') + '</span><b class="st">' + allE(s.title || {}) + '</b></div>' +
       '<p class="small mute" style="margin:8px 0 4px">' + allE(s.setup || {}) + '</p>' +
-      '<div class="row" style="gap:6px;margin:4px 0 6px">' + ['en', 'ja'].map(lg => '<span class="spk all" role="button" tabindex="0" data-scene="' + l.id + '|' + n + '|' + lg + '">' + SPK + (lg === 'en' ? tx('英文整段连读') : tx('日文整段连读')) + '</span>').join('') + '</div>' +
+      '<div class="row" style="gap:6px;margin:4px 0 6px">' + ['en', 'ja'].filter(lg => (s.lines || []).some(x => x[lg] && hasAudio(lg, x[lg]))).map(lg => '<span class="spk all" role="button" tabindex="0" data-scene="' + l.id + '|' + n + '|' + lg + '">' + SPK + (lg === 'en' ? tx('英文整段连读') : tx('日文整段连读')) + '</span>').join('') + '</div>' +
       (s.lines || []).map(ln => '<div class="ln"><div class="who">' + esc(one(ln.who)) + '</div>' + order.map(lg => ln[lg] ? '<div class="say' + (lg === s.orig ? ' o' : '') + '" lang="' + lg + '"><i>' + LGN[lg] + (lg === s.orig ? ' ★' : '') + '</i><span>' + esc(ln[lg]) + (lg !== 'zh' ? spk(ln[lg], lg) : '') + '</span></div>' : '').join('') + '</div>').join('') +
       (s.tip ? '<div class="stip"><b>' + tx('抄走这一招') + '</b> ' + allE(s.tip) + '</div>' : '') + '</div>';
   }).join('');
