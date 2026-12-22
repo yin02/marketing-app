@@ -3,10 +3,7 @@
 (() => {
   let L = '';
   try { L = localStorage.getItem('mk-lang') || ''; } catch (e) {}
-  if (!['zh', 'en', 'ja', 'mix'].includes(L)) {
-    const n = (navigator.language || '').toLowerCase();
-    L = n.startsWith('zh') ? 'zh' : n.startsWith('ja') ? 'ja' : 'en';
-  }
+  if (!['zh', 'en', 'ja', 'mix'].includes(L)) L = 'zh';  // 默认中文，不跟浏览器语言走
   const D = window.I18N_DICT || {};
   window.LANG = L;
   window.MIX = L === 'mix';  // 三语对照：界面用中文，课程内容中 / 英 / 日 逐段并排
